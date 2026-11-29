@@ -173,15 +173,28 @@ def parse_frontmatter(path: Path) -> dict[str, object]:
     result: dict[str, object] = {}
     credits: list[str] = []
     in_credits = False
+    in_sources = False
     for line in lines:
         if line == "credits:":
             in_credits = True
+            in_sources = False
+            continue
+        if line == "sources:":
+            in_sources = True
+            in_credits = False
             continue
         if in_credits:
             if line.startswith("  - "):
                 credits.append(_scalar(line[4:]))
                 continue
             in_credits = False
+        if in_sources:
+            if line.startswith("  - "):
+                val = _scalar(line[4:])
+                if re.match(r"^(?:composer|lyricist|arranger)\s*:", val, re.IGNORECASE):
+                    credits.append(val)
+                continue
+            in_sources = False
         for key, pattern in (
             ("song_title", SONG_TITLE_RE),
             ("song_id", SONG_ID_RE),
@@ -220,18 +233,36 @@ def parse_credit_value(value: str) -> list[tuple[str, str]]:
         chunk = chunk.strip()
         if not chunk:
             continue
-        prefix = re.match(r"^(詞曲|作詞|作歌|作曲|編曲|詞|曲)\s*[：:]\s*(.+)$", chunk)
+        prefix = re.match(
+            r"^(詞曲|作詞|作歌|作曲|編曲|詞|曲|composer|lyricist|arranger)\s*[：:]\s*(.+)$",
+            chunk,
+            re.IGNORECASE,
+        )
         if prefix:
             label, person = prefix.groups()
-            roles = {"詞曲": ("作詞", "作曲"), "詞": ("作詞",), "作歌": ("作詞",)}
-            for role in roles.get(label, (label,)):
+            key = label.lower()
+            roles = {
+                "詞曲": ("作詞", "作曲"),
+                "詞": ("作詞",),
+                "作歌": ("作詞",),
+                "lyricist": ("作詞",),
+                "曲": ("作曲",),
+                "composer": ("作曲",),
+                "arranger": ("編曲",),
+            }
+            for role in roles.get(key, (label,)):
                 pairs.append((role, person.strip()))
             continue
-        suffix = re.search(r"(?:^|\s)(作詞|作歌|作曲|編曲|詞|曲)\s*$", chunk)
+        suffix = re.search(
+            r"(?:^|\s)(作詞|作歌|作曲|編曲|詞|曲)(?:\s*[（(][^）)]*[）)])*\s*$",
+            chunk,
+        )
         if suffix:
             role = suffix.group(1)
             if role in {"詞", "作歌"}:
                 role = "作詞"
+            elif role == "曲":
+                role = "作曲"
             pairs.append((role, chunk[: suffix.start()].strip()))
     return pairs
 

@@ -11,6 +11,7 @@ from .catalog import (
     COLLECTION_TITLES,
     COLLECTION_VOLUME_TITLES,
     KYOYUSHO_1935_SECTIONS,
+    TAISHO_YONEN_SECTIONS,
     VOLUME_NAV_TITLES,
     VOLUME_TITLES,
     get_volume_nav_title,
@@ -582,14 +583,30 @@ def update_site_indexes_and_mkdocs(docs_dir: Path, mkdocs_path: Path) -> None:
                 nav_lines.append(
                     f"          - 書訊與掃描頁: {col_slug}/{vol_dir.name}/0_book_info/index.md"
                 )
-            for sdir in song_dirs:
-                main_tmd = choose_main_tmd(sdir)
-                title, _, _, _ = parse_metadata(main_tmd.read_text(encoding="utf-8"))
-                prefix = _format_song_nav_prefix(col_slug, sdir.name)
-                label = f"{prefix} {title}".replace(":", "：").replace('"', '\\"')
-                nav_lines.append(
-                    f'          - "{label}": {col_slug}/{vol_dir.name}/{sdir.name}/index.md'
-                )
+            if col_slug == "taisho_yonen_shoka":
+                current_sec = None
+                for sdir in song_dirs:
+                    sec_key = sdir.name.split("_", 1)[0]
+                    sec_title = TAISHO_YONEN_SECTIONS.get(sec_key, f"第 {sec_key} 集")
+                    if sec_title != current_sec:
+                        nav_lines.append(f"          - {sec_title}:")
+                        current_sec = sec_title
+                    main_tmd = choose_main_tmd(sdir)
+                    title, _, _, _ = parse_metadata(main_tmd.read_text(encoding="utf-8"))
+                    prefix = _format_song_nav_prefix(col_slug, sdir.name)
+                    label = f"{prefix} {title}".replace(":", "：").replace('"', '\\"')
+                    nav_lines.append(
+                        f'              - "{label}": {col_slug}/{vol_dir.name}/{sdir.name}/index.md'
+                    )
+            else:
+                for sdir in song_dirs:
+                    main_tmd = choose_main_tmd(sdir)
+                    title, _, _, _ = parse_metadata(main_tmd.read_text(encoding="utf-8"))
+                    prefix = _format_song_nav_prefix(col_slug, sdir.name)
+                    label = f"{prefix} {title}".replace(":", "：").replace('"', '\\"')
+                    nav_lines.append(
+                        f'          - "{label}": {col_slug}/{vol_dir.name}/{sdir.name}/index.md'
+                    )
         home_lines.append("")
 
     archives_items: list[NavItem] = [

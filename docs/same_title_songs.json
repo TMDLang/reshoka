@@ -1,6 +1,6 @@
 {
-  "total_corpus_songs": 1741,
-  "same_title_group_count": 152,
+  "total_corpus_songs": 1861,
+  "same_title_group_count": 168,
   "groups": [
     {
       "title_key": "いかだかずら",
@@ -154,10 +154,10 @@
     },
     {
       "title_key": "おひさま",
-      "title": "お日さま／オ日様",
+      "title": "お日さま／オ日様／お日様",
       "versions": [
         {
-          "id": "single:shokacho/vol_02/p073_ohisama",
+          "id": "same-song:ohisama:shokacho/vol_02/p073_ohisama",
           "year": 1923,
           "occurrences": [
             {
@@ -166,6 +166,13 @@
               "book_label": "楊金土手抄《唱歌帖》第 2 冊・II（2020.006.0843）",
               "raw_title": "オ日様",
               "year": 1923
+            },
+            {
+              "rel_dir": "taisho_yonen_shoka/gappon_987580/8_03_ohisama",
+              "md_file": "taisho_yonen_shoka/gappon_987580/8_03_ohisama/index.md",
+              "book_label": "taisho_yonen_shoka gappon_987580",
+              "raw_title": "お日様",
+              "year": 9999
             }
           ]
         },
@@ -295,6 +302,102 @@
       ]
     },
     {
+      "title_key": "おたまじやくし",
+      "title": "お玉じやくし",
+      "versions": [
+        {
+          "id": "single:hyojun_shoka_gakushucho/grade_3/03_otamajakushi",
+          "year": 1927,
+          "occurrences": [
+            {
+              "rel_dir": "hyojun_shoka_gakushucho/grade_3/03_otamajakushi",
+              "md_file": "hyojun_shoka_gakushucho/grade_3/03_otamajakushi/index.md",
+              "book_label": "《標準唱歌學習帖》第三學年 兒童用（昭和2年／1927，國臺圖 0729 47）",
+              "raw_title": "お玉じやくし",
+              "year": 1927
+            }
+          ]
+        },
+        {
+          "id": "single:taisho_yonen_shoka/gappon_987580/5_09_otama",
+          "year": 9999,
+          "occurrences": [
+            {
+              "rel_dir": "taisho_yonen_shoka/gappon_987580/5_09_otama",
+              "md_file": "taisho_yonen_shoka/gappon_987580/5_09_otama/index.md",
+              "book_label": "taisho_yonen_shoka gappon_987580",
+              "raw_title": "お玉じやくし",
+              "year": 9999
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title_key": "おまつり",
+      "title": "お祭り／おまつり",
+      "versions": [
+        {
+          "id": "single:utanohon/ge_2006.006.0878/11_omatsuri",
+          "year": 1943,
+          "occurrences": [
+            {
+              "rel_dir": "utanohon/ge_2006.006.0878/11_omatsuri",
+              "md_file": "utanohon/ge_2006.006.0878/11_omatsuri/index.md",
+              "book_label": "《うたのほん》（唱歌課本）下卷（2006.006.0878）",
+              "raw_title": "おまつり（祭典）",
+              "year": 1943
+            }
+          ]
+        },
+        {
+          "id": "single:taisho_yonen_shoka/gappon_987580/7_05_omatsuri",
+          "year": 9999,
+          "occurrences": [
+            {
+              "rel_dir": "taisho_yonen_shoka/gappon_987580/7_05_omatsuri",
+              "md_file": "taisho_yonen_shoka/gappon_987580/7_05_omatsuri/index.md",
+              "book_label": "taisho_yonen_shoka gappon_987580",
+              "raw_title": "お祭り",
+              "year": 9999
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title_key": "かくれんぼ",
+      "title": "かくれんぼ",
+      "versions": [
+        {
+          "id": "single:shoka_kyozai_shu_1923/grade_3_4/10_kakurenbo",
+          "year": 1923,
+          "occurrences": [
+            {
+              "rel_dir": "shoka_kyozai_shu_1923/grade_3_4/10_kakurenbo",
+              "md_file": "shoka_kyozai_shu_1923/grade_3_4/10_kakurenbo/index.md",
+              "book_label": "《新編小公學校唱歌教材集》第三、四學年（大正12年／1923，國臺圖 0725-41）",
+              "raw_title": "かくれんぼ",
+              "year": 1923
+            }
+          ]
+        },
+        {
+          "id": "single:taisho_yonen_shoka/gappon_987580/1_10_kakurenbo",
+          "year": 9999,
+          "occurrences": [
+            {
+              "rel_dir": "taisho_yonen_shoka/gappon_987580/1_10_kakurenbo",
+              "md_file": "taisho_yonen_shoka/gappon_987580/1_10_kakurenbo/index.md",
+              "book_label": "taisho_yonen_shoka gappon_987580",
+              "raw_title": "かくれんぼ",
+              "year": 9999
+            }
+          ]
+        }
+      ]
+    },
+    {
       "title_key": "かざぐるま",
       "title": "かざぐるま／風車",
       "versions": [
@@ -321,6 +424,19 @@
               "book_label": "《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）",
               "raw_title": "かざぐるま",
               "year": 1935
+            }
+          ]
+        },
+        {
+          "id": "single:taisho_yonen_shoka/gappon_987580/9_02_kazaguruma",
+          "year": 9999,
+          "occurrences": [
+            {
+              "rel_dir": "taisho_yonen_shoka/gappon_987580/9_02_kazaguruma",
+              "md_file": "taisho_yonen_shoka/gappon_987580/9_02_kazaguruma/index.md",
+              "book_label": "taisho_yonen_shoka gappon_987580",
+              "raw_title": "風車",
+              "year": 9999
             }
           ]
         }
@@ -372,7 +488,7 @@
           ]
         },
         {
-          "id": "single:shokacho/vol_02/p079_katatsumuri",
+          "id": "same-song:katatsumuri:shokacho/vol_02/p079_katatsumuri",
           "year": 1923,
           "occurrences": [
             {
@@ -381,6 +497,13 @@
               "book_label": "楊金土手抄《唱歌帖》第 2 冊・II（2020.006.0843）",
               "raw_title": "カタツムリ",
               "year": 1923
+            },
+            {
+              "rel_dir": "taisho_yonen_shoka/gappon_987580/5_07_katatsumuri",
+              "md_file": "taisho_yonen_shoka/gappon_987580/5_07_katatsumuri/index.md",
+              "book_label": "taisho_yonen_shoka gappon_987580",
+              "raw_title": "かたつむり",
+              "year": 9999
             }
           ]
         }
@@ -496,7 +619,7 @@
           ]
         },
         {
-          "id": "single:shintei_jido_shoka/grade_3_2020.006.0847.0003/1_06_koinobori",
+          "id": "same-song:koinobori:shintei_jido_shoka/grade_3_2020.006.0847.0003/1_06_koinobori",
           "year": 1934,
           "occurrences": [
             {
@@ -505,6 +628,13 @@
               "book_label": "《新定兒童唱歌》尋常科第三學年用（2020.006.0847.0003）",
               "raw_title": "鯉のぼり",
               "year": 1934
+            },
+            {
+              "rel_dir": "taisho_yonen_shoka/gappon_987580/9_08_koinobori",
+              "md_file": "taisho_yonen_shoka/gappon_987580/9_08_koinobori/index.md",
+              "book_label": "taisho_yonen_shoka gappon_987580",
+              "raw_title": "鯉のぼり",
+              "year": 9999
             }
           ]
         },
@@ -550,6 +680,38 @@
               "book_label": "《新定兒童唱歌》尋常科第二學年用（2020.006.0847.0002）",
               "raw_title": "シヤボンダマ（肥皂泡）",
               "year": 1934
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title_key": "しやぼんたま",
+      "title": "しやぼん玉／シヤボン玉",
+      "versions": [
+        {
+          "id": "same-song:shabondama:shokacho/vol_07/p233_shabondama",
+          "year": 1935,
+          "occurrences": [
+            {
+              "rel_dir": "kyoyusho_shoka_1935/2_08_shabondama",
+              "md_file": "kyoyusho_shoka_1935/2_08_shabondama/index.md",
+              "book_label": "《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）",
+              "raw_title": "しやぼん玉",
+              "year": 1935
+            }
+          ]
+        },
+        {
+          "id": "single:taisho_yonen_shoka/gappon_987580/2_05_shabondama",
+          "year": 9999,
+          "occurrences": [
+            {
+              "rel_dir": "taisho_yonen_shoka/gappon_987580/2_05_shabondama",
+              "md_file": "taisho_yonen_shoka/gappon_987580/2_05_shabondama/index.md",
+              "book_label": "taisho_yonen_shoka gappon_987580",
+              "raw_title": "シヤボン玉",
+              "year": 9999
             }
           ]
         }
@@ -617,6 +779,19 @@
               "year": 1934
             }
           ]
+        },
+        {
+          "id": "single:taisho_yonen_shoka/gappon_987580/5_08_otamajakushi",
+          "year": 9999,
+          "occurrences": [
+            {
+              "rel_dir": "taisho_yonen_shoka/gappon_987580/5_08_otamajakushi",
+              "md_file": "taisho_yonen_shoka/gappon_987580/5_08_otamajakushi/index.md",
+              "book_label": "taisho_yonen_shoka gappon_987580",
+              "raw_title": "つばめ",
+              "year": 9999
+            }
+          ]
         }
       ]
     },
@@ -664,7 +839,7 @@
       "title": "とんぼ／トンボ",
       "versions": [
         {
-          "id": "single:shokacho/vol_02/p070a_tonbo",
+          "id": "same-song:tonbo:shokacho/vol_02/p070a_tonbo",
           "year": 1923,
           "occurrences": [
             {
@@ -673,6 +848,13 @@
               "book_label": "楊金土手抄《唱歌帖》第 2 冊・II（2020.006.0843）",
               "raw_title": "トンボ",
               "year": 1923
+            },
+            {
+              "rel_dir": "taisho_yonen_shoka/gappon_987580/6_06_tonbo",
+              "md_file": "taisho_yonen_shoka/gappon_987580/6_06_tonbo/index.md",
+              "book_label": "taisho_yonen_shoka gappon_987580",
+              "raw_title": "とんぼ",
+              "year": 9999
             }
           ]
         },
@@ -706,7 +888,7 @@
     },
     {
       "title_key": "ひなまつり",
-      "title": "ひなまつり／ひな祭",
+      "title": "ひなまつり／雛まつり／ひな祭",
       "versions": [
         {
           "id": "single:kogakko_shoka/grade_4/19_hinamatsuri",
@@ -731,6 +913,19 @@
               "book_label": "《うたのほん》（唱歌課本）下卷（2006.006.0878）",
               "raw_title": "ひな祭（女兒節／雛祭）",
               "year": 1943
+            }
+          ]
+        },
+        {
+          "id": "single:taisho_yonen_shoka/gappon_987580/9_10_hinamatsuri",
+          "year": 9999,
+          "occurrences": [
+            {
+              "rel_dir": "taisho_yonen_shoka/gappon_987580/9_10_hinamatsuri",
+              "md_file": "taisho_yonen_shoka/gappon_987580/9_10_hinamatsuri/index.md",
+              "book_label": "taisho_yonen_shoka gappon_987580",
+              "raw_title": "雛まつり",
+              "year": 9999
             }
           ]
         }
@@ -769,6 +964,45 @@
       ]
     },
     {
+      "title_key": "あひる",
+      "title": "アヒル／あひる",
+      "versions": [
+        {
+          "id": "same-song:ahiru:shintei_jido_shoka/grade_2_2020.006.0847.0002/2_07_ahiru",
+          "year": 1934,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jido_shoka/grade_2_2020.006.0847.0002/2_07_ahiru",
+              "md_file": "shintei_jido_shoka/grade_2_2020.006.0847.0002/2_07_ahiru/index.md",
+              "book_label": "《新定兒童唱歌》尋常科第二學年用（2020.006.0847.0002）",
+              "raw_title": "あひる（鴨子）",
+              "year": 1934
+            },
+            {
+              "rel_dir": "kogakko_shoka/grade_2/10_ahiru",
+              "md_file": "kogakko_shoka/grade_2/10_ahiru/index.md",
+              "book_label": "《公學校唱歌》第二學年用（昭和11年／1936）",
+              "raw_title": "アヒル（家鴨）",
+              "year": 1936
+            }
+          ]
+        },
+        {
+          "id": "single:taisho_yonen_shoka/gappon_987580/12_07_ahiru",
+          "year": 9999,
+          "occurrences": [
+            {
+              "rel_dir": "taisho_yonen_shoka/gappon_987580/12_07_ahiru",
+              "md_file": "taisho_yonen_shoka/gappon_987580/12_07_ahiru/index.md",
+              "book_label": "taisho_yonen_shoka gappon_987580",
+              "raw_title": "あひる",
+              "year": 9999
+            }
+          ]
+        }
+      ]
+    },
+    {
       "title_key": "あわてとこや",
       "title": "アワテトコヤ／アハテ床屋",
       "versions": [
@@ -795,6 +1029,38 @@
               "book_label": "《新定兒童唱歌》尋常科第二學年用（2020.006.0847.0002）",
               "raw_title": "アワテトコヤ（匆忙理髮店）",
               "year": 1934
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title_key": "おふね",
+      "title": "オフネ／お舟",
+      "versions": [
+        {
+          "id": "single:shokacho/vol_07/p228_ofune",
+          "year": 1923,
+          "occurrences": [
+            {
+              "rel_dir": "shokacho/vol_07/p228_ofune",
+              "md_file": "shokacho/vol_07/p228_ofune/index.md",
+              "book_label": "楊金土手抄《唱歌帖》第 7 冊・VII（2020.006.0843）",
+              "raw_title": "オフネ（小船）",
+              "year": 1923
+            }
+          ]
+        },
+        {
+          "id": "single:taisho_yonen_shoka/gappon_987580/2_09_ofune",
+          "year": 9999,
+          "occurrences": [
+            {
+              "rel_dir": "taisho_yonen_shoka/gappon_987580/2_09_ofune",
+              "md_file": "taisho_yonen_shoka/gappon_987580/2_09_ofune/index.md",
+              "book_label": "taisho_yonen_shoka gappon_987580",
+              "raw_title": "お舟",
+              "year": 9999
             }
           ]
         }
@@ -1057,6 +1323,13 @@
               "book_label": "《標準唱歌學習帖》第一學年 兒童用（昭和2年／1927，國臺圖 0729 47）",
               "raw_title": "ヒヨコ",
               "year": 1927
+            },
+            {
+              "rel_dir": "taisho_yonen_shoka/gappon_987580/5_06_hiyoko",
+              "md_file": "taisho_yonen_shoka/gappon_987580/5_06_hiyoko/index.md",
+              "book_label": "taisho_yonen_shoka gappon_987580",
+              "raw_title": "ひよこ",
+              "year": 9999
             }
           ]
         },
@@ -1288,6 +1561,19 @@
               "book_label": "《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）",
               "raw_title": "一月一日",
               "year": 1935
+            }
+          ]
+        },
+        {
+          "id": "single:taisho_yonen_shoka/gappon_987580/4_01_ichigatsu_tsuitachi",
+          "year": 9999,
+          "occurrences": [
+            {
+              "rel_dir": "taisho_yonen_shoka/gappon_987580/4_01_ichigatsu_tsuitachi",
+              "md_file": "taisho_yonen_shoka/gappon_987580/4_01_ichigatsu_tsuitachi/index.md",
+              "book_label": "taisho_yonen_shoka gappon_987580",
+              "raw_title": "一月一日",
+              "year": 9999
             }
           ]
         }
@@ -1967,6 +2253,38 @@
       ]
     },
     {
+      "title_key": "なつやすみ",
+      "title": "夏休／夏休み",
+      "versions": [
+        {
+          "id": "single:shoka_kyozai_shu_1923/grade_3_4/19_natsuyasumi",
+          "year": 1923,
+          "occurrences": [
+            {
+              "rel_dir": "shoka_kyozai_shu_1923/grade_3_4/19_natsuyasumi",
+              "md_file": "shoka_kyozai_shu_1923/grade_3_4/19_natsuyasumi/index.md",
+              "book_label": "《新編小公學校唱歌教材集》第三、四學年（大正12年／1923，國臺圖 0725-41）",
+              "raw_title": "夏休",
+              "year": 1923
+            }
+          ]
+        },
+        {
+          "id": "single:taisho_yonen_shoka/gappon_987580/6_09_natsuyasumi",
+          "year": 9999,
+          "occurrences": [
+            {
+              "rel_dir": "taisho_yonen_shoka/gappon_987580/6_09_natsuyasumi",
+              "md_file": "taisho_yonen_shoka/gappon_987580/6_09_natsuyasumi/index.md",
+              "book_label": "taisho_yonen_shoka gappon_987580",
+              "raw_title": "夏休み",
+              "year": 9999
+            }
+          ]
+        }
+      ]
+    },
+    {
       "title_key": "ゆう",
       "title": "夕燒小燒／遊獵",
       "versions": [
@@ -2101,6 +2419,19 @@
               "year": 1935
             }
           ]
+        },
+        {
+          "id": "single:taisho_yonen_shoka/gappon_987580/6_07_yudachi",
+          "year": 9999,
+          "occurrences": [
+            {
+              "rel_dir": "taisho_yonen_shoka/gappon_987580/6_07_yudachi",
+              "md_file": "taisho_yonen_shoka/gappon_987580/6_07_yudachi/index.md",
+              "book_label": "taisho_yonen_shoka gappon_987580",
+              "raw_title": "夕立",
+              "year": 9999
+            }
+          ]
         }
       ]
     },
@@ -2222,6 +2553,19 @@
               "year": 1927
             }
           ]
+        },
+        {
+          "id": "single:taisho_yonen_shoka/gappon_987580/3_04_tenchosetsu",
+          "year": 9999,
+          "occurrences": [
+            {
+              "rel_dir": "taisho_yonen_shoka/gappon_987580/3_04_tenchosetsu",
+              "md_file": "taisho_yonen_shoka/gappon_987580/3_04_tenchosetsu/index.md",
+              "book_label": "taisho_yonen_shoka gappon_987580",
+              "raw_title": "天長節",
+              "year": 9999
+            }
+          ]
         }
       ]
     },
@@ -2230,6 +2574,26 @@
       "title": "太陽",
       "versions": [
         {
+          "id": "same-song:taiyo:shokacho/vol_02/p107_taiyo",
+          "year": 1923,
+          "occurrences": [
+            {
+              "rel_dir": "shokacho/vol_02/p107_taiyo",
+              "md_file": "shokacho/vol_02/p107_taiyo/index.md",
+              "book_label": "楊金土手抄《唱歌帖》第 2 冊・II（2020.006.0843）",
+              "raw_title": "太陽",
+              "year": 1923
+            },
+            {
+              "rel_dir": "taisho_yonen_shoka/gappon_987580/12_04_taiyo",
+              "md_file": "taisho_yonen_shoka/gappon_987580/12_04_taiyo/index.md",
+              "book_label": "taisho_yonen_shoka gappon_987580",
+              "raw_title": "太陽",
+              "year": 9999
+            }
+          ]
+        },
+        {
           "id": "single:shoka_kyozai_shu_1923/grade_5_6/41_taiyo",
           "year": 1923,
           "occurrences": [
@@ -2237,19 +2601,6 @@
               "rel_dir": "shoka_kyozai_shu_1923/grade_5_6/41_taiyo",
               "md_file": "shoka_kyozai_shu_1923/grade_5_6/41_taiyo/index.md",
               "book_label": "《新編小公學校唱歌教材集》第五、六學年（大正12年／1923，國臺圖 0725-41）",
-              "raw_title": "太陽",
-              "year": 1923
-            }
-          ]
-        },
-        {
-          "id": "single:shokacho/vol_02/p107_taiyo",
-          "year": 1923,
-          "occurrences": [
-            {
-              "rel_dir": "shokacho/vol_02/p107_taiyo",
-              "md_file": "shokacho/vol_02/p107_taiyo/index.md",
-              "book_label": "楊金土手抄《唱歌帖》第 2 冊・II（2020.006.0843）",
               "raw_title": "太陽",
               "year": 1923
             }
@@ -2410,6 +2761,70 @@
               "book_label": "《標準唱歌學習帖》第四學年 兒童用（昭和2年／1927，國臺圖 0729 47）",
               "raw_title": "富士山",
               "year": 1927
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title_key": "ちいさなはなつくり",
+      "title": "小さな花つくり",
+      "versions": [
+        {
+          "id": "single:shoka_kyozai_shu_1923/grade_1_2/45_chiisana_hanatsukuri",
+          "year": 1923,
+          "occurrences": [
+            {
+              "rel_dir": "shoka_kyozai_shu_1923/grade_1_2/45_chiisana_hanatsukuri",
+              "md_file": "shoka_kyozai_shu_1923/grade_1_2/45_chiisana_hanatsukuri/index.md",
+              "book_label": "《新編小公學校唱歌教材集》第一、二學年（大正12年／1923，國臺圖 0725-41）",
+              "raw_title": "小さな花つくり",
+              "year": 1923
+            }
+          ]
+        },
+        {
+          "id": "single:taisho_yonen_shoka/gappon_987580/12_06_chiisana_hana",
+          "year": 9999,
+          "occurrences": [
+            {
+              "rel_dir": "taisho_yonen_shoka/gappon_987580/12_06_chiisana_hana",
+              "md_file": "taisho_yonen_shoka/gappon_987580/12_06_chiisana_hana/index.md",
+              "book_label": "taisho_yonen_shoka gappon_987580",
+              "raw_title": "小さな花つくり",
+              "year": 9999
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title_key": "こいぬ",
+      "title": "小犬",
+      "versions": [
+        {
+          "id": "single:kyoeki_shoka/kan_1_854862/13_koinu",
+          "year": 1905,
+          "occurrences": [
+            {
+              "rel_dir": "kyoeki_shoka/kan_1_854862/13_koinu",
+              "md_file": "kyoeki_shoka/kan_1_854862/13_koinu/index.md",
+              "book_label": "《共益商社唱歌教科書》卷一・生徒用（明治38年／1905）",
+              "raw_title": "小犬",
+              "year": 1905
+            }
+          ]
+        },
+        {
+          "id": "single:taisho_yonen_shoka/gappon_987580/11_03_koinu",
+          "year": 9999,
+          "occurrences": [
+            {
+              "rel_dir": "taisho_yonen_shoka/gappon_987580/11_03_koinu",
+              "md_file": "taisho_yonen_shoka/gappon_987580/11_03_koinu/index.md",
+              "book_label": "taisho_yonen_shoka gappon_987580",
+              "raw_title": "小犬",
+              "year": 9999
             }
           ]
         }
@@ -3014,6 +3429,19 @@
               "year": 1923
             }
           ]
+        },
+        {
+          "id": "single:taisho_yonen_shoka/gappon_987580/9_04_tokei",
+          "year": 9999,
+          "occurrences": [
+            {
+              "rel_dir": "taisho_yonen_shoka/gappon_987580/9_04_tokei",
+              "md_file": "taisho_yonen_shoka/gappon_987580/9_04_tokei/index.md",
+              "book_label": "taisho_yonen_shoka gappon_987580",
+              "raw_title": "時計",
+              "year": 9999
+            }
+          ]
         }
       ]
     },
@@ -3223,6 +3651,66 @@
               "book_label": "《公學校唱歌》第五學年用（昭和13年／1938）",
               "raw_title": "朝の歌",
               "year": 1938
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title_key": "あさがお",
+      "title": "朝顏／あさがほ／アサガホ／朝顔",
+      "versions": [
+        {
+          "id": "same-song:asagao:jinjo_shogaku_shoka/grade_1_4103/10_asagao",
+          "year": 1911,
+          "occurrences": [
+            {
+              "rel_dir": "jinjo_shogaku_shoka/grade_1_4103/10_asagao",
+              "md_file": "jinjo_shogaku_shoka/grade_1_4103/10_asagao/index.md",
+              "book_label": "文部省《尋常小學唱歌》第一學年用（明治44年／1911）",
+              "raw_title": "朝顏",
+              "year": 1911
+            },
+            {
+              "rel_dir": "shoka_kyozai_shu_1923/grade_1_2/24_asagao",
+              "md_file": "shoka_kyozai_shu_1923/grade_1_2/24_asagao/index.md",
+              "book_label": "《新編小公學校唱歌教材集》第一、二學年（大正12年／1923，國臺圖 0725-41）",
+              "raw_title": "朝顔",
+              "year": 1923
+            },
+            {
+              "rel_dir": "hyojun_shoka_gakushucho/grade_1/03_asagaho",
+              "md_file": "hyojun_shoka_gakushucho/grade_1/03_asagaho/index.md",
+              "book_label": "《標準唱歌學習帖》第一學年 兒童用（昭和2年／1927，國臺圖 0729 47）",
+              "raw_title": "朝顏",
+              "year": 1927
+            },
+            {
+              "rel_dir": "shintei_jido_shoka/grade_1_2020.006.0847.0001/1_07_asagao",
+              "md_file": "shintei_jido_shoka/grade_1_2020.006.0847.0001/1_07_asagao/index.md",
+              "book_label": "《新定兒童唱歌》尋常科第一學年用（2020.006.0847.0001）",
+              "raw_title": "アサガホ（牽牛花）",
+              "year": 1934
+            },
+            {
+              "rel_dir": "kyoyusho_shoka_1935/1_12_asagao",
+              "md_file": "kyoyusho_shoka_1935/1_12_asagao/index.md",
+              "book_label": "《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）",
+              "raw_title": "あさがほ",
+              "year": 1935
+            }
+          ]
+        },
+        {
+          "id": "single:taisho_yonen_shoka/gappon_987580/10_07_asagao",
+          "year": 9999,
+          "occurrences": [
+            {
+              "rel_dir": "taisho_yonen_shoka/gappon_987580/10_07_asagao",
+              "md_file": "taisho_yonen_shoka/gappon_987580/10_07_asagao/index.md",
+              "book_label": "taisho_yonen_shoka gappon_987580",
+              "raw_title": "朝顔",
+              "year": 9999
             }
           ]
         }
@@ -3547,7 +4035,7 @@
           ]
         },
         {
-          "id": "single:shintei_jido_shoka/grade_3_2020.006.0847.0003/4_16_ume_ni_uguisu",
+          "id": "same-song:umeniuguisu:shintei_jido_shoka/grade_3_2020.006.0847.0003/4_16_ume_ni_uguisu",
           "year": 1934,
           "occurrences": [
             {
@@ -3556,6 +4044,13 @@
               "book_label": "《新定兒童唱歌》尋常科第三學年用（2020.006.0847.0003）",
               "raw_title": "梅に鶯",
               "year": 1934
+            },
+            {
+              "rel_dir": "taisho_yonen_shoka/gappon_987580/4_03_ume_ni_uguisu",
+              "md_file": "taisho_yonen_shoka/gappon_987580/4_03_ume_ni_uguisu/index.md",
+              "book_label": "taisho_yonen_shoka gappon_987580",
+              "raw_title": "梅に鶯",
+              "year": 9999
             }
           ]
         }
@@ -3668,7 +4163,7 @@
     },
     {
       "title_key": "さくら",
-      "title": "櫻／サクラ",
+      "title": "櫻／サクラ／さくら",
       "versions": [
         {
           "id": "single:kyoeki_shoka/kan_1_854862/1_sakura",
@@ -3706,6 +4201,19 @@
               "book_label": "《新定兒童唱歌》尋常科第二學年用（2020.006.0847.0002）",
               "raw_title": "サクラ（櫻花）",
               "year": 1934
+            }
+          ]
+        },
+        {
+          "id": "single:taisho_yonen_shoka/gappon_987580/1_02_sakura",
+          "year": 9999,
+          "occurrences": [
+            {
+              "rel_dir": "taisho_yonen_shoka/gappon_987580/1_02_sakura",
+              "md_file": "taisho_yonen_shoka/gappon_987580/1_02_sakura/index.md",
+              "book_label": "taisho_yonen_shoka gappon_987580",
+              "raw_title": "さくら",
+              "year": 9999
             }
           ]
         }
@@ -3879,6 +4387,38 @@
       ]
     },
     {
+      "title_key": "すいしゃ",
+      "title": "水車",
+      "versions": [
+        {
+          "id": "single:kyoeki_shoka/kan_3_854864/4_suisha",
+          "year": 1900,
+          "occurrences": [
+            {
+              "rel_dir": "kyoeki_shoka/kan_3_854864/4_suisha",
+              "md_file": "kyoeki_shoka/kan_3_854864/4_suisha/index.md",
+              "book_label": "《共益商社唱歌教科書》卷三・教師用（明治33年／1900）",
+              "raw_title": "水車",
+              "year": 1900
+            }
+          ]
+        },
+        {
+          "id": "single:taisho_yonen_shoka/gappon_987580/6_01_suisha",
+          "year": 9999,
+          "occurrences": [
+            {
+              "rel_dir": "taisho_yonen_shoka/gappon_987580/6_01_suisha",
+              "md_file": "taisho_yonen_shoka/gappon_987580/6_01_suisha/index.md",
+              "book_label": "taisho_yonen_shoka gappon_987580",
+              "raw_title": "水車",
+              "year": 9999
+            }
+          ]
+        }
+      ]
+    },
+    {
       "title_key": "いけのこい",
       "title": "池の鯉／イケノコヒ／池の 鯉",
       "versions": [
@@ -3970,7 +4510,7 @@
           ]
         },
         {
-          "id": "single:shokacho/vol_02/p071_kisha",
+          "id": "same-song:kisha:shokacho/vol_02/p071_kisha",
           "year": 1923,
           "occurrences": [
             {
@@ -3979,6 +4519,13 @@
               "book_label": "楊金土手抄《唱歌帖》第 2 冊・II（2020.006.0843）",
               "raw_title": "汽車",
               "year": 1923
+            },
+            {
+              "rel_dir": "taisho_yonen_shoka/gappon_987580/2_04_kisha",
+              "md_file": "taisho_yonen_shoka/gappon_987580/2_04_kisha/index.md",
+              "book_label": "taisho_yonen_shoka gappon_987580",
+              "raw_title": "汽車",
+              "year": 9999
             }
           ]
         },
@@ -3992,6 +4539,73 @@
               "book_label": "《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）",
               "raw_title": "汽車",
               "year": 1935
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title_key": "うらしまたろう",
+      "title": "浦島太郎／うらしまたらう／うらしま太郎",
+      "versions": [
+        {
+          "id": "same-song:urashimataro:jinjo_shogaku_shoka/grade_2_4102/10_urashimataro",
+          "year": 1911,
+          "occurrences": [
+            {
+              "rel_dir": "jinjo_shogaku_shoka/grade_2_4102/10_urashimataro",
+              "md_file": "jinjo_shogaku_shoka/grade_2_4102/10_urashimataro/index.md",
+              "book_label": "文部省《尋常小學唱歌》第二學年用（明治44年／1911）",
+              "raw_title": "浦島太郎",
+              "year": 1911
+            },
+            {
+              "rel_dir": "shoka_kyozai_shu_1923/grade_1_2/51_urashima_taro",
+              "md_file": "shoka_kyozai_shu_1923/grade_1_2/51_urashima_taro/index.md",
+              "book_label": "《新編小公學校唱歌教材集》第一、二學年（大正12年／1923，國臺圖 0725-41）",
+              "raw_title": "浦島太郎",
+              "year": 1923
+            },
+            {
+              "rel_dir": "shintei_jido_shoka/grade_2_2020.006.0847.0002/2_09_urashima_taro",
+              "md_file": "shintei_jido_shoka/grade_2_2020.006.0847.0002/2_09_urashima_taro/index.md",
+              "book_label": "《新定兒童唱歌》尋常科第二學年用（2020.006.0847.0002）",
+              "raw_title": "うらしま太郎",
+              "year": 1934
+            },
+            {
+              "rel_dir": "kyoyusho_shoka_1935/3_09_urashima_taro",
+              "md_file": "kyoyusho_shoka_1935/3_09_urashima_taro/index.md",
+              "book_label": "《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）",
+              "raw_title": "浦島太郎",
+              "year": 1935
+            },
+            {
+              "rel_dir": "kogakko_shoka/grade_2/12_urashimataro",
+              "md_file": "kogakko_shoka/grade_2/12_urashimataro/index.md",
+              "book_label": "《公學校唱歌》第二學年用（昭和11年／1936）",
+              "raw_title": "うらしまたらう（浦島太郎）",
+              "year": 1936
+            },
+            {
+              "rel_dir": "utanohon/ge_2006.006.0878/14_urashimataro",
+              "md_file": "utanohon/ge_2006.006.0878/14_urashimataro/index.md",
+              "book_label": "《うたのほん》（唱歌課本）下卷（2006.006.0878）",
+              "raw_title": "うらしま太郎（浦島太郎）",
+              "year": 1943
+            }
+          ]
+        },
+        {
+          "id": "single:taisho_yonen_shoka/gappon_987580/6_08_urashima_taro",
+          "year": 9999,
+          "occurrences": [
+            {
+              "rel_dir": "taisho_yonen_shoka/gappon_987580/6_08_urashima_taro",
+              "md_file": "taisho_yonen_shoka/gappon_987580/6_08_urashima_taro/index.md",
+              "book_label": "taisho_yonen_shoka gappon_987580",
+              "raw_title": "浦島太郎",
+              "year": 9999
             }
           ]
         }
@@ -4288,6 +4902,38 @@
               "book_label": "《公學校唱歌》第四學年用（昭和12年／1937）",
               "raw_title": "燈臺",
               "year": 1937
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title_key": "いぬとねこ",
+      "title": "犬と猫",
+      "versions": [
+        {
+          "id": "single:shoka_kyozai_shu_1923/grade_1_2/54_inu_to_neko",
+          "year": 1923,
+          "occurrences": [
+            {
+              "rel_dir": "shoka_kyozai_shu_1923/grade_1_2/54_inu_to_neko",
+              "md_file": "shoka_kyozai_shu_1923/grade_1_2/54_inu_to_neko/index.md",
+              "book_label": "《新編小公學校唱歌教材集》第一、二學年（大正12年／1923，國臺圖 0725-41）",
+              "raw_title": "犬と猫",
+              "year": 1923
+            }
+          ]
+        },
+        {
+          "id": "single:taisho_yonen_shoka/gappon_987580/4_10_inu_to_neko",
+          "year": 9999,
+          "occurrences": [
+            {
+              "rel_dir": "taisho_yonen_shoka/gappon_987580/4_10_inu_to_neko",
+              "md_file": "taisho_yonen_shoka/gappon_987580/4_10_inu_to_neko/index.md",
+              "book_label": "taisho_yonen_shoka gappon_987580",
+              "raw_title": "犬と猫",
+              "year": 9999
             }
           ]
         }
@@ -4618,6 +5264,38 @@
       ]
     },
     {
+      "title_key": "ちくば",
+      "title": "竹馬",
+      "versions": [
+        {
+          "id": "single:kyoeki_shoka/kan_1_854862/16_takeuma",
+          "year": 1905,
+          "occurrences": [
+            {
+              "rel_dir": "kyoeki_shoka/kan_1_854862/16_takeuma",
+              "md_file": "kyoeki_shoka/kan_1_854862/16_takeuma/index.md",
+              "book_label": "《共益商社唱歌教科書》卷一・生徒用（明治38年／1905）",
+              "raw_title": "竹馬",
+              "year": 1905
+            }
+          ]
+        },
+        {
+          "id": "single:taisho_yonen_shoka/gappon_987580/6_10_takeuma",
+          "year": 9999,
+          "occurrences": [
+            {
+              "rel_dir": "taisho_yonen_shoka/gappon_987580/6_10_takeuma",
+              "md_file": "taisho_yonen_shoka/gappon_987580/6_10_takeuma/index.md",
+              "book_label": "taisho_yonen_shoka gappon_987580",
+              "raw_title": "竹馬",
+              "year": 9999
+            }
+          ]
+        }
+      ]
+    },
+    {
       "title_key": "きげんせつ",
       "title": "紀元節",
       "versions": [
@@ -4720,6 +5398,19 @@
               "book_label": "《標準唱歌學習帖》第四學年 兒童用（昭和2年／1927，國臺圖 0729 47）",
               "raw_title": "紀元節",
               "year": 1927
+            }
+          ]
+        },
+        {
+          "id": "single:taisho_yonen_shoka/gappon_987580/4_05_kigensetsu",
+          "year": 9999,
+          "occurrences": [
+            {
+              "rel_dir": "taisho_yonen_shoka/gappon_987580/4_05_kigensetsu",
+              "md_file": "taisho_yonen_shoka/gappon_987580/4_05_kigensetsu/index.md",
+              "book_label": "taisho_yonen_shoka gappon_987580",
+              "raw_title": "紀元節",
+              "year": 9999
             }
           ]
         }
@@ -5372,6 +6063,19 @@
               "year": 1936
             }
           ]
+        },
+        {
+          "id": "single:taisho_yonen_shoka/gappon_987580/7_09_kiku",
+          "year": 9999,
+          "occurrences": [
+            {
+              "rel_dir": "taisho_yonen_shoka/gappon_987580/7_09_kiku",
+              "md_file": "taisho_yonen_shoka/gappon_987580/7_09_kiku/index.md",
+              "book_label": "taisho_yonen_shoka gappon_987580",
+              "raw_title": "菊",
+              "year": 9999
+            }
+          ]
         }
       ]
     },
@@ -5436,6 +6140,19 @@
               "year": 1923
             }
           ]
+        },
+        {
+          "id": "single:taisho_yonen_shoka/gappon_987580/3_09_ochiba",
+          "year": 9999,
+          "occurrences": [
+            {
+              "rel_dir": "taisho_yonen_shoka/gappon_987580/3_09_ochiba",
+              "md_file": "taisho_yonen_shoka/gappon_987580/3_09_ochiba/index.md",
+              "book_label": "taisho_yonen_shoka gappon_987580",
+              "raw_title": "落葉",
+              "year": 9999
+            }
+          ]
         }
       ]
     },
@@ -5467,6 +6184,13 @@
               "book_label": "《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）",
               "raw_title": "ちくおんき",
               "year": 1935
+            },
+            {
+              "rel_dir": "taisho_yonen_shoka/gappon_987580/3_05_chikuonki",
+              "md_file": "taisho_yonen_shoka/gappon_987580/3_05_chikuonki/index.md",
+              "book_label": "taisho_yonen_shoka gappon_987580",
+              "raw_title": "蓄音機",
+              "year": 9999
             }
           ]
         },
@@ -5556,6 +6280,38 @@
               "md_file": "taiwan_no_uta_1930/01_banzan_no_uta/index.md",
               "book_label": "《臺灣教育》〈臺灣の歌 審査員の作曲發表〉",
               "raw_title": "蕃山の唄",
+              "year": 9999
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title_key": "ふじのはな",
+      "title": "藤の花",
+      "versions": [
+        {
+          "id": "single:jinjo_shogaku_shoka/grade_4_4080/6_fuji_no_hana",
+          "year": 1912,
+          "occurrences": [
+            {
+              "rel_dir": "jinjo_shogaku_shoka/grade_4_4080/6_fuji_no_hana",
+              "md_file": "jinjo_shogaku_shoka/grade_4_4080/6_fuji_no_hana/index.md",
+              "book_label": "文部省《尋常小學唱歌》第四學年用（大正元年／1912）",
+              "raw_title": "藤の花",
+              "year": 1912
+            }
+          ]
+        },
+        {
+          "id": "single:taisho_yonen_shoka/gappon_987580/2_03_fuji_no_hana",
+          "year": 9999,
+          "occurrences": [
+            {
+              "rel_dir": "taisho_yonen_shoka/gappon_987580/2_03_fuji_no_hana",
+              "md_file": "taisho_yonen_shoka/gappon_987580/2_03_fuji_no_hana/index.md",
+              "book_label": "taisho_yonen_shoka gappon_987580",
+              "raw_title": "藤の花",
               "year": 9999
             }
           ]
@@ -5654,6 +6410,19 @@
               "book_label": "《新定兒童唱歌》尋常科第三學年用（2020.006.0847.0003）",
               "raw_title": "にじ（彩虹）",
               "year": 1934
+            }
+          ]
+        },
+        {
+          "id": "single:taisho_yonen_shoka/gappon_987580/6_03_niji",
+          "year": 9999,
+          "occurrences": [
+            {
+              "rel_dir": "taisho_yonen_shoka/gappon_987580/6_03_niji",
+              "md_file": "taisho_yonen_shoka/gappon_987580/6_03_niji/index.md",
+              "book_label": "taisho_yonen_shoka gappon_987580",
+              "raw_title": "虹",
+              "year": 9999
             }
           ]
         }
@@ -5779,6 +6548,19 @@
               "year": 1936
             }
           ]
+        },
+        {
+          "id": "single:taisho_yonen_shoka/gappon_987580/2_02_hotaru",
+          "year": 9999,
+          "occurrences": [
+            {
+              "rel_dir": "taisho_yonen_shoka/gappon_987580/2_02_hotaru",
+              "md_file": "taisho_yonen_shoka/gappon_987580/2_02_hotaru/index.md",
+              "book_label": "taisho_yonen_shoka gappon_987580",
+              "raw_title": "ほたる",
+              "year": 9999
+            }
+          ]
         }
       ]
     },
@@ -5848,6 +6630,19 @@
               "book_label": "《うたのほん》（唱歌課本）下卷（2006.006.0878）",
               "raw_title": "せみ（蟬）",
               "year": 1943
+            }
+          ]
+        },
+        {
+          "id": "single:taisho_yonen_shoka/gappon_987580/2_10_semi",
+          "year": 9999,
+          "occurrences": [
+            {
+              "rel_dir": "taisho_yonen_shoka/gappon_987580/2_10_semi",
+              "md_file": "taisho_yonen_shoka/gappon_987580/2_10_semi/index.md",
+              "book_label": "taisho_yonen_shoka gappon_987580",
+              "raw_title": "せみ",
+              "year": 9999
             }
           ]
         }
@@ -5933,6 +6728,13 @@
               "book_label": "《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）",
               "raw_title": "虫のこゑ",
               "year": 1935
+            },
+            {
+              "rel_dir": "taisho_yonen_shoka/gappon_987580/3_02_mushi_no_koe",
+              "md_file": "taisho_yonen_shoka/gappon_987580/3_02_mushi_no_koe/index.md",
+              "book_label": "taisho_yonen_shoka gappon_987580",
+              "raw_title": "虫のこゑ",
+              "year": 9999
             }
           ]
         }
@@ -5969,7 +6771,7 @@
           ]
         },
         {
-          "id": "single:shintei_jido_shoka/grade_1_2020.006.0847.0001/4_09_ari",
+          "id": "same-song:ari:shintei_jido_shoka/grade_1_2020.006.0847.0001/4_09_ari",
           "year": 1934,
           "occurrences": [
             {
@@ -5978,6 +6780,13 @@
               "book_label": "《新定兒童唱歌》尋常科第一學年用（2020.006.0847.0001）",
               "raw_title": "アリ（螞蟻）",
               "year": 1934
+            },
+            {
+              "rel_dir": "taisho_yonen_shoka/gappon_987580/10_05_ari",
+              "md_file": "taisho_yonen_shoka/gappon_987580/10_05_ari/index.md",
+              "book_label": "taisho_yonen_shoka gappon_987580",
+              "raw_title": "蟻",
+              "year": 9999
             }
           ]
         },
@@ -6170,6 +6979,38 @@
       ]
     },
     {
+      "title_key": "ぞう",
+      "title": "象",
+      "versions": [
+        {
+          "id": "single:shintei_jido_shoka/grade_5_2020.006.0847.0005/3_05_zo",
+          "year": 1934,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jido_shoka/grade_5_2020.006.0847.0005/3_05_zo",
+              "md_file": "shintei_jido_shoka/grade_5_2020.006.0847.0005/3_05_zo/index.md",
+              "book_label": "《新定兒童唱歌》尋常科第五學年用（2020.006.0847.0005）",
+              "raw_title": "象",
+              "year": 1934
+            }
+          ]
+        },
+        {
+          "id": "single:taisho_yonen_shoka/gappon_987580/7_06_zo",
+          "year": 9999,
+          "occurrences": [
+            {
+              "rel_dir": "taisho_yonen_shoka/gappon_987580/7_06_zo",
+              "md_file": "taisho_yonen_shoka/gappon_987580/7_06_zo/index.md",
+              "book_label": "taisho_yonen_shoka gappon_987580",
+              "raw_title": "象",
+              "year": 9999
+            }
+          ]
+        }
+      ]
+    },
+    {
       "title_key": "ぐんかん",
       "title": "軍艦／ぐんかん",
       "versions": [
@@ -6249,6 +7090,19 @@
               "book_label": "《うたのほん》（唱歌課本）下卷（2006.006.0878）",
               "raw_title": "ぐんかん（軍艦）",
               "year": 1943
+            }
+          ]
+        },
+        {
+          "id": "single:taisho_yonen_shoka/gappon_987580/8_09_gunkan",
+          "year": 9999,
+          "occurrences": [
+            {
+              "rel_dir": "taisho_yonen_shoka/gappon_987580/8_09_gunkan",
+              "md_file": "taisho_yonen_shoka/gappon_987580/8_09_gunkan/index.md",
+              "book_label": "taisho_yonen_shoka gappon_987580",
+              "raw_title": "軍艦",
+              "year": 9999
             }
           ]
         }
@@ -6381,6 +7235,19 @@
               "year": 1934
             }
           ]
+        },
+        {
+          "id": "single:taisho_yonen_shoka/gappon_987580/10_09_shingun",
+          "year": 9999,
+          "occurrences": [
+            {
+              "rel_dir": "taisho_yonen_shoka/gappon_987580/10_09_shingun",
+              "md_file": "taisho_yonen_shoka/gappon_987580/10_09_shingun/index.md",
+              "book_label": "taisho_yonen_shoka gappon_987580",
+              "raw_title": "進軍",
+              "year": 9999
+            }
+          ]
         }
       ]
     },
@@ -6502,6 +7369,19 @@
               "book_label": "《新定兒童唱歌》尋常科第二學年用（2020.006.0847.0002）",
               "raw_title": "がん（雁）",
               "year": 1934
+            }
+          ]
+        },
+        {
+          "id": "single:taisho_yonen_shoka/gappon_987580/7_03_kari",
+          "year": 9999,
+          "occurrences": [
+            {
+              "rel_dir": "taisho_yonen_shoka/gappon_987580/7_03_kari",
+              "md_file": "taisho_yonen_shoka/gappon_987580/7_03_kari/index.md",
+              "book_label": "taisho_yonen_shoka gappon_987580",
+              "raw_title": "雁",
+              "year": 9999
             }
           ]
         }
@@ -6699,6 +7579,32 @@
               "year": 1935
             }
           ]
+        },
+        {
+          "id": "single:taisho_yonen_shoka/gappon_987580/11_07_yuki",
+          "year": 9999,
+          "occurrences": [
+            {
+              "rel_dir": "taisho_yonen_shoka/gappon_987580/11_07_yuki",
+              "md_file": "taisho_yonen_shoka/gappon_987580/11_07_yuki/index.md",
+              "book_label": "taisho_yonen_shoka gappon_987580",
+              "raw_title": "雪",
+              "year": 9999
+            }
+          ]
+        },
+        {
+          "id": "single:taisho_yonen_shoka/gappon_987580/4_04_yuki",
+          "year": 9999,
+          "occurrences": [
+            {
+              "rel_dir": "taisho_yonen_shoka/gappon_987580/4_04_yuki",
+              "md_file": "taisho_yonen_shoka/gappon_987580/4_04_yuki/index.md",
+              "book_label": "taisho_yonen_shoka gappon_987580",
+              "raw_title": "雪",
+              "year": 9999
+            }
+          ]
         }
       ]
     },
@@ -6771,6 +7677,19 @@
               "year": 1934
             }
           ]
+        },
+        {
+          "id": "single:taisho_yonen_shoka/gappon_987580/9_03_kumogari",
+          "year": 9999,
+          "occurrences": [
+            {
+              "rel_dir": "taisho_yonen_shoka/gappon_987580/9_03_kumogari",
+              "md_file": "taisho_yonen_shoka/gappon_987580/9_03_kumogari/index.md",
+              "book_label": "taisho_yonen_shoka gappon_987580",
+              "raw_title": "雲雀",
+              "year": 9999
+            }
+          ]
         }
       ]
     },
@@ -6808,6 +7727,19 @@
               "book_label": "《うたのほん》（唱歌課本）下卷（2006.006.0878）",
               "raw_title": "くも（蜘蛛）",
               "year": 1943
+            }
+          ]
+        },
+        {
+          "id": "single:taisho_yonen_shoka/gappon_987580/11_05_kumo",
+          "year": 9999,
+          "occurrences": [
+            {
+              "rel_dir": "taisho_yonen_shoka/gappon_987580/11_05_kumo",
+              "md_file": "taisho_yonen_shoka/gappon_987580/11_05_kumo/index.md",
+              "book_label": "taisho_yonen_shoka gappon_987580",
+              "raw_title": "雲",
+              "year": 9999
             }
           ]
         }
@@ -6979,7 +7911,7 @@
       "title": "飛行機／ヒカウキ／ひかうき",
       "versions": [
         {
-          "id": "single:shoka_kyozai_shu_1923/grade_3_4/50_hikoki",
+          "id": "same-song:hikoki:shoka_kyozai_shu_1923/grade_3_4/50_hikoki",
           "year": 1923,
           "occurrences": [
             {
@@ -6988,6 +7920,13 @@
               "book_label": "《新編小公學校唱歌教材集》第三、四學年（大正12年／1923，國臺圖 0725-41）",
               "raw_title": "飛行機",
               "year": 1923
+            },
+            {
+              "rel_dir": "taisho_yonen_shoka/gappon_987580/1_03_hikoki",
+              "md_file": "taisho_yonen_shoka/gappon_987580/1_03_hikoki/index.md",
+              "book_label": "taisho_yonen_shoka gappon_987580",
+              "raw_title": "飛行機",
+              "year": 9999
             }
           ]
         },

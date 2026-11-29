@@ -29,8 +29,9 @@ def parse_metadata(text: str) -> tuple[str, list[str], list[str], dict[str, str]
             if TAG_RE.match(value):
                 continue
             if re.search(
-                r"(?:^|[\s/／（(])(詞曲|作詞|作曲|編曲|選歌|詞\s*[：:]|曲\s*[：:])",
+                r"(?:^|[\s/／（(])(詞曲|作詞|作曲|編曲|選歌|詞\s*[：:]|曲\s*[：:]|(?:composer|lyricist|arranger)\s*:)",
                 value,
+                re.IGNORECASE,
             ):
                 credits.append(value)
             else:

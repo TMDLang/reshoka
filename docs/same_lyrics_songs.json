@@ -1,6 +1,6 @@
 {
-  "total_corpus_songs": 1741,
-  "same_lyrics_different_melody_group_count": 26,
+  "total_corpus_songs": 1861,
+  "same_lyrics_different_melody_group_count": 27,
   "groups": [
     {
       "lyrics": "あさかぜさつとふいてきておおはたひらひらこはたひらひろうんどうかいがいまはじまつたあかほうしろぼうみどりのぼうしならぶせいとはけんきにみちてかけだすあしなみいさ",
@@ -852,6 +852,13 @@
               "book_label": "《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）",
               "raw_title": "ちくおんき",
               "year": 1935
+            },
+            {
+              "rel_dir": "taisho_yonen_shoka/gappon_987580/3_05_chikuonki",
+              "md_file": "taisho_yonen_shoka/gappon_987580/3_05_chikuonki/index.md",
+              "book_label": "taisho_yonen_shoka gappon_987580",
+              "raw_title": "蓄音機",
+              "year": 9999
             }
           ]
         },
@@ -1237,6 +1244,40 @@
               "book_label": "《標準唱歌學習帖》第四學年 兒童用（昭和2年／1927，國臺圖 0729 47）",
               "raw_title": "蟲なく野邊",
               "year": 1927
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lyrics": "わたしのにはのくさばながめおだしはおだしきのふからすっかりおおきくなりましたまいあさまいばんにはにでてわたしがみずおやりますとすぐにすひますよろこんで",
+      "titles": [
+        "お庭の草花"
+      ],
+      "versions": [
+        {
+          "id": "kyoyusho_shoka_1935/4_05_oniwa_no_kusabana",
+          "year": 1935,
+          "occurrences": [
+            {
+              "rel_dir": "kyoyusho_shoka_1935/4_05_oniwa_no_kusabana",
+              "md_file": "kyoyusho_shoka_1935/4_05_oniwa_no_kusabana/index.md",
+              "book_label": "《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）",
+              "raw_title": "お庭の草花",
+              "year": 1935
+            }
+          ]
+        },
+        {
+          "id": "taisho_yonen_shoka/gappon_987580/1_07_oniwa_no_kusabana",
+          "year": 9999,
+          "occurrences": [
+            {
+              "rel_dir": "taisho_yonen_shoka/gappon_987580/1_07_oniwa_no_kusabana",
+              "md_file": "taisho_yonen_shoka/gappon_987580/1_07_oniwa_no_kusabana/index.md",
+              "book_label": "taisho_yonen_shoka gappon_987580",
+              "raw_title": "お庭の草花",
+              "year": 9999
             }
           ]
         }

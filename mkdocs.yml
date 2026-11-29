@@ -99,11 +99,14 @@ nav:
           - 005 卒業の歌: same_melody_songs/005_19_sotsugyo_no_uta.md
           - 006 明治天皇御製: same_melody_songs/006_1_meiji_tenno_gyosei.md
           - 007 螢の光／送別の歌／告別: same_melody_songs/007_p042_hotaru_no_hikari.md
-          - 008 同窓會／同窓會（二部合唱）／誠實: same_melody_songs/008_20_dosokai.md
-          - 009 行けども／樂シキ我家: same_melody_songs/009_p043_yukedomo.md
-          - 010 大和魂／殖民の歌: same_melody_songs/010_1_2_05_yamato_damashii.md
-          - 011 花瓶の花／一日の終: same_melody_songs/011_4_02_kabin_no_hana.md
-          - 012 助船: same_melody_songs/012_2_07_tasukebune.md
+          - 008 オサル／おさる: same_melody_songs/008_p069_osaru.md
+          - 009 同窓會／同窓會（二部合唱）／誠實: same_melody_songs/009_20_dosokai.md
+          - 010 ピアノ: same_melody_songs/010_p072_piano.md
+          - 011 行けども／樂シキ我家: same_melody_songs/011_p043_yukedomo.md
+          - 012 三羽ノ雀／三羽の雀: same_melody_songs/012_p235_sanba_no_suzume.md
+          - 013 大和魂／殖民の歌: same_melody_songs/013_1_2_05_yamato_damashii.md
+          - 014 花瓶の花／一日の終: same_melody_songs/014_4_02_kabin_no_hana.md
+          - 015 助船: same_melody_songs/015_2_07_tasukebune.md
       - 《小學校唱歌教授書》: archives/kogakko_shoka_kyoju/index.md
       - 赤尾寅吉編《拔萃兒童唱歌集》（1933）: archives/akao_torakichi_1933/index.md
       - 延伸館藏與日本國會圖書館調查筆記: archives/index.md
@@ -1003,6 +1006,142 @@ nav:
           - "14 喜びの歌（卓溪社）": banjin_no_ongaku/vol_03_paiwan_bunun_tayal/14_yorokobi_no_uta/index.md
           - "15 悲しみの歌（卓溪社）": banjin_no_ongaku/vol_03_paiwan_bunun_tayal/15_kanashimi_no_uta/index.md
           - "16 耕作、酒宴の歌（太魯閣蕃）": banjin_no_ongaku/vol_03_paiwan_bunun_tayal/16_kosaku_shuen_no_uta/index.md
+  - 大正幼年唱歌（大正十四年合本／1925）:
+      - 合本（第一～十二集）:
+          - 總覽: taisho_yonen_shoka/gappon_987580/index.md
+          - 書訊與掃描頁: taisho_yonen_shoka/gappon_987580/0_book_info/index.md
+          - 第一集:
+              - "1-01 幼稚園": taisho_yonen_shoka/gappon_987580/1_01_yochien/index.md
+              - "1-02 さくら": taisho_yonen_shoka/gappon_987580/1_02_sakura/index.md
+              - "1-03 飛行機": taisho_yonen_shoka/gappon_987580/1_03_hikoki/index.md
+              - "1-04 蝶と春風": taisho_yonen_shoka/gappon_987580/1_04_cho_to_harukaze/index.md
+              - "1-05 私の先生": taisho_yonen_shoka/gappon_987580/1_05_watashi_no_sensei/index.md
+              - "1-06 ピアノ": taisho_yonen_shoka/gappon_987580/1_06_piano/index.md
+              - "1-07 お庭の草花": taisho_yonen_shoka/gappon_987580/1_07_oniwa_no_kusabana/index.md
+              - "1-08 お人形": taisho_yonen_shoka/gappon_987580/1_08_oningyo/index.md
+              - "1-09 お馬": taisho_yonen_shoka/gappon_987580/1_09_ouma/index.md
+              - "1-10 かくれんぼ": taisho_yonen_shoka/gappon_987580/1_10_kakurenbo/index.md
+          - 第二集:
+              - "2-01 噴水": taisho_yonen_shoka/gappon_987580/2_01_funsui/index.md
+              - "2-02 ほたる": taisho_yonen_shoka/gappon_987580/2_02_hotaru/index.md
+              - "2-03 藤の花": taisho_yonen_shoka/gappon_987580/2_03_fuji_no_hana/index.md
+              - "2-04 汽車": taisho_yonen_shoka/gappon_987580/2_04_kisha/index.md
+              - "2-05 シヤボン玉": taisho_yonen_shoka/gappon_987580/2_05_shabondama/index.md
+              - "2-06 かへる": taisho_yonen_shoka/gappon_987580/2_06_kaeru/index.md
+              - "2-07 小さな鯉": taisho_yonen_shoka/gappon_987580/2_07_chiisana_koi/index.md
+              - "2-08 ブランコ": taisho_yonen_shoka/gappon_987580/2_08_buranko/index.md
+              - "2-09 お舟": taisho_yonen_shoka/gappon_987580/2_09_ofune/index.md
+              - "2-10 せみ": taisho_yonen_shoka/gappon_987580/2_10_semi/index.md
+          - 第三集:
+              - "3-01 お月樣": taisho_yonen_shoka/gappon_987580/3_01_otsukisama/index.md
+              - "3-02 虫のこゑ": taisho_yonen_shoka/gappon_987580/3_02_mushi_no_koe/index.md
+              - "3-03 飛行船": taisho_yonen_shoka/gappon_987580/3_03_hikosen/index.md
+              - "3-04 天長節": taisho_yonen_shoka/gappon_987580/3_04_tenchosetsu/index.md
+              - "3-05 蓄音機": taisho_yonen_shoka/gappon_987580/3_05_chikuonki/index.md
+              - "3-06 林檎": taisho_yonen_shoka/gappon_987580/3_06_ringo/index.md
+              - "3-07 運動會の朝": taisho_yonen_shoka/gappon_987580/3_07_undokai_no_asa/index.md
+              - "3-08 腰掛": taisho_yonen_shoka/gappon_987580/3_08_koshikake/index.md
+              - "3-09 落葉": taisho_yonen_shoka/gappon_987580/3_09_ochiba/index.md
+              - "3-10 木舟泥舟": taisho_yonen_shoka/gappon_987580/3_10_kibune_dorobune/index.md
+          - 第四集:
+              - "4-01 一月一日": taisho_yonen_shoka/gappon_987580/4_01_ichigatsu_tsuitachi/index.md
+              - "4-02 雙六遊び": taisho_yonen_shoka/gappon_987580/4_02_sugoroku_asobi/index.md
+              - "4-03 梅に鶯": taisho_yonen_shoka/gappon_987580/4_03_ume_ni_uguisu/index.md
+              - "4-04 雪": taisho_yonen_shoka/gappon_987580/4_04_yuki/index.md
+              - "4-05 紀元節": taisho_yonen_shoka/gappon_987580/4_05_kigensetsu/index.md
+              - "4-06 ストーヴ": taisho_yonen_shoka/gappon_987580/4_06_sutobu/index.md
+              - "4-07 鸚鵡": taisho_yonen_shoka/gappon_987580/4_07_omu/index.md
+              - "4-08 活動寫眞": taisho_yonen_shoka/gappon_987580/4_08_katsudo_shashin/index.md
+              - "4-09 積木": taisho_yonen_shoka/gappon_987580/4_09_tsumiki/index.md
+              - "4-10 犬と猫": taisho_yonen_shoka/gappon_987580/4_10_inu_to_neko/index.md
+          - 第五集:
+              - "5-01 ごもん": taisho_yonen_shoka/gappon_987580/5_01_gomon/index.md
+              - "5-02 野遊び": taisho_yonen_shoka/gappon_987580/5_02_noasobi/index.md
+              - "5-03 菫たんぽぽ": taisho_yonen_shoka/gappon_987580/5_03_sumire_tanpopo/index.md
+              - "5-04 お山": taisho_yonen_shoka/gappon_987580/5_04_oyama/index.md
+              - "5-05 おべんたう": taisho_yonen_shoka/gappon_987580/5_05_obento/index.md
+              - "5-06 ひよこ": taisho_yonen_shoka/gappon_987580/5_06_hiyoko/index.md
+              - "5-07 かたつむり": taisho_yonen_shoka/gappon_987580/5_07_katatsumuri/index.md
+              - "5-08 つばめ": taisho_yonen_shoka/gappon_987580/5_08_otamajakushi/index.md
+              - "5-09 お玉じやくし": taisho_yonen_shoka/gappon_987580/5_09_otama/index.md
+              - "5-10 鬼が島": taisho_yonen_shoka/gappon_987580/5_10_onigashima/index.md
+          - 第六集:
+              - "6-01 水車": taisho_yonen_shoka/gappon_987580/6_01_suisha/index.md
+              - "6-02 おさる": taisho_yonen_shoka/gappon_987580/6_02_osaru/index.md
+              - "6-03 虹": taisho_yonen_shoka/gappon_987580/6_03_niji/index.md
+              - "6-04 七面鳥": taisho_yonen_shoka/gappon_987580/6_04_shichimencho/index.md
+              - "6-05 向日葵": taisho_yonen_shoka/gappon_987580/6_05_himawari/index.md
+              - "6-06 とんぼ": taisho_yonen_shoka/gappon_987580/6_06_tonbo/index.md
+              - "6-07 夕立": taisho_yonen_shoka/gappon_987580/6_07_yudachi/index.md
+              - "6-08 浦島太郎": taisho_yonen_shoka/gappon_987580/6_08_urashima_taro/index.md
+              - "6-09 夏休み": taisho_yonen_shoka/gappon_987580/6_09_natsuyasumi/index.md
+              - "6-10 竹馬": taisho_yonen_shoka/gappon_987580/6_10_takeuma/index.md
+          - 第七集:
+              - "7-01 お星樣": taisho_yonen_shoka/gappon_987580/7_01_ohoshisama/index.md
+              - "7-02 お砂場遊び": taisho_yonen_shoka/gappon_987580/7_02_osunaba_asobi/index.md
+              - "7-03 雁": taisho_yonen_shoka/gappon_987580/7_03_kari/index.md
+              - "7-04 電車": taisho_yonen_shoka/gappon_987580/7_04_densha/index.md
+              - "7-05 お祭り": taisho_yonen_shoka/gappon_987580/7_05_omatsuri/index.md
+              - "7-06 象": taisho_yonen_shoka/gappon_987580/7_06_zo/index.md
+              - "7-07 粘土細工": taisho_yonen_shoka/gappon_987580/7_07_nendo_zaiku/index.md
+              - "7-08 お客様": taisho_yonen_shoka/gappon_987580/7_08_okyakusama/index.md
+              - "7-09 菊": taisho_yonen_shoka/gappon_987580/7_09_kiku/index.md
+              - "7-10 乳母": taisho_yonen_shoka/gappon_987580/7_10_uba/index.md
+          - 第八集:
+              - "8-01 餅搗": taisho_yonen_shoka/gappon_987580/8_01_mochitsuki/index.md
+              - "8-02 お角力": taisho_yonen_shoka/gappon_987580/8_02_osumo/index.md
+              - "8-03 お日様": taisho_yonen_shoka/gappon_987580/8_03_ohisama/index.md
+              - "8-04 紙風船": taisho_yonen_shoka/gappon_987580/8_04_kamifusen/index.md
+              - "8-05 猿蟹合戰": taisho_yonen_shoka/gappon_987580/8_05_sarukani_gassen/index.md
+              - "8-06 あられ": taisho_yonen_shoka/gappon_987580/8_06_arare/index.md
+              - "8-07 疊み紙": taisho_yonen_shoka/gappon_987580/8_07_tatamigami/index.md
+              - "8-08 白熊": taisho_yonen_shoka/gappon_987580/8_08_kuma/index.md
+              - "8-09 軍艦": taisho_yonen_shoka/gappon_987580/8_09_gunkan/index.md
+              - "8-10 大砲": taisho_yonen_shoka/gappon_987580/8_10_taiho/index.md
+          - 第九集:
+              - "9-01 舌切雀": taisho_yonen_shoka/gappon_987580/9_01_shitakiri_suzume/index.md
+              - "9-02 風車": taisho_yonen_shoka/gappon_987580/9_02_kazaguruma/index.md
+              - "9-03 雲雀": taisho_yonen_shoka/gappon_987580/9_03_kumogari/index.md
+              - "9-04 時計": taisho_yonen_shoka/gappon_987580/9_04_tokei/index.md
+              - "9-05 イルミネション": taisho_yonen_shoka/gappon_987580/9_05_irumineshon/index.md
+              - "9-06 蜜蜂": taisho_yonen_shoka/gappon_987580/9_06_mitsubachi/index.md
+              - "9-07 駱駝": taisho_yonen_shoka/gappon_987580/9_07_rakuda/index.md
+              - "9-08 鯉のぼり": taisho_yonen_shoka/gappon_987580/9_08_koinobori/index.md
+              - "9-09 電話": taisho_yonen_shoka/gappon_987580/9_09_denwa/index.md
+              - "9-10 雛まつり": taisho_yonen_shoka/gappon_987580/9_10_hinamatsuri/index.md
+          - 第十集:
+              - "10-01 文福茶釜": taisho_yonen_shoka/gappon_987580/10_01_bunbuku_chagama/index.md
+              - "10-02 記念日": taisho_yonen_shoka/gappon_987580/10_02_kinenbi/index.md
+              - "10-03 ステイシヨン": taisho_yonen_shoka/gappon_987580/10_03_suteishon/index.md
+              - "10-04 自動車": taisho_yonen_shoka/gappon_987580/10_04_jidosha/index.md
+              - "10-05 蟻": taisho_yonen_shoka/gappon_987580/10_05_ari/index.md
+              - "10-06 薔薇": taisho_yonen_shoka/gappon_987580/10_06_bara/index.md
+              - "10-07 朝顔": taisho_yonen_shoka/gappon_987580/10_07_asagao/index.md
+              - "10-08 獨樂": taisho_yonen_shoka/gappon_987580/10_08_koma/index.md
+              - "10-09 進軍": taisho_yonen_shoka/gappon_987580/10_09_shingun/index.md
+              - "10-10 鈴の音": taisho_yonen_shoka/gappon_987580/10_10_suzu_no_ne/index.md
+          - 第十一集（歐米曲）:
+              - "11-01 私の花壇": taisho_yonen_shoka/gappon_987580/11_01_watashi_no_kadan/index.md
+              - "11-02 三羽の雀": taisho_yonen_shoka/gappon_987580/11_02_sanba_no_suzume/index.md
+              - "11-03 小犬": taisho_yonen_shoka/gappon_987580/11_03_koinu/index.md
+              - "11-04 花瓶の花": taisho_yonen_shoka/gappon_987580/11_04_kabin_no_hana/index.md
+              - "11-05 雲": taisho_yonen_shoka/gappon_987580/11_05_kumo/index.md
+              - "11-06 私は善い子": taisho_yonen_shoka/gappon_987580/11_06_watashi_wa_yoiko/index.md
+              - "11-07 雪": taisho_yonen_shoka/gappon_987580/11_07_yuki/index.md
+              - "11-08 小さな蝸牛": taisho_yonen_shoka/gappon_987580/11_08_chiisana_katatsumuri/index.md
+              - "11-09 少兵士": taisho_yonen_shoka/gappon_987580/11_09_shoheishi/index.md
+              - "11-10 カンガルウ": taisho_yonen_shoka/gappon_987580/11_10_kangaru/index.md
+          - 第十二集（歐米曲）:
+              - "12-01 サンタクローズ": taisho_yonen_shoka/gappon_987580/12_01_santakurosu/index.md
+              - "12-02 蠅と蜘蛛": taisho_yonen_shoka/gappon_987580/12_02_hae_to_kumo/index.md
+              - "12-03 鷄": taisho_yonen_shoka/gappon_987580/12_03_hina/index.md
+              - "12-04 太陽": taisho_yonen_shoka/gappon_987580/12_04_taiyo/index.md
+              - "12-05 子猫": taisho_yonen_shoka/gappon_987580/12_05_koneko/index.md
+              - "12-06 小さな花つくり": taisho_yonen_shoka/gappon_987580/12_06_chiisana_hana/index.md
+              - "12-07 あひる": taisho_yonen_shoka/gappon_987580/12_07_ahiru/index.md
+              - "12-08 遊戲": taisho_yonen_shoka/gappon_987580/12_08_yugi/index.md
+              - "12-09 森の唱歌": taisho_yonen_shoka/gappon_987580/12_09_mori_no_shoka/index.md
+              - "12-10 木馬": taisho_yonen_shoka/gappon_987580/12_10_mokuba/index.md
   - 標準唱歌學習帖（昭和二年／1927）:
       - 專題導覽與各冊目錄: hyojun_shoka_gakushucho/index.md
       - 第一學年 兒童用:

@@ -20,6 +20,7 @@ COLLECTIONS_ORDER: list[tuple[str, str]] = [
     ("shoka_kyozai_shu_1923", "新編小學校・公學校唱歌教材集（大正十二年／1923）"),
     ("shokacho", "楊金土手抄唱歌帖（大正十二年至昭和二年／1923–1927）"),
     ("banjin_no_ongaku", "蕃人ノ音樂（大正十一年至十四年／1922–1925）"),
+    ("taisho_yonen_shoka", "大正幼年唱歌（大正十四年合本／1925）"),
     ("hyojun_shoka_gakushucho", "標準唱歌學習帖（昭和二年／1927）"),
     ("taiwan_no_uta", "臺灣の歌（昭和四年／1929）"),
     ("taiwan_no_uta_1930", "臺灣の歌 審査員の作曲發表（《臺灣教育》昭和五年／1930）"),
@@ -50,6 +51,7 @@ COLLECTION_TITLES: dict[str, str] = {
     "kyoeki_shoka": "《共益商社唱歌教科書》",
     "shokacho": "《楊金土手抄唱歌帖》",
     "banjin_no_ongaku": "《蕃人ノ音樂》",
+    "taisho_yonen_shoka": "《大正幼年唱歌》",
     "hyojun_shoka_gakushucho": "《標準唱歌學習帖》",
 }
 
@@ -104,6 +106,7 @@ VOLUME_TITLES: dict[str, str] = {
     "vol_08": "原編第 8 冊・VIII — 蓬萊唱歌集・下（2020.006.0843，P001–P030）",
     "vol_09": "原編第 9 冊・IX — 支那曲（2020.006.0844，P001–P014）",
     "vol_10": "原編第 10 冊・X（2020.006.0843，P188–P223）",
+    "gappon_987580": "合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580）",
 }
 
 VOLUME_NAV_TITLES: dict[str, str] = {
@@ -157,6 +160,7 @@ VOLUME_NAV_TITLES: dict[str, str] = {
     "vol_08": "第 8 冊（VIII・蓬萊唱歌集下）",
     "vol_09": "第 9 冊（IX・支那曲）",
     "vol_10": "第 10 冊（X）",
+    "gappon_987580": "合本（第一～十二集）",
 }
 
 COLLECTION_VOLUME_TITLES: dict[tuple[str, str], str] = {
@@ -989,6 +993,12 @@ VOLUME_BLOCKQUOTES: dict[tuple[str, str], str] = {
     ("kogakko_shoka", "koto_1"): KOGAKKO_SHOKA_KOTO_1_NOTE,
     ("kogakko_shoka", "koto_2"): KOGAKKO_SHOKA_KOTO_2_NOTE,
     ("utanohon", "ge_2006.006.0878"): UTANOHON_GE_NOTE,
+    ("taisho_yonen_shoka", "gappon_987580"): (
+        "小松耕輔・梁田貞・葛原𦱳共編《大正幼年唱歌》合本（大正 14 年／1925 年 11 月，東京目黑書店發行，"
+        "[NDL PID 987580](https://dl.ndl.go.jp/pid/987580)）。全書合輯第一集至第十二集共 120 首，"
+        "其中第一至第十集為小松耕輔、梁田貞等作曲之日本內地創作童謠，第十一、十二集為歐米各國民謠填詞曲目，"
+        "採五線譜與數字簡譜並列排印。此書亦為臺灣日治時期《楊金土手抄唱歌帖》與《新定兒童唱歌》等教材之重要曲源之一。"
+    ),
 }
 JINJO_HID_BY_VOL: dict[str, str] = {
     "grade_1_4103": "4103",
@@ -1115,6 +1125,10 @@ VOLUME_SEO_TEMPLATES: dict[str, str] = {
         "明治時期東京共益商社樂器店{col_title} {vol_title}全冊數位化曲目總覽"
         "（共 {song_count} 首），提供五線譜、TMD 樂譜、歌詞檢索及 NDL 原書掃描圖檔。"
     ),
+    "taisho_yonen_shoka": (
+        "大正時期小松耕輔・梁田貞・葛原𦱳共編{col_title} {vol_title}全冊數位化曲目總覽"
+        "（共 {song_count} 首），提供五線譜、TMD 樂譜、歌詞檢索及 NDL 原書掃描圖檔。"
+    ),
 }
 
 DEFAULT_VOLUME_SEO_TEMPLATE = (
@@ -1168,6 +1182,21 @@ SHINTEI_SECTIONS: dict[str, str] = {
     "2": "第二學期",
     "3": "第三學期",
     "4": "參考教材",
+}
+
+TAISHO_YONEN_SECTIONS: dict[str, str] = {
+    "1": "第一集",
+    "2": "第二集",
+    "3": "第三集",
+    "4": "第四集",
+    "5": "第五集",
+    "6": "第六集",
+    "7": "第七集",
+    "8": "第八集",
+    "9": "第九集",
+    "10": "第十集",
+    "11": "第十一集（歐米曲）",
+    "12": "第十二集（歐米曲）",
 }
 
 KOTO_YEARS: dict[str, str] = {
@@ -1325,6 +1354,12 @@ def classify_song_section(
         if len(parts) >= 2 and parts[0].isdigit() and parts[1].isdigit():
             cat, num = parts[0], f"({int(parts[1])})"
             return None, KYOYUSHO_1935_SECTIONS.get(cat, f"單元 {cat}"), num
+        return None, None, folder_name
+
+    if col_name == "taisho_yonen_shoka":
+        if len(parts) >= 2 and parts[0].isdigit() and parts[1].isdigit():
+            cat, num = parts[0], f"({int(parts[1])})"
+            return None, TAISHO_YONEN_SECTIONS.get(cat, f"第 {cat} 集"), num
         return None, None, folder_name
 
     if (

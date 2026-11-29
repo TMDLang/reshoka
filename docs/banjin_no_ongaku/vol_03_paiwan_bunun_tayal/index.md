@@ -31,11 +31,11 @@ image: "0_book_info/P000_cp01.jpg"
 
 | 編號 | 曲名 | 詞曲 / 出處 | 調號・拍號・速度 | 掃描頁 |
 | :--- | :--- | :--- | :--- | :--- |
-| 第 6 首 | [**粟祭の歌（知本社）**](06_awamatsuri_no_uta/index.md) | — | `?=B,` `<2/4>` `!=80` | P008.jpg |
+| 第 6 首 | [**粟祭の歌（知本社）**](06_awamatsuri_no_uta/index.md) | — | `?=E,` `<2/4>` `!=80` | P008.jpg |
 | 第 7 首 | [**首祭酒宴の歌（知本社）**](07_kubimatsuri_shuen_no_uta/index.md) | — | `?=C` `<4/4>` `!=80` | P009.jpg |
 | 第 8 首 | [**粟祭結婚式の歌（知本社）**](08_awamatsuri_kekkonshiki_no_uta/index.md) | — | `?=F` `<4/4>` `!=80` | P010.jpg |
 | 第 9 首 | [**耕作の歌（知本社）**](09_kosaku_no_uta/index.md) | — | `?=G` `<2/4>` `!=80` | P011.jpg |
-| 第 10 首 | [**粟祭結婚式等の歌（知本社）**](10_awamatsuri_kekkonshiki_to_no_uta/index.md) | — | `?=B,` `<2/4>` `!=80` | P012.jpg |
+| 第 10 首 | [**粟祭結婚式等の歌（知本社）**](10_awamatsuri_kekkonshiki_to_no_uta/index.md) | — | `?=E,` `<4/4>` `!=80` | P012.jpg |
 | 第 11 首 | [**集會の歌（知本社）**](11_shukai_no_uta/index.md) | — | `?=F` `<2/4>` `!=80` | P013.jpg |
 
 ## 太麻里社（第十二～十三首）（共 2 首）
