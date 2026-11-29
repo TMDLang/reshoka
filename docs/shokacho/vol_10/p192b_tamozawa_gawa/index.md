@@ -4,7 +4,7 @@ song_title: "タモザハガハ (田母澤川)"
 song_id: "shokacho_vol_10_p192b_tamozawa_gawa"
 collection: "shokacho"
 volume: "vol_10"
-description: "〈タモザハガハ (田母澤川)〉收錄於日治時期臺灣《楊金土手抄唱歌帖》（原編第 10 冊・X（2020.006.0843，P188–P223））（詞：澄宮崇仁親王、曲：本居長世），調號拍號：D 4/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：タモザハガハハ ザーザーザー アメノフルヨウニ ナガレテル…"
+description: "〈タモザハガハ (田母澤川)〉收錄於日治時期臺灣《楊金土手抄唱歌帖》（原編第 10 冊・X（2020.006.0843，P188–P223））（詞：澄宮崇仁親王、曲：本居長世），調號拍號：D 4/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：タモーザワーガハーハ ミーーヅーー キヨーシ ナンデモ ナガセ ナガ ナガーセーー…"
 keywords: "タモザハガハ (田母澤川), 楊金土手抄唱歌帖, 第 10 冊（X）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 楊金土, 唱歌帖, 澄宮崇仁親王, 本居長世"
 schema_type: "MusicComposition"
 is_part_of: "《楊金土手抄唱歌帖》 原編第 10 冊・X（2020.006.0843，P188–P223）"
@@ -46,8 +46,12 @@ Tempo / Expression: 優美ニ
 ## 歌詞
 
 ```text
-1.
-タモザハガハハ ザーザーザー アメノフルヨウニ ナガレテル
+タモーザワーガハーハ ミーーヅーー キヨーシ
+ナンデモ ナガセ ナガ ナガーセーー
+
+Notes:
+- m.7–8: 原譜明確記有臨時升記號 `#4`（`4'`，升 G4）；m.7 之 `7.` 與 `6` 無低音點。
+- m.10–11: `3 - 3 - | 3` 有跨小節連結線。
 ```
 
 ## ABC
@@ -58,8 +62,8 @@ Tempo / Expression: 優美ニ
 
 ## TMD 檔案連結
 
-- [主旋律 TMD 檔案](tamozawa_gawa.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqzsjPTkzOyFeCS5bl55TmploBqXhDA4RwcX5pUXJqfEFieqpVgKGlURK6FNyo-Lz8ktSk_PxshIqCovyy1LzEPKCq3MS80uLkosyCkvjk_IJKhJrUssyUVJCK1JTMkvyizMQcJDelFhWDXQtxRElRYh7EDKAgQlVJRirQ4XmJJaVFqeii5YklqUUIQaD56Zl5ViWJmUBXxwNxeWJ8bmJmXk5iXgqyqpKM_PSixIKMSquMzGKQq5ITc-KzE_MSlbi0tBQeN-1_3LzocdO2x839j5vWAEkFjedTNjxb3_ts35Kn2-dqKmhpcSnaKliYcNnbKriAzH2xct77PbOe7Wt5um7d0y3tT3Y3vli26nlfN9jSZ7M3gSTnrHm6sfXl1O1PdkxT4rIx0Tex4-LS1-JSUCBsIUhRMCQ6FJ5O2fhsbc_THdMUNIwMjAz0DAzM9AwsTIw1dRRAEaiXVZCuoJGUX1KSnwvW55tYBAyTxJzMRCsFiAOfrdv_ZEf3030Ln-ydo_B89dIXaxa-nN2m8HTJ8pczVj1b3_ds-tJn0za8aJz3fMm-5zP3vFjYo2BoqmekZ6wHMs85P7cgvzi1CGgako-ARgG9qaCv4FMJDE1goMIsQw4NBQ1MB4DdGJIKNBOo2bWioCi1GJwmFJ62rHq-r-9xczcXSAXY2GIrENMQ7AzMMAMFG5i_B5kECi163LzwcTPQqKmPm1c_bl7xuGkZ0FiFx81dYI1A1AaU4NLS5-LyBSYWq4DMxLx8hxqDmmqQRQo2Flp2YEaNgoGCLhjCaGwixkDSRMEMTkNEzOMVjMAMsCKocSZAtpmCOZyGKzWLB5EwE6FMoKCJOpAGqQHqBTHBwiAtSIZCVYMt1AVbCjEWBOEOALNgboY4qZaLS9cOmFoy8xSAtDIXAA)]
-- [鋼琴伴奏 TMD 檔案](tamozawa_gawa_piano.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSyC8qychPL0osyKi0ysgsLskvykxOzInPTsxLVIIrKs4vLUpOjS9ITE-1CjC0NELIlGSk5qZapaaUJieWZObnKXFpaSk8btr_uHnR46Ztj5v7HzetAZIKGs-nbHi2vvfZviVPt8_VVHjUMEUhIDMxL1_BMTk5P7cgMS8zNzWvREFLi0vRVsHChMveVsEFZMeLlfPe75n1bF_L03Xrnm5pf7K78cWyVc_7usEOeDZ7E0hyzpqnG1tfTt3-ZMc0JS4bE30TOy4ufS0uBQXyHQLSHAz2s5XC0ykbn63tebpjmoKGkYGRgZ6BgZmegYWJsaaOAigo9LIK0hU0kvJLSvJzNUH6fBOL0jPzEnMyE60UIA5_tm7_kx3dT_ctfLJ3jsLz1UtfrFn4cnabwtMly1_OWPVsfd-z6UufTdvwonHe8yX7ns_c82Jhj4KhqZ6RnrEeyDxnoLPyi1OLgKYh-RRoFND7CvoKPpXACAPGG8wy5FBS0MB0gCaXlj4Xl29iZp4V2OMONQY11SB7FGwstOzAjBoFAwVdMITR2ESMgaSJghmchoiYxysYgRlgRVDjTIBsMwVzOA1XahYPImEmQplAQRN1IA1SA9QLYoKFQVqQDIWqBluoC7YUYiwIwh0AZsHcDHFSLbLvgzyw-h_iLkOgbgQLt6i2oTYsEFA4SHJgV5rHg9nIIQNUYKQNCxYUDqpmoIWm8dpIYYXgAaUgGkEBBdcDMxoWekBRbVAIgoS0kYMRYRCQAnO0EeEJNw7iYTQukjyeIPZBDmIT5CAGmwNxKgrbCOxfIAnmGYN5CAcDxYHOQ9IIVACOaSRDwNIQvTBtYGmoUjT7II4HO1vXDph_M_MUgLQyFwA)]
+- [主旋律 TMD 檔案](tamozawa_gawa.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqzsjPTkzOyFeCS5bl55TmploBqXhDA4RwcX5pUXJqfEFieqpVgKGlURK6FNyo-Lz8ktSk_PxshIqCovyy1LzEPKCq3MS80uLkosyCkvjk_IJKhJrUssyUVJCK1JTMkvyizMQcJDelFhWDXQtxRElRYh7EDKAgQlVJRirQ4XmJJaVFqeii5YklqUUIQaD56Zl5ViWJmUBXxwNxeWJ8bmJmXk5iXgqyqpKM_PSixIKMSquMzGKQq5ITc-KzE_MSlbi0tBQeN-1_3LzocdO2x839j5vWAEkFjedTNjxb3_ts35Kn2-dqKmhpcSnaKliYcNnbKriAzH2xct77PbOe7Wt5um7d0y3tT3Y3vli26nlfN9jSZ7M3gSTnrHm6sfXl1O1PdkxT4rIx0Tex4-LS1-JSUCBsIUhRMCQ6FJ5O2fhsbc_THdMUNIwMjAz0DAzM9AwsTIw1dRRAEaiXVZCuoJGUX1KSnwvW55tYBAyTxJzMRCsFiAOfrdv_ZEf3030Ln-ydo_B89dIXaxa-nN2m8HTJ8pczVj1b3_ds-tJn0za8aJz3fMm-5zP3vFjYo2BoqmekZ6wHMs85P7cgvzi1CGgako-ARgG9qaCv4FMJDE1goMIsQw4NBQ1MB4DdGJIKNBOo2bWioCi1GJwmFJ62rHq-r-9xczcXSAXY2GIrpNBq3gMOsPVgBijMQAxgyD1ung9mAVErhAHUsfZx8wqwwu1gE5q7HjdvftzcDjQHzAHqb9oNZcEEQKp3QwwAu8APmPwhDtBVyNUzf9Qw2QLoyL75L9bOeTaj7_miXS9WzHg2p_NF-4pnM5ue9rYDuS9mzldIUDZJeL-nI8FEHUj1AMUV3E3e7-l8v2c20BCFJzu7FRLM9RIUXnS0KySYJSg8bwEGSt_L-Ztf7p73uKEJZp2hAdA-Q0MrhQRjIB-EaxSME4Ax0Pli-4qnG_qfr2942bD4-dYJz7fPAmnT0ufi8gUmfKuAzMS8fIcag5pqkFEKNhZadmBGjYIB0BAQhNHYREAWmSiYwWmIiHm8ghGYAVYENs6HOPOAUQekQaEOJJu2gdnroTJrwLx-OAkxHOpYEyDHTMEcTsMdYhYPImHmm4NpMwUTdXgogZkQUaAGZAcDEwpUCphSkJy4FiyyAuzE7Qjx5i6o2s1A3A73BkIGpB7sCWBSQnI61HngQNMFBxzE8ciwBiWcUIIVbi8kZcJtAbkUZA8hY2q5uHTtgIVAZp4CkFbmAgA)]
+- [鋼琴伴奏 TMD 檔案](tamozawa_gawa_piano.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSyC8qychPL0osyKi0ysgsLskvykxOzInPTsxLVIIrKs4vLUpOjS9ITE-1CjC0NELIlGSk5qZapaaUJieWZObnKXFpaSk8btr_uHnR46Ztj5v7HzetAZIKGs-nbHi2vvfZviVPt8_VVHjUMEUhIDMxL1_BMTk5P7cgMS8zNzWvREFLi0vRVsHChMveVsEFZMeLlfPe75n1bF_L03Xrnm5pf7K78cWyVc_7usEOeDZ7E0hyzpqnG1tfTt3-ZMc0JS4bE30TOy4ufS0uBQXyHQLSHAz2s5XC0ykbn63tebpjmoKGkYGRgZ6BgZmegYWJsaaOAigo9LIK0hU0kvJLSvJzNUH6fBOL0jPzEnMyE60UIA5_tm7_kx3dT_ctfLJ3jsLz1UtfrFn4cnabwtMly1_OWPVsfd-z6UufTdvwonHe8yX7ns_c82Jhj4KhqZ6RnrEeyDxnoLPyi1OLgKYh-RRoFND7CvoKPpXACAPGG8wy5FBS0MB0gCaXlj4Xl29iZp4V2OMONQY11SB7FGwstOzAjBoFAwVdMITR2ESMgaSJghmchoiYxysYgRlgRWDjfIgzDxhZQBoYXyCyaRuYvR4qswbOg5AQw6GONQFyzBTM4TTcIWbxIBJmvjmYNlMwUQdSIBVAnSAmRBSoAdnBj5vnQ6UeN-1CcuJasBNWgMW3I8SbuyBqmzcDcTvcGwgZkHqwJ5p2Izsd6jxwoOmCAw7ieGRYgxJOKMEKtxdoNoQNsQXkUpA9hIypRU4IQR5YkwIkEA2BzkKwcItqG2rD0gMKB0kO7FnzeDAb4RuwAiNtWByicFA1Ay00jddGilhjbVjUQnSBIhWuAWYuLKaBotqg2AYJgfXBrEeYCaTAHG1EnMCNg_gWjYskjyd8fZDD1wQ5fMHmQJyKwjYCexZIgnnGYB7CwUBxoPOQNAIVgIMDyRCwNEQvTBtYGqoUzT6I48HO1rUDlmOZeQpAWpkLAA)]
 
 ## 分析
 
@@ -111,7 +115,7 @@ Tempo / Expression: 優美ニ
      B  : ████████                  12.1%
 --------------------------------------------------------------------------------
 Assignment 軌道音域：
-  - Piano         : B3 – C#5 (14 個半音 / 1.2 個八度, 35 個音符)
+  - Piano         : B3 – C#5 (14 個半音 / 1.2 個八度, 33 個音符)
 ================================================================================
 ```
 

@@ -1,13 +1,13 @@
 ---
-title: "進軍 — taisho_yonen_shoka gappon_987580"
+title: "進軍 — 《大正幼年唱歌》 合本（第一～十二集）"
 song_title: "進軍"
 song_id: "taisho_yonen_shoka_gappon_987580_10_09_shingun"
 collection: "taisho_yonen_shoka"
 volume: "gappon_987580"
-description: "〈進軍〉收錄於日治時期臺灣taisho_yonen_shoka（gappon_987580）（作曲：梁田貞），調號拍號：F 2/4。提供原曲伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：トトトトト、タタタ、テトテトタ、 タタタタタ、トテトト、タタタタタタ、…"
-keywords: "進軍, taisho_yonen_shoka, gappon_987580, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 梁田貞"
+description: "〈進軍〉收錄於日治時期臺灣《大正幼年唱歌》（合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580））（作曲：梁田貞），調號拍號：F 2/4。提供原曲伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：トトトトト、タタタ、テトテトタ、 タタタタタ、トテトト、タタタタタタ、…"
+keywords: "進軍, 大正幼年唱歌, 合本（第一～十二集）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 梁田貞"
 schema_type: "MusicComposition"
-is_part_of: "taisho_yonen_shoka gappon_987580"
+is_part_of: "《大正幼年唱歌》 合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580）"
 credits:
   - "作曲：梁田貞"
 sources:
@@ -121,6 +121,6 @@ Assignment 軌道音域：
 
 ## 原書掃描頁
 
-![進軍 — taisho_yonen_shoka gappon_987580 原書掃描頁 P122.jpg](P122.jpg)
+![進軍 — 《大正幼年唱歌》 合本（第一～十二集） 原書掃描頁 P122.jpg](P122.jpg)
 
 

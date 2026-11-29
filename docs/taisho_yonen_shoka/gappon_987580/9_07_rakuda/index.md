@@ -1,13 +1,13 @@
 ---
-title: "駱駝 — taisho_yonen_shoka gappon_987580"
+title: "駱駝 — 《大正幼年唱歌》 合本（第一～十二集）"
 song_title: "駱駝"
 song_id: "taisho_yonen_shoka_gappon_987580_9_07_rakuda"
 collection: "taisho_yonen_shoka"
 volume: "gappon_987580"
-description: "〈駱駝〉收錄於日治時期臺灣taisho_yonen_shoka（gappon_987580）（作曲：小松耕輔），調號拍號：F 2/4。提供原曲伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：一、駱駝、駱駝、をかしな駱駝。 いつも背中に大きな瘤を、…"
-keywords: "駱駝, taisho_yonen_shoka, gappon_987580, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 小松耕輔"
+description: "〈駱駝〉收錄於日治時期臺灣《大正幼年唱歌》（合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580））（作曲：小松耕輔），調號拍號：F 2/4。提供原曲伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：一、駱駝、駱駝、をかしな駱駝。 いつも背中に大きな瘤を、…"
+keywords: "駱駝, 大正幼年唱歌, 合本（第一～十二集）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 小松耕輔"
 schema_type: "MusicComposition"
-is_part_of: "taisho_yonen_shoka gappon_987580"
+is_part_of: "《大正幼年唱歌》 合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580）"
 credits:
   - "作曲：小松耕輔"
 sources:
@@ -124,6 +124,6 @@ Assignment 軌道音域：
 
 ## 原書掃描頁
 
-![駱駝 — taisho_yonen_shoka gappon_987580 原書掃描頁 P108.jpg](P108.jpg)
+![駱駝 — 《大正幼年唱歌》 合本（第一～十二集） 原書掃描頁 P108.jpg](P108.jpg)
 
 

@@ -1,13 +1,13 @@
 ---
-title: "あひる — taisho_yonen_shoka gappon_987580"
+title: "あひる — 《大正幼年唱歌》 合本（第一～十二集）"
 song_title: "あひる"
 song_id: "taisho_yonen_shoka_gappon_987580_12_07_ahiru"
 collection: "taisho_yonen_shoka"
 volume: "gappon_987580"
-description: "〈あひる〉收錄於日治時期臺灣taisho_yonen_shoka（gappon_987580）（作曲：獨逸），調號拍號：A 2/4。提供原曲伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：溫かいお日がさす丸い池に、 あれ、あれ、あひるが百も千も、…"
-keywords: "あひる, taisho_yonen_shoka, gappon_987580, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 獨逸"
+description: "〈あひる〉收錄於日治時期臺灣《大正幼年唱歌》（合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580））（作曲：獨逸），調號拍號：A 2/4。提供原曲伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：溫かいお日がさす丸い池に、 あれ、あれ、あひるが百も千も、…"
+keywords: "あひる, 大正幼年唱歌, 合本（第一～十二集）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 獨逸"
 schema_type: "MusicComposition"
-is_part_of: "taisho_yonen_shoka gappon_987580"
+is_part_of: "《大正幼年唱歌》 合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580）"
 credits:
   - "作曲：獨逸"
 sources:
@@ -132,6 +132,6 @@ Assignment 軌道音域：
 
 ## 原書掃描頁
 
-![あひる — taisho_yonen_shoka gappon_987580 原書掃描頁 P144.jpg](P144.jpg)
+![あひる — 《大正幼年唱歌》 合本（第一～十二集） 原書掃描頁 P144.jpg](P144.jpg)
 
 

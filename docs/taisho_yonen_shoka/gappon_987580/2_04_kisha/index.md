@@ -1,13 +1,13 @@
 ---
-title: "汽車 — taisho_yonen_shoka gappon_987580"
+title: "汽車 — 《大正幼年唱歌》 合本（第一～十二集）"
 song_title: "汽車"
 song_id: "taisho_yonen_shoka_gappon_987580_2_04_kisha"
 collection: "taisho_yonen_shoka"
 volume: "gappon_987580"
-description: "〈汽車〉收錄於日治時期臺灣taisho_yonen_shoka（gappon_987580）（作曲：小松耕輔），調號拍號：C 2/4。提供原曲伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：汽車は速い。 煙吐いて、　山越え、　川越え、…"
-keywords: "汽車, taisho_yonen_shoka, gappon_987580, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 小松耕輔"
+description: "〈汽車〉收錄於日治時期臺灣《大正幼年唱歌》（合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580））（作曲：小松耕輔），調號拍號：C 2/4。提供原曲伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：汽車は速い。 煙吐いて、　山越え、　川越え、…"
+keywords: "汽車, 大正幼年唱歌, 合本（第一～十二集）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 小松耕輔"
 schema_type: "MusicComposition"
-is_part_of: "taisho_yonen_shoka gappon_987580"
+is_part_of: "《大正幼年唱歌》 合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580）"
 credits:
   - "作曲：小松耕輔"
 sources:
@@ -60,7 +60,7 @@ tmd_source:
 
 ## TMD 檔案連結
 
-- [主旋律 TMD 檔案](kisha.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqScwszsiPr8zPS82LB7KyE5Xgysryc0pzU63SEwsK8vPiLS3MTS0MELLF-aVFyalWxfl56Un5-dnoEvEFiempVgEGRoYImYKi_LLUvMQ8oLaCosy8ktSU-JLUihKEgtSyzJRUkHRxcmJefFlqUWZaZmoKkotSi4pBroZaUVKUmFecXJRZAPIKQlV6al5RqlVKfmU-Qiy_KDM9E-5dIC5PjM9NzMzLScxDMj-_qCQjP70osSCj0iojs7gEqCs5MSc-OzEPKVhKMlKBoQK2uwCoAYtEWWoOuijIHqCnClKVuLS0FJ5t3Ptid5eClhaXoq2CoaERl72tgjOXjZG-iR1I39P2XS9mTn2_Z9bTDf3P5u570TD1xZ4pj5t3P1vU-HzKhheb5gHZLybOfto3_8OyjZuftm58vn3F44aup0uWP1u7-OnOPU93bnk6ZeOztT2PG7qfTuh4NmfN-z0dUNnexqezZwMVvN_Tb2hpZApkGRo-m9Pxfk_Ps7kbn-xa83z2upe7Jz6bvePprulAQT8XH4UATxcFSOy_39P5fM2aJ7t6Xs5uUwCyTJ7N3gQ0-llf87P-fgVQZOtlFaQDVYG9_2TvHLA8ijeUuLj0tRRsqQW4FBQUgOEAdO-Lze0vVnS96GgH-vvFynlPW1c8m9YOdByqD_AHE8hP6L7rgRj_ckGjgsWjhsmWoJDC8C_QkyCXvFi1_1nDcpAbuntfzJwPFH3c3A8UBJoJFHm6dgLQPc4KQAcAxYDmAONbASgO1I_wxvO9m55OAAqhBBokJLlAqh43TIAohHjzccNEkCgkQT1uXP-yYf7jxpbHDU0g0eetM59OmADiNy573ND4uKHh6caNL7YB1XVAudvnwrm4jYGLvti64XFTN0L0-ZrZjxtXPW7qfNw4HWLgy_a-x02THjfOfNzY97K9B8JANxzFGMqTABQoaOlzcfkCs7RVQGZiXr5DjUFNNcgCBRtDMy07MAuY8Ax1TUAKQbwaBWMFXTA0AmJDIIaImEKxAVjEDCQXB1UI4tSAJWEKwYrAxvnUKDxu7IUqBAVIUwuYsR6sB0LDxEAkxPjHjRPB4g0wjU1dyOrBKoGxB7cJ5g9TXQt0fxhj8QfIwSAaIQJRCRIBqYbpQPUG2JUge_cB8WQwqwPqqm64n9BlQF6HexuiHa_X4V6x1DU0QvgFHNZoAY4QoyRe8DmucTrYiSDfweIFogUU8hD1ID5IfBVYZSdcF6pnDI11Dc1oFzON6yCuaZoEZM8Eu6EP6q6pYN4KMIkqQ6rnuWq5uHTtFEB5SUHXTpkLAA)]
+- [主旋律 TMD 檔案](kisha.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqScwszsiPr8zPS82LB7KyE5Xgysryc0pzU63SEwsK8vPiLS3MTS0MELLF-aVFyalWxfl56Un5-dnoEvEFiempVgEGRoYImYKi_LLUvMQ8oLaCosy8ktSU-JLUihKEgtSyzJRUkHRxcmJefFlqUWZaZmoKkotSi4pBroZaUVKUmFecXJRZAPIKQlV6al5RqlVKfmU-Qiy_KDM9E-5dIC5PjM9NzMzLScxDMj-_qCQjP70osSCj0iojs7gEqCs5MSc-OzEPKVhKMlKBoQK2uwCoAYtEWWoOuijIHqCnClKVuLS0FJ5t3Ptid5eClhaXoq2CoaERl72tgjOXjZG-iR1I39P2XS9mTn2_Z9bTDf3P5u570TD1xZ4pj5t3P1vU-HzKhheb5gHZLybOfto3_8OyjZuftm58vn3F44aup0uWP1u7-OnOPU93bnk6ZeOztT2PG7qfTuh4NmfN-z0dUNnexqezZwMVvN_Tb2hpZApkGRo-m9Pxfk_Ps7kbn-xa83z2upe7Jz6bvePprulAQT8XH4UATxcFSOy_39P5fM2aJ7t6Xs5uUwCyTJ7N3gQ0-llf87P-fgVQZOtlFaQDVYG9_2TvHLA8ijeUuLj0tRRsqQW4FBQUgOEAdO-Lze0vVnS96GgH-vvFynlPW1c8m9YOdByqD_AHE8hP6L7rgRj_ckGjgsWjhsmWoJDC8C_QkyCXvFi1_1nDcpAbuntfzJwPFH3c3A8UBJoJFHm6dgLQPc4KQAcAxYDmAONbASgO1I_wxvO9m55OAAqhBBokJLlAqh43TIAohHjzccNEkCgkQT1uXP-yYf7jxpbHDU0g0eetM59OmADiNy573ND4uKHh6caNL7YB1XVAudvnwrm4jYGLvti64XFTN0L0-ZrZjxtXPW7qfNw4HWLgy_a-x02THjfOfNzY97K9B8JANxzFGMqTABQoaOlzcfkCs7RVQGZiXr5DjUFNNcgCBRtDMy07MAuY8Ax1TUAKQbwaBWMFXTA0AmJDIIaImEKxAVjEDCQXB1UI4tSAJWEKwYrAxvnUKDxu7IUqBAVIUwuYsR6sB0LDxEBkPFR8Ili8AaaxqQtZPVglMPZg6sFJAOQPU10LdH8YY_EHyMEgGiECUQkSAamG6UD1BtiVIHv3AfFkMKsD6qpuuJ_QZUBeh3sboh2v1-FesdQ1NEL4BRzWaAGOEKMkXvA5rnE62Ikg38HiBaIFFPIQ9SA-SHwVWGUnXBeqZwyNdQ3NaBczjesgrmmaBGTPBLuhD-quqWDeCjCJKkOq57lqubh07RRAeUlB106ZCwA)]
 
 ## 分析
 
@@ -119,6 +119,6 @@ Assignment 軌道音域：
 
 ## 原書掃描頁
 
-![汽車 — taisho_yonen_shoka gappon_987580 原書掃描頁 P021.jpg](P021.jpg)
+![汽車 — 《大正幼年唱歌》 合本（第一～十二集） 原書掃描頁 P021.jpg](P021.jpg)
 
 

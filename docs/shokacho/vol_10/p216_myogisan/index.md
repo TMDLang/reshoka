@@ -63,8 +63,8 @@ tmd_source:
 
 ## TMD 檔案連結
 
-- [主旋律 TMD 檔案](myogisan.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqzsjPTkzOyFeCS5bl55TmploBqXhDA4RwcX5pUXJqfEFieqpVgJGhGboM3KT4vPyS1KT8_GyEioKi_LLUvMQ8oKrcxLzS4uSizIKS-OT8gkqEmtSyzJRUkIrUlMyS_KLMxBwkJ6UWFYMdC3FDSVFiHsQMoCBCFVBTemaeVW5-XlIp0DGYEqmZWZnxJakVJaiuyy8qychPL0osyKi0ysgsBlmenJgTn52Yl4hQVJKRCgyU1JTS5ESIrVpaCk-XzXy-b-XTjRsVNOBMTQUtLS5FWwVDYyMue1sFFy4bY30TO5AxT1vXPF2749mChU-nbHy2tufpjs0KGqCA1FEwMjF9uaBRR-HZjLVPJ_UYPd25xejZnA7LZ9OXaipxcelrcSkoKAB1vFg57_2eWSDOkx0NjxsaQaynm1c8bmh93LT_cfNqhcdNSx4373nc3P-4ebbC4-aWx80rHzd3PW5eBeS0gVQ_btr8fOUusJpuIGfv4-YJj5sbgCqBChY-blr2uGnd46atj5s3gxWDtLY8bloL1AxUDKT2PG7aCNQClJn9uLkDhEDqd0IUT33cvAgs2gfkrH_ctBpsOJADZDVtAloIMq9pPdj5u3qgzn_cOPtxY-_jpqbHTZOBnPkgOxq7Hzf2AznTHzd1AlkgycZ1EMXzHzd2PG7c97gR6NfGTTB5kFcaHze2PW7se9w4FWgSRPHWx01Aod7HjcuAHGD4AF3f87hxA0SmGya5GqK45XHj-seNu4GWATlASaBKkLOAHKDwqseN80AmN_ZzaelzcfkmAhNTQGZiXr5DjUFNNcgABRtDMy07MKtGwVRBFwxRaWOgjBmUB5MxhtI1CoZQlhGKjClQBiYCgwYwPQRtA7EM42AECJrD7QO5BFkEwgfZBzMHl30wlyK7GORaiEtBojAXm8bDrSPfezADYUEFczjEoSZgU1AdVAMWBamHOwTDHZi21XJx6dopgKJWAUgrcwEA)]
-- [鋼琴伴奏 TMD 檔案](myogisan_piano.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSyC8qychPL0osyKi0ysgsLskvykxOzInPTsxLVIIrKs4vLUpOjS9ITE-1CjAyNEPIlGSk5qZapaaUJieWZObnKXFpaSk8XTbz-b6VTzduVNCAMzUVdBVedu95PmHLkz1bni7tf97ZoaClxaVoq2BobMRlb6vgwmVjrG9iBzL4aeuap2t3PFuw8OmUjc_W9jzdsVlBA2SrjoKRienLBY06Cs9mrH06qcfo6c4tRs_mdFg-m75UU4mLyzcxM88qIDMxL9-hxqCmmksBCGwMzbTswKwaBVOgG0AQlTYGyphBeTAZYyhdo2AIZRmhyJgCZWAiMGgA00PQNhDLMA5GgKA53D6QS5BFIHyQfTBzcNkHcymyi0GuhbgUJApzsWk83DryvQczEBZUMIdDHGoCNgXVQTVgUZB6uEMw3IFpWy1yvAZ5YI9ZdL9DaEOoDAyjOgYeCnAGQhdciNjARrUQ5EdYuMD8ihnWEL55PFAKSOC3D9OxYAbICKgkggDbgYhiivyJMBUzAEEssMNhQkjpygzTSXA_4rUWJbp9kKPbBBHb8SATgAiYouJBPCCCiYKZQBoYACAFmDqATGMoE6gGgrDrgBkM0QnTjM8OIAI6CEUzkI-pGeRLXTsFkEcVkGhlLgA)]
+- [主旋律 TMD 檔案](myogisan.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqzsjPTkzOyFeCS5bl55TmploBqXhDA4RwcX5pUXJqfEFieqpVgJGhGboM3KT4vPyS1KT8_GyEioKi_LLUvMQ8oKrcxLzS4uSizIKS-OT8gkqEmtSyzJRUkIrUlMyS_KLMxBwkJ6UWFYMdC3FDSVFiHsQMoCBCFVBTemaeVW5-XlIp0DGYEqmZWZnxJakVJaiuyy8qychPL0osyKi0ysgsBlmenJgTn52Yl4hQVJKRCgyU1JTS5ESIrVpaCk-XzXy-b-XTjRsVNOBMTQUtLS5FWwVDYyMue1sFFy4bY30TO5AxT1vXPF2749mChU-nbHy2tufpjs0KGqCA1FEwMjF9uaBRR-HZjLVPJ_UYPd25xejZnA7LZ9OXaipxcelrcSkoKAB1vFg57_2eWSDOkx0NjxsaQaynm1c8bmh93LT_cfNqhcdNSx4373nc3P-4ebbC4-aWx80rHzd3PW5eBeS0gVQ_btr8fOUusJpuIGfv4-YJj5sbgCqBChY-blr2uGnd46atj5s3gxWDtLY8bloL1AxUDKT2PG7aCNQClJn9uLkDhEDqd0IUT33cvAgs2gfkrH_ctBpsOJADZDVtAloIMq9pPdj5u3qgzn_cOPtxY-_jpqbHTZOBnPkgOxq7Hzf2AznTHzd1AlkgycZ1EMXzHzd2PG7c97gR6NfGTTB5kFcaHze2PW7se9w4FWgSRPHWx01Aod7HjcuAHGD4AF3f87hxA0SmGya5GqK45XHj-seNu4GWATlASaBKkLOAHKDwqseN80AmN_ZzaelzcfkmAhNTQGZiXr5DjUFNNcgABRsLLTswo0bBFAx1gdAYyDOD8oyBuEbBUMEIzNIFitUA2SCWroIBSA6rblMFwzgQ0lUwB-s3A9JmcP0Qdaj6DcF2wOwzgvJM44m0HqYCZAnIAhOwJYZgnglQBmwY1Cxk3bVcXLp2CqCQUQDSylwA)]
+- [鋼琴伴奏 TMD 檔案](myogisan_piano.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSyC8qychPL0osyKi0ysgsLskvykxOzInPTsxLVIIrKs4vLUpOjS9ITE-1CjAyNEPIlGSk5qZapaaUJieWZObnKXFpaSk8XTbz-b6VTzduVNCAMzUVdBVedu95PmHLkz1bni7tf97ZoaClxaVoq2BobMRlb6vgwmVjrG9iBzL4aeuap2t3PFuw8OmUjc_W9jzdsVlBA2SrjoKRienLBY06Cs9mrH06qcfo6c4tRs_mdFg-m75UU4mLyzcxM88qIDMxL9-hxqCmmksBCGwstOzAjBoFUzDUBUJjIM8MyjMG4hoFQwUjMEsXKFYDZINYugoGIDmsuk0VDONASFfBHKzfDEibwfVD1KHqNwTbAbPPCMozjSfSepgKkCUgC0zAlhiCeSZAGbBhULOQddciB0uQB9aAATkNossQiQcxG-hAIELIgh2MzW_IBhiDnQpyEshxIMeC5IyAPHNs2iF2gE1GthQsYAQJIKKcgVAEMcZYwSwe7BJoKAN5MGPB7sAwBiWwfJADywQRWDBDgF4DWgZGMFEwE0gDHQ1SgKkDyDSGMoFqIAi7DpjB8KAgaAcQAR2EohnIx9QM8qWunQLIowpItDIXAA)]
 
 ## 分析
 
@@ -84,12 +84,12 @@ tmd_source:
 🗝  調性診斷：       A 大調（純淨自然大調，未偵測到可信轉調）
    - 風格氣質:    純淨自然大調（陽光明朗、易唱易記，無明顯調外色彩）
    - 轉調歷程:    全曲維持單一推測調性（未偵測到可信轉調）
-   - 核心骨幹音:  A, D, E, F#, B
-   - 調性數值:    A 大調 [相關度: 0.91, 穩定度: Moderate, 自然音純度: 97.7%]
-   - 候選調性 (K-S): A 大調 (0.91), D 大調 (0.80), A 小調 (0.57)
+   - 核心骨幹音:  A, E, D, F#, B
+   - 調性數值:    A 大調 [相關度: 0.90, 穩定度: High, 自然音純度: 97.7%]
+   - 候選調性 (K-S): A 大調 (0.90), D 大調 (0.77), F# 小調 (0.67)
    - 五度圈歷程:   +3
    - 各段落調性細節:
-     • [Main #1]: A 大調 (r: 0.91, 自然音純度: 97.7%, 調外音: G)
+     • [Main #1]: A 大調 (r: 0.90, 自然音純度: 97.7%, 調外音: G)
 
   [ 五度圈游移軌跡 ]
                C  
@@ -103,17 +103,17 @@ tmd_source:
 
   [ 十二半音累積音高分佈 ]
      C  :                            0.0%
-     C# : ███                        4.5%
-     D  : █████████████████         21.6%
+     C# : ███                        3.4%
+     D  : █████████████             17.0%
      D# :                            0.0%
-     E  : █████████████████         21.6%
+     E  : ███████████████           20.5%
      F  :                            0.0%
-     F# : █████████                 11.4%
+     F# : █████████████             17.0%
      G  : ██                         2.3%
      G# :                            0.0%
-     A  : ████████████████████████  31.2%
+     A  : ████████████████████████  31.8%
      A# :                            0.0%
-     B  : ██████                     7.4%
+     B  : ██████                     8.0%
 --------------------------------------------------------------------------------
 Assignment 軌道音域：
   - Piano         : A3 – D5 (17 個半音 / 1.4 個八度, 52 個音符)

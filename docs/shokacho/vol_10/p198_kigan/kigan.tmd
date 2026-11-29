@@ -4,7 +4,7 @@
 ~ "tag: source_page:P198"
 ~ "tag: source:shokacho_notebook"
 ~ "tag: provenance:manuscript_copy"
-~ "tag: evidence:editorial"
+~ "tag: evidence:scan_verified"
 ~ "tag: version:source_transcription"
 ~ "tag: origin:monbusho"
 ~ "tag: origin:meiji_textbook"
@@ -54,4 +54,4 @@ Main:Piano@|0|{
     L2| か - - す み - に - | き - - ゆ る - - - | こ - - ゑ ご - ゑ - | や - - - - - _ - |
 }
 
--> Main -> #
+-> Main[L1] -> Main[L2] -> #

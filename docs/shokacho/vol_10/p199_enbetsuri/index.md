@@ -58,8 +58,8 @@ Dynamics: Line 1: mf, Line 2: f, Line 3: mf, Line 4: f
 
 ## TMD 檔案連結
 
-- [主旋律 TMD 檔案](enbetsuri.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqzsjPTkzOyFeCS5bl55TmploBqXhDA4RwcX5pUXJqfEFieqpVgKGlJboM3KT4vPyS1KT8_GyEioKi_LLUvMQ8oKrcxLzS4uSizIKS-OT8gkqEmtSyzJRUkIrUlMyS_KLMxBwkJ6UWFYMdC3FDSVFiHsQMoCBCFVBTemaeVW5qZlZmfElqRQmqI_KLSjLy04sSCzIqrTIyi0F2JCfmxGcn5iUiFJVkpAL9nppSmpwIMVxLS-Fl44KnHUtfzl6koAFnaipoaXEp2ioYGhhw2dsqOOpw2Zjom9hxcelrcSkoYNcCkgiGhJXC0ykbn63tebpjmoKGkYGRgZ6BgZmegYWJsaaOAihw9bIK0kHKfROLgF5KzMlMtFIwNNUz0jM01lPQeLpk-bO1iw1Nn-7cYvRsToeh8bPpS8Gmu1TmJeZmJhdbKfhk5qUqGFop5KbpQNhGVgowpjGSsAlQmAuk1acSGBzFViCmoR6IfNw8-3Fz5-PmPY-bO0DsptWPm1c-bu5ReNy0_3Hz5MfNDY-bux83L4LwF8EUrgcrbHnc3A-UWPa4aS1Yru9x8yaIoY2Pm2eA1QKFuh43z3_c3ASUA0oARYEmAjXOBGoC6t34uHkqTCHE0DVghU1LwJzux027HzdvBrvdCOLgpv7HTT0gLU1Njxv3PW4EGtT5uGmSwuPGlseN8x83LgXxG1cD-XMfNy4HKWxc_7hxDVh06uPGGUAJIAUUAirf8bhxJdhQEGcaWC2QAZQGmjv9cSPIc22PGyc-bgKK9j5u3A_hA1nLHjcuedy44nFT4-OmDqD2fqCNjxvXgRzQ1Milpc_F5ZsITKQBmYl5-Q41BjXVIFsUbAzNtOzArBoFAwVdrNA0HsqoUTAE02bxCDGIiK6CEZg0BqqBsNBlINAYyIOZgpAxhtIwB9RAHQS3xBRMmsAVwgyoATkFxDCPh4thuKwGrA1kF0gERqPYh64JmwdhjoK4wQgujhkAJiiuxuI9ankMyUUwbwHVY_EfVy0Xl64dMFNn5ikAaWUuAA)]
-- [鋼琴伴奏 TMD 檔案](enbetsuri_piano.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSyC8qychPL0osyKi0ysgsLskvykxOzInPTsxLVIIrKs4vLUpOjS9ITE-1CjC0tETIlGSk5qZapaaUJieWZObnKXFpaSm8bFzwtGPpy9mLFDTgTE2FRw1TFAIyE_PyFRyTk_NzCxLzMnNT80oUtLS4FG0VDA0MuOxtFRx1uGxM9E3suLj0tbgUFEgzCqQhGOxSK4WnUzY-W9vzdMc0BQ0jAyMDPQMDMz0DCxNjTR0FkAf0sgrSQcp9E4vSM_MSczITrRQMTfWM9AyN9RQ0ni5Z_mztYkPTpzu3GD2b02Fo_Gz6Uk0uLX0uLt_EzDwrsNUONQY11SAjFGwMzbTswKwaBQMFXazQNB7KqFEwBNNm8QgxiIiughGYNAaqgbDQZSDQGMiDmYKQMYbSMAfUQB0Et8QUTJrAFcIMqAE5BcQwj4eLYbisBqwNZBdIBEaj2IeuCZsHYY6CuMEILo4ZACYorsbiPWp5DMlFMG8B1WPxH1ctcuwHeZAd_8bx2qbx2vBAAnPhqqDiYKZ5vDYiQJD5OBXCwgqUQHAqAUloE0wuQCXasJBF0YFkLtgviEBGksHhKYirwEYh3ASVRwggBxDWGCcuBBFegrveCC1UcAW2GZCjDUuCIBloUOAKPFoHG7pPsAceWsjgTLs-yGnXBC3pGoDKFmCGASOgY8B-gzDBPAgTSAIVItIMXAcw56LwINogylEVQjWj2mWEUzmquQibEY4B-lHXDligZ-YpINHKXAA)]
+- [主旋律 TMD 檔案](enbetsuri.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqzsjPTkzOyFeCS5bl55TmploBqXhDA4RwcX5pUXJqfEFieqpVgKGlJboM3KT4vPyS1KT8_GyEioKi_LLUvMQ8oKrcxLzS4uSizIKS-OT8gkqEmtSyzJRUkIri5MS8-LLUosy0zNQUJGelFhWDHQxxR0lRYh7EHKAgQlV-UWZ6Zp5VbmpmVmZ8SWpFCapD8otKMvLTixILMiqtMjKLS4DKkxNz4rMT8xIRikoyUoH-T00pTU6EGK6lpfCyccHTjqUvZy9S0IAzNRW0tLgUbRUMDQy47G0VHHW4bEz0Tey4uPS1uBQUsGsBSQRDwkvh6ZSNz9b2PN0xTUHDyMDIQM_AwEzPwMLEWFNHARTAelkF6SDlvolFQC8l5mQmWikYmuoZ6Rka6yloPF2y_NnaxYamT3duMXo2p8PQ-Nn0pWDTXSrzEnMzk4utFHwy81IVDK0UctN0IGwjKwUY0xhJ2AQozAXS6lMJDI5iKxDTUA9EPm6e_bi583HznsfNHSB20-rHzSsfN_coPG7a_7h58uPmhsfN3Y-bF0H4i2AK14MVtjxu7gdKLHvctBYs1_e4eRPE0MbHzTPAaoFCXY-b5z9ubgLKASWAokATgRpnAjUB9W583DwVphBi6BqwwqYlYE7346bdj5s3g91uBHFwU__jph6Qlqamx437HjcCDep83DRJ4XFjy-PG-Y8bl4L4jauB_LmPG5eDFDauf9y4Biw69XHjDKAEkAIKAZXveNy4EmwoiDMNrBbIAEoDzZ3-uBHkubbHjRMfNwFFex837ofwgaxljxuXPG5c8bip8XFTB1B7P9DGx43rQA5oauTS0ufi8k0EJtKAzMS8fIcag5pqkC0KNhZadmCGvpaCLTpQeL5mzZMdDS8W9gCjfs_GF1u3K2grmCg83dD_fH0DIr1oYtEJtA9kao2CgYIuHFfnptUqmMYDWTUKhkBSV8EsHsIH8WoUjMBixmAaWQQiZgjENUAWRARsHsg4kDqwXT6GNQogs2AYmHbAZgATE1QPMJ0gizethoquBOIeEKtpP1THZLiOBjDZDRVfBBUHmw9RDbHbCM3upn6oHSBzwSY1NYHIxn0Q8caZUNFOIJ4ElmmBysyH6WhcClUBEYe4Fmp-41yw3fijblcPOOpIjDFQiOoCoxkU0pBYAMYSSMg8HsxHiUDkqIGJoEU1PHIQwQeLiPVoEdECxKCAA2ZgqMxauA6QXmCehEbEJuTAaG5EiQhgHoMHIcgGYFaDmgZJCMDsBMQzoCxI4ILUQeRA0QDMhlDxlSiBDo4iAoG-o5OcQMeWHSBJHRS66BnEBBQNSGpwZQdg4QYPP1DIAUs-aPhBEhmwDISGJUQlSAaU4GGxASJBCRU5JiDJeyNaiE9DCz9YuIKSO4g_HVQigXW2QWUmwnQ0QXT0QsVBmQphD1g1_hB_Ons23ZI5UA41nYMwcniD_I0c3ugpfA0svJuWoMjAChlg5QKNh81I4YCUj8ChDQorSLiC8gmw4IeG3QpoiDYCMTiHgcMcufAA1ghgEhT_INtBOQfVllouLl07YP2fmRftYxirAGcbgdnKXAA)]
+- [鋼琴伴奏 TMD 檔案](enbetsuri_piano.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqzsjPTkzOyFeCS5bl55TmploBqXhDA4RwcX5pUXJqfEFieqpVgKGlJboM3KT4vPyS1KT8_GyEioKi_LLUvMQ8oKrcxLzS4uSizIKS-OT8gkqEmtSyzJRUkIri5MS8-LLUosy0zNQUJGelFhWDHQxxR0lRYh7EHKAgQlViEVA8PTU3Na_EqiAzMS8_PjE5OT-3IDEvEySGUJhfVJKRn16UWJBRaZWRWVySX5SZnJgTn52Yl4hQVJIBNMkqNaU0ORFijZaWwsvGBU87lr6cvUhBA87UVHjUMEUhAGSfgiOyfQpaWlyKtgqGBgZc9rYKjjpcNib6JnZcXPpaXAoKpBkF0hAMCWmFp1M2Plvb83THNAUNIwMjAz0DAzM9AwsTY00dBVDU6GUVpIOU-yYWpWfmJeZkJlopGJrqGekZGuspaDxdsvzZ2sWGpk93bjF6NqfD0PjZ9KWaXFr6XFy-iZl5VmCrHWoMaqpBRijYWGjZgRk1CgYKunBcnZtWq2AaD2TVKBgCSV0Fs3gIH8SrUTACixmDaWQRiJghENcAWRARsHkg40DqwHb5GNYogMyC4cfNs8FmPG7uhOp53NwBIptWQcSbVkNFVwJxD1hmP1THZLiOBjDZDRVfBBUHmw9RDbHbCM3upn6oHSBzwSY1NYHIxn0Q8caZUNFOILsLLNMClZkP09E4C6oCIg5xLdT8xrlgu6GBDAoEXQUTcOBAAg4YsCAh83gwHyXMkUMTJoIWO_DwRPgYGnbN69HCrgUq9rhpGVRmLVwHSO_j5j6oOCjU4e5vbkQJu8eNy-HhBAq5x41roLogcfe4cSoQz4CyIDIgdRA5UMg9bgS5D2TSSpRwAocqLJywJTpIggIFCHoyNAGFHJIaXInucdMKuJdBnn3cDIpQUOBBovJx0w6o9x83g7wAkgElK1gAgkhQckAOPEgiWvu4GRQuyOE0Dc3X0NAApysQfzoQg0OwqQ0qMxEeshAdvVBxUOpFWAVWTVF6AsqhJigQRg4lUAJBDiX0pLQGFkpNS1BkYBnwcdNuaOhtRnI6UoIFBxDIe5CgANn3uBFqViMkjh43NQIxOCmDgwk5Yz1uXAcmQbEGsh2URFFtqUUu7oI8SCrwjOO1TeO14SkQzAWFHVwYGOzx2ubx2rDkh-DhUoOck0EKtHGnU2DMaBtrw-IVrhjZZJN4bUQsIyRgDkX1AUqRjCKOrSgh1vcwHxih2481gMyATG1QJgWJgf02YMEATvuY4QDJASipxgc51ZggpRoIBDoQmMVgCOQfUGEFwRgCIAzTANYM8yOKESZAVSAM40No4vVjd5ARTewHBpWuHbAJkpkX7WMYqwBnG4HZylwA)]
 
 ## 分析
 
@@ -67,24 +67,25 @@ Dynamics: Line 1: mf, Line 2: f, Line 3: mf, Line 4: f
 ================================================================================
 📊 TMD Song Profile: [ 遠別離 遠別離 ]
 ================================================================================
-⏱  Duration:       0:31 (31.2s), 13 measures total
+⏱  Duration:       1:21 (81.6s), 34 measures total
 🎼 Key & Tempo:    首調基準 A,, != 100.0 BPM, <4/4>
    - 分析範圍：      由實際發聲的音符與和弦推測調性；播放脈絡另行呈現
 🎤 人聲音域:    D#4 (MIDI 63) – D#5 (MIDI 75) [跨度: 12 個半音 / 1.0 個八度, 難度: easy]
-   - 最低音:  D#4 in [Main #1 @ m.1, 0:01]
-   - 最高音: D#5 in [Main #1 @ m.5, 0:10]
+   - 最低音:  D#4 in [Main[L1] #1 @ m.1, 0:01]
+   - 最高音: D#5 in [Main[L1] #1 @ m.5, 0:11]
    - 適合: soprano, mezzo-soprano, contralto, tenor, baritone, bass
-🏛  結構:      Main (31.2s)
+🏛  結構:      Main[L1] (40.8s) -> Main[L2] (40.8s)
 ⚡ 編曲密度:        Peak 1 軌道同時演奏
 🗝  調性診斷：       G# 大調（純淨自然大調，未偵測到可信轉調）
    - 風格氣質:    純淨自然大調（陽光明朗、易唱易記，無明顯調外色彩）
    - 轉調歷程:    全曲維持單一推測調性（未偵測到可信轉調）
-   - 核心骨幹音:  G#, D#, A#, C, F
+   - 核心骨幹音:  G#, D#, C, A#, F
    - 調性數值:    G# 大調 [相關度: 0.93, 穩定度: High, 自然音純度: 100.0%]
-   - 候選調性 (K-S): G# 大調 (0.93), D# 大調 (0.68), G# 小調 (0.61)
-   - 五度圈歷程:   -4
+   - 候選調性 (K-S): G# 大調 (0.93), D# 大調 (0.64), F 小調 (0.57)
+   - 五度圈歷程:   -4 -> -4
    - 各段落調性細節:
-     • [Main #1]: G# 大調 (r: 0.93, 自然音純度: 100.0%)
+     • [Main[L1] #1]: G# 大調 (r: 0.93, 自然音純度: 100.0%)
+     • [Main[L2] #1]: G# 大調 (r: 0.93, 自然音純度: 100.0%)
 
   [ 五度圈游移軌跡 ]
                C  
@@ -97,21 +98,21 @@ Dynamics: Line 1: mf, Line 2: f, Line 3: mf, Line 4: f
      (* = active key center)
 
   [ 十二半音累積音高分佈 ]
-     C  : █████████                 14.4%
+     C  : ███████████               16.7%
      C# : ██                         3.3%
      D  :                            0.0%
-     D# : ███████████████           23.3%
+     D# : █████████████             20.0%
      E  :                            0.0%
-     F  : ███                        4.4%
+     F  : ████                       6.7%
      F# :                            0.0%
-     G  : █                          2.2%
-     G# : ████████████████████████  36.7%
+     G  : ██                         2.5%
+     G# : ████████████████████████  35.8%
      A  :                            0.0%
-     A# : ██████████                15.6%
+     A# : ██████████                15.0%
      B  :                            0.0%
 --------------------------------------------------------------------------------
 Assignment 軌道音域：
-  - Piano         : D#4 – D#5 (12 個半音 / 1.0 個八度, 59 個音符)
+  - Piano         : D#4 – D#5 (12 個半音 / 1.0 個八度, 118 個音符)
 ================================================================================
 ```
 

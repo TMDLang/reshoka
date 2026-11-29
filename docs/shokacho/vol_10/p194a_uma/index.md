@@ -4,7 +4,7 @@ song_title: "ウ・マ (馬)"
 song_id: "shokacho_vol_10_p194a_uma"
 collection: "shokacho"
 volume: "vol_10"
-description: "〈ウ・マ (馬)〉收錄於日治時期臺灣《楊金土手抄唱歌帖》（原編第 10 冊・X（2020.006.0843，P188–P223））（詞：澄宮崇仁親王、曲：本居長世），調號拍號：G 4/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：ウマノセナカヘ マタガッテ パカパカハシッテ ユキタイナ…"
+description: "〈ウ・マ (馬)〉收錄於日治時期臺灣《楊金土手抄唱歌帖》（原編第 10 冊・X（2020.006.0843，P188–P223））（詞：澄宮崇仁親王、曲：本居長世），調號拍號：G 4/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：ウーマハ タイソウ カシコク テ ムーーチヲ アテーレバ…"
 keywords: "ウ・マ (馬), 楊金土手抄唱歌帖, 第 10 冊（X）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 楊金土, 唱歌帖, 澄宮崇仁親王, 本居長世"
 schema_type: "MusicComposition"
 is_part_of: "《楊金土手抄唱歌帖》 原編第 10 冊・X（2020.006.0843，P188–P223）"
@@ -46,8 +46,12 @@ Tempo / Expression: 活潑ニ
 ## 歌詞
 
 ```text
-1.
-ウマノセナカヘ マタガッテ パカパカハシッテ ユキタイナ
+ウーマハ タイソウ カシコク テ
+ムーーチヲ アテーレバ
+ゲキ ハネ ルーー
+
+Notes:
+- m.11–12: `1 - 1 - | 1` 有跨小節連結線。
 ```
 
 ## ABC
@@ -58,8 +62,8 @@ Tempo / Expression: 活潑ニ
 
 ## TMD 檔案連結
 
-- [主旋律 TMD 檔案](uma.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqzsjPTkzOyFeCS5bl55TmploBqXhDA4RwcX5pUXJqfEFieqpVgKGlSSK6FNyo-Lz8ktSk_PxshIqCovyy1LzEPKCq3MS80uLkosyCkvjk_IJKhJrUssyUVJCK1JTMkvyizMQcJDelFhWDXQtxRElRYh7EDKAgQlVJRirQ4Yl5mbnIeoFGpWfmWZUkZgIdGA_E5YnxuYmZeTmJeSnIqkoy8tOLEgsyKq0yMotBDkhOzInPTswDelRLS-Fx07LHzbsfN89T0Hi5bI2mgpYWl6KtgqGRAZe9rYI7yJgXK-e93zPr2b6Wp-vWPd3S_mR344tlq573dYPteDZ7E0hyzpqnG1tfTt3-ZMc0JS4bE30TOy4ufS0uBQV080FCwZBgVXg6ZeOztT1Pd0xT0DAyMDLQMzAw0zOwMDHW1FEARYReVkG6gkZJfgFYk29iEdC3iTmZiVYKj5tbHje3Pm5aq6dgaKpnpGesoAFx3rN1-5_s6H66b-GTvXMUnq9e-mLNwpez28D6nfNzC_KLU4usFJAdC1QH9IGCvoJPJTBcgMEDlMbwKDbTwWaGpALNBGp2rSgoSi0GR6TCsy27n-2d-Li5mwukAmxssRWIaagHD455j5v7HjcBA6XrcdPqx80zgB6a97hp_-OmNY-bmx83twH5E8EyELL_cdN2uMQyoLfBapcAtXNp6XNx-QLj3CogMzEv36HGoKYaZIuCjYWWHZhRo2CgoIsCsYkYAkkjIDaG0hARs3ggYQonaqAGIisGsWvAPBgEGV6jYArSDiRBakCqYboMkQyFmQfSAZIFQZB6iAjMTJBJEN0gCKMhIsgeqeGq5eLStQOmk8w8BSCtzAUA)]
-- [鋼琴伴奏 TMD 檔案](uma_piano.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSyC8qychPL0osyKi0ysgsLskvykxOzInPTsxLVIIrKs4vLUpOjS9ITE-1CjC0NEHIlGSk5qZapaaUJieWZObnKXFpaSk8blr2uHn34-Z5Chovl63RVHjUMEUhIDMxL1_BMTk5P7cgMS8zNzWvREFLi0vRVsHQyIDL3lbBHWTki5Xz3u-Z9Wxfy9N1655uaX-yu_HFslXP-7rB9j2bvQkkOWfN042tL6duf7JjmhKXjYm-iR0Xl74Wl4ICsfaClAaDPWSl8HTKxmdre57umKagYWRgZKBnYGCmZ2BhYqypowDyp15WQbqCRkl-gSZIk29iUXpmXmJOZqKVwuPmlsfNrY-b1uopGJrqGekZK2hAnP1s3f4nO7qf7lv4ZO8cheerl75Ys_Dl7DawfmegG_KLU4usFJA9AVQH9JmCvoJPJTDogTEAlMYIAGyma3Jp6XNx-SZm5lmBfelQY1BTDbJHwcZCyw7MqFEwUNBFgdhEDIGkERAbQ2mIiFk8kDCFEzVQA5EVg9g1YB4MggyvUTAFaQeSIDUg1TBdhkiGwswD6QDJgiBIPUQEZibIJIhuEITREBFkj9Rw1SIHRZAHUmAYmsFDwzhe2zReG24dnIeNhUsF6abAHAoMGIQgkGkerw33J1BCGxJc6FIouoAGg4MQbjEWNixkibYMEawY6nDyEH4CGqUNiiZwBGmbaJuB1KLbAkkHaJ4BCUBDC6unkJMImlNhEMUSFJVIboVBkBDcqejRCIPYRdFVo2ciuDrUdOiDnA5N4MnQMB6UByAkEs8AmxQwZIAkEMEzIEwFSAzEhCCoZhMUzXABJM1whKQZ1R0wHsSTYC_p2gFLv8w8BSCtzAUA)]
+- [主旋律 TMD 檔案](uma.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqzsjPTkzOyFeCS5bl55TmploBqXhDA4RwcX5pUXJqfEFieqpVgKGlSSK6FNyo-Lz8ktSk_PxshIqCovyy1LzEPKCq3MS80uLkosyCkvjk_IJKhJrUssyUVJCK1JTMkvyizMQcJDelFhWDXQtxRElRYh7EDKAgQlVJRirQ4Yl5mbnIeoFGpWfmWZUkZgIdGA_E5YnxuYmZeTmJeSnIqkoy8tOLEgsyKq0yMotBDkhOzInPTswDelRLS-Fx07LHzbsfN89T0Hi5bI2mgpYWl6KtgqGRAZe9rYI7yJgXK-e93zPr2b6Wp-vWPd3S_mR344tlq573dYPteDZ7E0hyzpqnG1tfTt3-ZMc0JS4bE30TOy4ufS0uBQV080FCwZBgVXg6ZeOztT1Pd0xT0DAyMDLQMzAw0zOwMDHW1FEARYReVkG6gkZJfgFYk29iEdC3iTmZiVYKj5tbHje3Pm5aq6dgaKpnpGesoAFx3rN1-5_s6H66b-GTvXMUnq9e-mLNwpez28D6nfNzC_KLU4usFJAdC1QH9IGCvoJPJTBcgMEDlMbwKDbTwWaGpALNBGp2rSgoSi0GR6TCsy27n-2d-Li5mwukAmxssRU8IPYAA-Jxcz-Qs_9x05LHTXuBokDO6sdN2x83bX7ctB7otzaw6uYFYNVA1Pi4eRNQzSKgDJi_5nHzBIiBm4BBAFTZ_7i5F0ithmgA2-sHTKkQa3UVcvUMDR81TDY0slJIMATyQbhGwTABGBCdL7aveLqh__n6hpcNi59vnfB8-6zHDU1cWvpcXL7AlGQVkJmYl-9QY1BTDTJKwcZCyw7MqFEwABqCDLGJgCwyAmJjKA0RMYsHEqZwogZsoA9xJoJCC8IGJSgQ2Q8V3w_iNS0Bk3vBJEhlDTgw0JwC8T-IB4Mgi2oUTEGOA5IgNSDVMF2GSE6GuxYYZ2BbtoPJzWByPcQtzW0YRgNjE-7uRii9CezuRWA2SAcwYsHkBGR3g7SDXAGCIHdBRGBuB7kY4krUYIJZDBdBDmNgsoG5BZh6YEZCQhLisl6om0E-JGRwLReXrh0wc2bmKQBpZS4A)]
+- [鋼琴伴奏 TMD 檔案](uma_piano.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSyC8qychPL0osyKi0ysgsLskvykxOzInPTsxLVIIrKs4vLUpOjS9ITE-1CjC0NEHIlGSk5qZapaaUJieWZObnKXFpaSk8blr2uHn34-Z5Chovl63RVHjUMEUhIDMxL1_BMTk5P7cgMS8zNzWvREFLi0vRVsHQyIDL3lbBHWTki5Xz3u-Z9Wxfy9N1655uaX-yu_HFslXP-7rB9j2bvQkkOWfN042tL6duf7JjmhKXjYm-iR0Xl74Wl4ICsfaClAaDPWSl8HTKxmdre57umKagYWRgZKBnYGCmZ2BhYqypowDyp15WQbqCRkl-gSZIk29iUXpmXmJOZqKVwuPmlsfNrY-b1uopGJrqGekZK2hAnP1s3f4nO7qf7lv4ZO8cheerl75Ys_Dl7DawfmegG_KLU4usFJA9AVQH9JmCvoJPJTDogTEAlMYIAGyma3Jp6XNx-SZm5lmBfelQY1BTDbJHwcZCyw7MqFEwUNBFgdhEDIGkERAbQ2mIiFk8kDCFEzVgA32IMxEYE1A2KDZA5Hqo-H4Qr2kJmNwLJkEqa7igzkV2CohdA-bBIMiiGgVTkOOAJEgNSDVMlyGSk-Gufdy0GmzLdjC5GUxC3dLchmH04-YFcHc3QuimVWB3LwKLgXQ8bl4DJicguxukHeQKEAS5CyICczvIxRBXogYTzGK4CHIYP27aBHNL01q4kY-b--Eu7IW6GeRDQgbXIqeUIA-ktGJoBk8sxvHapvHacH_AedhYuFSQbgrMocCYRQgCmebx2vAABEpoQ-IbXQpFF9BgcBqAW4yFDQlkEiyDqQJrQVWHk4fwE9AobVD8g6Chtom2GUgtui0gCMl5SPaBBKChhdVTMI_A7ELSCoMolqCoRHIrDIKE4E5Fj0YYxC6Krhq9RICrQ02HPsjp0ASeDA3jQZkYQiLxDLBJAUMGSAIRLDTgKkBiICYEQTWboGiGCyBphiMkzajugPEgngR7SdcOWDlk5ikAaWUuAA)]
 
 ## 分析
 
@@ -111,7 +115,7 @@ Tempo / Expression: 活潑ニ
      B  : █████████                 13.2%
 --------------------------------------------------------------------------------
 Assignment 軌道音域：
-  - Piano         : D4 – E5 (14 個半音 / 1.2 個八度, 30 個音符)
+  - Piano         : D4 – E5 (14 個半音 / 1.2 個八度, 28 個音符)
 ================================================================================
 ```
 

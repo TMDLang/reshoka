@@ -1,13 +1,13 @@
 ---
-title: "お庭の草花 — taisho_yonen_shoka gappon_987580"
+title: "お庭の草花 — 《大正幼年唱歌》 合本（第一～十二集）"
 song_title: "お庭の草花"
 song_id: "taisho_yonen_shoka_gappon_987580_1_07_oniwa_no_kusabana"
 collection: "taisho_yonen_shoka"
 volume: "gappon_987580"
-description: "〈お庭の草花〉收錄於日治時期臺灣taisho_yonen_shoka（gappon_987580）（曲：小松耕輔），調號拍號：F 2/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：私の庭の草花が芽を出し葉を出し、 きのふから、すつかり大きくなりました。…"
-keywords: "お庭の草花, taisho_yonen_shoka, gappon_987580, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 小松耕輔"
+description: "〈お庭の草花〉收錄於日治時期臺灣《大正幼年唱歌》（合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580））（曲：小松耕輔），調號拍號：F 2/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：私の庭の草花が芽を出し葉を出し、 きのふから、すつかり大きくなりました。…"
+keywords: "お庭の草花, 大正幼年唱歌, 合本（第一～十二集）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 小松耕輔"
 schema_type: "MusicComposition"
-is_part_of: "taisho_yonen_shoka gappon_987580"
+is_part_of: "《大正幼年唱歌》 合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580）"
 credits:
   - "曲：小松耕輔"
 sources:
@@ -128,6 +128,6 @@ Assignment 軌道音域：
 
 ## 原書掃描頁
 
-![お庭の草花 — taisho_yonen_shoka gappon_987580 原書掃描頁 P012.jpg](P012.jpg)
+![お庭の草花 — 《大正幼年唱歌》 合本（第一～十二集） 原書掃描頁 P012.jpg](P012.jpg)
 
 

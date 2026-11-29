@@ -6,7 +6,21 @@ Q:1/4=100
 K:Ab
 V:V1 name="Piano" snm="Pia"
 [V:V1]
-z12 E4 | A3 F E4 A4 B3 c | B4 A4 B6 c B | A4 B4 c4 z4 |
-E4 e3 d c4 A4 | F3 G A4 E4 A4 | c2 B2 A2 B2 A4 z4 | E4 A3 F E4 A4 |
-c3 B A4 A4 B3 c | d4 e4 c4 z4 | E4 e3 d c4 A4 | F3 G A4 E4 A4 |
-c2 B2 A2 G2 A4 z4 |]
+!mf! z4 z4 z4 E4 | A6 F2 E4 A4 | B6 c2 B4 A4 | B8 c2 B2 A2 B2 |
+w: ホ | ド _ ト ホ | カ ラ ヌ タ | ビ ダ _ ニ _
+!f! c8 z4 e4 | e6 d2 c4 A4 | F6 G2 A4 E4 | A8 c2 B2 A2 B2 |
+w: モ タ | モ _ ト ワ | カ ツ ハ ウ | キ モ _ ノ _
+!mf! A8 z4 E4 | A6 F2 E4 A4 | c6 B2 A4 A4 | B6 c2 d4 e4 |
+w: ヲ チ | ヘ _ ノ ナ | ミ ヂ ヲ ヘ | ダ _ ツ ベ
+!f! c8 z4 e4 | e6 d2 c4 A4 | F6 G2 A4 E4 | A8 c2 B2 A2 G2 |
+w: キ ケ | フ _ ノ ワ | カ レ ヲ イ | カ ニ _ セ _
+A8 z4 z4 | !mf! z4 z4 z4 E4 | A6 F2 E4 A4 | B6 c2 B4 A4 |
+w: ン | わ | れ _ も ま | す ら を い
+B8 c2 B2 A2 B2 | !f! c8 z4 e4 | e6 d2 c4 A4 | F6 G2 A4 E4 |
+w: た づ _ ら _ | に そ | で _ は ぬ | ら さ じ さ
+A8 c2 B2 A2 B2 | !mf! A8 z4 E4 | A6 F2 E4 A4 | c6 B2 A4 A4 |
+w: は い _ へ _ | ど い | ざ _ い さ | ま し く ゆ
+B6 c2 d4 e4 | !f! c8 z4 e4 | e6 d2 c4 A4 | F6 G2 A4 E4 |
+w: け _ や き | み ゆ | き _ て つ | と め よ く
+A8 c2 B2 A2 G2 | A8 z4 z4 |]
+w: に の _ た _ | め

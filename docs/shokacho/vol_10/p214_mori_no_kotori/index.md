@@ -65,8 +65,8 @@ tmd_source:
 
 ## TMD 檔案連結
 
-- [主旋律 TMD 檔案](mori_no_kotori.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqzsjPTkzOyFeCS5bl55TmploBqXhDA4RwcX5pUXJqfEFieqpVgJGhCboM3KT4vPyS1KT8_GyEioKi_LLUvMQ8oKrcxLzS4uSizIKS-OT8gkqEmtSyzJRUkIrUlMyS_KLMxBwkJ6UWFYMdC3FDSVFiHsQMoCBCVUlGKtDdeYklpUWpCFGgUemZeVYliZnliXnx-WlpmckoZucXlWTkpxclFmRUWmVkFoOsTk7Mic9OzEtU4tLSUni2eN3jxnVPN_S_3LxUQQPIezZv-vNZLRABTQUtLS5FWwVLIy57WwV3LhsjfRM7kNFPW9c8Xbvj2YKFT6dsfLa25-mOzQoaoFDTUTAyN3-5oFFH4dmMtU8n9Rg93bnF8NmcDiPLZ9OXaipxcelrcSkoKAC1vFg57_2eWSDOkx0NjxsaQazHzfMeN7c8bp76uGm9wuOm1Y-b9jxu7gOyVj1u7njcvAjI2v-4acXj5jaI6r7HzZ0gZc3dENU7HzcvAAr3P24GigH1NS8BmghRCmI9bm4CSgI5XY-b1jxu2g5kTQWaCjYbJAykZgOFIRp6HzdteNy8EmZ28wygoUBhoGqgY0Bu2gzWsAqsumnJ46a9IEObe4CcZSBngk0EWtnwuAmoZw2Q0w327K4emGeb2h43bn3cuAkY_AqPG7sfN0563Aj0duP-x41rHzcCLQOJ9T9u6gGrbpz-uHEpWAgkAxTuBiIgaz5QAGLC3MdNnRCD-x839jxuaoEYB6SA-iYDWZMfNwJ91fy4EWgxkgzE-DagbrCefRC7esFqwAIQ44G6Vzxu6oLbALS_53Ej0GMg4SYgCTakceHjRmBgAIOhcRmXlj4Xl28iMHUGZCbm5TvUGNRUg7Qr2BiaadmBWTUKxgq6QGikYAgkzeKBRI2CKYgCs8EsEAQKAkkTsEq4CEgSpB2kFSxEgZHmEHUwowzQjIQrAWsHaYRYA1IP4kEMBBkGEgWpBsnUQPSg2Qs1EmISiAAphSgHaQZhVCNBPIS3wfIwbZQZCJLB5udaLi5dOwVQzCkAaWUuAA)]
-- [鋼琴伴奏 TMD 檔案](mori_no_kotori_piano.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSyC8qychPL0osyKi0ysgsLskvykxOzInPTsxLVIIrKs4vLUpOjS9ITE-1CjAyNEHIlGSk5qZaJWUWpRQrcWlpKTxbvO5x47qnG_pfbl6qoAHkPZs3_fmsFoiApoKuwsvuPc8nbHmyZ8vTpf3POzsUtLS4FG0VLI247G0V3LlsjPRN7ECGP21d83TtjmcLFj6dsvHZ2p6nOzYraIBs1lEwMjd_uaBRR-HZjLVPJ_UYPd25xfDZnA4jy2fTl2oqcXH5JmbmWQVkJublO9QY1FRzKQCBjaGZlh2YVaNgDHSDroKRgiGQNIsHEjUKpiAKzAazQBAoCCRNwCrhIiBJkHaQVrAQBUaaQ9TBjDJAMxKuBKwdpBFiDUg9iAcxEGQYSBSkGiRTA9GDZi_USIhJIAKkFKIcpBmEUY0E8RDeBsvDtFFmIEgGm59rkaMtyAN7xEG0AT0IttIEEn7GcDaYBbESHAiI0IN6A-ZQjIAh22AwAQ0HbJGIUGQE1wixDjU8ITLw1INsrIk6XDtKioM7DNkhsGhAMxg9JEDSCL1UMBZ3OKBErA9yxFog4hUc8EASGNpgHpCGiIGNhCMklQaIuKNEMw4FMM1AJjDggSQwO4KZQDEUm-EIiUe0s8nRDAxOXTsFUIgqINHKXAA)]
+- [主旋律 TMD 檔案](mori_no_kotori.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqzsjPTkzOyFeCS5bl55TmploBqXhDA4RwcX5pUXJqfEFieqpVgJGhCboM3KT4vPyS1KT8_GyEioKi_LLUvMQ8oKrcxLzS4uSizIKS-OT8gkqEmtSyzJRUkIrUlMyS_KLMxBwkJ6UWFYMdC3FDSVFiHsQMoCBCVUlGKtDdeYklpUWpCFGgUemZeVYliZnliXnx-WlpmckoZucXlWTkpxclFmRUWmVkFoOsTk7Mic9OzEtU4tLSUni2eN3jxnVPN_S_3LxUQQPIezZv-vNZLRABTQUtLS5FWwVLIy57WwV3LhsjfRM7kNFPW9c8Xbvj2YKFT6dsfLa25-mOzQoaoFDTUTAyN3-5oFFH4dmMtU8n9Rg93bnF8NmcDiPLZ9OXaipxcelrcSkoKAC1vFg57_2eWSDOkx0NjxsaQazHzfMeN7c8bp76uGm9wuOm1Y-b9jxu7gOyVj1u7njcvAjI2v-4acXj5jaI6r7HzZ0gZc3dENU7HzcvAAr3P24GigH1NS8BmghRCmI9bm4CSgI5XY-b1jxu2g5kTQWaCjYbJAykZgOFIRp6HzdteNy8EmZ28wygoUBhoGqgY0Bu2gzWsAqsumnJ46a9IEObe4CcZSBngk0EWtnwuAmoZw2Q0w327K4emGeb2h43bn3cuAkY_AqPG7sfN0563Aj0duP-x41rHzcCLQOJ9T9u6gGrbpz-uHEpWAgkAxTuBiIgaz5QAGLC3MdNnRCD-x839jxuaoEYB6SA-iYDWZMfNwJ91fy4EWgxkgzE-DagbrCefRC7esFqwAIQ44G6Vzxu6oLbALS_53Ej0GMg4SYgCTakceHjRmBgAIOhcRmXlj4Xl28iMHUGZCbm5TvUGNRUg7Qr2BiaadmBWTUKxgq6QGikYAgkzeKBRI2CKYgCs8EsEIQKmoCVogiB9IP0goUoMdMcohBmlgGamRBrgYrAmsAExCKQBiQzQcaBhEHqQVI1EIPRrIYaijALpBSiHKQZhE1RjAQrQngdrACmj0ITQVLY_F3LxaVrpwCKPwUgrcwFAA)]
+- [鋼琴伴奏 TMD 檔案](mori_no_kotori_piano.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSyC8qychPL0osyKi0ysgsLskvykxOzInPTsxLVIIrKs4vLUpOjS9ITE-1CjAyNEHIlGSk5qZaJWUWpRQrcWlpKTxbvO5x47qnG_pfbl6qoAHkPZs3_fmsFoiApoKuwsvuPc8nbHmyZ8vTpf3POzsUtLS4FG0VLI247G0V3LlsjPRN7ECGP21d83TtjmcLFj6dsvHZ2p6nOzYraIBs1lEwMjd_uaBRR-HZjLVPJ_UYPd25xfDZnA4jy2fTl2oqcXH5JmbmWQVkJublO9QY1FRzKQCBjaGZlh2YVaNgDHSDroKRgiGQNIsHEjUKpiAKzAazQBAqaAJWiiIE0g_SCxaixExziEKYWQZoZkKsBSoCawITEItAGpDMBBkHEgapB0nVQAxGsxpqKMIskFKIcpBmEDZFMRKsCOF1sAKYPgpNBElh83ctcuQFeWCPPog2WLCYQIMFzgazIHYagZjgsEAKLbA8aghSajA0auAGokckVAJIgTWCCYh1kPSEMBhsJjwNIZtrog7XipLu4AYguwQWEfCoghgM1o0UFCBphF4qGIs7IFBi1gc5Zi0QEQsOeSAJDG4wD0hDxMBGwhGSSgNE5FGiGYcCmGYgE-hHIAmOeSACiqHYDEdIPKKdTY5mYHDq2imAQlQBiVbmAgA)]
 
 ## 分析
 
@@ -79,7 +79,7 @@ tmd_source:
    - 分析範圍：      由實際發聲的音符與和弦推測調性；播放脈絡另行呈現
 🎤 人聲音域:    D4 (MIDI 62) – D5 (MIDI 74) [跨度: 12 個半音 / 1.0 個八度, 難度: easy]
    - 最低音:  D4 in [Main #1 @ m.2, 0:01]
-   - 最高音: D5 in [Main #1 @ m.3, 0:02]
+   - 最高音: D5 in [Main #1 @ m.14, 0:17]
    - 適合: soprano, mezzo-soprano, contralto, tenor, baritone, bass
 🏛  結構:      Main (26.1s)
 ⚡ 編曲密度:        Peak 1 軌道同時演奏
@@ -88,7 +88,7 @@ tmd_source:
    - 轉調歷程:    全曲維持單一推測調性（未偵測到可信轉調）
    - 核心骨幹音:  D, G, B, A, C
    - 調性數值:    G 大調 [相關度: 0.87, 穩定度: Moderate, 自然音純度: 100.0%]
-   - 候選調性 (K-S): G 大調 (0.87), D 大調 (0.83), B 小調 (0.67)
+   - 候選調性 (K-S): G 大調 (0.87), D 大調 (0.83), B 小調 (0.66)
    - 五度圈歷程:   +1
    - 各段落調性細節:
      • [Main #1]: G 大調 (r: 0.87, 自然音純度: 100.0%)
@@ -110,10 +110,10 @@ tmd_source:
      D# :                            0.0%
      E  : █████                      6.6%
      F  :                            0.0%
-     F# : ███                        3.9%
+     F# : ██                         3.3%
      G  : ███████████████           21.1%
      G# :                            0.0%
-     A  : ████████                  11.8%
+     A  : █████████                 12.5%
      A# :                            0.0%
      B  : ███████████               15.8%
 --------------------------------------------------------------------------------

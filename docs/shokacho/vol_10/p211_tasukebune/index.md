@@ -46,13 +46,13 @@ tmd_source:
 一、
 ハゲシキ アメーカゼ テンチ クーラークー
 ヤマナス アラーナミ タケリ クールーフー
-ミヨミヨ カシコニア ハシル コーブネー
+ミヨミヨ カシコニア ハシル ヲーブネー
 シャウシノ サカーヒト スクヒ モートムー
 二、
 すくひをも とーむる こゑは すーれどー
 このかぜ こーのなみ たれも ゆーかずー
 みよみよ こぎつる すくひ をーぶね
-けなげの ものーこら まもれ かーみよー
+けなげの をのーこら まもれ かーみよー
 ```
 
 ## ABC
@@ -63,8 +63,8 @@ tmd_source:
 
 ## TMD 檔案連結
 
-- [主旋律 TMD 檔案](tasukebune.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqzsjPTkzOyFeCS5bl55TmploBqXhDA4RwcX5pUXJqfEFieqpVgJGhIboM3KT4vPyS1KT8_GyEioKi_LLUvMQ8oKrcxLzS4uSizIKS-OT8gkqEmtSyzJRUkIrUlMyS_KLMxBwkJ6UWFYMdC3FDSVFiHsQMoCBCVUlGKtDdYMmC_KIShATQtPTMPKvc_LykUqArMSVSM7My40tSK0pQnQ2VLk8tLkktyovPTc3JT0FyMdCOjPz0osSCjEqrjMxikKOTE3PisxPzEpW4tLQUnnatfNw48UXHTgWNZ1MnPp8yH8jUVNDS4lK0VTA34rK3VXDS4bIx07ewAxn5tHXN07U7ni1Y-HTKxmdre57u2KygAQpnHQVjA8OXCxp1FJ7NWPt0Uo_R051bDJ_N6TCyfDZ9qaYSF5e-FpeCggJQy4uV897vmQXiPNnR8LihEcR63Nz_uGnT46btj5vWKjxuWvS4eeHj5j2Pm1Y_btoDlGx73Lz5cXMjUGY9SLh5JVgSxIZoXvK4ed7j5q7HTTshmsHyQH7zfCB__-OmjY-bV8E1rwaTU-Ga5z9uXgEhgUqAFgLdALSsG2gQxFnbgVqAMkAxoLZpj5t7YTpBMosfNy0DM_qA_K0g_SBVkx43dwD5O8FWTgIaA3QTULjjcfMCqOYnu3pgXm-c-bix_3Ej0PeTHjc1AflA1wB91_C4qRvImfy4aeLjxvVgZSDhnseNIN9BdE5-3LjucWP348Y5YA5QHsRf9bhxP5A_H6QYZGATMPiAMkBls-A6gYHSASEhxvQ9blwCsRDqGqA2oC-A2rY9blwL0QN0B9DoSUA7gJJNIKtA8kAHdgIl94GEmnqArG6wMNgCoG1a-lxcvonA5BmQmZiX71BjUFMNMk3BxkLLDsyoUTCAQ9N4INdYQReIQaQhkGcEps3iQXJgaUOwgCFQwhgqrQsmQZJQA4kywTwebAiECxIAq4aaANJjBCWRzQNZaQJmQ0ylsgMMgCbUcnHp2imAgkwBSCtzAQA)]
-- [鋼琴伴奏 TMD 檔案](tasukebune_piano.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSyC8qychPL0osyKi0ysgsLskvykxOzInPTsxLVIIrKs4vLUpOjS9ITE-1CjAyNETIlGSk5qZapaaUJieWZObnKXFpaSk87Vr5uHHii46dChrPpk58PmU-kKmpoKvwsnvP8wlbnuzZ8nRp__PODgUtLS5FWwVzIy57WwUnHS4bM30LO5DBT1vXPF2749mChU-nbHy2tufpjs0KGiBbdRSMDQxfLmjUUXg2Y-3TST1GT3duMXw2p8PI8tn0pZpKXFy-iZl5VgGZiXn5DjUGNdVcCkBgY6FlB2bUKBjAoWk8kGsMdJIxmDQE8ozAtFk8SA4sbQgWMARKGEOldcEkSBJqIFEmmMeDDYFwQQJg1VATQHqMoCSyeSArTcBsiKlUdoAB0IRa5PAK8iAQYsbIQQJxA8gmXQWTeBACSoNVAMXBkhAEchRYBCwGdCrC5aQaBYkxiFlgCikUkFRCjUOYDnICOADAAQOVppWbMILVh1CwAnUoGEJMgFLAeEfjo8sjux5kI9TxBExB1oVuKsIUfKqQTDGirVuAYahrpwAKRgUkWpkLAA)]
+- [主旋律 TMD 檔案](tasukebune.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqzsjPTkzOyFeCS5bl55TmploBqXhDA4RwcX5pUXJqfEFieqpVgJGhIboM3KT4vPyS1KT8_GyEioKi_LLUvMQ8oKrcxLzS4uSizIKS-OT8gkqEmtSyzJRUkIrUlMyS_KLMxBwkJ6UWFYMdC3FDSVFiHsQMoCBCVUlGKtDdYMmC_KIShATQtPTMPKvc_LykUqArMSVSM7My40tSK0pQnQ2VLk8tLkktyovPTc3JT0FyMdCOjPz0osSCjEqrjMxikKOTE3PisxPzEpW4tLQUnnatfNw48UXHTgWNZ1MnPp8yH8jUVNDS4lK0VTA34rK3VXDS4bIx07ewAxn5tHXN07U7ni1Y-HTKxmdre57u2KygAQpnHQVjA8OXCxp1FJ7NWPt0Uo_R051bDJ_N6TCyfDZ9qaYSF5e-FpeCggJQy4uV897vmQXiPNnR8LihEcR63Nz_uGnT46btj5vWKjxuWvS4eeHj5j2Pm1Y_btoDlGx73Lz5cXMjUGY9SLh5JVgSxIZoXvK4ed7j5q7HTTshmsHyQH7zfCB__-OmjY-bV8E1rwaTU-Ga5z9uXgEhgUqAFgLdALSsG2gQxFnbgVqArE1gbdMeN_fCdIJkFj9uWgZm9AH5W0H6QaomPW7uAPJ3gq2cBNQMdBNQuONx8wKo5ie7emBeb5z5uLH_cSPQ95MeNzUB-UDXAH3X8LipG8iZ_Lhp4uPG9WBlIOGex40g30F0Tn7cuO5xY_fjxjlgDlAexF_1uHE_kD8fpBhkYBMw-IAyQGWz4DqBgdIBISHG9D1uXAKxEOoaoDagL4Datj1uXAvRA3QH0OhJQDvAkkCrQPJAB3YCJfcBrQJaCGR1g4XBFgBt09Ln4vJNBCbPgMzEvHyHGoOaapBpCjYWWnZgRo2CARyaxgO5xgq6QAwiDYE8IyBpFg-S0YVIG4IlDIESxmBpXSAEkSBJqIFEmWAeDzYEwgUJgFVDTQAZaAQlkc0DWWkC5YHMpbIDDIAm1HJx6dopgIJMAUgrcwEA)]
+- [鋼琴伴奏 TMD 檔案](tasukebune_piano.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSyC8qychPL0osyKi0ysgsLskvykxOzInPTsxLVIIrKs4vLUpOjS9ITE-1CjAyNETIlGSk5qZapaaUJieWZObnKXFpaSk87Vr5uHHii46dChrPpk58PmU-kKmpoKvwsnvP8wlbnuzZ8nRp__PODgUtLS5FWwVzIy57WwUnHS4bM30LO5DBT1vXPF2749mChU-nbHy2tufpjs0KGiBbdRSMDQxfLmjUUXg2Y-3TST1GT3duMXw2p8PI8tn0pZpKXFy-iZl5VgGZiXn5DjUGNdVcCkBgY6FlB2bUKBjAoWk8kGsMdJIxmDQE8oyApFk8SEYXIm0IljAEShiDpXWBEESCJKEGEmWCeTzYEAgXJABWDTUBZKARlEQ2D2SlCZQHMpfKDjAAmlCLHF5BHgRCzBg5SKDGA-0yASOgJNAdICGY3RAEchRYBCwGUQI1mVSjIDEGMQtMIYUCkkq0uIOECzAAIFxI4NDOTRjB6kMoWIE6FAwhJkApYLyj8dHlkV0PshHqeAKmIOtCNxVhCj5VSKYY0dYtwDDUtVMABaMCEq3MBQA)]
 
 ## 分析
 
@@ -84,12 +84,12 @@ tmd_source:
 🗝  調性診斷：       A# 大調（純淨自然大調，未偵測到可信轉調）
    - 風格氣質:    純淨自然大調（陽光明朗、易唱易記，無明顯調外色彩）
    - 轉調歷程:    全曲維持單一推測調性（未偵測到可信轉調）
-   - 核心骨幹音:  A#, C, D, F, G
-   - 調性數值:    A# 大調 [相關度: 0.72, 穩定度: High, 自然音純度: 100.0%]
-   - 候選調性 (K-S): A# 大調 (0.72), F 大調 (0.55), D 小調 (0.49)
+   - 核心骨幹音:  A#, D, C, F, G
+   - 調性數值:    A# 大調 [相關度: 0.79, 穩定度: High, 自然音純度: 100.0%]
+   - 候選調性 (K-S): A# 大調 (0.79), F 大調 (0.58), D 小調 (0.55)
    - 五度圈歷程:   -2
    - 各段落調性細節:
-     • [Main #1]: A# 大調 (r: 0.72, 自然音純度: 100.0%)
+     • [Main #1]: A# 大調 (r: 0.79, 自然音純度: 100.0%)
 
   [ 五度圈游移軌跡 ]
                C  
@@ -102,12 +102,12 @@ tmd_source:
      (* = active key center)
 
   [ 十二半音累積音高分佈 ]
-     C  : ██████████████████████    28.1%
+     C  : ██████████████████        24.0%
      C# :                            0.0%
      D  : ███████████████████       25.0%
-     D# : █                          1.0%
+     D# : ██                         2.1%
      E  :                            0.0%
-     F  : ███████                    9.4%
+     F  : ██████████                12.5%
      F# :                            0.0%
      G  : ██                         3.1%
      G# :                            0.0%

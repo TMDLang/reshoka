@@ -47,7 +47,7 @@ Dynamics: Line 1: p, Line 2: mf, Line 3: f, Line 4: f
 
 2.
 さはれいくとせ へだてなば むつびかはしし このーたもと
-わかたんことの いとをしかり なごりをわれや いーかにせん
+わかたんことの いとをしかり（原譜作「いとをしき」） なごりをわれや いーかにせん
 
 3.
 アハレワガトモ ミーヲタテテ ミチーヲマモリテ ヨーリユツル
@@ -62,8 +62,8 @@ Dynamics: Line 1: p, Line 2: mf, Line 3: f, Line 4: f
 
 ## TMD 檔案連結
 
-- [主旋律 TMD 檔案](sobetsu_no_uta.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqzsjPTkzOyFeCS5bl55TmploBqXhDA4RwcX5pUXJqfEFieqpVgKGlOboM3KT4vPyS1KT8_GyEioKi_LLUvMQ8oKrcxLzS4uSizIKS-OT8gkqEmtSyzJRUkIrUlMyS_KLMxBwkJ6UWFYMdC3FDSVFiHsQMoCBCVUlGKtDdaUWZqXkpxRmZBQgZoHHpmXlW5anFJalFefG5qTn5KUhW5xeVZOSnFyUWZFRaZWQWg2xPTsyJz07MS1Ti0tJSeNnQ-LRj6ePGdc_W9ihoQHhPdnYDeZoKWlpcirYKZmZc9rYKblw2Rvomdlxc-lpcCgr4tIGkgyHBpvB0ykag0NMd0xQ0jAyMDPQMDMz0DCxMjDV1FEDhrJdVkA5S7ptYBPRDYk5mopWCoamekZ6hsYLG0yXLn61dbGj6dOcWo2dzOgyNn01fCjbcpTIvMTczudhKwSczL1XBEBgHOhCmkZVCbhqUbWylAGOaAJlcIJ0-lUDfF1uBmIZ6IPJx06LHTVsfN3c9bl72uHkqmNENFF31uGnz46b9j5tXPm7apfC4ueVxc8fj5j2Pmxc-bu5_3LTpcfP8x03bgQr3Pm7uA0k0LQGbswli6EaQWUCjgdqBypvXgLW2gc1pWgvS0bQabOZKoFqgJUDjgBaueNw8D2go2FyQPUAt7WCj90ONBpltBHF249THjesfN_U8bmx53Nj_uHHF48bZQNEdjxsXPG5c9rhx1ePGDUCzGx43LnncuPlxYzdIeeN0IAKqmgyMNpDBjUA_NAH1QtwMNAWoCigElAYioInrgGqBxq943DQJrLf7cVMXUAho9hQgCyQK1AR0Q1MLWCHIRKAJq4FOARoCdq0xPJChwQB0M5AEBuUioB_ng_24CRwEbZDwAQo1QkWBgdEM1LcKIgEMHKAokAOMJqBVq8HmQoMTKIEIUSAbOVqAoqDQhZgA9MCSx83AmAKG6OrHTeuBokBnAbUDYx0UQWDR7Vxa-lxcvonAPBWQmZiX71BjUFMNsk7BxtBMyw7MqlEwUNCFQ9N4IFGjYAjlgmhjsIgRlA-ijYEkQg1I3hSkBmycj2GNAsgMGAQGGFg_MN5hIs1dYHIZRLx5KlwUlF5BOlZBdWyGm7EfrGIl3JYaBTMkO0AQ6J44DCGQs0AOBDkR5Fws3oA7GpQ50PUjewQiAoxwqHMXgkIc7LhNUJn5UMeC8xJYTR-SgyHBZRYPQhjhjLAA018YnkBy8hKolVuBloGcgdPZTRuxeAUa8sAYgoQtxEMwB6MGFbpLwDFOVCwgnNu8BmIhpPgAW70W6hRQSIH4q2EykMiGRj26w2FeRbWDqPgmHA-g7IDsaFBqBDltBZA9D8zaDnUaiIYlhXawDMixiLSO7FDUWIHYUcvFpWsHrDAy8xSAtDIXAA)]
-- [鋼琴伴奏 TMD 檔案](sobetsu_no_uta_piano.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSyC8qychPL0osyKi0ysgsLskvykxOzInPTsxLVIIrKs4vLUpOjS9ITE-1CjC0NEfIlGSk5qZapaaUJieWZObnKXFpaSm8bGh82rH0ceO6Z2t7FDQgvCc7u4E8TYVHDVMUAjIT8_IVHJOT83MLEvMyc1PzShS0tLgUbRXMzLjsbRXcuGyM9E3suLj0tbgUFMgxDqQtGOxmK4WnUzYClT7dMU1Bw8jAyEDPwMBMz8DCxFhTRwHkFb2sgnSQct_EovTMvMSczEQrBUNTPSM9Q2MFjadLlj9bu9jQ9OnOLUbP5nQYGj-bvlSTS0ufi8s3MTPPCmyzQ41BTTXIBAUbQzMtOzCrRsFAQRcOTeOBRI2CIZQLoo3BIkZQPog2BpIINSB5U5AaqHFmSMaBIFBlHIYQSANIK0gzyCAsFkCNg1hjFg9CGO5DGIhpK4YVUANRLUJXCfYJUX6AGkeETwj7ARQFNVy1yHEV5EF0bBnHa5vGa8PMgzJBlDbUf_Ha5vHaMGcheBDHYeoGawOS2sjRaqhtok1U1MI0gsyHmwa1gYBbYEEKcw4wuICuAweaEciVWHyLLwXgdQnCLqzuQQo-rMbAg4fogIGHI9nBQ3LAYElWPsjJygItVRmA3AcyDEyA7AO7DeIhhDhUjwmIA_EtLFHi1A4rG9ANxKMdHkFY3YDVdlgQ4_ACFtuBPgaFj64dsFDNzFPAQitzAQA)]
+- [主旋律 TMD 檔案](sobetsu_no_uta.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqzsjPTkzOyFeCS5bl55TmploBqXhDA4RwcX5pUXJqfEFieqpVgKGlOboM3KT4vPyS1KT8_GyEioKi_LLUvMQ8oKrcxLzS4uSizIKS-OT8gkqEmtSyzJRUkIri5MS8-LLUosy0zNQUJGelFhWDHQxxR0lRYh7EHKAgQlVJRirQ7WlFmal5KcUZmQUImfyizPTMPKvy1OKS1KK8-NzUnPwUJOvzi0oy8tOLEgsyKq0yMotLgMqTE3PisxPzEpW4tLQUXjY0Pu1Y-rhx3bO1PQoaEN6Tnd1AnqaClhaXoq2CmRmXva2CG5eNkb6JHReXvhaXggI-bSDpYEjQKTydshEo9HTHNAUNIwMjAz0DAzM9AwsTY00dBVBY62UVpIOU-yYWAf2QmJOZaKVgaKpnpGdorKDxdMnyZ2sXG5o-3bnF6NmcDkPjZ9OXgg13qcxLzM1MLrZS8MnMS1UwBMaDDoRpZKWQmwZlG1spwJgmQCYXSKdPJdD3xVYgpqEeiHzctOhx09bHzV2Pm5c9bp4KZnQDRVc9btr8uGn_4-aVj5t2KTxubnnc3PG4ec_j5oWPm_sfN2163Dz_cdN2oMK9j5v7QBJNS8DmbIIYuhFkFtBooHag8uY1YK1tYHOa1oJ0NK0Gm7kSqBZoCdA4oIUrHjfPAxoKNhdkD1BLO9jo_VCjQWYbQZzdOPVx4_rHTT2PG1seN_Y_blzxuHE2UHTH48YFjxuXPW5c9bhxA9DshseNSx43bn7c2A1S3jgdiICqJgOjDWRwI9APTUC9EDcDTQGqAgoBpYEIaOI6oFqg8SseN00C6-1-3NT1fk_H0775L9bOebJ3zuMGiP1wBb2PG3rf7-kEagPaPwWoGiQBNBjozqYWsGEgW4G2rAY6F2gR2EfG8IiABhXQX0ASGNyLgOEwHxwOm8DB1AYJQ6BQI1QUGGDNQH2rIBLAAASKAjnAqARatRpsLjTIgRKIUAeykaMOKAqKAYgJQE8uedwMjE1gqK9-3LQeKAp0FlA7MGWAIhEsup1LS5-LyzcRmO8CMhPz8h1qDGqqQdYp2BiaadmBWfpaCrboQOH5mjVPdjS8WAjMM0_3bHyxdbuCtoKJwtMN_c_XNyCyhCYWnUALQabWKBgo6MJhdUGtgmk8kFGjYAgVAtHGYBEjKB9EGwNJhBqQvClYjRmyYblptQqGcSBxsFU-hjUKILNhEBhFYD3A1AgTae4Ck8sg4s1T4aKgXATSsQqqYzPcjP1gFSuh4ruQzW9uQdhthGZ3I8hsoI7G9XCTesDiYD1Auh-qbgUQzwazdkBlFsDNALkTmDah4htQ_NaAsNsYh7-bIXaAXLoGTILcAvIFiAfidwAxSC0wjUJ1bELzdxtUHEQj_A1WDc4MuFPNrh5wqiExsYBiGRTfoBgHxT7uVGEWD0LAdIGanMAJA5guQAkFkSxAXoU5fiGYBAUNKCggHgZ5CVSOgTy-F-rlPnhQLAGToESEHEQQuY0Ie4BJAFh8wWQaQUkIWHhAdEGTAaQ8mw5mTYbKrIPrAAUrsISDiq9AsQfsXnh0A0sUuH9A7gEWLFDXgaITxAeVDqBIA5YRUBlQMoLIgZMVJPEC6dXI9kCTNIECoZMWUQsSQVaDJcNj5nd4HgameUguhUctOM1DPAUJCKiHm9ZCRUFlKsjziKAA6UcEOSgHIEctKCoh0QSsCsAsWBTCogoSmYg8DhdvmgQWB0U8SLwX2R5I_kZELdR9EBeC9ILcCHIdyFRIWQSTwUyqEP-AkgRylEP0gRMC_qh9Onv2gOVaUD2BHLHwogjsDWBzA-opUEoH8UGtGXCOBedokEw7PBjAhRfWHAu2FylSp0B1AKsASCRBchq0uIbIgQIeEamQZAASAQc2uPAGqQclBiy2gHMrNOkASxJgVQ13IUgXLPeBam7kxAuqqJASLywRgH2MakstF5euHbBFmpkX7WMYqwBnGyGxjcFsZS4A)]
+- [鋼琴伴奏 TMD 檔案](sobetsu_no_uta_piano.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqzsjPTkzOyFeCS5bl55TmploBqXhDA4RwcX5pUXJqfEFieqpVgKGlOboM3KT4vPyS1KT8_GyEioKi_LLUvMQ8oKrcxLzS4uSizIKS-OT8gkqEmtSyzJRUkIri5MS8-LLUosy0zNQUJGelFhWDHQxxR0lRYh7EHKAgQlViEVA8PTU3Na_EqiAzMS8_PjE5OT-3IDEvEySGUJhfVJKRn16UWJBRaZWRWVySX5SZnJgTn52Yl4hQVJIBNMkqrSgzNS-lOCOzQIlLS0vhZUPj046ljxvXPVvbo6AB4T3Z2Q3kaSo8apiiEACyVsER2VoFLS0uRVsFMzMue1sFNy4bI30TOy4ufS0uBQVyjANpC4YEusLTKRuBSp_umKagYWRgZKBnYGCmZ2BhYqypowCKJb2sgnSQct_EovTMvMSczEQrBUNTPSM9Q2MFjadLlj9bu9jQ9OnOLUbP5nQYGj-bvlSTS0ufi8s3MTPPCmyzQ41BTTXIBAUbQzMtOzCrRsFAQRcOqwtqFUzjgYwaBUOoEIg2BosYQfkg2hhIItSA5E3BasyQDctNq1UwjAOJg63yMaxRAJkNg4-bFoH1PG7aChNp7gKTy6DiIBoi-ri5G6xjFVRmM9yM_WAVK6Hiu5DNb25B2G2EZnfjVKiOfrhJPWBxsB4gDRF_3LgCiGeDWTugMgvgZoDc97gR6qbGDSh-a0DYbYzD383r4S5dAyZBfJCbQDwQvwOIQWofN8-HyoDsQvZ3G9QkEI3wN1g1FzR-QREDiiJQJIEiDHdEmsWDEDAqUVMAOC6BUQmKW0RMglwHs28hmASFGMiNm-CueNy0HezWvVBX9sFdvwRMguId2VcQubWPm5cjrAJG3ONGkHJIkIMi_nEjKDEgIu9x43QwBrEmQ2Qa18F1gALjcVMTVHwFilVgJ8Mj6XFzI1wG5KTHzfOgDgdFAoi_ChrUj5tB5oBk4BECTrTQJAekVyPbA02IREYISARZDZachZmx4JkFmLgg2QGenMCJC-IOiNuhbmxaCxXtA7JB7kW4HqQfEUqgpIYcG6DQh4Ts4yZQeCNCHRa6kPBHZCaEODiDg-MKJN6LbA8kIyFiA-o-iAtB7gC5EeQ6kKmQTA-TwUxgYP_Aigt4LEH0geOOqtkDVIYixwUiVYDTURMstYDSE4i_HZY1wFkHJNMOdzk4Y2PNGmB7keJhClQHsHiEhCskPUOLMogcKKwQ8QCJOZAIOHzABRtIPSj-sNgCzhPQ2AZm2cfNkGwLTg_QMIbIgVIavAAAF-JI6Q0Wb2Afo9pSi1w9BXmQVEEZx2ubxmvDYgHKBFHa0CwUr20erw2LTAQPEqWYusHagKQ2JL8Zapto46vNQCogakFGwg2AGkrIerjdwBQFdAo4XRmBnITFa2DbUcpf8u2G-AyLXjweH0h_QzIWSjLxQU4mFmipxADkPpBhYAJkH9htEI8hiZtAKmSgcpincGhCyfHEaqKmTUC_69oB23yZedE-hrEKcLYREtsYzFbmAgA)]
 
 ## 分析
 
@@ -71,24 +71,26 @@ Dynamics: Line 1: p, Line 2: mf, Line 3: f, Line 4: f
 ================================================================================
 📊 TMD Song Profile: [ 送別の歌 送別之歌 ]
 ================================================================================
-⏱  Duration:       0:36 (36.4s), 20 measures total
+⏱  Duration:       1:32 (92.7s), 51 measures total
 🎼 Key & Tempo:    首調基準 F, != 66.0 BPM, <2/4>
    - 分析範圍：      由實際發聲的音符與和弦推測調性；播放脈絡另行呈現
 🎤 人聲音域:    C4 (MIDI 60) – F5 (MIDI 77) [跨度: 17 個半音 / 1.4 個八度, 難度: challenging]
-   - 最低音:  C4 in [Main #1 @ m.1, 0:01]
-   - 最高音: F5 in [Main #1 @ m.6, 0:09]
+   - 最低音:  C4 in [Main[L1] #1 @ m.1, 0:01]
+   - 最高音: F5 in [Main[L1] #1 @ m.5, 0:08]
    - 適合: soprano, mezzo-soprano, contralto, tenor, baritone, bass
-🏛  結構:      Main (36.4s)
+🏛  結構:      Main[L1] (30.9s) -> Main[L2] (30.9s) -> Main[L3] (30.9s)
 ⚡ 編曲密度:        Peak 1 軌道同時演奏
 🗝  調性診斷：       F 大調（純淨自然大調，未偵測到可信轉調）
    - 風格氣質:    純淨自然大調（陽光明朗、易唱易記，無明顯調外色彩）
    - 轉調歷程:    全曲維持單一推測調性（未偵測到可信轉調）
-   - 核心骨幹音:  F, D, G, C, A
-   - 調性數值:    F 大調 [相關度: 0.85, 穩定度: Moderate, 自然音純度: 100.0%]
-   - 候選調性 (K-S): F 大調 (0.85), D 小調 (0.76), C 大調 (0.54)
-   - 五度圈歷程:   -1
+   - 核心骨幹音:  F, G, C, A, D
+   - 調性數值:    F 大調 [相關度: 0.87, 穩定度: High, 自然音純度: 100.0%]
+   - 候選調性 (K-S): F 大調 (0.87), D 小調 (0.70), C 大調 (0.63)
+   - 五度圈歷程:   -1 -> -1 -> -1
    - 各段落調性細節:
-     • [Main #1]: F 大調 (r: 0.85, 自然音純度: 100.0%)
+     • [Main[L1] #1]: F 大調 (r: 0.87, 自然音純度: 100.0%)
+     • [Main[L2] #1]: F 大調 (r: 0.87, 自然音純度: 100.0%)
+     • [Main[L3] #1]: F 大調 (r: 0.87, 自然音純度: 100.0%)
 
   [ 五度圈游移軌跡 ]
                C  
@@ -101,21 +103,21 @@ Dynamics: Line 1: p, Line 2: mf, Line 3: f, Line 4: f
      (* = active key center)
 
   [ 十二半音累積音高分佈 ]
-     C  : █████████                 14.5%
+     C  : █████████████             17.2%
      C# :                            0.0%
-     D  : █████████████             19.7%
+     D  : ███████████               15.6%
      D# :                            0.0%
      E  :                            0.0%
-     F  : ████████████████████████  36.8%
+     F  : ████████████████████████  32.8%
      F# :                            0.0%
-     G  : ██████████                15.1%
+     G  : █████████████             18.0%
      G# :                            0.0%
-     A  : █████████                 13.8%
+     A  : ████████████              16.4%
      A# :                            0.0%
      B  :                            0.0%
 --------------------------------------------------------------------------------
 Assignment 軌道音域：
-  - Piano         : C4 – F5 (17 個半音 / 1.4 個八度, 57 個音符)
+  - Piano         : C4 – F5 (17 個半音 / 1.4 個八度, 171 個音符)
 ================================================================================
 ```
 

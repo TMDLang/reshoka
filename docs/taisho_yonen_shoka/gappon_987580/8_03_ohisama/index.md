@@ -1,13 +1,13 @@
 ---
-title: "お日様 — taisho_yonen_shoka gappon_987580"
+title: "お日様 — 《大正幼年唱歌》 合本（第一～十二集）"
 song_title: "お日様"
 song_id: "taisho_yonen_shoka_gappon_987580_8_03_ohisama"
 collection: "taisho_yonen_shoka"
 volume: "gappon_987580"
-description: "〈お日様〉收錄於日治時期臺灣taisho_yonen_shoka（gappon_987580）（作曲：梁田貞），調號拍號：C 2/4。提供原曲伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：キラキラキラ、東（ひがし）に出（で）て、 ギラギラギラ、西（にし）に沈（しづ）む。…"
-keywords: "お日様, taisho_yonen_shoka, gappon_987580, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 梁田貞"
+description: "〈お日様〉收錄於日治時期臺灣《大正幼年唱歌》（合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580））（作曲：梁田貞），調號拍號：C 2/4。提供原曲伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：キラキラキラ、東（ひがし）に出（で）て、 ギラギラギラ、西（にし）に沈（しづ）む。…"
+keywords: "お日様, 大正幼年唱歌, 合本（第一～十二集）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 梁田貞"
 schema_type: "MusicComposition"
-is_part_of: "taisho_yonen_shoka gappon_987580"
+is_part_of: "《大正幼年唱歌》 合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580）"
 credits:
   - "作曲：梁田貞"
 sources:
@@ -36,7 +36,7 @@ tmd_source:
 
 ## 說明
 
-原書資訊與歌詞全文（NDL PID 987580《大正幼年唱歌》合本 第八集 第3曲，原書頁 5–6，掃描 P092.jpg）：
+原書資訊與歌詞全文（NDL PID 987580《大正幼年唱歌》合本 第八集 第3曲，原書頁 6–7，掃描 P092.jpg）：
 調性與拍號：ハ調二拍子（C major，2/4，全 16 小節；原譜記有 D.S. al Fine 結構，第 1 小節起記 𝄋、第 8 小節終止線記 𝄐、第 16 小節第二拍音符記 𝄐 且終止線記 𝄋，反覆 A 段共 24 小節）
 原書署名：梁田貞作曲
 
@@ -62,7 +62,7 @@ tmd_source:
 
 ## TMD 檔案連結
 
-- [主旋律 TMD 檔案](ohisama.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqScwszsiPr8zPS82LB7KyE5Xgysryc0pzU63SEwsK8vPiLS3MTS0MELLF-aVFyalWxfl56Un5-dnoEvEFiempVgEGlkYImYKi_LLUvMQ8oLaCosy8ktSU-JLUihKEgtSyzJRUkHRxcmJefFlqUWZaZmoKkotSi4pBroZaUVKUmFecXJRZAPIKQlV6al5RqlVKfmU-Qiy_KDM9E-5dIC5PjM9NzMzLScxDMj-_qCQjP70osSCj0iojs7gEqCs5MSc-OzEPKVhKMlKBoZKXWFJalIouWpKZmxqfnxafklipxKWlpfC4sevZ9KXPls9Q0NLiUrRVMDQw4LK3VXDmsjHSN7EDaX7avuvFzKnv98x6uqH_2dx9Lxqmvtgz5XHz7meLGp9P2fBi0zwg-8XE2U_75n9YtnHz09aNz7eveNzQ9XTJ8mdrFz_duefpzi1Pp2x8trbncUP30wkdz-aseb-nAyrb2_h09myggvd7-g0tjUyBLEPDZ3M63u_peTZ345Nda57PXvdy98Rns3c83TUdKOjn4qMQ4OmiAInp93s6n69Z87R19cvZbQpAlvGz2ZuARj_ra37W368Aili9rIJ0oCpwGDzZOwcsPwvubiUuLn0tBVtqAS4FBQVgIAAd-2Jz-4sVXS862oGefrFy3tPWFc-mtQNdhup8_GEE8hC613ogxr9c0Khg-qhhshkomDA8C_QhyCUvVu1_1rAc5Ibu3hcz5wNFHzf3AwWf7OoBijxdOwHoHmeF3MSs_CKgMcC4BhnfukLB0EwBGM_P1ze83wOK0hdr57xYMePZnE4FF71gPYXEHAW3zLxUhedbJzxb3g3UAnSbgiFUx4ut24FqFT7Mbel-3NAIkrGAyjzf2vRs7aLn22dB5SdA5eGWATkQh72cv_n5mmUwZQpPdkxB1wuy9Wl_74tlbQqOCs_WbQUmOAUjE7ijOxHR8HzvpqcTepFjHJIGuEBKHjdMgKiCxNHjholg0aa1j5tXopANjcCkCAysx42bHjf2PG4EpsPOx42rgbkCLLgczF0GVAbRvw6sE4lsaHyxdD9Y6Wq45mebgEkcKDL9ceNSkEhTw-OGJoirGrA6AS6HxXiYXEMDKQ4FayDFZQMcMpTnTyhQ0NLn4nK0CshMzMt3qDGoqeayMTTTsuOqUTBW0AWmZV0FUyAGsWsUDOOgXBA0AAuZgRQhhA2BQiC1RsiKuHwMa0ABBmQD_QkikdioMiAYDxFtngRWuQZMbgfLPG7uBsu0g9ltyOq5fIzIsKNxE0i0sQdMTofY0bgaLLMczF6GYgeZgWIMFAIFCEgfeqCsQ3Iwgo0qgxwo3fDggLAhPJBMK1hsAZZAIdEOYADAggPChvBAMkvBZjSg2FHLxeWELfmAA8AIRIBZoMCAhAwo2BBhhVMZWhLCFrsQHs7YxfA4Qj0Wj4Nil1I3Q7nIjiYtGZMcw8DQ17VTcIz2MYxVADKcQASQZwTiKXMBAA)]
+- [主旋律 TMD 檔案](ohisama.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqScwszsiPr8zPS82LB7KyE5Xgysryc0pzU63SEwsK8vPiLS3MTS0MELLF-aVFyalWxfl56Un5-dnoEvEFiempVgEGlkYImYKi_LLUvMQ8oLaCosy8ktSU-JLUihKEgtSyzJRUkHRxcmJefFlqUWZaZmoKkotSi4pBroZaUVKUmFecXJRZAPIKQlV6al5RqlVKfmU-Qiy_KDM9E-5dIC5PjM9NzMzLScxDMj-_qCQjP70osSCj0iojs7gEqCs5MSc-OzEPKVhKMlKBoZKXWFJalIouWpKZmxqfnxafklipxKWlpfC4sevZ9KXPls9Q0NLiUrRVMDQw4LK3VXDmsjHSN7EDaX7avuvFzKnv98x6uqH_2dx9Lxqmvtgz5XHz7meLGp9P2fBi0zwg-8XE2U_75n9YtnHz09aNz7eveNzQ9XTJ8mdrFz_duefpzi1Pp2x8trbncUP30wkdz-aseb-nAyrb2_h09myggvd7-g0tjUyBLEPDZ3M63u_peTZ345Nda57PXvdy98Rns3c83TUdKOjn4qMQ4OmiAInp93s6n69Z87R19cvZbQpAlvGz2ZuARj_ra37W368Aili9rIJ0oCpwGDzZOwcsPwvubiUuLn0tBVtqAS4FBQVgIAAd-2Jz-4sVXS862oGefrFy3tPWFc-mtQNdhup8_GEE8hC613ogxr9c0Khg9qhhsjkomDA8C_QhyCUvVu1_1rAc5Ibu3hcz5wNFHzf3AwWf7OoBijxdOwHoHmeF3MSs_CKgMcC4BhnfukLB0EwBGM_P1ze83wOK0hdr57xYMePZnE4FF71gPYXEHAW3zLxUhedbJzxb3g3UAnSbgiFUx4ut24FqFT7Mbel-3NAIkrGAyjzf2vRs7aLn22dB5SdA5eGWATkQh72cv_n5mmUwZQpPdkxB1wuy9Wl_74tlbQqOCs_WbQUmOAUjE7ijOxHR8HzvpqcTepFjHJIGuEBKHjdMgKiCxNHjholg0aa1j5tXopANjcCkCAysx42bHjf2PG4EpsPOx42rgbkCLLgczF0GVAbRvw6sE4lsaHyxdD9Y6Wq45mebgEkcKDL9ceNSkEhTw-OGJoirGrA6AS6HxXiYXEMDKQ4FayDFZQMcMpTnTyhQ0NLn4nK0CshMzMt3qDGoqeayMTTTsuOqUTBW0AWmZV0FUyAGsWsUDOOgXBA0AAuZgRQhhA2BQiC1RsiKuHwMa0ABBmQD_QkikdioMiAYDxFtngRWuQZMbgfLPG7uBsu0g9ltyOq5fIzIsKNxE0i0sQdMTofY0bgaLLMczF6GYgeZgWIMFAIFCEgfeqCsQ3Iwgo0qgxwo3fDggLAhPJBMK1hsAZZAIdEOYADAggPChvBAMkvBZjSg2FHLxeWELfmAA8AIRIBZoMCAhAwo2BBhhVMZWhLCFrsQHs7YxfA4Qj0Wj4Nil1I3Q7nIjiYtGZMcw8DQ17VTcIz2MYxVADKcQASQZwTiKXMBAA)]
 
 ## 分析
 
@@ -123,6 +123,6 @@ Assignment 軌道音域：
 
 ## 原書掃描頁
 
-![お日様 — taisho_yonen_shoka gappon_987580 原書掃描頁 P092.jpg](P092.jpg)
+![お日様 — 《大正幼年唱歌》 合本（第一～十二集） 原書掃描頁 P092.jpg](P092.jpg)
 
 

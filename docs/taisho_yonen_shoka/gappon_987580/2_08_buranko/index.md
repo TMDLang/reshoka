@@ -1,13 +1,13 @@
 ---
-title: "ブランコ — taisho_yonen_shoka gappon_987580"
+title: "ブランコ — 《大正幼年唱歌》 合本（第一～十二集）"
 song_title: "ブランコ"
 song_id: "taisho_yonen_shoka_gappon_987580_2_08_buranko"
 collection: "taisho_yonen_shoka"
 volume: "gappon_987580"
-description: "〈ブランコ〉收錄於日治時期臺灣taisho_yonen_shoka（gappon_987580）（作曲：小松耕輔），調號拍號：G 2/4。提供原曲伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：ブランコ、　ブランコ、 こげよ、…"
-keywords: "ブランコ, taisho_yonen_shoka, gappon_987580, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 小松耕輔"
+description: "〈ブランコ〉收錄於日治時期臺灣《大正幼年唱歌》（合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580））（作曲：小松耕輔），調號拍號：G 2/4。提供原曲伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：ブランコ、　ブランコ、 こげよ、…"
+keywords: "ブランコ, 大正幼年唱歌, 合本（第一～十二集）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 小松耕輔"
 schema_type: "MusicComposition"
-is_part_of: "taisho_yonen_shoka gappon_987580"
+is_part_of: "《大正幼年唱歌》 合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580）"
 credits:
   - "作曲：小松耕輔"
 sources:
@@ -61,7 +61,7 @@ tmd_source:
 
 ## TMD 檔案連結
 
-- [主旋律 TMD 檔案](buranko.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqScwszsiPr8zPS82LB7KyE5Xgysryc0pzU63SEwsK8vPiLS3MTS0MELLF-aVFyalWxfl56Un5-dnoEvEFiempVgEGRqYImYKi_LLUvMQ8oLaCosy8ktSU-JLUihKEgtSyzJRUkHRxcmJefFlqUWZaZmoKkotSi4pBroZaUVKUmFecXJRZAPIKQlV6al5RqlVKfmU-Qiy_KDM9E-5dIC5PjM9NzMzLScxDMj-_qCQjP70osSCj0iojs7gEqCs5MSc-OzEPKVhKMlKBoVJcAFSMLphWlJmal1KckVmgxKWlpfC4edrj5pWPmzc_btqsoKXFpWirYGhgwGVvq-DOZWOkb2IH0v60fdeLmVPf75n1dEP_s7n7XjRMfbFnyuPm3c8WNT6fsuHFpnlA9ouJs5_2zf-wbOPmp60bn29f8bih6-mS5c_WLn66c8_TnVueTtn4bG3P44bupxM6ns1Z835PB1S2t_Hp7NlABe_39BtaGpkCWYaGz-Z0vN_T82zuxie71jyfve7l7onPZu94ums6UNDPxUchwNNFARLV7_d0Pl-z5smunpez2xSALItnszcBjX7W1_ysv18BFLN6WQXpQFXgUHiydw5YHsUbSlxc-loKttQCXAoKCsBwALr3xeb2Fyu6XnS0A_39YuW8p60rnk1rBzoO1Qf4gwnkJ3Tf9UCMf7mgUcHQ7FHDZENzUFhh-BjoTZBbXqza_6xhOcgV3b0vZs4HeR6s_Wnn-pcLe16sWvJsSe_zpl2PG3perOt63LwWqB5oIVDx07UTHjf0gqxbv-zF2jlAcaB2oMonOxqe9gJ9NgPIfdzcARQH-sldAegJMLMHmGYUgNqBLENbdxOgQxAh8nzvpqcTgDIo4Q-JFC6QqscNEyAKISH2uGEiWBQphT5uaHzc0IAmAtHaAEKNkx83Tnrc1IFLtAkk-mzqjseNQLQMXQKiHOjBx41LgCYAwwHCQJbrhAgB0yyYAdYHTMOPG_c9blwONrDlceOCx02dUKc2dj9uXP-4qQusAKinDaqH8pQGBQpa-lxcvsBiwiogMzEv36HGoKYaZIGCjYWWHZgBTN6GuiYgdSBejYKRgi4QG4JZRgpm8QoGcEFjqKARSAys3KcGFAFASUiIK4CKCYgQkgDIAKDfQaoaJwFFOqB8GA9kGMwpproWyE4BQQynGACFYCyIINwtjd1APA-IdwDxMkx7FCDRB2RCog8qBoo2IBMSbSjusdQ1NEIPG1gwGIJsh7kSIqgLhCjuWfG4aRLY4_uAeDncQS1AvADoqE6wCMjR64G8LrA6kAgoKcANq-Xi0rVTAEWigq6dMhcA)]
+- [主旋律 TMD 檔案](buranko.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqScwszsiPr8zPS82LB7KyE5Xgysryc0pzU63SEwsK8vPiLS3MTS0MELLF-aVFyalWxfl56Un5-dnoEvEFiempVgEGRqYImYKi_LLUvMQ8oLaCosy8ktSU-JLUihKEgtSyzJRUkHRxcmJefFlqUWZaZmoKkotSi4pBroZaUVKUmFecXJRZAPIKQlV6al5RqlVKfmU-Qiy_KDM9E-5dIC5PjM9NzMzLScxDMj-_qCQjP70osSCj0iojs7gEqCs5MSc-OzEPKVhKMlKBoVJcAFSMLphWlJmal1KckVmgxKWlpfC4edrj5pWPmzc_btqsoKXFpWirYGhgwGVvq-DOZWOkb2IH0v60fdeLmVPf75n1dEP_s7n7XjRMfbFnyuPm3c8WNT6fsuHFpnlA9ouJs5_2zf-wbOPmp60bn29f8bih6-mS5c_WLn66c8_TnVueTtn4bG3P44bupxM6ns1Z835PB1S2t_Hp7NlABe_39BtaGpkCWYaGz-Z0vN_T82zuxie71jyfve7l7onPZu94ums6UNDPxUchwNNFARLV7_d0Pl-z5smunpez2xSALItnszcBjX7W1_ysv18BFLN6WQXpQFXgUHiydw5YHsUbSlxc-loKttQCXAoKCsBwALr3xeb2Fyu6XnS0A_39YuW8p60rnk1rBzoO1Qf4gwnkJ3Tf9UCMf7mgUcHQ7FHDZENzUFhh-BjoTZBbXqza_6xhOcgV3b0vZs4HeR6s_Wnn-pcLe16sWvJsSe_zpl2PG3perOt63LwWqB5oIVDx07UTHjf0gqxbv-zF2jlAcaB2oMonOxqe9gJ9NgPIfdzcARQH-sldAegJMLMHmGYUgNqBLENbdxOgQxAh8nzvpqcTgDIo4Q-JFC6QqscNEyAKISH2uGEiWBQphT5uaHzc0IAmAtHaAEKNkx83Tnrc1IFLtAkk-mzqjseNQLQMXQKiHOjBx41LgCYAwwHCQJbrhAgB0yyYAdYHTMOPG_c9blwONrDlceOCx02dUKc2dj9uXP-4qQusAKinDaqH8pQGBQpa-lxcvsBiwiogMzEv36HGoKYaZIGCjYWWHZgBTN6GuiYgdSBejYKRgi4QG4JZRgpm8QoGcEFjqKARSAys3KcGFAFASUiIK4CKCYgQkkA8SKhxMkhV4ySgSAeUD-MB5cERDHKKqa4FslNAEMMpBkAhGAsiCHdLYzcQzwPiHUC8DNMeBUj0AZmQ6IOKgaINyIREG4p7LHUNjdDDBhYMhiDbYa6ECOoCIYp7VjxumgT2-D4gXg53UAsQLwA6qhMsAnL0eiCvC6wOJAJKCmDDQG6p5eLStVMARaKCrp0yFwA)]
 
 ## 分析
 
@@ -120,6 +120,6 @@ Assignment 軌道音域：
 
 ## 原書掃描頁
 
-![ブランコ — taisho_yonen_shoka gappon_987580 原書掃描頁 P025.jpg](P025.jpg)
+![ブランコ — 《大正幼年唱歌》 合本（第一～十二集） 原書掃描頁 P025.jpg](P025.jpg)
 
 

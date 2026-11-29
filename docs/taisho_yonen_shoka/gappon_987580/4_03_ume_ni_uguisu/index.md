@@ -1,13 +1,13 @@
 ---
-title: "梅に鶯 — taisho_yonen_shoka gappon_987580"
+title: "梅に鶯 — 《大正幼年唱歌》 合本（第一～十二集）"
 song_title: "梅に鶯"
 song_id: "taisho_yonen_shoka_gappon_987580_4_03_ume_ni_uguisu"
 collection: "taisho_yonen_shoka"
 volume: "gappon_987580"
-description: "〈梅に鶯〉收錄於日治時期臺灣taisho_yonen_shoka（gappon_987580）（作曲：小松耕輔），調號拍號：D 2/4。提供原曲伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：梅の木の枝に、梅の花が咲いた。 いくつも…"
-keywords: "梅に鶯, taisho_yonen_shoka, gappon_987580, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 小松耕輔"
+description: "〈梅に鶯〉收錄於日治時期臺灣《大正幼年唱歌》（合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580））（作曲：小松耕輔），調號拍號：D 2/4。提供原曲伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：梅の木の枝に、梅の花が咲いた。 いくつも…"
+keywords: "梅に鶯, 大正幼年唱歌, 合本（第一～十二集）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 小松耕輔"
 schema_type: "MusicComposition"
-is_part_of: "taisho_yonen_shoka gappon_987580"
+is_part_of: "《大正幼年唱歌》 合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580）"
 credits:
   - "作曲：小松耕輔"
 sources:
@@ -39,7 +39,7 @@ tmd_source:
 原書資訊與歌詞全文（NDL PID 987580《大正幼年唱歌》合本 第四集 第3曲，原書頁 6–7，掃描 P044.jpg）：
 調性與拍號：ニ調二拍子（D major，2/4，全 24 小節）
 原書署名：小松耕輔作曲
-校註：第 3 小節五線譜與簡譜皆印作 5 音（1 1 1 2 2），然下方歌詞「う め の は な が」共 6 音節，依原譜排版於第 4 音（2）合填「はな」以忠實保留原譜節奏。
+校註：第 3 小節五線譜與簡譜皆印作 5 音（1 1 1 2 2），然下方歌詞「う め の は なが」共 6 音節，依原譜排版於第 5 音（2）合填「なが」以忠實保留原譜節奏。
 
 
 ## 歌詞
@@ -63,7 +63,7 @@ tmd_source:
 
 ## TMD 檔案連結
 
-- [主旋律 TMD 檔案](ume_ni_uguisu.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqScwszsiPr8zPS82LB7KyE5Xgysryc0pzU63SEwsK8vPiLS3MTS0MELLF-aVFyalWxfl56Un5-dnoEvEFiempVgEGJiYImYKi_LLUvMQ8oLaCosy8ktSU-JLUihKEgtSyzJRUkHRxcmJefFlqUWZaZmoKkotSi4pBroZaUVKUmFecXJRZAPIKQlV6al5RqlVKfmU-Qiy_KDM9E-5dIC5PjM9NzMzLScxDMj-_qCQjP70osSCj0iojs7gEqCs5MSc-OzEPKVhKMlKBoZKXWFJalIouWgA0D8k_EMHEvMzcxBwlLi0thWeLWh83rn65bb2ClhaXoq2CoYEBl72tgguXjZG-iR1I39P2XS9mTn2_Z9bTDf3P5u570TD1xZ4pj5t3P1vU-HzKhheb5gHZLybOfto3_8OyjZuftm58vn3F44aup0uWP1u7-OnOPU93bnk6ZeOztT2PG7qfTuh4NmfN-z0dUNnexqezZwMVvN_Tb2hpZApkGRo-m9Pxfk_Ps7kbn-xa83z2upe7Jz6bvePprulAQT8XH4UATxcFSMy_39P5fM0aoAEvZ7cpAFnGz2ZvAhr9rK_5WX-_Aiii9bIK0oGqwN5_sncOWB7FG0pcXPpaCrbUAlwKCgrAcAC698Xm9hcrul50tAP9_WLlvKetK55Nawc6DtUH-IMJ5Cd03_VAjH-5oFHB7FHDZHNQSGH4F-hJkEterNr_rGE5yA3dvS9mzgeKPm7uBgo-2dUDFHm6dgLQPS4KuYlZ-UVAY4DRDTK-dYWCkYkCMIyer28AGoXw0fO9m55O6EULP0igghQ9W7DwxYrdQGmgUxWMoQY82TXl-fZZL9bOATri-YaFQMbzWW1PezcAtSmYKrycvxnoAkMFEDRSMAI7vOd5y7YnO7qfTdsJCbjHDT2PG9sUHjc1KjxuXAfE64F4FRADg6kXmNYUzEDGgN3a82TfXKBTgZY865v0vLPj2bQ9ILeYQO0BmQ8M16cLV4PNXA80BmjEk91Ln-5f8HT9sif75z6fOhOiH2jc06X9jxuauEA-e9wwARICMBdNBPsXlG_WPZuzAkTOmwvMQ48bGiGCL7o2At33dNKmx40tjxvng8wBGQPi9D9uXPK4CYP_fP7Sx02djxvXvJw2GWgSula4sWCJiY8bNwDz6-OmjsdNvY8bgRo2Q8zreroRaPG6p0uXPm7sBpoHSkuNQA2rgTn4ceOyJ_vaHjd1A10JVt208XHT2sfNKxCMhsbHzbMfN-8BkUiCIKuwiEP8QLQpwEh83AR0zvTHTS2QQG0gAeGyn_IcCwUKWvpcXL7A0tcqIDMxL9-hxqCmmsvG0EzLjqsGmFJ1gdgMTBsDcQ0wterCsQFYxBBIQtIxRLQGrBKiE6qGy6cGGEltQCYiNfeCeEAWSMPjxg4wbwGYXA0k44EQUw8o5YKV9EC1TQXzWsDkfJg2LqDDzYAcEDaMgzJgfoH4A-RmiDuNgRDkaogIzA8gHpLLIRb0g8klYBc1QR2AW2Y6mNcJZK0B4n1wn-F1NsR-I6jLYK4GuR8elmAeSAzDa6ZgLTgDfD3YOlD4IZwwEUxuQAtwkNgEIN4EZs2E6GgCR1FTL1BkMhBvRnY2yH6QWxDJBFME5DWI55CDH8RHC-wuiAuaWuDBBkskUBlgcANzOTR4ITIwV8-HuxoW1MvBvGUQXU0gXShpBJK8ITQwKUOCFCkgsXgEUxHY3U0boe4GZVJ0LlC-eTaICyRBUlBhIoIdjzYK_ABJZ8ZoQU8VLzT1wBM_KIET8EItF5eunQKo-FHQtVPmAgA)]
+- [主旋律 TMD 檔案](ume_ni_uguisu.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqScwszsiPr8zPS82LB7KyE5Xgysryc0pzU63SEwsK8vPiLS3MTS0MELLF-aVFyalWxfl56Un5-dnoEvEFiempVgEGJiYImYKi_LLUvMQ8oLaCosy8ktSU-JLUihKEgtSyzJRUkHRxcmJefFlqUWZaZmoKkotSi4pBroZaUVKUmFecXJRZAPIKQlV6al5RqlVKfmU-Qiy_KDM9E-5dIC5PjM9NzMzLScxDMj-_qCQjP70osSCj0iojs7gEqCs5MSc-OzEPKVhKMlKBoZKXWFJalIouWgA0D8k_EMHEvMzcxBwlLi0thWeLWh83rn65bb2ClhaXoq2CoYEBl72tgguXjZG-iR1I39P2XS9mTn2_Z9bTDf3P5u570TD1xZ4pj5t3P1vU-HzKhheb5gHZLybOfto3_8OyjZuftm58vn3F44aup0uWP1u7-OnOPU93bnk6ZeOztT2PG7qfTuh4NmfN-z0dUNnexqezZwMVvN_Tb2hpZApkGRo-m9Pxfk_Ps7kbn-xa83z2upe7Jz6bvePprulAQT8XH4UATxcFSMy_39P5fM0aoAEvZ7cpAFnGz2ZvAhr9rK_5WX-_Aiii9bIK0oGqwN5_sncOWB7FG0pcXPpaCrbUAlwKCgrAcAC698Xm9hcrul50tAP9_WLlvKetK55Nawc6DtUH-IMJ5Cd03_VAjH-5oFHB7FHDZHNQSGH4F-hJkEterNr_rGE5yA3dvS9mzgeKPm7uBgo-2dUDFHm6dgLQPS4KuYlZ-UVAY4DRDTK-dYWCkYkCMIyer28AGoXw0fO9m55O6EULP0igghQ9W7DwxYrdQGmgUxWMoQY82TXl-fZZL9bOATri-YaFQMbzWW1PezcAtSmYKrycvxnoAkMFEDRSMAI7vOd5y7YnO7qfTdsJCbjHDT2PG9sUHjc1KjxuXAfE64F41eNGYCj1ApOaghnIFLBTe57smwt0KdCOZ32Tnnd2PJu2B-QUmDUg44HB-nTharCRUCOe7F76dP-Cp-uXPdk_9_nUmRD9QOOeLu1_3NDEBfLY44YJkACAOWgi2LugbLPu2ZwVIHLeXGAWetzQCBF80bURaPjTSZseN7Y8bpwPMgdkDIjT_7hxyeMmDP7z-UsfN3U-blzzctpkoEnoWuHGgiUmPm7cAMyuj5s6Hjf1Pm4EatgMMa_r6UagxeueLl36uLEbaB4oKTUCNawGZuDHjcue7Gt73NQNdCVYddPGx01rHzevQDAaGh83z37cvAdEIgmCrMIiDvED0aYA4_BxE9A50x83tUACtYEEhMt-yjMsFCho6XNx-QILX6uAzMS8fIcag5pqLhtDMy07rhpgCtIFYjMwbQzENcDEqgvHBmARQyAJScYQ0RqwSohOqBounxpgJLUBmYjE3AviAVkgDY8bO8C8BWByNZCMB0JMPevB8qD0C9U2FSzQAibnw7RxAR1uBuSAsGEclAHzC8QfIDdD3GkMhCBXQ0RgfgDxkFwOsaAfTC4Bu6gJ6gDcMtPBvE4gaw0Q74P7DK-zIfYbQV0GczXI_fCwBPNAYhheMwVrwRng0MBDccJEMLkBLcBBYhOAeBOYNROiowkcRU29QJHJQLwZ2dkg-0FuQSQTTBGQ1yCeQw5-EB8tsLsgLmhqgQcbLJFAZYDBDczl0OCFyMBcPR_ualhQLwfzlkF0NYF0oaQRSPKG0MCkDAlSpIDE4hFMRWB3N22EuhuUSdG5QPnm2SAukARJQYWJCHY82ijwAySdGaMFPVW80NQDT_ygBE7AC7VcXLp2CqDiR0HXTpkLAA)]
 
 ## 分析
 
@@ -122,6 +122,6 @@ Assignment 軌道音域：
 
 ## 原書掃描頁
 
-![梅に鶯 — taisho_yonen_shoka gappon_987580 原書掃描頁 P044.jpg](P044.jpg)
+![梅に鶯 — 《大正幼年唱歌》 合本（第一～十二集） 原書掃描頁 P044.jpg](P044.jpg)
 
 

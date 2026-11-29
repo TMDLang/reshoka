@@ -1,13 +1,13 @@
 ---
-title: "粘土細工 — taisho_yonen_shoka gappon_987580"
+title: "粘土細工 — 《大正幼年唱歌》 合本（第一～十二集）"
 song_title: "粘土細工"
 song_id: "taisho_yonen_shoka_gappon_987580_7_07_nendo_zaiku"
 collection: "taisho_yonen_shoka"
 volume: "gappon_987580"
-description: "〈粘土細工〉收錄於日治時期臺灣taisho_yonen_shoka（gappon_987580）（作曲：小松耕輔），調號拍號：F 2/4。提供原曲伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：兩手で粘土をくる／＼と、 丸めて作つた圓い珠。…"
-keywords: "粘土細工, taisho_yonen_shoka, gappon_987580, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 小松耕輔"
+description: "〈粘土細工〉收錄於日治時期臺灣《大正幼年唱歌》（合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580））（作曲：小松耕輔），調號拍號：F 2/4。提供原曲伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：兩手で粘土をくる／＼と、 丸めて作つた圓い珠。…"
+keywords: "粘土細工, 大正幼年唱歌, 合本（第一～十二集）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 小松耕輔"
 schema_type: "MusicComposition"
-is_part_of: "taisho_yonen_shoka gappon_987580"
+is_part_of: "《大正幼年唱歌》 合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580）"
 credits:
   - "作曲：小松耕輔"
 sources:
@@ -129,6 +129,6 @@ Assignment 軌道音域：
 
 ## 原書掃描頁
 
-![粘土細工 — taisho_yonen_shoka gappon_987580 原書掃描頁 P084.jpg](P084.jpg)
+![粘土細工 — 《大正幼年唱歌》 合本（第一～十二集） 原書掃描頁 P084.jpg](P084.jpg)
 
 

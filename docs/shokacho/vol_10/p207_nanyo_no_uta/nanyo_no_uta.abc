@@ -6,7 +6,15 @@ Q:1/4=112
 K:C
 V:V1 name="Piano" snm="Pia"
 [V:V1]
-c3 c c3 c | A3 A c3 c | d3 c A3 c | d4 z4 |
-c3 d e3 e | d3 c A3 A | G3 A G3 E | G4 z4 |
-A3 G E3 G | A3 A A3 G | A3 c d3 e | d4 z4 |
-c3 d e3 e | d3 c A3 A | G3 c e3 d | c4 z4 |]
+|:c3 c c3 c | A3 A c3 c | d3 c A3 c | d6 z2 |
+w: 1.~バ ン リ ノ | ハ タ ウ ヲ | ヒ ラ ク ト | ハ
+w: 2.~に つ し ゆ | こ く の _ | ま す ら を | よ
+c3 d e3 e | d3 c A3 A | G3 A G3 E | G6 z2 |
+w: 1.~メ イ ヂ ノ | ミ カ ド ノ | オ ホ ミ コ | ト
+w: 2.~ち _ づ を | ひ ら き て | な ん や う | の
+A3 G E3 G | A3 A A3 G | A3 c d3 e | d6 z2 |
+w: 1.~イ _ マ ヤ | カ イ ガ イ | ハ ツ テ ン | ノ
+w: 2.~て ん ち に | ま な こ を | そ そ ぐ べ | し
+c3 d e3 e | d3 c A3 A | G3 c e3 d | c6 z2 :|
+w: 1.~キ ウ ン ハ | ジュ ク セ リ | ト キ ハ キ | ヌ
+w: 2.~ふ こ く の | さ く は _ | こ こ に あ | り
