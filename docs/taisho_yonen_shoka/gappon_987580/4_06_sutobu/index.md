@@ -1,0 +1,125 @@
+---
+title: "ストーヴ — taisho_yonen_shoka gappon_987580"
+song_title: "ストーヴ"
+song_id: "taisho_yonen_shoka_gappon_987580_4_06_sutobu"
+collection: "taisho_yonen_shoka"
+volume: "gappon_987580"
+description: "〈ストーヴ〉收錄於日治時期臺灣taisho_yonen_shoka（gappon_987580）（作曲：梁田貞），調號拍號：F 2/4。提供原曲伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：廊下は寒い風が吹く、 お庭は雪が降つてます。…"
+keywords: "ストーヴ, taisho_yonen_shoka, gappon_987580, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 梁田貞"
+schema_type: "MusicComposition"
+is_part_of: "taisho_yonen_shoka gappon_987580"
+credits:
+  - "作曲：梁田貞"
+sources:
+  - "出處：小松耕輔・梁田貞・葛原𦱳共編《大正幼年唱歌》合本（大正十四年／1925年11月，東京目黑書店，NDL PID 987580）第四集 第6曲（掃描 P047.jpg）"
+musical_key: "F"
+meter: "2/4"
+tempo: "100"
+image:
+  - file: "P047.jpg"
+audio:
+  - id: "sutobu"
+    label: "原曲伴奏版"
+    file: "sutobu.mp3"
+tmd_source:
+  - "sutobu.tmd"
+---
+
+# ストーヴ
+
+> Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
+
+- **原曲伴奏版**：<br><audio controls src="sutobu.mp3"></audio>
+
+- 作曲：梁田貞
+- 出處：小松耕輔・梁田貞・葛原𦱳共編《大正幼年唱歌》合本（大正十四年／1925年11月，東京目黑書店，NDL PID 987580）第四集 第6曲（掃描 P047.jpg）
+
+## 說明
+
+原書資訊與歌詞全文（NDL PID 987580《大正幼年唱歌》合本 第四集 第6曲，原書頁 12–13，掃描 P047.jpg）：
+調性與拍號：ヘ調二拍子（F Major，2/4 拍，全 24 小節）
+原書署名：梁田貞作曲
+校註：原書右頁（頁 12）歌詞第 6 行印作「トロ〱もえてゐますから。」，左頁（頁 13）樂譜下歌詞印作「ごろごろもえてゐますから」；另歌詞頁第 3 行「溫かい」振假名印作「あたゝ」，樂譜下第 3、4 段皆印作「あつたかい」。樂譜內 `L|` 依樂譜實際所印轉錄。
+
+
+## 歌詞
+
+```text
+廊下は寒い風が吹く、
+お庭は雪が降つてます。
+それにお部屋は溫かい。
+どうしてこんなに溫かい。
+それは、お部屋のストーヴが、
+トロ〱もえてゐますから。
+```
+
+## ABC
+
+<div class="abc-score" data-abc-src="sutobu.abc" aria-label="五線譜載入中"></div>
+
+[下載 ABC 原始檔](sutobu.abc)
+
+## TMD 檔案連結
+
+- [主旋律 TMD 檔案](sutobu.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqScwszsiPr8zPS82LB7KyE5Xgysryc0pzU63SEwsK8vPiLS3MTS0MELLF-aVFyalWxfl56Un5-dnoEvEFiempVgEGJuYImYKi_LLUvMQ8oLaCosy8ktSU-JLUihKEgtSyzJRUkHRxcmJefFlqUWZaZmoKkotSi4pBroZaUVKUmFecXJRZAPIKQlV6al5RqlVKfmU-Qiy_KDM9E-5dIC5PjM9NzMzLScxDMj-_qCQjP70osSCj0iojs7gEqCs5MSc-OzEPKVhKMlKBoVKcmgj0ejG6cHlqIpBRpMSlpaXwuGnn4-aOx817HjdvUdDS4lK0VTA0MOCyt1Vw47Ix0jexA-l92r7rxcyp7_fMerqh_9ncfS8apr7YM-Vx8-5nixqfT9nwYtM8IPvFxNlP--Z_WLZx89PWjc-3r3jc0PV0yfJnaxc_3bnn6c4tT6dsfLa253FD99MJHc_mrHm_pwMq29v4dPZsoIL3e_oNLY1MgSxDw2dzOt7v6Xk2d-OTXWuez173cvfEZ7N3PN01HSjo5-KjEODpogCJ6fd7Op-vWQM04OXsNgUgy-zZ7E1Ao5_1NT_r71cARaxeVkE6UBU4CJ7snQOWnwV3txIXl76Wgi21AJeCggIwEICOfbG5_cWKrhcd7UBPv1g572nrimfT2oEuQ3U-_jACeQjdaz0Q418uaFQwNHrUMNnQGBRQGN4F-hHklher9j9rWA5yRXfvi5nzgaKPm2cABZ_s6gGKPF07AegiNwXfxKz8IqAxwNhWAAqDLGldoWBkogCM7efrG4DGIfz1fO-mpxOAShBBCAlUkIpnCxa-WLEblErASp_2bwY6E2gDxLFAYyBhAfSLgpnCi4U9T3s3ADU_bugBJ8C1jxs2Pm5qetzY8bhx2eOmCY8b9z1unPm4sftxU-fjhqbHDWCHbV-GZCbQ753PVjS9WDvnyY5uaEDDzWyc8ripF0riNBZo5uyn_csgeoFmgtxmDHIb0IRnu1aDlDW2AJU961n_tLEd6HMk84Fmzn_cNBfiMLgzwCY8bmgEBuW6rc9ntaFqWALSAzMU6CuItqetyxUSfGoSFJ7smwsVWb_s5azZzzobgNpf7O182QNU38QFCuTHDRMgwQtx8-OGieDI2d0FtPtx4_qn6ycBDX-5aMXjxp6nE3Y-buwHugWsr7Hr6a61QBUvZ68Cyr2cCQwboGuWQcMDaDpY0dzHTUCXAj3e9bJ5xdONICORwgGqaOXjxrbHjdPBuic_bpr8uBFo5GpMdRDD1gNdgGTeOuQSB-gSmPuISAMgdZRnUihQ0NLn4vIFlq5WAZmJefkONQY11Vw2hmZadlw1wDSgoAtDRmDSEEzWKJjFQ4WBAqYwNpIMRB2EBCKgYA2KOggygOjh8qkBFsCdwOAEciEyQM9CqPUQUx83ToXJNDUAeS3IVsIVz4FQPXBDtoJl-9HtjYfaC_QiskcgbIgza6COh3gbOSCAHkHiQWRgwQJRjcuLjV1wh62GeQ3hwyaQ74H8XlRPQH24FZhOwaEDllwGofbBZGfi8SHc7UAGDn8AGRA2RB7md3jAwMMBNUlg8eFcmA-besC-RPEDwvs7gArAUYgUwaByAeHD-RAKHLEgWaQIx-1DuA9g_kCOKSr5EJTrEc6cDqHA8QGSBZUDCNlVEAocDJR5EZ5MgQw4G9UjQPdD2BB5WH5D9ihZkQiOIJhtOCJxHVS2aSeYDy7X4B4FtqigepHSNKYPkeIJ4j6Ya-E-gGdRmGsgPkRWDUTmoLIG2ddYfDgF7sNeGA_EhHqiCe7FDljcwv3fNAEiA856iIwHikZwIYbLh7VcXLp2wDZGZp6Crp0yFwA)]
+
+## 分析
+
+```text
+================================================================================
+📊 TMD Song Profile: [ ストーヴ ]
+================================================================================
+⏱  Duration:       0:28 (28.8s), 24 measures total
+🎼 Key & Tempo:    首調基準 F, != 100.0 BPM, <2/4>
+   - 分析範圍：      由實際發聲的音符與和弦推測調性；播放脈絡另行呈現
+🎤 人聲音域:    C4 (MIDI 60) – D5 (MIDI 74) [跨度: 14 個半音 / 1.2 個八度, 難度: moderate]
+   - 最低音:  C4 in [Main #1 @ m.2, 0:01]
+   - 最高音: D5 in [Main #1 @ m.21, 0:24]
+   - 適合: soprano, mezzo-soprano, contralto, tenor, baritone, bass
+🏛  結構:      Main (28.8s)
+⚡ 編曲密度:        Peak 1 軌道同時演奏
+🗝  調性診斷：       F 大調（純淨自然大調，未偵測到可信轉調）
+   - 風格氣質:    純淨自然大調（陽光明朗、易唱易記，無明顯調外色彩）
+   - 轉調歷程:    全曲維持單一推測調性（未偵測到可信轉調）
+   - 核心骨幹音:  A, F, C, D, G
+   - 調性數值:    F 大調 [相關度: 0.81, 穩定度: Moderate, 自然音純度: 100.0%]
+   - 候選調性 (K-S): F 大調 (0.81), A 小調 (0.73), D 小調 (0.70)
+   - 五度圈歷程:   -1
+   - 各段落調性細節:
+     • [Main #1]: F 大調 (r: 0.81, 自然音純度: 100.0%)
+
+  [ 五度圈游移軌跡 ]
+               C  
+        [F ]*          G  
+      Bb               D  
+      Eb               A  
+         Ab           E  
+            Db       B  
+               F# 
+     (* = active key center)
+
+  [ 十二半音累積音高分佈 ]
+     C  : ███████████████           18.3%
+     C# :                            0.0%
+     D  : █████████████             15.6%
+     D# :                            0.0%
+     E  :                            0.6%
+     F  : ████████████████████      24.4%
+     F# :                            0.0%
+     G  : ██████████                12.2%
+     G# :                            0.0%
+     A  : ████████████████████████  28.9%
+     A# :                            0.0%
+     B  :                            0.0%
+--------------------------------------------------------------------------------
+Assignment 軌道音域：
+  - Piano         : C4 – D5 (14 個半音 / 1.2 個八度, 66 個音符)
+================================================================================
+```
+
+
+## 原書掃描頁
+
+![ストーヴ — taisho_yonen_shoka gappon_987580 原書掃描頁 P047.jpg](P047.jpg)
+
+

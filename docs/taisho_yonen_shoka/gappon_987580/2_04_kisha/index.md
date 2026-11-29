@@ -1,0 +1,124 @@
+---
+title: "汽車 — taisho_yonen_shoka gappon_987580"
+song_title: "汽車"
+song_id: "taisho_yonen_shoka_gappon_987580_2_04_kisha"
+collection: "taisho_yonen_shoka"
+volume: "gappon_987580"
+description: "〈汽車〉收錄於日治時期臺灣taisho_yonen_shoka（gappon_987580）（作曲：小松耕輔），調號拍號：C 2/4。提供原曲伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：汽車は速い。 煙吐いて、　山越え、　川越え、…"
+keywords: "汽車, taisho_yonen_shoka, gappon_987580, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 小松耕輔"
+schema_type: "MusicComposition"
+is_part_of: "taisho_yonen_shoka gappon_987580"
+credits:
+  - "作曲：小松耕輔"
+sources:
+  - "出處：小松耕輔・梁田貞・葛原𦱳共編《大正幼年唱歌》合本（大正十四年／1925年11月，東京目黑書店，NDL PID 987580）第二集 第4曲（掃描 P021.jpg）"
+musical_key: "C"
+meter: "2/4"
+tempo: "112"
+image:
+  - file: "P021.jpg"
+audio:
+  - id: "kisha"
+    label: "原曲伴奏版"
+    file: "kisha.mp3"
+tmd_source:
+  - "kisha.tmd"
+---
+
+# 汽車
+
+> Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
+
+- **原曲伴奏版**：<br><audio controls src="kisha.mp3"></audio>
+
+- 作曲：小松耕輔
+- 出處：小松耕輔・梁田貞・葛原𦱳共編《大正幼年唱歌》合本（大正十四年／1925年11月，東京目黑書店，NDL PID 987580）第二集 第4曲（掃描 P021.jpg）
+
+## 說明
+
+原書資訊與歌詞全文（NDL PID 987580《大正幼年唱歌》合本 第二集 第4曲，原書頁 8–9，掃描 P021.jpg）：
+調性與拍號：ハ調二拍子（C 大調，2/4 拍）
+原書署名：小松耕輔作曲
+
+
+## 歌詞
+
+```text
+汽車は速い。
+煙吐いて、　山越え、　川越え、
+汽車は速い。
+汽車は走る。
+汽笛ならし、　野をすぎ里すぎ、
+汽車は走る。
+```
+
+## ABC
+
+<div class="abc-score" data-abc-src="kisha.abc" aria-label="五線譜載入中"></div>
+
+[下載 ABC 原始檔](kisha.abc)
+
+## TMD 檔案連結
+
+- [主旋律 TMD 檔案](kisha.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqScwszsiPr8zPS82LB7KyE5Xgysryc0pzU63SEwsK8vPiLS3MTS0MELLF-aVFyalWxfl56Un5-dnoEvEFiempVgEGRoYImYKi_LLUvMQ8oLaCosy8ktSU-JLUihKEgtSyzJRUkHRxcmJefFlqUWZaZmoKkotSi4pBroZaUVKUmFecXJRZAPIKQlV6al5RqlVKfmU-Qiy_KDM9E-5dIC5PjM9NzMzLScxDMj-_qCQjP70osSCj0iojs7gEqCs5MSc-OzEPKVhKMlKBoQK2uwCoAYtEWWoOuijIHqCnClKVuLS0FJ5t3Ptid5eClhaXoq2CoaERl72tgjOXjZG-iR1I39P2XS9mTn2_Z9bTDf3P5u570TD1xZ4pj5t3P1vU-HzKhheb5gHZLybOfto3_8OyjZuftm58vn3F44aup0uWP1u7-OnOPU93bnk6ZeOztT2PG7qfTuh4NmfN-z0dUNnexqezZwMVvN_Tb2hpZApkGRo-m9Pxfk_Ps7kbn-xa83z2upe7Jz6bvePprulAQT8XH4UATxcFSOy_39P5fM2aJ7t6Xs5uUwCyTJ7N3gQ0-llf87P-fgVQZOtlFaQDVYG9_2TvHLA8ijeUuLj0tRRsqQW4FBQUgOEAdO-Lze0vVnS96GgH-vvFynlPW1c8m9YOdByqD_AHE8hP6L7rgRj_ckGjgsWjhsmWoJDC8C_QkyCXvFi1_1nDcpAbuntfzJwPFH3c3A8UBJoJFHm6dgLQPc4KQAcAxYDmAONbASgO1I_wxvO9m55OAAqhBBokJLlAqh43TIAohHjzccNEkCgkQT1uXP-yYf7jxpbHDU0g0eetM59OmADiNy573ND4uKHh6caNL7YB1XVAudvnwrm4jYGLvti64XFTN0L0-ZrZjxtXPW7qfNw4HWLgy_a-x02THjfOfNzY97K9B8JANxzFGMqTABQoaOlzcfkCs7RVQGZiXr5DjUFNNcgCBRtDMy07MAuY8Ax1TUAKQbwaBWMFXTA0AmJDIIaImEKxAVjEDCQXB1UI4tSAJWEKwYrAxvnUKDxu7IUqBAVIUwuYsR6sB0LDxEAkxPjHjRPB4g0wjU1dyOrBKoGxB7cJ5g9TXQt0fxhj8QfIwSAaIQJRCRIBqYbpQPUG2JUge_cB8WQwqwPqqm64n9BlQF6HexuiHa_X4V6x1DU0QvgFHNZoAY4QoyRe8DmucTrYiSDfweIFogUU8hD1ID5IfBVYZSdcF6pnDI11Dc1oFzON6yCuaZoEZM8Eu6EP6q6pYN4KMIkqQ6rnuWq5uHTtFEB5SUHXTpkLAA)]
+
+## 分析
+
+```text
+================================================================================
+📊 TMD Song Profile: [ 汽車 ]
+================================================================================
+⏱  Duration:       0:17 (17.1s), 16 measures total
+🎼 Key & Tempo:    首調基準 C, != 112.0 BPM, <2/4>
+   - 分析範圍：      由實際發聲的音符與和弦推測調性；播放脈絡另行呈現
+🎤 人聲音域:    C4 (MIDI 60) – C5 (MIDI 72) [跨度: 12 個半音 / 1.0 個八度, 難度: easy]
+   - 最低音:  C4 in [Main #1 @ m.1, 0:00]
+   - 最高音: C5 in [Main #1 @ m.3, 0:02]
+   - 適合: soprano, mezzo-soprano, contralto, tenor, baritone, bass
+🏛  結構:      Main (17.1s)
+⚡ 編曲密度:        Peak 1 軌道同時演奏
+🗝  調性診斷：       C 大調（純淨自然大調，未偵測到可信轉調）
+   - 風格氣質:    純淨自然大調（陽光明朗、易唱易記，無明顯調外色彩）
+   - 轉調歷程:    全曲維持單一推測調性（未偵測到可信轉調）
+   - 核心骨幹音:  E, G, C, D, A
+   - 調性數值:    C 大調 [相關度: 0.85, 穩定度: Moderate, 自然音純度: 100.0%]
+   - 候選調性 (K-S): C 大調 (0.85), E 小調 (0.75), G 大調 (0.70)
+   - 五度圈歷程:   +0
+   - 各段落調性細節:
+     • [Main #1]: C 大調 (r: 0.85, 自然音純度: 100.0%)
+
+  [ 五度圈游移軌跡 ]
+              [C ]*
+         F            G  
+      Bb               D  
+      Eb               A  
+         Ab           E  
+            Db       B  
+               F# 
+     (* = active key center)
+
+  [ 十二半音累積音高分佈 ]
+     C  : ██████████████████████    24.1%
+     C# :                            0.0%
+     D  : ███████████               12.1%
+     D# :                            0.0%
+     E  : ████████████████████████  25.9%
+     F  :                            0.0%
+     F# :                            0.0%
+     G  : ████████████████████████  25.9%
+     G# :                            0.0%
+     A  : ███████████               12.1%
+     A# :                            0.0%
+     B  :                            0.0%
+--------------------------------------------------------------------------------
+Assignment 軌道音域：
+  - Piano         : C4 – C5 (12 個半音 / 1.0 個八度, 52 個音符)
+================================================================================
+```
+
+
+## 原書掃描頁
+
+![汽車 — taisho_yonen_shoka gappon_987580 原書掃描頁 P021.jpg](P021.jpg)
+
+

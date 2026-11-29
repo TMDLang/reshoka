@@ -1,0 +1,20 @@
+X:1
+T:お日様
+M:2/4
+L:1/16
+Q:1/4=100
+K:C
+V:V1 name="Piano" snm="Pia"
+[V:V1]
+E2 C2 G2 E2 | c2 G4 z2 | A2 c2 G3 C | E2 D4 z2 |
+w: キ ラ キ ラ | キ ラ | ヒ ガ シ ニ | デ テ
+E2 C2 G2 E2 | c2 G4 z2 | A2 c2 G3 E | D2 C4 z2 ||
+w: ギ ラ ギ ラ | ギ ラ | ニ シ ニ シ | ヅ ム
+c2 d2 c3 G | A2 E4 z2 | c2 d2 c3 G | A2 D4 z2 |
+w: キ ラ キ ラ | キ ラ | ギ ラ ギ ラ | ギ ラ
+c2 d2 c3 G | A2 E4 z2 | c2 d2 c3 G | A2 c4 z2 ||
+w: ヒ ガ シ ニ | デ テ | ニ シ ニ シ | ヅ ム
+E2 C2 G2 E2 | c2 G4 z2 | A2 c2 G3 C | E2 D4 z2 |
+w: キ ラ キ ラ | キ ラ | ひ が し に | で て
+E2 C2 G2 E2 | c2 G4 z2 | A2 c2 G3 E | D2 C4 z2 |]
+w: ギ ラ ギ ラ | ギ ラ | に し に し | づ む

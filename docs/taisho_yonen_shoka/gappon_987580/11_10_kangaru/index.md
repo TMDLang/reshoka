@@ -1,0 +1,135 @@
+---
+title: "カンガルウ — taisho_yonen_shoka gappon_987580"
+song_title: "カンガルウ"
+song_id: "taisho_yonen_shoka_gappon_987580_11_10_kangaru"
+collection: "taisho_yonen_shoka"
+volume: "gappon_987580"
+description: "〈カンガルウ〉收錄於日治時期臺灣taisho_yonen_shoka（gappon_987580）（作曲：亞米利加），調號拍號：A 2/4。提供原曲伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：カンガルー 一、大きな尻尾と後脚で、…"
+keywords: "カンガルウ, taisho_yonen_shoka, gappon_987580, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 亞米利加"
+schema_type: "MusicComposition"
+is_part_of: "taisho_yonen_shoka gappon_987580"
+credits:
+  - "作曲：亞米利加"
+sources:
+  - "出處：小松耕輔・梁田貞・葛原𦱳共編《大正幼年唱歌》合本（大正十四年／1925年11月，東京目黑書店，NDL PID 987580）第十一集 第10曲（掃描 P135.jpg）"
+musical_key: "A"
+meter: "2/4"
+tempo: "100"
+image:
+  - file: "P135.jpg"
+audio:
+  - id: "kangaru"
+    label: "原曲伴奏版"
+    file: "kangaru.mp3"
+tmd_source:
+  - "kangaru.tmd"
+---
+
+# カンガルウ
+
+> Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
+
+- **原曲伴奏版**：<br><audio controls src="kangaru.mp3"></audio>
+
+- 作曲：亞米利加
+- 出處：小松耕輔・梁田貞・葛原𦱳共編《大正幼年唱歌》合本（大正十四年／1925年11月，東京目黑書店，NDL PID 987580）第十一集 第10曲（掃描 P135.jpg）
+
+## 說明
+
+原書資訊與歌詞全文（NDL PID 987580《大正幼年唱歌》合本 第十一集 第10曲，原書頁 20–21，掃描 P135.jpg）：
+調性與拍號：短嬰ヘ調二拍子（F# minor，關係大調 A major 三升記號，2/4，全 8 小節）
+原書署名：亞米利加
+校註：原書樂譜頁題名作「カンガルウ」，歌詞頁題名作「カンガルー」；第1節歌詞頁「行く」旁注振假名「ゆ」，而樂譜下歌詞印作「イク」。本轉錄依樂譜實印忠實保留。
+
+
+## 歌詞
+
+```text
+カンガルー
+
+一、大きな尻尾と後脚で、
+ピョン、ピョン、ピョン、ピョン、とんで行くよ。
+
+二、小さな前脚、突かないで、
+ピョン、ピョン、ピョン、ピョン、とんで行くよ。
+
+三、可愛いゝ子供のカンガルウ。
+お腹の袋に見える、見える。
+
+四、をかしい、をかしいカンガルウ、
+その名もをかしい袋鼠。
+```
+
+## ABC
+
+<div class="abc-score" data-abc-src="kangaru.abc" aria-label="五線譜載入中"></div>
+
+[下載 ABC 原始檔](kangaru.abc)
+
+## TMD 檔案連結
+
+- [主旋律 TMD 檔案](kangaru.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqScwszsiPr8zPS82LB7KyE5Xgysryc0pzU63SEwsK8vPiLS3MTS0MELLF-aVFyalWxfl56Un5-dnoEvEFiempVgGGxqYImYKi_LLUvMQ8oLaCosy8ktSU-JLUihKEgtSyzJRUkHRxcmJefFlqUWZaZmoKkotSi4pBroZaUVKUmFecXJRZAPIKQlV6al5RqlVKfmU-Qiy_KDM9E-5dIC5PjM9NzMzLScxDMh-qqjy1uCS1KC8-NzUnP6USWbokIz-9KLEgo9IqI7O4BKg8OTEnPjsxDynUSjJSgYGWmJeZm5ijxKWlpfC4afXj5s2Pm9Y8bl79uGmZgpYWl6KtgqGBAZe9rYIjl42RvokdSPfT9l0vZk59v2fW0w39z-bue9Ew9cWeKY-bdz9b1Ph8yoYXm-YB2S8mzn7aN__Dso2bn7ZufL59xeOGrqdLlj9bu_jpzj1Pd255OmXjs7U9jxu6n07oeDZnzfs9HVDZ3sans2cDFbzf029oaWQKZBkaPpvT8X5Pz7O5G5_sWvN89rqXuyc-m73j6a7pQEE_Fx-FAE8XBUicv9_T-XzNGqAZT3Y0vJzdpgDkGBo8m70JaPyzvuZn_f0KoGjWyypIB6oEB8STvXPA8rOe7Jr3HOjWjpVPuxYocXHpaynYUgtwKSgoAMMC6OYXm9tfrOh60dEO9PuLlfOetq54Nq0d6DhUX-APKpCnsPmwB2LFywWNCkYGjxomGxmCwgzD10CvgtzzYtX-Zw3LQS7p7n0xcz5Q9Pn8tU_XbHjcPAMo9WRXD1D86doJQLe5KSvkZublFwFNezl9zpP9TUC3AZUoOCrkJmblFyk82dH5tBforRlgY3qAaQTkltYVChYKwOTxfH0D0FJECDzfu-nphF608AZJP1uw8MWK3aA0BVb3bEXTi7VzgJ55ubAHqAEYTY8betDS5-MGoEE9kKDEp7J5D1jlbFBYAd0D1wBU92Jhz-PGfqD0s-mNzzaveNaz_mljO9AUsBFtEAteNPRAXPNkRzc03no3wKxZ8rhpPVDZ44YmYNS82Nv5sqflyb65EPVP1y8Dqny6fwGQ8WT_3OdTZwKVcYE8-7hhAtSbYPMeN0wEi6I6GqwSGM2PGxqBQf64sfdx46qnG3Y_3bDvceOKp_t6XrTMety4HCgLUgcCj5uBmXA5yIiGRqLYjSseN00GmgENhaYOmPuA8Q-ydUP_48apIFs7e0GWNTQ-XwXU1A0UedzYQjO7d3SC7O5f_6xlNsiaprnAdPhkH5C9DiP-m-DWN3a9aN0JVPJiEdB5q18sA5Idj5u6gSYhsSEWAMsXkAOaJoG9Mh1kBxoX3RqELxvnAu0ApY-mJmQdQFtf7lkAdQ_lBQYUKGjpc3H5Aot-q4DMxLx8hxqDmmouG0MzLTuuGgVjBV0gNAHThkBco2AWDxYyj4ewjEEEVBQoBlFlBBaD6IVAE5AIl49hDTD5rQKLPG6eDWSvBbO6wOofN22HyrQA8VwwqwMqswjOg7LBaoEyze1ItkCiHmKVEVCycSFEuHETEE8Fs0CWg2T2QWV2AHETmDUdKrMEzOuGqwYGPFQGZDI2q4xBLlwNFe4HssFGgEmQzGaoTCcQQ_zRB5UB6QGmAbDqNWA2SAQkswzZKnCIAe0xAclMgjq8G-pkuPPwyBBpTyMozGu4gNEOikBQNIJoUDTWgKMVFLmo0QtigUTAMQ9PG7oKBlAaGuVgq-FhBnUJPABxyUPjHsoDxTMsZNdDZVZArYFZC412sqxrBBkGCpLJYB5IKSQAgeUGVAbkIDTrQFEPTr4gZ62GRu3jZlBaA-kAORTEXwvE4BTVPB8qA7INEg0QMYgIyDRIQkKxBRTxjesgZgHTJLBYAOsARThIBmQyJAXDXLwVKgNy-eOmXrAYOKs1zoLK7MewpZaLS9dOAVQQRPsYxirA2UZIbGMktgmIrcwFAA)]
+
+## 分析
+
+```text
+================================================================================
+📊 TMD Song Profile: [ カンガルウ ]
+================================================================================
+⏱  Duration:       0:38 (38.4s), 32 measures total
+🎼 Key & Tempo:    首調基準 A, != 100.0 BPM, <2/4>
+   - 分析範圍：      由實際發聲的音符與和弦推測調性；播放脈絡另行呈現
+🎤 人聲音域:    C#4 (MIDI 61) – D5 (MIDI 74) [跨度: 13 個半音 / 1.1 個八度, 難度: moderate]
+   - 最低音:  C#4 in [Main[L1] #1 @ m.2, 0:02]
+   - 最高音: D5 in [Main[L1] #1 @ m.1, 0:00]
+   - 適合: soprano, mezzo-soprano, contralto, tenor, baritone, bass
+🏛  結構:      Main[L1] (9.6s) -> Main[L2] (9.6s) -> Main[L3] (9.6s) -> Main[L4] (9.6s)
+⚡ 編曲密度:        Peak 1 軌道同時演奏
+🗝  調性診斷：       F# 小調（純淨自然小調，未偵測到可信轉調）
+   - 風格氣質:    純淨自然小調（陰鬱抒情、旋律集中，無明顯調外色彩）
+   - 轉調歷程:    全曲維持單一推測調性（未偵測到可信轉調）
+   - 核心骨幹音:  C#, A, B, F#, G#
+   - 調性數值:    F# 小調 [相關度: 0.77, 穩定度: High, 自然音純度: 100.0%]
+   - 候選調性 (K-S): F# 小調 (0.77), F# 大調 (0.56), A 大調 (0.55)
+   - 五度圈歷程:   +6 -> +6 -> +6 -> +6
+   - 各段落調性細節:
+     • [Main[L1] #1]: F# 小調 (r: 0.77, 自然音純度: 100.0%)
+     • [Main[L2] #1]: F# 小調 (r: 0.77, 自然音純度: 100.0%)
+     • [Main[L3] #1]: F# 小調 (r: 0.77, 自然音純度: 100.0%)
+     • [Main[L4] #1]: F# 小調 (r: 0.77, 自然音純度: 100.0%)
+
+  [ 五度圈游移軌跡 ]
+               C  
+         F            G  
+      Bb               D  
+      Eb               A  
+         Ab           E  
+            Db       B  
+              [F#]*
+     (* = active key center)
+
+  [ 十二半音累積音高分佈 ]
+     C  :                            0.0%
+     C# : ████████████████████████  28.3%
+     D  : ████                       5.0%
+     D# :                            0.0%
+     E  :                            0.0%
+     F  :                            0.0%
+     F# : ████████████████          18.3%
+     G  :                            0.0%
+     G# : ███████                    8.3%
+     A  : █████████████████         20.0%
+     A# :                            0.0%
+     B  : █████████████████         20.0%
+--------------------------------------------------------------------------------
+Assignment 軌道音域：
+  - Piano         : C#4 – D5 (13 個半音 / 1.1 個八度, 108 個音符)
+================================================================================
+```
+
+
+## 原書掃描頁
+
+![カンガルウ — taisho_yonen_shoka gappon_987580 原書掃描頁 P135.jpg](P135.jpg)
+
+

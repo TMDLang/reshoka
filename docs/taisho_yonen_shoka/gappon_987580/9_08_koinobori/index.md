@@ -1,0 +1,133 @@
+---
+title: "鯉のぼり — taisho_yonen_shoka gappon_987580"
+song_title: "鯉のぼり"
+song_id: "taisho_yonen_shoka_gappon_987580_9_08_koinobori"
+collection: "taisho_yonen_shoka"
+volume: "gappon_987580"
+description: "〈鯉のぼり〉收錄於日治時期臺灣taisho_yonen_shoka（gappon_987580）（作曲：小松耕輔），調號拍號：D 2/4。提供原曲伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：黒い鯉やら赤い鯉、 大きな鯉が幾ひきも、…"
+keywords: "鯉のぼり, taisho_yonen_shoka, gappon_987580, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 小松耕輔"
+schema_type: "MusicComposition"
+is_part_of: "taisho_yonen_shoka gappon_987580"
+credits:
+  - "作曲：小松耕輔"
+sources:
+  - "出處：小松耕輔・梁田貞・葛原𦱳共編《大正幼年唱歌》合本（大正十四年／1925年11月，東京目黑書店，NDL PID 987580）第九集 第8曲（掃描 P109.jpg）"
+musical_key: "D"
+meter: "2/4"
+tempo: "100"
+image:
+  - file: "P109.jpg"
+audio:
+  - id: "koinobori"
+    label: "原曲伴奏版"
+    file: "koinobori.mp3"
+tmd_source:
+  - "koinobori.tmd"
+---
+
+# 鯉のぼり
+
+> Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
+
+- **原曲伴奏版**：<br><audio controls src="koinobori.mp3"></audio>
+
+- 作曲：小松耕輔
+- 出處：小松耕輔・梁田貞・葛原𦱳共編《大正幼年唱歌》合本（大正十四年／1925年11月，東京目黑書店，NDL PID 987580）第九集 第8曲（掃描 P109.jpg）
+
+## 說明
+
+原書資訊與歌詞全文（NDL PID 987580《大正幼年唱歌》合本 第九集 第8曲，原書頁 16–17，掃描 P109.jpg）：
+調性與拍號：ニ調二拍子（D Major，2/4，全 20 小節）
+原書署名：小松耕輔作曲
+校註：原書簡譜多處漏印附點（第 1 小節第 2 拍、第 6 小節第 1 拍、第 8 小節、第 9 小節第 1・2 拍、第 10 小節第 1 拍、第 14 小節第 1 拍、第 17 小節第 1 拍、第 20 小節），均依五線譜與小節拍數校正。第 1 小節第 1 拍原譜為同音連結（附點八分音符連結十六分音符，歌詞標「ク ー」／「ぬ ー」），合計四分音符時值。
+
+
+## 歌詞
+
+```text
+一、
+黒い鯉やら赤い鯉、
+大きな鯉が幾ひきも、
+ならんで竿につかまつて
+まけずに泳ぐ元氣よさ。
+日本晴の青空で。
+
+二、
+布の鯉やら、紙の鯉、
+大きな鯉が、幾ひきも
+泳いでをれば、矢車も
+まけずに廻る面白さ。
+日本晴の青空で。
+```
+
+## ABC
+
+<div class="abc-score" data-abc-src="koinobori.abc" aria-label="五線譜載入中"></div>
+
+[下載 ABC 原始檔](koinobori.abc)
+
+## TMD 檔案連結
+
+- [主旋律 TMD 檔案](koinobori.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqScwszsiPr8zPS82LB7KyE5Xgysryc0pzU63SEwsK8vPiLS3MTS0MELLF-aVFyalWxfl56Un5-dnoEvEFiempVgGGBpYImYKi_LLUvMQ8oLaCosy8ktSU-JLUihKEgtSyzJRUkHRxcmJefFlqUWZaZmoKkotSi4pBroZaUVKUmFecXJRZAPIKQlV6al5RqlVKfmU-Qiy_KDM9E-5dIC5PjM9NzMzLScxDMj-_qCQjP70osSCj0iojs7gEqCs5MSc-OzEPKVhKMlKBoZKWWlySWZaYgy5enJoIDJJidOG8xJLSolQlLi0thZfrOx83rnvcuOdxU5eClhaXoq2CoYEBl72tgguXjZG-iR1I69P2XS9mTn2_Z9bTDf3P5u570TD1xZ4pj5t3P1vU-HzKhheb5gHZLybOfto3_8OyjZuftm58vn3F44aup0uWP1u7-OnOPU93bnk6ZeOztT2PG7qfTuh4NmfN-z0dUNnexqezZwMVvN_Tb2hpZApkGRo-m9Pxfk_Ps7kbn-xa83z2upe7Jz6bvePprulAQT8XH4UATxcFSAJ4v6fz-Zo1T3bOfTm7TQHIsng2exPQ6Gd9zc_6-xVA8a2XVZAOVAUOgSd754DlUbyhxMWlr6VgSy3ApaCgAAwHoHtfbG5_saLrRUc70N8vVs572rri2bR2oONQfYA_mEB-QvddD8T4lwsaFQzNHjVMNjQHhRWGj4HeBLnlxar9zxqWg1zR3fti5nyg6OPmbqDgk109QJGnaycAXeSi4JuYlV8ENAYY4SALWlcoGBkoAEPp-foGoFEIPz3fu-nphF60EIQEK0jRswULX6zYDZKGqN6w8MXaOU-XzAImnmd7-p_2bng5s-Xl7nlAK4G-UTCE2gBiGykAXfO4oRHENkMSN0QSt4CKQ7mWyMqACRDZCEOY69HNMDTBJWGOQwI5IEBhM7f9yb65T3ZNeb59FtBzwICFyAI1PJu6AxgAwKh83NCE7j-wicBQAWp53rTr6YSel_M3v2xY_HwrKPwhofK0dfXTjjag-PM1yyBSoLzRuhYuCIpmcFJ6tmLm44aex03rFR4373ncAIyPfhC_cQ2cD3bphI4XKzpAmQtmwLOZTU8bgAqauECR9bhhAiSaIIY-bpgIEn2yAxS-INbL3ZMeN7aAyoemlsdNnS-2LoFyIdLAVPu4sfdx4ypwCdLzdOe-x42bQCJNTVAVQDmgvsdNkx83Ln--ev_jxtWPG4FmdD9uBCoFMpZBFAE5Ex83zgJKP9u8-XHjhKetzc82LH7c1PG4cSrIraB0NX0pMDM8m7kFWFS9nDvp-cpdQCNh_gCmZJiTdjSDFMBcDIrALTOhIlgdDRRFdjfYKpAbWkDGN0163AQM1A0gY-YverG7C6oC2cVPd-9-3NT9cu6i5zP3EuFcoBzlJQwUKGjpc3H5AisNq4DMxLx8hxqDmmouG0MzLTtQeeZrqOtrAlKioFCjYKqgC4YQ2hQoYgZmmSGJGMaBmUAKJofQB4IGQFzD5WNYowBKdxCxx81rIXTTEqDqx02boaKTgHgJlL0SLLMIqm41WC2EvRkkA1SLsCMeYocRUByYlqF2NK6D0yDxyVDeJqAJLVCTOsEy3VCZ_Uh6JoNlNmHYAQ4iU11fC1gQGYMljaFeNgaKGIFZRlDaEEkNTAYYaDgCaBXU87OBbGgQNXehB1ETzIsgcViggLI0JEhAOkEBBAk6zADqgnpxNxD3Qtmr0IOosQdhRyM0uBr74UEC0gmyvQl7AFnq-hoawUIIkUAQLPSEBLIHNZRAIYkjGQFDBJZEHjfDwqUd7J6tUB7QB82QaAX7oBkW4cBk1DwPqqYFLNOGP5SaOpD8vxxsByyUe4AiGxB2wBJV4wQgG5ak9uELJUNjYDCZwYIJFiAQGlvOAlkDy3ewwIIlN8xAgnqzaSMQ74J6uRvsHFgiWwFkI3sAGrXAIEUkvhVIwYoZSPug3pwIxLOg7NXgJAOTASZLaGBAkhIsWJuA7OlQNjgpNU7FEUjmur7AmhQtt0FoUN6CBQiudIQnt0FTCCglPG6eC_c8SGYClAeqGPuQgghaHIHSVxPUi5CCCpj-sAfRamhALAHivVAPQwoXSNBD0hGk2IEEESS1gNLZ40ZYJEIKquUYdtRycenaARthmXnRPoaxCnC2EYitzAUA)]
+
+## 分析
+
+```text
+================================================================================
+📊 TMD Song Profile: [ 鯉のぼり ]
+================================================================================
+⏱  Duration:       0:48 (48.0s), 40 measures total
+🎼 Key & Tempo:    首調基準 D, != 100.0 BPM, <2/4>
+   - 分析範圍：      由實際發聲的音符與和弦推測調性；播放脈絡另行呈現
+🎤 人聲音域:    D4 (MIDI 62) – D5 (MIDI 74) [跨度: 12 個半音 / 1.0 個八度, 難度: easy]
+   - 最低音:  D4 in [Main[L1] #1 @ m.6, 0:07]
+   - 最高音: D5 in [Main[L1] #1 @ m.3, 0:02]
+   - 適合: soprano, mezzo-soprano, contralto, tenor, baritone, bass
+🏛  結構:      Main[L1] (24.0s) -> Main[L2] (24.0s)
+⚡ 編曲密度:        Peak 1 軌道同時演奏
+🗝  調性診斷：       D 調性不明確（純淨自然大調，未偵測到可信轉調）
+   - 風格氣質:    純淨自然大調（陽光明朗、易唱易記，無明顯調外色彩）
+   - 轉調歷程:    全曲維持單一推測調性（未偵測到可信轉調）
+   - 核心骨幹音:  A, D, F#, E, B
+   - 調性數值:    D 調性不明確 [相關度: 0.81, 穩定度: Ambiguous, 自然音純度: 100.0%]
+   - 候選調性 (K-S): D 大調 (0.81), A 大調 (0.81), F# 小調 (0.67)
+   - 五度圈歷程:   +2 -> +2
+   - 各段落調性細節:
+     • [Main[L1] #1]: D 調性不明確 (r: 0.81, 自然音純度: 100.0%)
+     • [Main[L2] #1]: D 調性不明確 (r: 0.81, 自然音純度: 100.0%)
+
+  [ 五度圈游移軌跡 ]
+               C  
+         F            G  
+      Bb              [D ]*
+      Eb               A  
+         Ab           E  
+            Db       B  
+               F# 
+     (* = active key center)
+
+  [ 十二半音累積音高分佈 ]
+     C  :                            0.0%
+     C# :                            0.0%
+     D  : ████████████████          20.0%
+     D# :                            0.0%
+     E  : █████████████             16.0%
+     F  :                            0.0%
+     F# : ████████████████          19.3%
+     G  :                            0.0%
+     G# :                            0.0%
+     A  : ████████████████████████  29.3%
+     A# :                            0.0%
+     B  : █████████████             15.3%
+--------------------------------------------------------------------------------
+Assignment 軌道音域：
+  - Piano         : D4 – D5 (12 個半音 / 1.0 個八度, 122 個音符)
+================================================================================
+```
+
+
+## 原書掃描頁
+
+![鯉のぼり — taisho_yonen_shoka gappon_987580 原書掃描頁 P109.jpg](P109.jpg)
+
+

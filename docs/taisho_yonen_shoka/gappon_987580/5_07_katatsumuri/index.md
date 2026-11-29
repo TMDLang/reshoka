@@ -1,0 +1,134 @@
+---
+title: "かたつむり — taisho_yonen_shoka gappon_987580"
+song_title: "かたつむり"
+song_id: "taisho_yonen_shoka_gappon_987580_5_07_katatsumuri"
+collection: "taisho_yonen_shoka"
+volume: "gappon_987580"
+description: "〈かたつむり〉收錄於日治時期臺灣taisho_yonen_shoka（gappon_987580）（作曲：小松耕輔），調號拍號：C 2/4。提供原曲伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：お庭の隅のかたつむり、 眠つてゐるかと思つたら、…"
+keywords: "かたつむり, taisho_yonen_shoka, gappon_987580, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 小松耕輔"
+schema_type: "MusicComposition"
+is_part_of: "taisho_yonen_shoka gappon_987580"
+credits:
+  - "作曲：小松耕輔"
+sources:
+  - "出處：小松耕輔・梁田貞・葛原𦱳共編《大正幼年唱歌》合本（大正十四年／1925年11月，東京目黑書店，NDL PID 987580）第五集 第7曲（掃描 P060.jpg）"
+musical_key: "C"
+meter: "2/4"
+tempo: "100"
+image:
+  - file: "P060.jpg"
+audio:
+  - id: "katatsumuri"
+    label: "原曲伴奏版"
+    file: "katatsumuri.mp3"
+tmd_source:
+  - "katatsumuri.tmd"
+---
+
+# かたつむり
+
+> Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
+
+- **原曲伴奏版**：<br><audio controls src="katatsumuri.mp3"></audio>
+
+- 作曲：小松耕輔
+- 出處：小松耕輔・梁田貞・葛原𦱳共編《大正幼年唱歌》合本（大正十四年／1925年11月，東京目黑書店，NDL PID 987580）第五集 第7曲（掃描 P060.jpg）
+
+## 說明
+
+原書資訊與歌詞全文（NDL PID 987580《大正幼年唱歌》合本 第五集 第7曲，原書頁 14–15，掃描 P060.jpg）：
+調性與拍號：イ短調二拍子（A minor，關係大調 C major 無升降記號，2/4 拍，全 24 小節）
+原書署名：小松耕輔作曲
+
+
+## 歌詞
+
+```text
+一、
+お庭の隅のかたつむり、
+眠つてゐるかと思つたら、
+貝の家から、ぬけ出して、
+獨りで靜かに、匐ひ出した。
+お家を脊負つて、はひ出した。
+どこへ行くのか、かたつむり。
+
+二、
+頭の先には、知らぬ間に、
+二本の長い角が出る、
+角の先には目があつて
+見まはしながら、匐つて行く。
+角は延びたり縮んだり、
+目はかくれたり、出て來たり。
+```
+
+## ABC
+
+<div class="abc-score" data-abc-src="katatsumuri.abc" aria-label="五線譜載入中"></div>
+
+[下載 ABC 原始檔](katatsumuri.abc)
+
+## TMD 檔案連結
+
+- [主旋律 TMD 檔案](katatsumuri.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqScwszsiPr8zPS82LB7KyE5Xgysryc0pzU63SEwsK8vPiLS3MTS0MELLF-aVFyalWxfl56Un5-dnoEvEFiempVgEGZkhaCoryy1LzEvOA2gqKMvNKUlPiS1IrShAKUssyU1JB0sXJiXnxZalFmWmZqSlILkotKga5GmpFSVFiXnFyUWYByCsIVempeUWpVin5lfkIsfyizPRMuHeBuDwxPjcxMy8nMQ_J_Pyikoz89KLEgoxKq4zM4hKgruTEnPjsxDykYCnJSAWGSmJeZm5iDrpoXmJJaVGqEpeWlsLjxu7HjfMfNy553NTwuKlLQUuLS9FWwdDAgMveVsGZy8ZI38QOpPtp-64XM6e-3zPr6Yb-Z3P3vWiY-mLPlMfNu58tanw-ZcOLTfOA7BcTZz_tm_9h2cbNT1s3Pt--4nFD19Mly5-tXfx0556nO7c8nbLx2dqexw3dTyd0PJuz5v2eDqhsb-PT2bOBCt7v6Te0NDIFsgwNn83peL-n59ncjU92rXk-e93L3ROfzd7xdNd0oKCfi49CgKeLAiSq3-_pfL5mzZNdU17OblMAssyfzd4ENPpZX_Oz_n4FUMzqZRWkA1WBA-HJ3jlgeRRvKHFx6Wsp2FILcCkoKADDAejeF5vbX6zoetHRDvT3i5XznraueDatHeg4VB_gDyaQn9B91wMx_uWCRgVDk0cNkw1NQWGF4WOgN0FuebFq_7OG5SBXdPe-mDkfKPq4acnz-WuB4k929QAFn66dAHSUo0JuZl5-EdCkl9PnPNnfBHQTUIWCs0JuYlZ-kcLzloVPe9tfzux9sWIG2JQeYNJQAOoGOad1hYKRiQIwTJ-vbwBajAiB53s3PZ0AVIIS3pBI4AKpetwwAaIQEkKPGyaCRJ_saHjc0AiWb-x6umvt48Z1L2e1Akm01ApV9HzOApBQ47LHTRMeNwFVANGKZw1zwYLzHzd1QtW92AQUWvd03TaQCrDo48Y1jxsnAtP248bpIP1Q83pXgAxvXP5y7hywYauBEk97Jjxu3ARTOv9xQxPMfUDzmia9aOl6sQnmDJDB67GqXvm4cfLjxh0vFvY8buyHegikGs1bTeDAAcYO1EUvF4DC4GlrB8gtQKMbGp_PXwryQuOal9OABoIcCNUBTDKg4Jq6_XFjy4vlkx439oBcAQwVaBiAhBAmAbMWUMXjxiaIy8EqlgEdsw_sAaDTV4GkwWEFDgCQIqjjIV4Cm7f-6W5gmG4GB3bX8x3rHjcB3bQAKYJAtgDNAxrc_7gJqBukDmQkKHyWPdnXBhMBG0l5DoQCBS19Li5fYPFpFZCZmJfvUGNQUw2yQMHGQssOzKhRMIPCGgVzMNQFsgzjQMgcLGoCFNFVMFCoAav3MaxReNy0SuFxczcQ9wNxH1DN46adQNZ8MA-k_3HTaiDeD-S3APECkEjzKrA58TBzjIBijU1ADNTVuA-I14FUNU4F4l4gBkUNxKjG6UCjOoH0GrBCkMhquFFQPxhBYY2CMRCaACGMBRHD8EEz0A6guyDuawO7bwMQg1wNxM0dYD-AfLkIogboF5CalVj8AFTfuBuoYjLcD0B9jT1A3AL1wBKwDERsOdjkbnQPQKIApBwSCeZERALIoZOQgnwZkN0IFV8Jdi7QwqaNQLoBSG8Hi7Rh8QDMeeugzoVHARCvB5sMNBXseFB0LQGrWUZMDJgBSWOcMQByegc4XTxubgdbsx3IaoV6oBvsXFD6AqmDewAYD5geAKYzcApaD04sSDEATDYQL4FkQN4EBlETOLYb-7HFAGq4g9jGSHEAyhpYMgIs3Js3gR0ISgogLyESFnGegMUCLNWD2Jsh2QPYKAGJLARiYHIEJzRwlgKKo3kC6FZdoDuBFMRDxMQDKIweNwGtap4BNhTokCZgeAGTFSgmiM7LTaASH2RUI7BgAAYvSAiUZiDuh_hpOSQKwKlrPpoParm4dO0UQGVVtI9hrAKcbQRiK3MBAA)]
+
+## 分析
+
+```text
+================================================================================
+📊 TMD Song Profile: [ かたつむり ]
+================================================================================
+⏱  Duration:       0:57 (57.6s), 48 measures total
+🎼 Key & Tempo:    首調基準 C, != 100.0 BPM, <2/4>
+   - 分析範圍：      由實際發聲的音符與和弦推測調性；播放脈絡另行呈現
+🎤 人聲音域:    D4 (MIDI 62) – E5 (MIDI 76) [跨度: 14 個半音 / 1.2 個八度, 難度: moderate]
+   - 最低音:  D4 in [Main[L1] #1 @ m.5, 0:04]
+   - 最高音: E5 in [Main[L1] #1 @ m.19, 0:21]
+   - 適合: soprano, mezzo-soprano, contralto, tenor, baritone, bass
+🏛  結構:      Main[L1] (28.8s) -> Main[L2] (28.8s)
+⚡ 編曲密度:        Peak 1 軌道同時演奏
+🗝  調性診斷：       A 小調（純淨自然小調，未偵測到可信轉調）
+   - 風格氣質:    純淨自然小調（陰鬱抒情、旋律集中，無明顯調外色彩）
+   - 轉調歷程:    全曲維持單一推測調性（未偵測到可信轉調）
+   - 核心骨幹音:  B, E, A, F, D
+   - 調性數值:    A 小調 [相關度: 0.72, 穩定度: High, 自然音純度: 100.0%]
+   - 候選調性 (K-S): A 小調 (0.72), A 大調 (0.49), E 大調 (0.43)
+   - 五度圈歷程:   +3 -> +3
+   - 各段落調性細節:
+     • [Main[L1] #1]: A 小調 (r: 0.72, 自然音純度: 100.0%)
+     • [Main[L2] #1]: A 小調 (r: 0.72, 自然音純度: 100.0%)
+
+  [ 五度圈游移軌跡 ]
+               C  
+         F            G  
+      Bb               D  
+      Eb              [A ]*
+         Ab           E  
+            Db       B  
+               F# 
+     (* = active key center)
+
+  [ 十二半音累積音高分佈 ]
+     C  : █████████████             11.1%
+     C# :                            0.0%
+     D  : ██████████████            12.2%
+     D# :                            0.0%
+     E  : ███████████████████████   20.0%
+     F  : ███████████████████       16.7%
+     F# :                            0.0%
+     G  :                            0.0%
+     G# :                            0.0%
+     A  : █████████████████████     18.9%
+     A# :                            0.0%
+     B  : ████████████████████████  21.1%
+--------------------------------------------------------------------------------
+Assignment 軌道音域：
+  - Piano         : D4 – E5 (14 個半音 / 1.2 個八度, 150 個音符)
+================================================================================
+```
+
+
+## 原書掃描頁
+
+![かたつむり — taisho_yonen_shoka gappon_987580 原書掃描頁 P060.jpg](P060.jpg)
+
+

@@ -1,0 +1,24 @@
+X:1
+T:進軍
+M:2/4
+L:1/16
+Q:1/4=100
+K:F
+V:V1 name="Piano" snm="Pia"
+[V:V1]
+C2 C C C2 C2 | F2 F2 F4 | A2 F2 A2 F2 | c6 z z |
+w: ト ト ト ト ト | タ タ タ | テ ト テ ト | タ
+c2 c c c2 c2 | A2 c2 A2 F2 | c2 c c c2 c2 | c6 z z |
+w: タ タ タ タ タ | ト テ ト ト | タ タ タ タ タ | タ
+C4 C3 C | F2 F2 F4 | A3 A A2 A2 | c6 z z |
+w: ラッ パ ノ | オ ト ハ | イ サ マ シ | イ
+c3 c c2 c2 | A4 A4 | F2 A2 G2 F2 | C2 C2 C4 |
+w: ム ネ ニ ハ | クン シヤウ | ピ カ ピ カ | サ セ テ
+D3 D D2 D2 | F4 C4 | F2 A2 G2 F2 | c2 c2 c4 |
+w: オ テ テ ニ | サア ベル | ギ ラ ギ ラ | サ セ テ
+d3 d c2 c2 | A4 F4 | c3 c c2 c2 | c2 A2 F4 |
+w: ア ト カ ラ | タイ シヤウ | オ ウ マ デ | ク ル ヨ
+C2 C C C2 C2 | F2 F2 F4 | A2 F2 A2 F2 | c6 z z |
+w: ト ト ト ト ト | タ タ タ | テ ト テ ト | タ
+c2 c c c2 c2 | A2 c2 A2 F2 | c2 A2 F2 C2 | F6 z z |]
+w: タ タ タ タ タ | ト テ ト ト | テ ト タ ト | タ

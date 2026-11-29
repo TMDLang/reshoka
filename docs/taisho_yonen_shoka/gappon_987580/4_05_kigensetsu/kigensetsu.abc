@@ -1,0 +1,20 @@
+X:1
+T:紀元節
+M:2/4
+L:1/16
+Q:1/4=100
+K:D
+V:V1 name="Piano" snm="Pia"
+[V:V1]
+A3 A A4 | B3 B A4 | d4 B3 B | A6 z2 |
+w: む か し | じ ん む | てん の う | が
+F3 F F2 F2 | A2 A2 F4 | E3 E F2 D2 | E6 z2 |
+w: わ る も の | ど も を | た ひ ら げ | て
+F3 F A2 A2 | B3 B A2 A2 | d3 d B2 A2 | F6 z2 |
+w: は じ め て | て ん し の | み く ら ゐ | に
+A3 A A4 | B3 B A2 A2 | F3 F E2 E2 | D6 z2 |
+w: お つ き | な さ れ た | め で た い | ひ
+d3 d d2 d2 | B3 B A2 A2 | F3 F E2 D2 | E2 F2 A2 z2 |
+w: そ の ひ は | に ぐわ つ の | じ ふ い ち | に ち よ
+F3 A B2 A2 | d4 B2 A2 | F3 F E2 E2 | D6 z2 |]
+w: い は へ や | い は へ | き げ ん せ | つ
