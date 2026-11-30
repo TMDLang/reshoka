@@ -4,13 +4,14 @@ song_title: "羽衣"
 song_id: "shintei_jido_shoka_grade_4_2020.006.0847.0004_4_04_hagoromo"
 collection: "shintei_jido_shoka"
 volume: "grade_4_2020.006.0847.0004"
-description: "〈羽衣〉收錄於日治時期臺灣《新定兒童唱歌》（尋常科 第四學年用（臺史博 2020.006.0847.0004）），調號拍號：E, 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：1. 第 1 小節第 2 拍四分音符 `3` 對應第一段「テン」、第二段「かく」，全小節第二段譜下完整印作「あれかくれゆ…"
-keywords: "羽衣, 新定兒童唱歌, 尋常科 第四學年, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD"
+description: "〈羽衣〉收錄於日治時期臺灣《新定兒童唱歌》（尋常科 第四學年用（臺史博 2020.006.0847.0004））（composer: 梁田貞），調號拍號：E, 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：1. 第 1 小節第 2 拍四分音符 `3` 對應第一段「テン」、第二段「かく」，全小節第二段譜下完整印作「あれかくれゆ…"
+keywords: "羽衣, 新定兒童唱歌, 尋常科 第四學年, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, composer: 梁田貞"
 schema_type: "MusicComposition"
 is_part_of: "《新定兒童唱歌》 尋常科 第四學年用（臺史博 2020.006.0847.0004）"
+credits:
+  - "composer: 梁田貞"
 sources:
   - "lyrics: 葛原𦱳（葛原しげる）"
-  - "composer: 梁田貞"
   - "臺灣教育會公認《新定兒童唱歌》尋常科第四學年用（2020.006.0847.0004）"
 musical_key: "E,"
 meter: "4/4"
@@ -36,8 +37,8 @@ tmd_source:
 - **鋼琴伴奏版**：<br><audio controls src="hagoromo.mp3"></audio>
 - **NEUTRINO 歌聲合成版**：<br><audio controls src="hagoromo_neutrino.mp3"></audio>
 
-- lyrics: 葛原𦱳（葛原しげる）
 - composer: 梁田貞
+- lyrics: 葛原𦱳（葛原しげる）
 - 臺灣教育會公認《新定兒童唱歌》尋常科第四學年用（2020.006.0847.0004）
 
 ## 說明

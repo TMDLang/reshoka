@@ -14,7 +14,7 @@ image: "0_book_info/P001.jpg"
 
 | 課次 | 曲名 | 詞曲 / 出處 | 調號・拍號・速度 | 掃描頁 |
 | :--- | :--- | :--- | :--- | :--- |
-| 卷首 | [**みがかずば**](0a_migakazuba/index.md) | — | `?=C` `<4/4>` `!=84` | P004.jpg |
+| 卷首 | [**みがかずば**](0a_migakazuba/index.md) | lyricist: 昭憲皇太后（御歌） / composer: 東儀季芳 | `?=C` `<4/4>` `!=84` | P004.jpg |
 | 卷首 | [**金剛石・水はうつは**](0b_kongoseki_mizu_wa_utsuwa/index.md) | 詞：昭憲皇太后御歌 / 曲：奧好義 | `?=C` `<4/4>` `!=92` | P005.jpg, P006.jpg |
 | 第 1 課 | [**八岐の大蛇（八岐大蛇）**](1_yamata_no_orochi/index.md) | — | `?=F` `<4/4>` `!=100` | P007.jpg, P008.jpg |
 | 第 2 課 | [**舞へや歌へや**](2_maeya_utaeya/index.md) | — | `?=F` `<4/4>` `!=92` | P009.jpg, P010.jpg |
@@ -30,7 +30,7 @@ image: "0_book_info/P001.jpg"
 | 第 12 課 | [**日光山**](12_nikkozan/index.md) | — | `?=B,` `<4/4>` `!=96` | P022.jpg |
 | 第 13 課 | [**冬景色**](13_fuyugeshiki/index.md) | — | `?=G` `<3/4>` `!=100` | P023.jpg |
 | 第 14 課 | [**入營を送る**](14_nyuei_wo_okuru/index.md) | — | `?=G` `<4/4>` `!=108` | P024.jpg, P025.jpg |
-| 第 15 課 | [**水師營の會見**](15_suishiei_no_kaiken/index.md) | — | `?=B,` `<4/4>` `!=120` | P026.jpg, P027.jpg |
+| 第 15 課 | [**水師營の會見**](15_suishiei_no_kaiken/index.md) | lyricist: 佐佐木信綱 / composer: 岡野貞一 | `?=B,` `<4/4>` `!=120` | P026.jpg, P027.jpg |
 | 第 16 課 | [**齋藤實盛**](16_saito_sanemori/index.md) | — | `?=C` `<4/4>` `!=92` | P028.jpg, P029.jpg |
 | 第 17 課 | [**朝の歌**](17_asa_no_uta/index.md) | — | `?=A` `<2/4>` `!=69` | P030.jpg |
 | 第 18 課 | [**大塔宮**](18_daitonomiya/index.md) | — | `?=G` `<6/8>` `!=104` | P031.jpg |

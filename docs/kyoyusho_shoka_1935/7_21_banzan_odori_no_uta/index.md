@@ -4,16 +4,16 @@ song_title: "蕃山踊の歌"
 song_id: "kyoyusho_shoka_1935_kyoyusho_shoka_1935_7_21_banzan_odori_no_uta"
 collection: "kyoyusho_shoka_1935"
 volume: "kyoyusho_shoka_1935"
-description: "〈蕃山踊の歌〉收錄於日治時期臺灣《教育所用 唱歌教材集》（昭和十年版・蕃地教育所用（國臺圖 0725 148））（詞：小野正雄、曲：赤尾寅吉），調號拍號：D 2/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：二一　蕃山（やま）踊の歌 （一）…"
-keywords: "蕃山踊の歌, 教育所用 唱歌教材集, 昭和十年（全一冊）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 小野正雄, 赤尾寅吉"
+description: "〈蕃山踊の歌〉收錄於日治時期臺灣《教育所用 唱歌教材集》（昭和十年版・蕃地教育所用（國臺圖 0725 148））（lyricist: 小野正雄、composer: 赤尾寅吉、詞：小野正雄、曲：赤尾寅吉），調號拍號：D 2/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：二一　蕃山（やま）踊の歌 （一）…"
+keywords: "蕃山踊の歌, 教育所用 唱歌教材集, 昭和十年（全一冊）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, lyricist: 小野正雄, composer: 赤尾寅吉, 小野正雄, 赤尾寅吉"
 schema_type: "MusicComposition"
 is_part_of: "《教育所用 唱歌教材集》 昭和十年版・蕃地教育所用（國臺圖 0725 148）"
 credits:
+  - "lyricist: 小野正雄"
+  - "composer: 赤尾寅吉"
   - "詞：小野正雄"
   - "曲：赤尾寅吉"
 sources:
-  - "lyricist: 小野正雄"
-  - "composer: 赤尾寅吉"
   - "臺灣總督府警務局《教育所用 唱歌教材集》（昭和十年，索書號 0725 148）"
 musical_key: "D"
 meter: "2/4"
@@ -39,10 +39,10 @@ tmd_source:
 - **鋼琴伴奏版**：<br><audio controls src="banzan_odori_no_uta.mp3"></audio>
 - **NEUTRINO 歌聲合成版**：<br><audio controls src="banzan_odori_no_uta_neutrino.mp3"></audio>
 
-- 詞：小野正雄
-- 曲：赤尾寅吉
 - lyricist: 小野正雄
 - composer: 赤尾寅吉
+- 詞：小野正雄
+- 曲：赤尾寅吉
 - 臺灣總督府警務局《教育所用 唱歌教材集》（昭和十年，索書號 0725 148）
 
 ## 說明

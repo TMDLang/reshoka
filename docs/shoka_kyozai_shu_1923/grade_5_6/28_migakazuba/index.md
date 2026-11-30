@@ -4,15 +4,16 @@ song_title: "みがかずば"
 song_id: "shoka_kyozai_shu_1923_grade_5_6_28_migakazuba"
 collection: "shoka_kyozai_shu_1923"
 volume: "grade_5_6"
-description: "〈みがかずば〉收錄於日治時期臺灣《新編 小學校・公學校 唱歌教材集》（尋常科 第五、六學年（國臺圖 0725-41，pp. 222–335）），調號拍號：C 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。"
-keywords: "みがかずば, 新編 小學校・公學校 唱歌教材集, 尋常科 第五、六學年, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD"
+description: "〈みがかずば〉收錄於日治時期臺灣《新編 小學校・公學校 唱歌教材集》（尋常科 第五、六學年（國臺圖 0725-41，pp. 222–335））（lyricist: 昭憲皇太后（御歌）、composer: 東儀季芳），調號拍號：C 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。"
+keywords: "みがかずば, 新編 小學校・公學校 唱歌教材集, 尋常科 第五、六學年, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, lyricist: 昭憲皇太后（御歌）, composer: 東儀季芳"
 schema_type: "MusicComposition"
 is_part_of: "《新編 小學校・公學校 唱歌教材集》 尋常科 第五、六學年（國臺圖 0725-41，pp. 222–335）"
+credits:
+  - "lyricist: 昭憲皇太后（御歌）"
+  - "composer: 東儀季芳"
 sources:
   - "book: 新編 小學校・公學校 唱歌教材集（尋常科五・六學年用）"
   - "一條慎三郎 編《新編 小學校・公學校 唱歌教材集》（大正十二年十二月，索書號 0725-41）"
-  - "lyricist: 昭憲皇太后（御歌）"
-  - "composer: 東儀季芳"
 musical_key: "C"
 meter: "4/4"
 tempo: "84"
@@ -38,10 +39,10 @@ tmd_source:
 - **鋼琴伴奏版**：<br><audio controls src="migakazuba.mp3"></audio>
 - **NEUTRINO 歌聲合成版**：<br><audio controls src="migakazuba_neutrino.mp3"></audio>
 
-- book: 新編 小學校・公學校 唱歌教材集（尋常科五・六學年用）
-- 一條慎三郎 編《新編 小學校・公學校 唱歌教材集》（大正十二年十二月，索書號 0725-41）
 - lyricist: 昭憲皇太后（御歌）
 - composer: 東儀季芳
+- book: 新編 小學校・公學校 唱歌教材集（尋常科五・六學年用）
+- 一條慎三郎 編《新編 小學校・公學校 唱歌教材集》（大正十二年十二月，索書號 0725-41）
 
 ## 說明
 

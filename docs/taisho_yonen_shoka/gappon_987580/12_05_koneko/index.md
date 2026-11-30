@@ -4,7 +4,7 @@ song_title: "子猫"
 song_id: "taisho_yonen_shoka_gappon_987580_12_05_koneko"
 collection: "taisho_yonen_shoka"
 volume: "gappon_987580"
-description: "〈子猫〉收錄於日治時期臺灣《大正幼年唱歌》（合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580））（作曲：露西亞），調號拍號：G 2/4。提供原曲伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：一、小さな猫が、ニャア、ニャア、啼くよ。 親猫何處に、お乳は無いか。…"
+description: "〈子猫〉收錄於日治時期臺灣《大正幼年唱歌》（合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580））（作曲：露西亞），調號拍號：G 2/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：一、小さな猫が、ニャア、ニャア、啼くよ。 親猫何處に、お乳は無いか。…"
 keywords: "子猫, 大正幼年唱歌, 合本（第一～十二集）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 露西亞"
 schema_type: "MusicComposition"
 is_part_of: "《大正幼年唱歌》 合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580）"
@@ -19,17 +19,18 @@ image:
   - file: "P142.jpg"
 audio:
   - id: "koneko"
-    label: "原曲伴奏版"
+    label: "鋼琴伴奏版"
     file: "koneko.mp3"
 tmd_source:
   - "koneko.tmd"
+  - "koneko_piano.tmd"
 ---
 
 # 子猫
 
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
-- **原曲伴奏版**：<br><audio controls src="koneko.mp3"></audio>
+- **鋼琴伴奏版**：<br><audio controls src="koneko.mp3"></audio>
 
 - 作曲：露西亞
 - 出處：小松耕輔・梁田貞・葛原𦱳共編《大正幼年唱歌》合本（大正十四年／1925年11月，東京目黑書店，NDL PID 987580）第十二集 第5曲（掃描 P142.jpg）
@@ -61,6 +62,7 @@ tmd_source:
 ## TMD 檔案連結
 
 - [主旋律 TMD 檔案](koneko.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqScwszsiPr8zPS82LB7KyE5Xgysryc0pzU63SEwsK8vPiLS3MTS0MELLF-aVFyalWxfl56Un5-dnoEvEFiempVgGGJkYImYKi_LLUvMQ8oLaCosy8ktSU-JLUihKEgtSyzJRUkHRxcmJefFlqUWZaZmoKkotSi4pBroZaUVKUmFecXJRZAPIKQlV6al5RqlVKfmU-Qiy_KDM9E-5dIC5PjM9NzMzLScxDMh-qqjy1uCS1KC8-NzUnP6USWbokIz-9KLEgo9IqI7O4BKg8OTEnPjsxDynUSjJSgYGWmJeZm5ijxKWlpfB07YTnPasVtLS4FG0VDA0MuOxtFdy5bIz0TexAmp6273oxc-r7PbOebuh_Nnffi4apL_ZMedy8-9mixudTNrzYNA_IfjFx9tO--R-Wbdz8tHXj8-0rHjd0PV2y_NnaxU937nm6c8vTKRufre153ND9dELHszlr3u_pgMr2Nj6dPRuo4P2efkNLI1Mgy9Dw2ZyO93t6ns3d-GTXmuez173cPfHZ7B1Pd00HCvq5-CgEeLooQKL6_Z7O52vWAM14sqvn5ew2BSDH9NnsTUDTn_U1P-vvVwBFrl5WQTpQIdj7T_bOAcvPejln04ul-5_smqfExaWvpWBLLcCloKAADAege19sbn-xoutFRzvQ3y9WznvauuLZtHagy1B9gD-YQB7C4rseiA0vFzQCI-tRw2RDQ1BwYfgY6E2Qc16s2v-sYTnIId29L2bOB4o-bu4ACgJNBYoAox7oKHcFoCuAYkBzgJGuABQH2bJn44ut2xUMYdzWFQoWCsAk8Hx9A9B0hE-f7930dAJQBSJQQXLPFix8sWI3KNH0zX-xds7zpl2o5nW8XDYNYpiCkcJToI9bVz_taHs5f_PzNcseNzQ-m7MaKmsIlgUmEpgs2Gs9L_Z2vuxpARqrEOLrovBsZtOzaXsgNjzt7H2xeA6yqU_2THy2dhGawUAGLmVPdi8FksA4UACHxu79UB3dvc-m7njc0MQF8uDjhgkQ_0Mi-HHDRJDokx0NQEuA6h83Tn3cuAqYrR43AiO08XFz9-PmxY-bFqGxn07d87ix_3FTB8hYsKlA_Q0vloF0Ptk7FZjvHjeuBulp7Hqyc_PjxvXPWxY-bmx53NgNcwcwHrHb2Nj0uHHf48aOx03dj5uAOtrAJiHZ8rR__bOW2SDTmua-aNz0uHE5CQ6lPK9AgYKWPheXL7CgswrITMzLd6gxqKkGWaBgY6FlB2bUKBgAoTEQ1iiYAEkjYJqoAdK6CmbxIARig0SNFGrA6n0MaxTigfBxcyMQTwLKP27aCmR1AXEvkL0ZLLIGqB_iQSBnEUgIwQGrbVoPM88Ial7jQiDeBFLaOBWIVwHxWiCeDBbpAZnX2ATE-8D8DqAJ3UDcAmS3AU2CesUUqAybV0C8GiDPEOIRIK0L9jbCS4-bV4CsaAJa27wE7F6IZx43d8I81dwNV9EI5oMCoB_qHbCeptVAFSDPILwGTBZgpwMd2wj0MpAEORmEJwPVTwSLLMcXWOCA6Aeb3gE3vZaLS9dOARSv0T6GsQpwthGIrcwFAA)]
+- [鋼琴伴奏 TMD 檔案](koneko_piano.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqScwszsiPr8zPS82LB7KyE5Xgysryc0pzU63SEwsK8vPiLS3MTS0MELLF-aVFyalWxfl56Un5-dnoEvEFiempVgGGJkYImYKi_LLUvMQ8oLaCosy8ktSU-JLUihKEgtSyzJRUkHRicnJ-bkFiXmZuah6SfFlqUTHI1VArSooS84qTizILQF5BqEpPzStKtUrJr8xHiOUXZaZnwr0LxOWJ8bmJmXk5iXkpGKrKU4tLUovy4nNTc_JTKpGlSzLy04sSCzIqrTIyi0uAypMTc-KzE_OQQq0kIxUYaCCnJ-YocWlpKTxdO-F5z-r3ezpedu95PmHLkz1bni7tf97Z8X5Pp4KWFpeirYKhgQGXva2CO5eNkb6JHcikp-27Xsyc-n7PrKcb-p_N3feiYeqLPVMeN-9-tqjx-ZQNLzbNA7JfTJz9tG_-h2UbNz9t3fh8-4rHDV1Plyx_tnbx0517nu7c8nTKxmdrex43dD-d0PFszhqg_VDZ3sans2cDFbzf029oaWQKZBkaPpsDdE7Ps7kbn-xa83z2upe7Jz6bvePprulAQT8XH4UATxcFSPwDHf18zRqgGU929byc3aYA5Jg-m70JaPqzvuZn_f0KoBjXyypIByoEh8mTvXPA8rNeztn0Yun-J7vmKXFx6Wsp2FILcCkoKADDAejeF5vbX6zoetHRDvT3i5XznraueDatHegyVB_gDyaQh7D4rgdiw8sFjcDIetQw2dAQFFwYPgZ6E-ScF6v2P2tYDnJId--LmfOBoo-bO4CCQFOBIsD0AHSUuwLQFUAxoDnASFcAioNs2bPxxdbtCoYwbusKBQsFYBJ4vr4BaDrCp8_3bno6AagCEagguWcLFr5YsRuUaPrmv1g753nTLlTzOl4umwYxTMFI4SnQx62rn3a0vZy_-fmaZY8bGp_NWQ2VNQTLAhMJTBbstZ4Xeztf9rQAjVUI8XVReDaz6dm0PRAbnnb2vlg8B9nUJ3smPlu7CM1gIAOXsie7lwJJYBwogENj936oju7eZ1N3PG5o4gJ58HHDBIj_IRH8uGEiSPTJjgagJUD1jxunPm5cBcxrjxuBEdr4uLn7cfPix02L0NhPp-553Nj_uKkDZCzYVKD-hhfLQDqf7J0KzHePG1eD9DR2Pdm5-XHj-uctCx83tjxu7Ia5AxiP2G1sbHrcuO9xY8fjpu7HTUAdbWCTkGx52r_-WctskGlNc180bnrcuJwEh1KeV6BAQUufi8sXWPpZBWQm5uUHeTjUGNRUg6xQsLHQsgMzahQMgNAYCGsUTICkETBV1ABpXQWzeBACsUGiRgo1YPU-hjUK8UD4uLlR4XHTEqD846atQF4XEPcC2ZvBImuA-iFeBHIWgYQQHLDapvUw84yg5jUuBOIWkNLGqUC8CojXAvFksEgPyLzGJiDeB-Z3AE3oBmIg3dgGNAnqFVOgMmxeAfFqgDxDiEeAtC7Y2wgvPW5eAbKiCWhtM9hTUM88bu6Eeaq5G66iEcwHBkDzeqh3IAGxGqgC5BmE14AJA-x0kGP7wU5vgeLJYG-ARJbjCyxwQIB1Aj0LM70WOVp9kKPVBCVaa8DxrGASH69gGK9gCqGAgkBVIFa0WW4sKDSALNN4IAuqE8Q3BElg1QyVhQojGQY2AsQChSvQhbp2CiBHRvsAVcPZRiC2MhcA)]
 
 ## 分析
 

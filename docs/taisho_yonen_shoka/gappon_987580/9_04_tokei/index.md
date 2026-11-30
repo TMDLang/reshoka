@@ -4,7 +4,7 @@ song_title: "時計"
 song_id: "taisho_yonen_shoka_gappon_987580_9_04_tokei"
 collection: "taisho_yonen_shoka"
 volume: "gappon_987580"
-description: "〈時計〉收錄於日治時期臺灣《大正幼年唱歌》（合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580））（作曲：梁田貞），調號拍號：C 2/4。提供原曲伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：チクタク〱〱、 時計は動く、…"
+description: "〈時計〉收錄於日治時期臺灣《大正幼年唱歌》（合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580））（作曲：梁田貞），調號拍號：C 2/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：チクタク〱〱、 時計は動く、…"
 keywords: "時計, 大正幼年唱歌, 合本（第一～十二集）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 梁田貞"
 schema_type: "MusicComposition"
 is_part_of: "《大正幼年唱歌》 合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580）"
@@ -19,17 +19,18 @@ image:
   - file: "P105.jpg"
 audio:
   - id: "tokei"
-    label: "原曲伴奏版"
+    label: "鋼琴伴奏版"
     file: "tokei.mp3"
 tmd_source:
   - "tokei.tmd"
+  - "tokei_piano.tmd"
 ---
 
 # 時計
 
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
-- **原曲伴奏版**：<br><audio controls src="tokei.mp3"></audio>
+- **鋼琴伴奏版**：<br><audio controls src="tokei.mp3"></audio>
 
 - 作曲：梁田貞
 - 出處：小松耕輔・梁田貞・葛原𦱳共編《大正幼年唱歌》合本（大正十四年／1925年11月，東京目黑書店，NDL PID 987580）第九集 第4曲（掃描 P105.jpg）
@@ -67,6 +68,7 @@ tmd_source:
 ## TMD 檔案連結
 
 - [主旋律 TMD 檔案](tokei.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqScwszsiPr8zPS82LB7KyE5Xgysryc0pzU63SEwsK8vPiLS3MTS0MELLF-aVFyalWxfl56Un5-dnoEvEFiempVgGGBqYImYKi_LLUvMQ8oLaCosy8ktSU-JLUihKEgtSyzJRUkHRxcmJefFlqUWZaZmoKkotSi4pBroZaUVKUmFecXJRZAPIKQlV6al5RqlVKfmU-Qiy_KDM9E-5dIC5PjM9NzMzLScxDMj-_qCQjP70osSCj0iojs7gEqCs5MSc-OzEPKVhKMlKBoVKSmZsan58Wn5JYiSGVmpyRl5-Tnw6U0dJSeDaz6cWKDgUtLS5FWwVDAwMue1sFZy4bI30TO5DGp-27Xsyc-n7PrKcb-p_N3feiYeqLPVMeN-9-tqjx-ZQNLzbNA7JfTJz9tG_-h2UbNz9t3fh8-4rHDV1Plyx_tnbx0517nu7c8nTKxmdrex43dD-d0PFszpr3ezqgsr2NT2fPBip4v6ff0NLIFMgyNHw2p-P9np5nczc-2bXm-ex1L3dPfDZ7x9Nd04GCfi4-CgGeLgqQqH6_p_P5mjVPds59ObtNAcgyeTZ7E9DoZ33Nz_r7FUAxq5dVkA5UBfb_k71zwPKz4O5W4uLS11KwpRbgUlBQAAYC0LEvNre_WNH1oqMd6OkXK-c9bV3xbFo70GWozscfRiAPoXutB2L8ywWNChaPGiZbgoIJw7NAH4Jc8mLV_mcNy0Fu6O59MXM-UPRxcz9Q8MmuHqDI07UTgO5xVshNzMovAhoDjGsFoDDIitYVCkYGCsC4fr6-AWgcwlfP9256OgGoBBGAkCDlAil53DABogri5ccNE8GizY2Pm9Y_btoPIhs2glEjSAKS5B43rn_aPfVxYz9U9MmeiY8b9z1unIUi-nzapsdNPY-bmh43zgbKPW5c_bihCWIpacY_ndDzuHHGy8bJj5smga3b0fB8yvxn7TueTtwLUwg1uGnR4-Y1EPNgZvW83LzlcVP346YOqHEg25s3AzkYjCaQNOUJCgoUtPS5uHTtFHyBpYGCrp0yFxeIZRWQmZiX71BjUFPNZWNopmXHVaNgGKegq2AKxGZQGreQEYgAs8zBgiBpuFoQrOHyqYEGMJAHCWMQA0OEeFUdYIGNYHIJWFU_RKZpGVhsC5gEqYY4AOgjY6iLQLQhWLERkDSBioCVgXkw34FEgT6EskBqkfwCtrNpJ9jmeWD2Lnz2A1W1gEVWg3WsAZOLoDp2w_U_bu5GdvFoHEDiAKQGpgPhl6ZVYDs3g8kusF07oC6bD3EzmNwENxjoSlg0bAfGIMyZG2FmLIR4A68HsIc_VNQMCJHiBAThDCQxEDRAeAOUDKBJAokNCWCQ6yBh27QG7MvHzauBeAVUAaiIgBqIwkGTA8F4sIW1XAA)]
+- [鋼琴伴奏 TMD 檔案](tokei_piano.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqScwszsiPr8zPS82LB7KyE5Xgysryc0pzU63SEwsK8vPiLS3MTS0MELLF-aVFyalWxfl56Un5-dnoEvEFiempVgGGBqYImYKi_LLUvMQ8oLaCosy8ktSU-JLUihKEgtSyzJRUkHRicnJ-bkFiXmZuah6SfFlqUTHI1VArSooS84qTizILQF5BqEpPzStKtUrJr8xHiOUXZaZnwr0LxOWJ8bmJmXk5iXkpyKpKMvLTixILMiqtMjKLS4C6khNz4rMT85CCpSQjFRgqJUCnxeenxackVmJIpSZn5OXn5KcDZbS0FJ7NbHqxouP9no6X3XueT9jyZM-Wp0v7n3cCRToVtLS4FG0VDA0MuOxtFZy5bIz0TexApj1t3_Vi5tT3e2Y93dD_bO6-Fw1TX-yZ8rh597NFjc-nbHixaR6Q_WLi7Kd98z8s27j5aevG59tXPG7oerpk-bO1i5_u3PN055anUzY-W9vzuKH76YSOZ3PWAO2HyvY2Pp09G6jg_Z5-Q0sjUyDL0PDZHKBzep7N3fhk15rns9e93D3x2ewdT3dNBwr6ufgoBHi6KEDiH-jo52vWPNk59-XsNgUgy-TZ7E1Ao5_1NT_r71cARbdeVkE6UBU4UJ7snQOWnwV3txIXl76Wgi21AJeCggIwEICOfbG5_cWKrhcd7UBPv1g572nrimfT2oEuQ3U-_jACeQjdaz0Q418uaFSweNQw2RIUTBieBfoQ5JIXq_Y_a1gOckN374uZ84Gij5v7gYJPdvUARZ6unQB0j7NCbmJWfhHQGGBcKwCFQVa0rlAwMlAAxvXz9Q1A4xC-er5309MJQCWIAIQEKRdIyeOGCRBVEC8_bpgIFm1ufNy0_nHTfhDZsBGMGkESkHT4uHH90-6pjxv7oaJP9kx83LjvceMsFNHn0zY9bup53NT0uHE2UO5x4-rHDU0QS0kz_umEnseNM142Tn7cNAls3Y6G51PmP2vf8XTiXphCqMFNix43r4GYBzOr5-XmLY-buh83dUCNA9nevBnIwWA0gaQpT1BQoKClz8XlCywfrAIyE_PygzwcagxqqkFWKNgYmmnZgVnAhGyoawJSCuLVKBjGKegqmAKxGZTGLWQEIsAsc7AgSBquFgRrwGb61EDDGygCCXIQA0OEeFUdYIGNYHIJWBVUpmkZWGwLmASJQRwB86eprgXCn8ZQd4JoQ7B2IyBpAhUBawTzYH4GiQL9DWWB1KL5EOySpp1g98wDs3fhcxVQVQtYZDVYxxowuQiqYzdc_-Pmbgx_WOoaGo2ICDM01jU0ozTKQGpgOlD92LQK7JbNYLIL7IYdUBfPh_gFLAZSBY2ypiWPm5vBgtsfNy-HOX8jzIyFEO8R4TFzXWBRSSAKoaJmQIgUhyAIZyCJgaABqvdAqQmaspDYkAgBuRoSF01rwL5_3LwaiFdAFYCKI6ihKBw0ORCMB1tai1zS-CCXNCbQggbo1niFaMNYNIZpfDwo2oAkWAhdKUgawoIrAUuaxmNRTKG5cDF85sIZBhBf69opgDyuoGunzAUA)]
 
 ## 分析
 

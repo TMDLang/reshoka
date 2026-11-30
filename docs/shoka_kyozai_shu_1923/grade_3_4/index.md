@@ -53,7 +53,7 @@ description: "日治時期臺灣《新編 小學校・公學校 唱歌教材集�
 | (42) | [**お月さん**](42_otsukisan/index.md) | — | `?=A,` `<4/4>` `!=96` | P212.jpg, P213.jpg |
 | (43) | [**琵琶湖**](43_biwako/index.md) | — | `?=C` `<4/4>` `!=88` | P214.jpg, P215.jpg |
 | (44) | [**水牛**](44_suigyu/index.md) | — | `?=F` `<2/4>` `!=96` | P216.jpg, P217.jpg |
-| (45) | [**蓄音機**](45_chikuonki/index.md) | — | `?=C` `<2/4>` `!=100` | P218.jpg, P219.jpg |
+| (45) | [**蓄音機**](45_chikuonki/index.md) | composer: 梁田貞 | `?=C` `<2/4>` `!=100` | P218.jpg, P219.jpg |
 | (46) | [**秋の風**](46_aki_no_kaze/index.md) | — | `?=D` `<2/4>` `!=92` | P220.jpg, P221.jpg |
 | (47) | [**みそらの鏡**](47_misora_no_kagami/index.md) | — | `?=D,` `<4/4>` `!=108` | P222.jpg, P223.jpg |
 | (48) | [**地久節**](48_chikyusetsu/index.md) | — | `?=C` `<4/4>` `!=96` | P224.jpg, P225.jpg |

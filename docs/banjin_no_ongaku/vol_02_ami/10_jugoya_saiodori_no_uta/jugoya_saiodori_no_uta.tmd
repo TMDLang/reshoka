@@ -3,7 +3,7 @@
 ~ "tag: volume:vol_02_ami"
 ~ "tag: source:field_recording_transcription"
 ~ "tag: source_page:P010"
-~ "tag: provenance:printed_score"
+~ "tag: provenance:printed_text"
 ~ "tag: evidence:scan_verified"
 ~ "tag: version:source_transcription"
 ~ "tag: genre:indigenous_song"
@@ -11,7 +11,7 @@
 ~ "tag: community:kimit"
 ~ "tag: collector:ichijo_shinzaburo"
 ~ "tag: publication_year:1925"
-~ "tag: orthography:katakana_phonetic"
+~ "tag: orthography:katakana"
 ** 十五夜祭踴の歌（奇密社） **
 != 80
 ?= C

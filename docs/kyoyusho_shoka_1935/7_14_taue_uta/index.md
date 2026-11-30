@@ -4,16 +4,16 @@ song_title: "田植歌"
 song_id: "kyoyusho_shoka_1935_kyoyusho_shoka_1935_7_14_taue_uta"
 collection: "kyoyusho_shoka_1935"
 volume: "kyoyusho_shoka_1935"
-description: "〈田植歌〉收錄於日治時期臺灣《教育所用 唱歌教材集》（昭和十年版・蕃地教育所用（國臺圖 0725 148））（作詞：土川五郎、作曲：梁田貞），調號拍號：C 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：一四　田植歌 （一）…"
-keywords: "田植歌, 教育所用 唱歌教材集, 昭和十年（全一冊）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 土川五郎, 梁田貞"
+description: "〈田植歌〉收錄於日治時期臺灣《教育所用 唱歌教材集》（昭和十年版・蕃地教育所用（國臺圖 0725 148））（lyricist: 土川五郎、composer: 梁田貞、作詞：土川五郎、作曲：梁田貞），調號拍號：C 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：一四　田植歌 （一）…"
+keywords: "田植歌, 教育所用 唱歌教材集, 昭和十年（全一冊）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, lyricist: 土川五郎, composer: 梁田貞, 土川五郎, 梁田貞"
 schema_type: "MusicComposition"
 is_part_of: "《教育所用 唱歌教材集》 昭和十年版・蕃地教育所用（國臺圖 0725 148）"
 credits:
+  - "lyricist: 土川五郎"
+  - "composer: 梁田貞"
   - "作詞：土川五郎"
   - "作曲：梁田貞"
 sources:
-  - "lyricist: 土川五郎"
-  - "composer: 梁田貞"
   - "臺灣總督府警務局《教育所用 唱歌教材集》（昭和十年，索書號 0725 148）"
   - "出處：梁田貞作曲之日本農村田植勞動歌"
 musical_key: "C"
@@ -41,10 +41,10 @@ tmd_source:
 - **鋼琴伴奏版**：<br><audio controls src="taue_uta.mp3"></audio>
 - **NEUTRINO 歌聲合成版**：<br><audio controls src="taue_uta_neutrino.mp3"></audio>
 
-- 作詞：土川五郎
-- 作曲：梁田貞
 - lyricist: 土川五郎
 - composer: 梁田貞
+- 作詞：土川五郎
+- 作曲：梁田貞
 - 臺灣總督府警務局《教育所用 唱歌教材集》（昭和十年，索書號 0725 148）
 - 出處：梁田貞作曲之日本農村田植勞動歌
 

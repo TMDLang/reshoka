@@ -4,16 +4,16 @@ song_title: "土に生きん"
 song_id: "kyoyusho_shoka_1935_kyoyusho_shoka_1935_7_12_tsuchi_ni_ikin"
 collection: "kyoyusho_shoka_1935"
 volume: "kyoyusho_shoka_1935"
-description: "〈土に生きん〉收錄於日治時期臺灣《教育所用 唱歌教材集》（昭和十年版・蕃地教育所用（國臺圖 0725 148））（作詞：下平加賀雄、作曲：臺灣教育會選曲），調號拍號：E, 2/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：一二　土に生きん （一）…"
-keywords: "土に生きん, 教育所用 唱歌教材集, 昭和十年（全一冊）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 下平加賀雄, 臺灣教育會選曲"
+description: "〈土に生きん〉收錄於日治時期臺灣《教育所用 唱歌教材集》（昭和十年版・蕃地教育所用（國臺圖 0725 148））（lyricist: 下平加賀雄、composer: 臺灣教育會、作詞：下平加賀雄、作曲：臺灣教育會選曲），調號拍號：E, 2/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：一二　土に生きん （一）…"
+keywords: "土に生きん, 教育所用 唱歌教材集, 昭和十年（全一冊）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, lyricist: 下平加賀雄, composer: 臺灣教育會, 下平加賀雄, 臺灣教育會選曲"
 schema_type: "MusicComposition"
 is_part_of: "《教育所用 唱歌教材集》 昭和十年版・蕃地教育所用（國臺圖 0725 148）"
 credits:
+  - "lyricist: 下平加賀雄"
+  - "composer: 臺灣教育會"
   - "作詞：下平加賀雄"
   - "作曲：臺灣教育會選曲"
 sources:
-  - "lyricist: 下平加賀雄"
-  - "composer: 臺灣教育會"
   - "臺灣總督府警務局《教育所用 唱歌教材集》（昭和十年，索書號 0725 148）"
 musical_key: "E,"
 meter: "2/4"
@@ -40,10 +40,10 @@ tmd_source:
 - **鋼琴伴奏版**：<br><audio controls src="tsuchi_ni_ikin.mp3"></audio>
 - **NEUTRINO 歌聲合成版**：<br><audio controls src="tsuchi_ni_ikin_neutrino.mp3"></audio>
 
-- 作詞：下平加賀雄
-- 作曲：臺灣教育會選曲
 - lyricist: 下平加賀雄
 - composer: 臺灣教育會
+- 作詞：下平加賀雄
+- 作曲：臺灣教育會選曲
 - 臺灣總督府警務局《教育所用 唱歌教材集》（昭和十年，索書號 0725 148）
 
 ## 說明

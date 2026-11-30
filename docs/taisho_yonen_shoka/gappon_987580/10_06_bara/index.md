@@ -4,7 +4,7 @@ song_title: "薔薇"
 song_id: "taisho_yonen_shoka_gappon_987580_10_06_bara"
 collection: "taisho_yonen_shoka"
 volume: "gappon_987580"
-description: "〈薔薇〉收錄於日治時期臺灣《大正幼年唱歌》（合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580））（作曲：梁田貞），調號拍號：C 2/2。提供原曲伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：一、薔薇の花よ、庭に咲けよ。 殘らず咲けよ、美しく。…"
+description: "〈薔薇〉收錄於日治時期臺灣《大正幼年唱歌》（合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580））（作曲：梁田貞），調號拍號：C 2/2。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：一、薔薇の花よ、庭に咲けよ。 殘らず咲けよ、美しく。…"
 keywords: "薔薇, 大正幼年唱歌, 合本（第一～十二集）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 梁田貞"
 schema_type: "MusicComposition"
 is_part_of: "《大正幼年唱歌》 合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580）"
@@ -19,17 +19,18 @@ image:
   - file: "P119.jpg"
 audio:
   - id: "bara"
-    label: "原曲伴奏版"
+    label: "鋼琴伴奏版"
     file: "bara.mp3"
 tmd_source:
   - "bara.tmd"
+  - "bara_piano.tmd"
 ---
 
 # 薔薇
 
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
-- **原曲伴奏版**：<br><audio controls src="bara.mp3"></audio>
+- **鋼琴伴奏版**：<br><audio controls src="bara.mp3"></audio>
 
 - 作曲：梁田貞
 - 出處：小松耕輔・梁田貞・葛原𦱳共編《大正幼年唱歌》合本（大正十四年／1925年11月，東京目黑書店，NDL PID 987580）第十集 第6曲（掃描 P119.jpg）
@@ -64,6 +65,7 @@ tmd_source:
 ## TMD 檔案連結
 
 - [主旋律 TMD 檔案](bara.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqScwszsiPr8zPS82LB7KyE5Xgysryc0pzU63SEwsK8vPiLS3MTS0MELLF-aVFyalWxfl56Un5-dnoEvEFiempVgGGhpYImYKi_LLUvMQ8oLaCosy8ktSU-JLUihKEgtSyzJRUkHRxcmJefFlqUWZaZmoKkotSi4pBroZaUVKUmFecXJRZAPIKQlV6al5RqlVKfmU-Qiy_KDM9E-5dIC5PjM9NzMzLScxDMj-_qCQjP70osSCj0iojs7gEqCs5MSc-OzEPKVhKMlKBoVIA1InkcohgXmJJaVGqEpeWlsKLaVNeTGtX0NLiUrRVMDQw4LK3VXDmsjHSN7IDaXravuvFzKnv98x6uqH_2dx9Lxqmvtgz5XHz7meLGp9P2fBi0zwg-8XE2U_75n9YtnHz09aNz7eveNzQ9XTJ8mdrFz_duefpzi1Pp2x8trbncUP30wkdz-aseb-nAyrb2_h09myggvd7-g0tjUyBLEPDZ3M63u_peTZ345Nda57PXvdy98Rns3c83TUdKOjn4qMQ4OmiAIng93s6n69ZAzTj5ew2BSDL7NnsTUCjn_U1P-vvVwDFp15WQTpQFdjvT_bOAcvPgrtbiYtLX0vBllqAS0FBARgIQMe-2Nz-YkXXi452oKdfrJz3tHXFs2ntQJehOh9_GIE8hO61HojxLxc0KhgaPWqYbGgMCigM7wL9CHLLi1X7nzUsB7miu_fFzPlA0cfN_UDBJ7t6gCJP104AushZITcxK78IaAwwtkEWtK5QsFAARvTz9Q1AkxBeer5309MJvcihBwlPkIpnCxa-WLEblEAgvl875-XcRUBHP9nR8Lih8cmOzmfrtkJC4snupc872582tgPNetY36WnvBqCdIJVAJ63bCpR9unMzquxshGlgNUCGgjHUgUAXPG7oedzY_bhp0uOmrscNvUDrwPaCbASpNAcGEsw7UNVNqx83z37cvAqoGmj3i4aep_2bgQGKHFNAZS-mbQAqeDa9EeKap0BHd7Q97ViKsLJxN9g-FOtBsTFnzbNVU57ObX-yby4kOJ7uX_B0_bIn--c-nzrzcUMTFyjEHjdMgEhCrH3cMBEkCgkvSG583LjuRdfGx00dQJGnu9Y-blz9dNKmx40TwSJNEDOAqhuerZvxuKnzceMsJOnG5_v6HjdOf9zYD7MPGHYIkyFm9jQ9btwBFtwAdPzL1TPAyhsRJj9u7IJaDFP6ZO_UZzObXuxvedzUBDd5RydQ5tnUxY-bgGECDFUUNoZfkF0OV9cEjC6g9bOBGh43zgWpBoU-WCnluRIKFLT0ubh8gaWoVUBmYl6-Q41BTTWXjYWWHVeNgqGCgi4QGikAUxaYpatQo2AK5BgBsSFcBCppogCUgwuaATkmYMVQES4fwxqFx80TwLzHzSuBuA-uGpgBwaJdYHIFkng3VH0_nA0Wb9oKEm3aiKqey8cIKNe4AaKnqROIOxB6GleDRBt3g8kdSOJQO5omATHIBTDx-WCVIFlgGkDYYQxyVyPUXauhroa5FyQOEoX5BiZOkr-5EIEPpAzjwCwzBXDomwCDFBSwyAFtCBYFCwAjC64XAg0grgaHPsTmx02bwS6BsHfhDk-gyDKwSAtYdj1Ux3awDIQHgfFACAt9iK9Bof24EaoDyMYX_mDTG5eAyX1QHcvBdjRh2oEj9EH-gfkQ5D8QCbIJ5o-9YDUQWZA7QLzZYB2rMOyo5eLStVMAZYpoH8NYBTjbCIltDGIrcwEA)]
+- [鋼琴伴奏 TMD 檔案](bara_piano.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqScwszsiPr8zPS82LB7KyE5Xgysryc0pzU63SEwsK8vPiLS3MTS0MELLF-aVFyalWxfl56Un5-dnoEvEFiempVgGGhpYImYKi_LLUvMQ8oLaCosy8ktSU-JLUihKEgtSyzJRUkHRicnJ-bkFiXmZuah6SfFlqUTHI1VArSooS84qTizILQF5BqEpPzStKtUrJr8xHiOUXZaZnwr0LxOWJ8bmJmXk5iXkpyKpKMvLTixILMiqtMjKLS4C6khNz4rMT85CCpSQjFRgqBUCdSC6DCOYllpQWpSpxaWkpvJg25cW09vd7Ol5273k-YcuTPVueLu1_3tnxfk-ngpYWl6KtgqGBAZe9rYIzl42RvpEdyKSn7btezJz6fs-spxv6n83d96Jh6os9Ux437362qPH5lA0vNs0Dsl9MnP20b_6HZRs3P23d-Hz7iscNXU-XLH-2dvHTnXue7tzydMrGZ2t7Hjd0P53Q8WzOGqD9UNnexqezZwMVvN_Tb2hpZApkGRo-mwN0Ts-zuRuf7FrzfPa6l7snPpu94-mu6UBBPxcfhQBPFwVIrAMd_XzNGqAZL2e3KQBZZs9mbwIa_ayv-Vl_vwIokvWyCtKBqsAB8mTvHLD8LLi7lbi49LUUbKkFuBQUFICBAHTsi83tL1Z0vehoB3r6xcp5T1tXPAMHOqrz8YcRyEPoXuuBGP9yQaOCodGjhsmGxqCAwvAu0I8gt7xYtf9Zw3KQK7p7X8ycDxR93NwPFHyyqwco8nTtBKCLnBVyE7Pyi4DGAGMbZEHrCgULBWBEP1_fADQJ4aXnezc9ndCLHHqQ8ASpeLZg4YsVu0EJBOL7tXNezl0EdPSTHQ2PGxqf7Oh8tm4rJCSe7F76vLP9aWM70KxnfZOe9m4A2glSCXTSuq1A2ac7N6PKzkaYBlYDZCgYQx0IdMHjhp7Hjd2PmyY9bup63NALtA5sL8hGkEpzYCDBvANV3bT6cfPsx82rgKqBdr9o6HnavxkYoMgxBVT2YtoGoIJn0xshrnkKdHRH29OOpQgrG3eD7UOxHhQbc9Y8WzXl6dz2J_vmQoLj6f4FT9cve7J_7vOpMx83NHGBQuxxwwSIJMTaxw0TQaKQ8IJk0ceN6150bXzc1AEUebpr7ePG1U8nbXrcOBEs0gQxA6i64dm6GY-bOh83zkKSbny-r-9x4_THjf0w-4BhhzAZYmZP0-PGHWDBDUDHv1w9A6y8EWHy48YuqMUwpU_2Tn02s-nF_pbHTU1wk3d0AmWeTV38uAkYJsBQRWFj-AXZ5XB1TcDoAlo_G6jhceNckGpQ6IOVUp4roUBBS5-LyxdYtFoFZCbm5Qd5ONQY1FSDrFCwsdCyAzOAhYGhrglIJYhXo2CooKALhEYKwBQHZukCBU2BHCMgNoSLQCVNFIBycEEzIMcErBgqAjbTx7BG4XHzBLDI4-aVQNwH1wHMnGDRLjC5Akm8G6p-PZwNFm_aChJt2oiqHmKPEVC-cQNEX1MnEHcg9DWuBok2gu1pRBaH2gOUAaYIJPH5YFGQLDCNoNpjDHJfI9R9q6Guh7kbJA4ShfkKJk6S_8GpDBQ1proWGFEDpAzjwCwzkCgoyI3BwY4cDYZgUbAAMCrheiHQAOEXcNxA3PO4aTPYfRD2LtyhDRRZBhZpAcuuh-rYDpaB8CAwHgiR4wYSHqC4eNwECVMQG1_sgG1oXAIm90F1LAfb04TdHhxxA_IXzKcgf4LI3Uj-2QtWA5EFuQVErwLrWIVhTy1ynvJBzlMm0DwFDO54hWjDWAXTeAgNETCNj4VJgAVAsnC-CUipabw5QgmqUWB5E6xGwaSgRsK1ACkDiHt17RRATo72AYrC2UZIbGMQW5kLAA)]
 
 ## 分析
 

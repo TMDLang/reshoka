@@ -399,14 +399,14 @@
           "titles": [
             "おさる"
           ],
-          "year": 9999,
+          "year": 1925,
           "occurrences": [
             {
               "rel_dir": "taisho_yonen_shoka/gappon_987580/6_02_osaru",
               "md_file": "taisho_yonen_shoka/gappon_987580/6_02_osaru/index.md",
-              "book_label": "taisho_yonen_shoka gappon_987580",
+              "book_label": "《大正幼年唱歌》 合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580）",
               "raw_title": "おさる",
-              "year": 9999
+              "year": 1925
             }
           ]
         }
@@ -485,14 +485,14 @@
           "titles": [
             "ピアノ"
           ],
-          "year": 9999,
+          "year": 1925,
           "occurrences": [
             {
               "rel_dir": "taisho_yonen_shoka/gappon_987580/1_06_piano",
               "md_file": "taisho_yonen_shoka/gappon_987580/1_06_piano/index.md",
-              "book_label": "taisho_yonen_shoka gappon_987580",
+              "book_label": "《大正幼年唱歌》 合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580）",
               "raw_title": "ピアノ",
-              "year": 9999
+              "year": 1925
             }
           ]
         }
@@ -563,19 +563,72 @@
           "titles": [
             "三羽の雀"
           ],
-          "year": 9999,
+          "year": 1925,
           "occurrences": [
             {
               "rel_dir": "taisho_yonen_shoka/gappon_987580/11_02_sanba_no_suzume",
               "md_file": "taisho_yonen_shoka/gappon_987580/11_02_sanba_no_suzume/index.md",
-              "book_label": "taisho_yonen_shoka gappon_987580",
+              "book_label": "《大正幼年唱歌》 合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580）",
               "raw_title": "三羽の雀",
-              "year": 9999
+              "year": 1925
             }
           ]
         }
       ],
       "id": "012_p235_sanba_no_suzume"
+    },
+    {
+      "versions": [
+        {
+          "id": "kyoyusho_shoka_1935/3_03_kabin_no_hana",
+          "lyrics": "これごらんなさいきれいないろよおうちのおにはにそだてたおはな",
+          "titles": [
+            "花瓶の花"
+          ],
+          "year": 1925,
+          "occurrences": [
+            {
+              "rel_dir": "taisho_yonen_shoka/gappon_987580/11_04_kabin_no_hana",
+              "md_file": "taisho_yonen_shoka/gappon_987580/11_04_kabin_no_hana/index.md",
+              "book_label": "《大正幼年唱歌》 合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580）",
+              "raw_title": "花瓶の花",
+              "year": 1925
+            },
+            {
+              "rel_dir": "shintei_jido_shoka/grade_3_2020.006.0847.0003/4_02_kabin_no_hana",
+              "md_file": "shintei_jido_shoka/grade_3_2020.006.0847.0003/4_02_kabin_no_hana/index.md",
+              "book_label": "《新定兒童唱歌》尋常科第三學年用（2020.006.0847.0003）",
+              "raw_title": "花瓶の花",
+              "year": 1934
+            },
+            {
+              "rel_dir": "kyoyusho_shoka_1935/3_03_kabin_no_hana",
+              "md_file": "kyoyusho_shoka_1935/3_03_kabin_no_hana/index.md",
+              "book_label": "《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）",
+              "raw_title": "花瓶の花",
+              "year": 1935
+            }
+          ]
+        },
+        {
+          "id": "kyoyusho_shoka_1935/5_06_ichinichi_no_owari",
+          "lyrics": "ほしかげさやかにしずかにふけぬつどひのよろこびうたふほうれし",
+          "titles": [
+            "一日の終"
+          ],
+          "year": 1935,
+          "occurrences": [
+            {
+              "rel_dir": "kyoyusho_shoka_1935/5_06_ichinichi_no_owari",
+              "md_file": "kyoyusho_shoka_1935/5_06_ichinichi_no_owari/index.md",
+              "book_label": "《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）",
+              "raw_title": "一日の終",
+              "year": 1935
+            }
+          ]
+        }
+      ],
+      "id": "013_11_04_kabin_no_hana"
     },
     {
       "versions": [
@@ -621,60 +674,7 @@
           ]
         }
       ],
-      "id": "013_1_2_05_yamato_damashii"
-    },
-    {
-      "versions": [
-        {
-          "id": "kyoyusho_shoka_1935/3_03_kabin_no_hana",
-          "lyrics": "これごらんなさいきれいないろよおうちのおにはにそだてたおはな",
-          "titles": [
-            "花瓶の花"
-          ],
-          "year": 1934,
-          "occurrences": [
-            {
-              "rel_dir": "shintei_jido_shoka/grade_3_2020.006.0847.0003/4_02_kabin_no_hana",
-              "md_file": "shintei_jido_shoka/grade_3_2020.006.0847.0003/4_02_kabin_no_hana/index.md",
-              "book_label": "《新定兒童唱歌》尋常科第三學年用（2020.006.0847.0003）",
-              "raw_title": "花瓶の花",
-              "year": 1934
-            },
-            {
-              "rel_dir": "kyoyusho_shoka_1935/3_03_kabin_no_hana",
-              "md_file": "kyoyusho_shoka_1935/3_03_kabin_no_hana/index.md",
-              "book_label": "《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）",
-              "raw_title": "花瓶の花",
-              "year": 1935
-            },
-            {
-              "rel_dir": "taisho_yonen_shoka/gappon_987580/11_04_kabin_no_hana",
-              "md_file": "taisho_yonen_shoka/gappon_987580/11_04_kabin_no_hana/index.md",
-              "book_label": "taisho_yonen_shoka gappon_987580",
-              "raw_title": "花瓶の花",
-              "year": 9999
-            }
-          ]
-        },
-        {
-          "id": "kyoyusho_shoka_1935/5_06_ichinichi_no_owari",
-          "lyrics": "ほしかげさやかにしずかにふけぬつどひのよろこびうたふほうれし",
-          "titles": [
-            "一日の終"
-          ],
-          "year": 1935,
-          "occurrences": [
-            {
-              "rel_dir": "kyoyusho_shoka_1935/5_06_ichinichi_no_owari",
-              "md_file": "kyoyusho_shoka_1935/5_06_ichinichi_no_owari/index.md",
-              "book_label": "《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）",
-              "raw_title": "一日の終",
-              "year": 1935
-            }
-          ]
-        }
-      ],
-      "id": "014_4_02_kabin_no_hana"
+      "id": "014_1_2_05_yamato_damashii"
     },
     {
       "versions": [

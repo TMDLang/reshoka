@@ -4,7 +4,7 @@ song_title: "虹"
 song_id: "taisho_yonen_shoka_gappon_987580_6_03_niji"
 collection: "taisho_yonen_shoka"
 volume: "gappon_987580"
-description: "〈虹〉收錄於日治時期臺灣《大正幼年唱歌》（合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580））（作曲：小松耕輔），調號拍號：F 3/4。提供原曲伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：一、虹が出た、　虹が出た。 あれ、　あれ、　きれい、…"
+description: "〈虹〉收錄於日治時期臺灣《大正幼年唱歌》（合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580））（作曲：小松耕輔），調號拍號：F 3/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：一、虹が出た、　虹が出た。 あれ、　あれ、　きれい、…"
 keywords: "虹, 大正幼年唱歌, 合本（第一～十二集）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 小松耕輔"
 schema_type: "MusicComposition"
 is_part_of: "《大正幼年唱歌》 合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580）"
@@ -19,17 +19,18 @@ image:
   - file: "P068.jpg"
 audio:
   - id: "niji"
-    label: "原曲伴奏版"
+    label: "鋼琴伴奏版"
     file: "niji.mp3"
 tmd_source:
   - "niji.tmd"
+  - "niji_piano.tmd"
 ---
 
 # 虹
 
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
-- **原曲伴奏版**：<br><audio controls src="niji.mp3"></audio>
+- **鋼琴伴奏版**：<br><audio controls src="niji.mp3"></audio>
 
 - 作曲：小松耕輔
 - 出處：小松耕輔・梁田貞・葛原𦱳共編《大正幼年唱歌》合本（大正十四年／1925年11月，東京目黑書店，NDL PID 987580）第六集 第3曲（掃描 P068.jpg）
@@ -64,6 +65,7 @@ tmd_source:
 ## TMD 檔案連結
 
 - [主旋律 TMD 檔案](niji.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqScwszsiPr8zPS82LB7KyE5Xgysryc0pzU63SEwsK8vPiLS3MTS0MELLF-aVFyalWxfl56Un5-dnoEvEFiempVgEGZhYImYKi_LLUvMQ8oLaCosy8ktSU-JLUihKEgtSyzJRUkHRxcmJefFlqUWZaZmoKkotSi4pBroZaUVKUmFecXJRZAPIKQlV6al5RqlVKfmU-Qiy_KDM9E-5dIC5PjM9NzMzLScxDMj-_qCQjP70osSCj0iojs7gEqCs5MSc-OzEPKVhKMlKBoZKXWFJalIouWp6aCGQUKXFpaSm8mLlTQUuLS9FWwdDAgMveVsGNy8ZY38QOpOVp-64XM6e-3zPr6Yb-Z3P3vWiY-mLPlMfNu58tanw-ZcOLTfOA7BcTZz_tm_9h2cbNT1s3Pt--4nFD19Mly5-tXfx0556nO7c8nbLx2dqexw3dTyd0PJuz5v2eDqhsb-PT2bOBCt7v6Te0NDIFsgwNn83peL-n59ncjU92rXk-e93L3ROfzd7xdNd0oKCfi49CgKeLAiR-3-_pfL5mzdPWtS9ntykAWcbPZm8CGv2sr_lZf78CKDr1sgrSgarAPn-ydw5YHsUbSlxc-loKttQCXAoKCsBwALr3xeb2Fyu6XnS0A_39YuW8p60rnk1rBzoO1Qf4gwnkJ3Tf9UCMf7mgUcHsUcNkc1BIYfgX6EmQS16s2v-sYTnIDd29L2bOB4o-bp4BFHyyoxMo8nTtBKB73BSADgCKAc0BxrcCUBxkR-sKBWMjBWBAPV_fADQP4a3nezc9nQBUghKICpCg5QIpe9wwAaIS4u_HDRNBok92NDxuaAQmsseNPcDk9LhxPpD7uKEBVaQJYgBQacPjxqbHTcCQAClCZfeC2I0tQC5C9ZMdzS86Nz1uXAf0C0hF4yqIwRA9QMHnK4E2rEaxgbBjwA7fBTLk-b6-x43THzeBbIUpXAeyEcXArUsg0i_nToIydoOdhexSML8VqBvhkcZVT3dse9zYDfNg9-PGiY8b14MsBAki2UDAGZQnXyhQ0NLn4vIFFjhWAZmJefkONQY11SALFGwstOzAjBoF03gFXTA0AzGQ-IYKYL4RiIJAMB9MgaABmA80xcewRuFxczdU-HHTDrC6x01rYCLN7VCR_TiMilcAIrBRRkBljW0wjY1LIBob--Ei06FGteA3Cuo5Y5gwmIHkGajnTOnvudVwr8yAem4dXATkKZBRvUR5zgQmDGYgeRY95qB8cAQjjIV5rmkR3CsgT2EXWYshAooaVMPA3muCewYUZigiTZOgIjDv4fIwzIPUSppdcMeDWMiOf9wM8hhITR8Oo9BiD5bsIE7GLgKLTyolTag8WBhL7K2Ce2U21HOIuIJ6F0_yRYs9eMw09aB7rxFkEUgEHpqNm6EiMONRYw-e3MDRhuRhsE8xPAShMGMPiwf3wUVWonmQQOzBw6FxItTp6-Ei0IIFzTMYRsGSJkwYzMDMewNQsFCv1DTD5TnSYm6QlZq1XFy6dgqg2jDaxzBWAc42ArGVuQA)]
+- [鋼琴伴奏 TMD 檔案](niji_piano.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqScwszsiPr8zPS82LB7KyE5Xgysryc0pzU63SEwsK8vPiLS3MTS0MELLF-aVFyalWxfl56Un5-dnoEvEFiempVgEGZhYImYKi_LLUvMQ8oLaCosy8ktSU-JLUihKEgtSyzJRUkHRicnJ-bkFiXmZuah6SfFlqUTHI1VArSooS84qTizILQF5BqEpPzStKtUrJr8xHiOUXZaZnwr0LxOWJ8bmJmXk5iXkpyKpKMvLTixILMiqtMjKLS4C6khNz4rMT85CCpSQjFRgqeYklpUWp6KLlqYlARpESl5aWwouZO9_v6XjZvef5hC1P9mx5urT_eWfH-z2dClpaXIq2CoYGBlz2tgpuXDbG-iZ2IHOetu96MXPq-z2znm7ofzZ334uGqS_2THncvPvZosbnUza82DQPyH4xcfbTvvkflm3c_LR14_PtKx43dD1dsvzZ2sVPd-55unPL0ykbn63tedzQ_XRCx7M5a4D2Q2V7G5_Ong1U8H5Pv6GlkSmQZWj4bA7QOT3P5m58smvN89nrXu6e-Gz2jqe7pgMF_Vx8FAI8XRQgkQ509PM1a562rn05u00ByDJ-NnsT0Ohnfc3P-vsVQHGsl1WQDlQFDo4ne-eA5VG8ocTFpa-lYEstwKWgoAAMB6B7X2xuf7Gi60VHO9DfL1bOe9q64tm0dqDjUH2AP5hAfkL3XQ_E-JcLGhXMHjVMNgeFFIZ_gZ4EueTFqv3PGpaD3NDd-2LmfKDo4-YZQMEnOzqBIk_XTgC6x00B6ACgGNAcYHwrAMVBdrSuUDA2UgAG1PP1DUDzEN56vnfT0wlAJSiBqAAJWi6QsscNEyAqIf5-3DARJPpkR8PjhkZgynvc2ANMTo8b5wO5jxsaUEWaIAYAlTY8bmx63AQMCZAiVHYviN3YAuQiVD_Z0fyic9PjxnVAv4BUNK6CGAzRAxR8vhJow2oUGwg7BuzwXSBDnu_re9w4_XETyFaYwnUgG1EM3LoEIv1y7iQoYzfYWcguBfNbgboRHmlc9XTHtseN3TAPdj9unPi4cT3IQpAgkg0EnEF58oUCBS19Li5fYClkFZCZmJcf5OFQY1BTDbJCwcZCyw7MAOYaQ10TkEoQr0bBNF5BFwzNQAwkvqECmG8EoiAQzAdTIGgA5oNN8TGsUXjc3A2VeNy0A6zycdMamEhzO1RkPw7D4hWACGqYEVBhYxtMa-MSiNbGfrjIdKhhLfgNg3nXVNcC4V1jmCIwA8l7UO-aDox3V8M9NwPq3XVwEZA3QYb1EuddS11DI4R_TWCqwAwk_6NHL5QPTgUIWxD-bVoE9x3In9hF1mKIgGIP3Tiwj5vg_gMFJKpIF1QE5mNcYQD3s6GxrqEZLdI0yCUQD0HdBPfQ42aQZ0Fq-nAYhhHJsPQK8QZ2EVi0E4hkQ3NdIwMyUjVUHiyMNZZXwV0EYqHGKTQI8KR8jFiGx2BTD7qXG6EWgGMbIrIZKgKzAC2WjQx1jZBKLnhSBUcvUiCAfY_hSQiFLZaxeHof3NMr0TxNMJbhodM4Eeqd9XARaMmF5kEMw-AeNtU1Qiq74LEIZmDm5QEqu6hYVBtZ6gKbL4gYxuVhUmN40BXWtcj1tA9yPW0CraeBvotXiDaMVYg2iY9F4gExqEAD8kyB4mACiW8AdShO9WAuihyUg9BpAlIMshS_zWAumtoBcTmYg-F2FBUQu_B7G6fRRAcXCVYC41_XTgGUBKJ9gEJwthGIrcwFAA)]
 
 ## 分析
 

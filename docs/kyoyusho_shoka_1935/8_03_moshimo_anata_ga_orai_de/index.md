@@ -4,16 +4,16 @@ song_title: "若しもあなたが往來で"
 song_id: "kyoyusho_shoka_1935_kyoyusho_shoka_1935_8_03_moshimo_anata_ga_orai_de"
 collection: "kyoyusho_shoka_1935"
 volume: "kyoyusho_shoka_1935"
-description: "〈若しもあなたが往來で〉收錄於日治時期臺灣《教育所用 唱歌教材集》（昭和十年版・蕃地教育所用（國臺圖 0725 148））（詞：上村吐月、曲：高梨寛之助），調號拍號：F 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：三　若しもあなたが往來で （一）…"
-keywords: "若しもあなたが往來で, 教育所用 唱歌教材集, 昭和十年（全一冊）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 上村吐月, 高梨寛之助"
+description: "〈若しもあなたが往來で〉收錄於日治時期臺灣《教育所用 唱歌教材集》（昭和十年版・蕃地教育所用（國臺圖 0725 148））（lyricist: 上村吐月、composer: 高梨寛之助、詞：上村吐月、曲：高梨寛之助），調號拍號：F 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：三　若しもあなたが往來で （一）…"
+keywords: "若しもあなたが往來で, 教育所用 唱歌教材集, 昭和十年（全一冊）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, lyricist: 上村吐月, composer: 高梨寛之助, 上村吐月, 高梨寛之助"
 schema_type: "MusicComposition"
 is_part_of: "《教育所用 唱歌教材集》 昭和十年版・蕃地教育所用（國臺圖 0725 148）"
 credits:
+  - "lyricist: 上村吐月"
+  - "composer: 高梨寛之助"
   - "詞：上村吐月"
   - "曲：高梨寛之助"
 sources:
-  - "lyricist: 上村吐月"
-  - "composer: 高梨寛之助"
   - "臺灣總督府警務局《教育所用 唱歌教材集》（昭和十年，索書號 0725 148）"
 musical_key: "F"
 meter: "4/4"
@@ -40,10 +40,10 @@ tmd_source:
 - **鋼琴伴奏版**：<br><audio controls src="moshimo_anata_ga_orai_de.mp3"></audio>
 - **NEUTRINO 歌聲合成版**：<br><audio controls src="moshimo_anata_ga_orai_de_neutrino.mp3"></audio>
 
-- 詞：上村吐月
-- 曲：高梨寛之助
 - lyricist: 上村吐月
 - composer: 高梨寛之助
+- 詞：上村吐月
+- 曲：高梨寛之助
 - 臺灣總督府警務局《教育所用 唱歌教材集》（昭和十年，索書號 0725 148）
 
 ## 說明

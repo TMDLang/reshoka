@@ -6,11 +6,11 @@
 ~ "tag: volume:2"
 ~ "tag: source:utanohon_ge"
 ~ "tag: source_page:P027-P028"
-~ "tag: provenance:taiwan_governor_general"
-~ "tag: evidence:primary_document"
-~ "tag: version:vocal"
+~ "tag: provenance:printed_text"
+~ "tag: evidence:scan_verified"
+~ "tag: version:source_transcription"
 ~ "tag: orthography:historical_kana"
-~ "tag: theme:birds"
+~ "tag: theme:animal"
 ** かあれん（加令／八哥） **
 != 104
 ?= F

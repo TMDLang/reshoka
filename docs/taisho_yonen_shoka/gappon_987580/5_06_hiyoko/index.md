@@ -4,7 +4,7 @@ song_title: "ひよこ"
 song_id: "taisho_yonen_shoka_gappon_987580_5_06_hiyoko"
 collection: "taisho_yonen_shoka"
 volume: "gappon_987580"
-description: "〈ひよこ〉收錄於日治時期臺灣《大正幼年唱歌》（合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580））（作曲：梁田貞），調號拍號：B, 2/4。提供原曲伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：雛子 一、ひよこ、ひよこ、ピヨピヨないて、…"
+description: "〈ひよこ〉收錄於日治時期臺灣《大正幼年唱歌》（合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580））（作曲：梁田貞），調號拍號：B, 2/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：雛子 一、ひよこ、ひよこ、ピヨピヨないて、…"
 keywords: "ひよこ, 大正幼年唱歌, 合本（第一～十二集）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 梁田貞"
 schema_type: "MusicComposition"
 is_part_of: "《大正幼年唱歌》 合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580）"
@@ -19,17 +19,18 @@ image:
   - file: "P059.jpg"
 audio:
   - id: "hiyoko"
-    label: "原曲伴奏版"
+    label: "鋼琴伴奏版"
     file: "hiyoko.mp3"
 tmd_source:
   - "hiyoko.tmd"
+  - "hiyoko_piano.tmd"
 ---
 
 # ひよこ
 
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
-- **原曲伴奏版**：<br><audio controls src="hiyoko.mp3"></audio>
+- **鋼琴伴奏版**：<br><audio controls src="hiyoko.mp3"></audio>
 
 - 作曲：梁田貞
 - 出處：小松耕輔・梁田貞・葛原𦱳共編《大正幼年唱歌》合本（大正十四年／1925年11月，東京目黑書店，NDL PID 987580）第五集 第6曲（掃描 P059.jpg）
@@ -65,6 +66,7 @@ tmd_source:
 ## TMD 檔案連結
 
 - [主旋律 TMD 檔案](hiyoko.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqScwszsiPr8zPS82LB7KyE5Xgysryc0pzU63SEwsK8vPiLS3MTS0MELLF-aVFyalWxfl56Un5-dnoEvEFiempVgEGppYImYKi_LLUvMQ8oLaCosy8ktSU-JLUihKEgtSyzJRUkHRxcmJefFlqUWZaZmoKkotSi4pBroZaUVKUmFecXJRZAPIKQlV6al5RqlVKfmU-Qiy_KDM9E-5dIC5PjM9NzMzLScxDMj-_qCQjP70osSCj0iojs7gEqCs5MSc-OzEPKVhKMlKBoZKYl5mbmIMumpaYm5lTqcSlpaXwuHHT46aOx42TFbS0uBRtFQwNDLjsbRWcdLhsjPRN7EAan7bvejFz6vs9s55u6H82d9-Lhqkv9kx53Lz72aLG51M2vNg0D8h-MXH20775H5Zt3Py0dePz7SseN3Q9XbL82drFT3fuebpzy9MpG5-t7Xnc0P10QsezOWve7-mAyvY2Pp09G6jg_Z5-Q0sjUyDL0PDZnI73e3qezd34ZNea57PXvdw98dnsHU93TQcK-rn4KAR4uihAYvn9ns7na9Y82TXl5ew2BSDL7NnsTUCjn_U1P-vvVwBFql5WQTpQFdj_T_bOAcvPgrtbiYtLX0vBllqAS0FBARgIQMe-2Nz-YkXXi452oKdfrJz3tHXFs2ntQJehOh9_GIE8hO61HojxLxc0KhgaPWqYbGgMCigM7wL9CHLLi1X7nzUsB7miu_fFzPlA0Rfruh43rwWKP9nVAxR8unYC0FFOumk5iSUKuYlZ-UVA44CxDrKodQXQCgVgjD9f3wA0EuG353s3PZ3QixyMkIAFq2ia-WLFbpAc2N9Ad75c2AOUftzQ8xIYzWsnPG4A6ux5tqLpxdo5yLLwVAhWMBuuHaRxCTBMep9Nb3y2ecXTxnag3c-bdoG0NE1EMw1qVBMw8fU-bmjiArnoccMEiLMhRj5umAgShTgGrODJjobHDY1I9qOym4EJfQWUbFz1uLHlceMyoDhIJwi8WLYKGIKPG7seN7UAQ-lx47rHjfseN65_3NT1uHE5yACgSU29IMMaN4MNALoPHJggAPQaSHfTRJDWpknPuveBDQNaD_QX0LCtQAOIUAPxKTBK8XkEzm7sAXr5-b69YGPWg8xAeOfpvMXPFuwEy3Q_bgQ6ey3EU0-XTAMLzn3cuAIsAvLai_3bwYL7gAaDBTdB0hPQEjB3Ndi_S4ABBjMeJTTRAhfoC6AKyjMhFCho6XNx-QJLTquAzMS8fIcag5pqLhtDMy07oDU1CkYKCroKKCQE4ZMxRhIzBJNm8RAZUzCNTBpA9HD5GNYAfT0JxAF6Ekw1bUY2lIDkFGRJFB5ItguiZwlEuA1ExcMsNgIqaNwEUdABpoBFPLLZJEsCUw5MtgXCXwih1iNbDA5eSMBAELaggoQTRAwiAgxemAyQARGDiACjBEwjkyjB27QKYdnjZmhg9MHCaB5cph-IwUofN7fDZMFBCRZaCwv8x81g3yKF7xqI8ErM8AVlEiAfakbjWgi1DhZMc5Ec1giJw8blMMl9MBlgIINyZyModoG5BiYPcWojxD-NyzDCGB5ecAQJG5gMPKThCDVe4NGAJAOJKxQ90DCGBRRSSIOTCFIKXvu4eSo8MMCIfI2Q8IUkeFTN8MSPnBlQfUmmPq5aLi5dOwVQoRHtYxirAGcbgdjKXAA)]
+- [鋼琴伴奏 TMD 檔案](hiyoko_piano.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqScwszsiPr8zPS82LB7KyE5Xgysryc0pzU63SEwsK8vPiLS3MTS0MELLF-aVFyalWxfl56Un5-dnoEvEFiempVgEGppYImYKi_LLUvMQ8oLaCosy8ktSU-JLUihKEgtSyzJRUkHRicnJ-bkFiXmZuah6SfFlqUTHI1VArSooS84qTizILQF5BqEpPzStKtUrJr8xHiOUXZaZnwr0LxOWJ8bmJmXk5iXkpyKpKMvLTixILMiqtMjKLS4C6khNz4rMT85CCpSQjFRgqILcl5qCLpiXmZuZUKnFpaSk8btz0uKnjcePk93s6XnbveT5hy5M9W54u7X_e2fF-T6eClhaXoq2CoYEBl72tgpMOl42RvokdyLSn7btezJz6fs-spxv6n83d96Jh6os9Ux437362qPH5lA0vNs0Dsl9MnP20b_6HZRs3P23d-Hz7iscNXU-XLH-2dvHTnXue7tzydMrGZ2t7Hjd0P53Q8WzOGqADoLK9jU9nzwYqeL-n39DSyBTIMjR8Ngfonp5nczc-2bXm-ex1L3dPfDZ7x9Nd04GCfi4-CgGeLgqQqAe6-vmaNU92TXk5u00ByDJ7NnsT0Ohnfc3P-vsVQDGtl1WQDlQFDpQne-eA5WfB3a3ExaWvpWBLLcCloKAADASgY19sbn-xoutFRzvQ0y9WznvauuLZtHagy1Cdjz-MQB5C91oPxPiXCxoVDI0eNUw2NAYFFIZ3gX4EueXFqv3PGpaDXNHd-2LmfKDoi3Vdj5vXAsWf7OoBCj5dOwHoKCfdtJzEEoXcxKz8IqBxwFgHWdS6AmiFAjDGn69vABqJ8NvzvZueTuhFDkZIwIJVNM18sWI3SA7sb6A7Xy7sAUo_buh5CYzmtRMeNwB19jxb0fRi7RxkWXjSBCuYDdcO0rgEGCa9z6Y3Ptu84mljO9Du5027QFqaJqKZBjWqCZj4eh83NHGBXPS4YQLE2RAjHzdMBIlCHANW8GRHw-OGRiT7UdnNwIS-Ako2rnrc2PK4cRlQHKQTBF4sWwUMwceNXY-bWoCh9Lhx3ePGfY8b1z9u6nrcuBxkANCkpl6QYY2bwQYA3QcOTBAAeg2ku2kiSGvTpGfd-8CGAa0H-gto2FagAUSogfgUGKX4PAJnN_YAvfx8316wMetBZiC883Te4mcLdoJluh83Ap29FuKpp0umgQXnPm5cARYBee3F_u1gwX1Ag8GCmyDpCVzAALmrwf5dAgwwmPEooYkWuEBfAFVQngmhQEFLn4vLF1icWgVkJublB3k41BjUVIMdYmNopmUHZgEzv6GuCUgpiFejYKSgC8cgiE3EGMozBGKzeLCQKYhCEAYgQbCJPoY1QD9PAvKBPgSRTZvh5uAWn4IQR2KDZLrAapeAxdqAJNh6iE1GQPnGTWD5DhDZOBlhItHiwLQBlWkB8xaC5fvhNsECzVTXAhFo4EAAQfQQAQcHWADMBQYdRBRIgQXAXGAQgygEgRZ6Taugpj9uhvi7DxoW86Ci64EYpOZxcztUBhRaIP5aaLg-bgb5DRF-a8BiK7GEHyjNw6xrXAsm10EDZC5cHBwxjcuh4vsgosBABJcN4PhqXA2VBLurcTGYXIYRipa6wAIWHozQwIFAcEhAxaBhCYs1eHBDAxguBgp-uDKkAIQEB9T14OBEJL61j5tA7kKYTppyRNCBEypcGzzBIpIvkhXEq-WqRc7DPsh52ASahUFpLV4h2jQ-FpVpCGKaoIlCdZgg5MDKDNGZGDqwK0MyB8wEi4LcrGunAHJ2tI9hrAKcbQRiK3MBAA)]
 
 ## 分析
 

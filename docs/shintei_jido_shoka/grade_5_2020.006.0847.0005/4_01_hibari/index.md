@@ -4,13 +4,14 @@ song_title: "雲雀"
 song_id: "shintei_jido_shoka_grade_5_2020.006.0847.0005_4_01_hibari"
 collection: "shintei_jido_shoka"
 volume: "grade_5_2020.006.0847.0005"
-description: "〈雲雀〉收錄於日治時期臺灣《新定兒童唱歌》（尋常科 第五學年用（臺史博 2020.006.0847.0005）），調號拍號：C 3/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：一　霞（かす）む空（そら）に、揚（あが）る雲雀（ひばり）、 おもしろ。…"
-keywords: "雲雀, 新定兒童唱歌, 尋常科 第五學年, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD"
+description: "〈雲雀〉收錄於日治時期臺灣《新定兒童唱歌》（尋常科 第五學年用（臺史博 2020.006.0847.0005））（composer: 民歌（獨）），調號拍號：C 3/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：一　霞（かす）む空（そら）に、揚（あが）る雲雀（ひばり）、 おもしろ。…"
+keywords: "雲雀, 新定兒童唱歌, 尋常科 第五學年, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, composer: 民歌（獨）"
 schema_type: "MusicComposition"
 is_part_of: "《新定兒童唱歌》 尋常科 第五學年用（臺史博 2020.006.0847.0005）"
+credits:
+  - "composer: 民歌（獨）"
 sources:
   - "lyrics: 桑田春風"
-  - "composer: 民歌（獨）"
   - "臺灣教育會公認《新定兒童唱歌》尋常科第五學年用（2020.006.0847.0005）"
 musical_key: "C"
 meter: "3/4"
@@ -36,8 +37,8 @@ tmd_source:
 - **鋼琴伴奏版**：<br><audio controls src="hibari.mp3"></audio>
 - **NEUTRINO 歌聲合成版**：<br><audio controls src="hibari_neutrino.mp3"></audio>
 
-- lyrics: 桑田春風
 - composer: 民歌（獨）
+- lyrics: 桑田春風
 - 臺灣教育會公認《新定兒童唱歌》尋常科第五學年用（2020.006.0847.0005）
 
 ## 說明

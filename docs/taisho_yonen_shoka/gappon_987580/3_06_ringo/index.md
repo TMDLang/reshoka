@@ -4,7 +4,7 @@ song_title: "林檎"
 song_id: "taisho_yonen_shoka_gappon_987580_3_06_ringo"
 collection: "taisho_yonen_shoka"
 volume: "gappon_987580"
-description: "〈林檎〉收錄於日治時期臺灣《大正幼年唱歌》（合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580））（作曲：梁田貞），調號拍號：C 2/4。提供原曲伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：林檎はきれい、赤くてきれい。 林檎は圓い、まる〱こえて、…"
+description: "〈林檎〉收錄於日治時期臺灣《大正幼年唱歌》（合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580））（作曲：梁田貞），調號拍號：C 2/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：林檎はきれい、赤くてきれい。 林檎は圓い、まる〱こえて、…"
 keywords: "林檎, 大正幼年唱歌, 合本（第一～十二集）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 梁田貞"
 schema_type: "MusicComposition"
 is_part_of: "《大正幼年唱歌》 合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580）"
@@ -19,17 +19,18 @@ image:
   - file: "P035.jpg"
 audio:
   - id: "ringo"
-    label: "原曲伴奏版"
+    label: "鋼琴伴奏版"
     file: "ringo.mp3"
 tmd_source:
   - "ringo.tmd"
+  - "ringo_piano.tmd"
 ---
 
 # 林檎
 
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
-- **原曲伴奏版**：<br><audio controls src="ringo.mp3"></audio>
+- **鋼琴伴奏版**：<br><audio controls src="ringo.mp3"></audio>
 
 - 作曲：梁田貞
 - 出處：小松耕輔・梁田貞・葛原𦱳共編《大正幼年唱歌》合本（大正十四年／1925年11月，東京目黑書店，NDL PID 987580）第三集 第6曲（掃描 P035.jpg）
@@ -66,6 +67,7 @@ tmd_source:
 ## TMD 檔案連結
 
 - [主旋律 TMD 檔案](ringo.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqScwszsiPr8zPS82LB7KyE5Xgysryc0pzU63SEwsK8vPiLS3MTS0MELLF-aVFyalWxfl56Un5-dnoEvEFiempVgEGxqYImYKi_LLUvMQ8oLaCosy8ktSU-JLUihKEgtSyzJRUkHRxcmJefFlqUWZaZmoKkotSi4pBroZaUVKUmFecXJRZAPIKQlV6al5RqlVKfmU-Qiy_KDM9E-5dIC5PjM9NzMzLScxDMj-_qCQjP70osSCj0iojs7gEqCs5MSc-OzEPKVhKMlKBoVIA1InkcohgWn4-0DQtLYVn86Y_W9WnoKXFpWirYGhgwGVvq-DMZWOkb2IH0vK0fdeLmVPf75n1dEP_s7n7XjRMfbFnyuPm3c8WNT6fsuHFpnlA9ouJs5_2zf-wbOPmp60bn29f8bih6-mS5c_WLn66c8_TnVueTtn4bG3P44bupxM6ns1Z835PB1S2t_Hp7NlABe_39BtaGpkCWYaGz-Z0vN_T82zuxie71jyfve7l7onPZu94ums6UNDPxUchwNNFARK97_d0Pl-z5smOzpez2xSALLNnszcBjX7W1_ysv18BFJt6WQXpQFVgnz_ZOwcsPwvubiUuLn0tBVtqAS4FBQVgIAAd-2Jz-4sVXS862oGefrFy3tPWFc-mtQNdhup8_GEE8hC613ogxr9c0KhgaPSoYbKhMSigMLwL9CPILS9W7X_WsBzkiu7eFzPnA0UfN_cDBZ_s6gGKPF07AegiZ4XcxKz8IqAxwNhWAAqDLGldoWBopgCM7efrG4DGIfz1fO-mpxOAShBBCAlULpCSxw0TIKognn7cMBEk-mRHw-OGRhALksoeN65_3Nj7uKnncWMLUOLF1iWPG_sfNy5DEmxCUf10zmSI0seN-x43dT9u2Pi4ESjSAdIDMRhhBooimHmNq180LUXR8Lhx6uPGtseN0yFCLybsfdy4EKx6A9iIyY-beoFGvNjb-bhxG8g9YI_sAsYNikfWPW4Cmg40Z_XzOfPAjlj1uLHr5cIpaF5AqKOqL54vB6pbD1YNlAZqXv64qQnIfdra_GzDYiD3ZWMX1P1A1ZQnbyhQ0NLn4vIFFkZWAZmJefkONQY11Vw2hmZadlw1CqYKumAIoo2BuEbBEMw3BNMGYBEjsIgRWATErgGrBOkAYbAaLh_DGoXHzaseN2-GGvi4aQuIbO4Ha3jctBYi2rwGyF4CZMVDxRdBVa8G4vVgFW1IOkDqQbJwHVw-RiC5rsdNk2EWNU4Bk-ug2lqgom1AvBphUeM-qPgSIO4Gs1ZBZbrAPIjYbrhFwMAxg1oBokFeBQZOHCR04sBikOCBBKEpOFBAQQQJHlhg4QweEAsePM3zoMEDCgak4EEWB7NBLIg_wfqbVsCDjDrB09QNZYNYEBmQScB0DCaXIQcPyJugVANLDbAAM8MMMKM4CAuhDJbgkMIHd1rAEwzo6epxM9Td-AKosQkaCiDfgqIA4jP84dALlekBskGhCAk_vCGEmbtgIYQQgagxQUo-oGQDwvAcCA2erY-bQKZDXLEdOXyaQEkZxG-E5ZjmCUihAOKvhSc5UIjBwwfMe9w8DTV8moDF2nyYVY3TwSQoQkCehSUgUD5aDnYKKDBBMpOgTpsMDSyIPCy4HzfOBZPb4FbVcnHp2imASqZoH8NYBTjbCMRW5gIA)]
+- [鋼琴伴奏 TMD 檔案](ringo_piano.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqScwszsiPr8zPS82LB7KyE5Xgysryc0pzU63SEwsK8vPiLS3MTS0MELLF-aVFyalWxfl56Un5-dnoEvEFiempVgEGxqYImYKi_LLUvMQ8oLaCosy8ktSU-JLUihKEgtSyzJRUkHRicnJ-bkFiXmZuah6SfFlqUTHI1VArSooS84qTizILQF5BqEpPzStKtUrJr8xHiOUXZaZnwr0LxOWJ8bmJmXk5iXkpyKpKMvLTixILMiqtMjKLS4C6khNz4rMT85CCpSQjFRgqBUCdSC6DCKbl5wNN09JSeDZv-rNVfe_3dLzs3vN8wpYne7Y8Xdr_vLPj_Z5OBS0tLkVbBUMDAy57WwVnLhsjfRM7kDlP23e9mDn1_Z5ZTzf0P5u770XD1Bd7pjxu3v1sUePzKRtebJoHZL-YOPtp3_wPyzZuftq68fn2FY8bup4uWf5s7eKnO_c83bnl6ZSNz9b2PG7ofjqh49mcNUD7obK9jU9nzwYqeL-n39DSyBTIMjR8NgfonJ5nczc-2bXm-ex1L3dPfDZ7x9Nd04GCfi4-CgGeLgqQOAc6-vmaNU92dL6c3aYAZJk9m70JaPSzvuZn_f0KoCjWyypIB6oCB8eTvXPA8rPg7lbi4tLXUrClFuBSUFAABgLQsS82t79Y0fWiox3o6Rcr5z1tXfFsWjvQZajOxx9GIA-he60HYvzLBY0KhkaPGiYbGoMCCsO7QD-C3PJi1f5nDctBrujufTFzPlD0cXM_UPDJrh6gyNO1E4AuclbITczKLwIaA4xtBaAwyJLWFQqGZgrA2H6-vgFoHMJfz_duejoBqAQRhJBA5QIpedwwAaIK4unHDRNBok92NDxuaASxIEnvceP6x429j5t6Hje2ACVebF3yuLH_ceMyJMEmFNVP50yGKH3cuO9xU_fjho2PG4EiHSA9EIMRZqAogpnXuPpF01IUDY8bpz5ubHvcOB0i9GLC3seNC8GqN4CNmPy4qRdoxIu9nY8bt4HcA_bILmDcoHhk3eMmoOlAc1Y_nzMP7IhVjxu7Xi6cguYFhDqq-uL5cqC69WDVQGmg5uWPm5qA3Ketzc82LAZyXzZ2Qd0PVE158oYCBS19Li5fYAllFZCZmJcf5OFQY1BTzWVjaKZlx1WjYKqgC4Yg2hiIaxQMwXxDMG0AFjECixiBRUDsGrBKkA4QBqvh8jGsUXjcvOpx82aogY-btoDI5vVgDY-b1kJEm9cA2UuArHio-CKo6tVADFL7uLkNSQdIPUgWroPLxwgk1_W4aTLMosYpYHIdVFsHVLQNiFcjLGrcBxVfDMTdYNYqqEwXmAcRA7EhFgEDxwxqBYgGeRUYOHGQ0IkDi0GCBxKEpuBAAQURJHhggUVc8DTPgwYPKBiQggdZHMwGsSD-BJn0uGkFPMioEzxN3VA2iAWRAZkETMlgchly8IC8CUo1sNQACzAzzAAzioOwEMpgCQ4pfHCnBTzBgJ6uHjdD3Y0vgBqboKEA8m0_3Gf4w6EXKtMDZLeA9UDdgDuEMHMXLIQQIhA1JkjJB5RsQBieA6HBs_dxE8h0iCu2I4dPEygpg_iNsBzTPAEpFED8tbAQAbKQwgfMe9w8DTV8moAF23yYVY3TwRaCggnkWZDXQaJLgHg5WAYUmCCZSVCnTYYGFkQeFtyPG-eCyW1wq2qRCyYfWMFkAi6XDOMVog1jQQkIxjCNRxcCKjMBCZqABBEsFK2m8RCFcEEs6sBCUAMxBbG4AORyXTsFkOOjfYACcLYRiK3MBQA)]
 
 ## 分析
 

@@ -4,15 +4,16 @@ song_title: "ちくおんき"
 song_id: "kyoyusho_shoka_1935_kyoyusho_shoka_1935_2_06_chikuonki"
 collection: "kyoyusho_shoka_1935"
 volume: "kyoyusho_shoka_1935"
-description: "〈ちくおんき〉收錄於日治時期臺灣《教育所用 唱歌教材集》（昭和十年版・蕃地教育所用（國臺圖 0725 148）），調號拍號：F 2/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。"
-keywords: "ちくおんき, 教育所用 唱歌教材集, 昭和十年（全一冊）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD"
+description: "〈ちくおんき〉收錄於日治時期臺灣《教育所用 唱歌教材集》（昭和十年版・蕃地教育所用（國臺圖 0725 148））（composer: 梁田貞），調號拍號：F 2/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。"
+keywords: "ちくおんき, 教育所用 唱歌教材集, 昭和十年（全一冊）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, composer: 梁田貞"
 schema_type: "MusicComposition"
 is_part_of: "《教育所用 唱歌教材集》 昭和十年版・蕃地教育所用（國臺圖 0725 148）"
+credits:
+  - "composer: 梁田貞"
 sources:
   - "source: 臺灣總督府警務局《教育所用 唱歌教材集》（昭和十年／1935，國臺圖 0725 148）第 49 頁"
   - "出處：大正時期童謠，葛原しげる作詞、梁田貞作曲（另載《大正幼年唱歌》）"
   - "lyrics: 葛原しげる"
-  - "composer: 梁田貞"
 musical_key: "F"
 meter: "2/4"
 tempo: "100"
@@ -37,10 +38,10 @@ tmd_source:
 - **鋼琴伴奏版**：<br><audio controls src="chikuonki.mp3"></audio>
 - **NEUTRINO 歌聲合成版**：<br><audio controls src="chikuonki_neutrino.mp3"></audio>
 
+- composer: 梁田貞
 - source: 臺灣總督府警務局《教育所用 唱歌教材集》（昭和十年／1935，國臺圖 0725 148）第 49 頁
 - 出處：大正時期童謠，葛原しげる作詞、梁田貞作曲（另載《大正幼年唱歌》）
 - lyrics: 葛原しげる
-- composer: 梁田貞
 
 ## 說明
 

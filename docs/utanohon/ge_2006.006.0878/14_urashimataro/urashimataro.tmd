@@ -5,11 +5,11 @@
 ~ "tag: volume:2"
 ~ "tag: source:utanohon_ge"
 ~ "tag: source_page:P037-P040"
-~ "tag: provenance:taiwan_governor_general"
-~ "tag: evidence:primary_document"
-~ "tag: version:vocal"
+~ "tag: provenance:printed_text"
+~ "tag: evidence:scan_verified"
+~ "tag: version:source_transcription"
 ~ "tag: orthography:historical_kana"
-~ "tag: theme:legend"
+~ "tag: theme:folklore"
 ** うらしま太郎（浦島太郎） **
 != 108
 ?= G

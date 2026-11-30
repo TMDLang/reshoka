@@ -4,14 +4,15 @@ song_title: "蓄音機"
 song_id: "shoka_kyozai_shu_1923_grade_3_4_45_chikuonki"
 collection: "shoka_kyozai_shu_1923"
 volume: "grade_3_4"
-description: "〈蓄音機〉收錄於日治時期臺灣《新編 小學校・公學校 唱歌教材集》（尋常科 第三、四學年（國臺圖 0725-41，pp. 122–221）），調號拍號：C 2/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。"
-keywords: "蓄音機, 新編 小學校・公學校 唱歌教材集, 尋常科 第三、四學年, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD"
+description: "〈蓄音機〉收錄於日治時期臺灣《新編 小學校・公學校 唱歌教材集》（尋常科 第三、四學年（國臺圖 0725-41，pp. 122–221））（composer: 梁田貞），調號拍號：C 2/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。"
+keywords: "蓄音機, 新編 小學校・公學校 唱歌教材集, 尋常科 第三、四學年, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, composer: 梁田貞"
 schema_type: "MusicComposition"
 is_part_of: "《新編 小學校・公學校 唱歌教材集》 尋常科 第三、四學年（國臺圖 0725-41，pp. 122–221）"
+credits:
+  - "composer: 梁田貞"
 sources:
   - "book: 新編 小學校・公學校 唱歌教材集（尋常科三・四學年用）"
   - "lyrics: 葛原しげる"
-  - "composer: 梁田貞"
   - "一條慎三郎 編《新編 小學校・公學校 唱歌教材集》（大正十二年十二月，索書號 0725-41）"
 musical_key: "C"
 meter: "2/4"
@@ -38,9 +39,9 @@ tmd_source:
 - **鋼琴伴奏版**：<br><audio controls src="chikuonki.mp3"></audio>
 - **NEUTRINO 歌聲合成版**：<br><audio controls src="chikuonki_neutrino.mp3"></audio>
 
+- composer: 梁田貞
 - book: 新編 小學校・公學校 唱歌教材集（尋常科三・四學年用）
 - lyrics: 葛原しげる
-- composer: 梁田貞
 - 一條慎三郎 編《新編 小學校・公學校 唱歌教材集》（大正十二年十二月，索書號 0725-41）
 
 ## 說明

@@ -47,8 +47,8 @@ image: "0_book_info/P344.jpg"
 | (33) | [**新入生を迎ふ（二部）**](33_shinnyusei_o_mukau/index.md) | — | `?=E,` `<4/4>` `!=88` | P417.jpg, P418.jpg |
 | (34) | [**小楠公**](34_sho_nanko/index.md) | — | `?=A` `<6/8>` `!=58` | P419.jpg, P420.jpg |
 | (35) | [**海（二部）**](35_umi/index.md) | — | `?=D` `<6/8>` `!=66` | P421.jpg, P422.jpg |
-| (36) | [**太田道灌**](36_ota_dokan/index.md) | — | `?=G` `<4/4>` `!=116` | P423.jpg, P424.jpg |
-| (37) | [**軍艦（二部）**](37_gunkan/index.md) | — | `?=G` `<3/4>` `!=92` | P425.jpg, P426.jpg |
-| (38) | [**卒業の歌**](38_sotsugyo_no_uta/index.md) | — | `?=E,` `<4/4>` `!=126` | P427.jpg, P428.jpg |
+| (36) | [**太田道灌**](36_ota_dokan/index.md) | lyricist: 旗野十一郎 / composer: 小山作之助 | `?=G` `<4/4>` `!=116` | P423.jpg, P424.jpg |
+| (37) | [**軍艦（二部）**](37_gunkan/index.md) | lyricist: 加藤義清 / composer: 鳥居忱 | `?=G` `<3/4>` `!=92` | P425.jpg, P426.jpg |
+| (38) | [**卒業の歌**](38_sotsugyo_no_uta/index.md) | lyricist: 蘆田惠之助 | `?=E,` `<4/4>` `!=126` | P427.jpg, P428.jpg |
 | (39) | [**淡水河**](39_tansuigawa/index.md) | — | `?=E,` `<6/8>` `!=63` | P429.jpg, P430.jpg |
 | (40) | [**夜の歸雁（二部）**](40_yoru_no_kigan/index.md) | — | `?=G` `<4/4>` `!=116` | P431.jpg, P432.jpg |

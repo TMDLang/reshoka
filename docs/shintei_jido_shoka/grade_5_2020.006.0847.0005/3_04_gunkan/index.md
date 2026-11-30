@@ -4,13 +4,14 @@ song_title: "軍艦"
 song_id: "shintei_jido_shoka_grade_5_2020.006.0847.0005_3_04_gunkan"
 collection: "shintei_jido_shoka"
 volume: "grade_5_2020.006.0847.0005"
-description: "〈軍艦〉收錄於日治時期臺灣《新定兒童唱歌》（尋常科 第五學年用（臺史博 2020.006.0847.0005）），調號拍號：G 3/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：1. 全曲共 14 小節（英國國歌 *God Save the King* 旋律）。第 7 至 14 小節（「復唱」）前…"
+description: "〈軍艦〉收錄於日治時期臺灣《新定兒童唱歌》（尋常科 第五學年用（臺史博 2020.006.0847.0005））（composer: 檢定唱歌集（英國國歌旋律・鳥居忱編）），調號拍號：G 3/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：1. 全曲共 14 小節（英國國歌 *God Save the King* 旋律）。第 7 至 14 小節（「復唱」）前…"
 keywords: "軍艦, 新定兒童唱歌, 尋常科 第五學年, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD"
 schema_type: "MusicComposition"
 is_part_of: "《新定兒童唱歌》 尋常科 第五學年用（臺史博 2020.006.0847.0005）"
+credits:
+  - "composer: 檢定唱歌集（英國國歌旋律・鳥居忱編）"
 sources:
   - "lyrics: 加藤義清"
-  - "composer: 檢定唱歌集（英國國歌旋律・鳥居忱編）"
   - "臺灣教育會公認《新定兒童唱歌》尋常科第五學年用（2020.006.0847.0005）"
 musical_key: "G"
 meter: "3/4"
@@ -36,8 +37,8 @@ tmd_source:
 - **鋼琴伴奏版**：<br><audio controls src="gunkan.mp3"></audio>
 - **NEUTRINO 歌聲合成版**：<br><audio controls src="gunkan_neutrino.mp3"></audio>
 
-- lyrics: 加藤義清
 - composer: 檢定唱歌集（英國國歌旋律・鳥居忱編）
+- lyrics: 加藤義清
 - 臺灣教育會公認《新定兒童唱歌》尋常科第五學年用（2020.006.0847.0005）
 
 ## 說明

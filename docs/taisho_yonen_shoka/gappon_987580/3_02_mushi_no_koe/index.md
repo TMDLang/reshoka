@@ -4,7 +4,7 @@ song_title: "虫のこゑ"
 song_id: "taisho_yonen_shoka_gappon_987580_3_02_mushi_no_koe"
 collection: "taisho_yonen_shoka"
 volume: "gappon_987580"
-description: "〈虫のこゑ〉收錄於日治時期臺灣《大正幼年唱歌》（合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580））（作曲：小松耕輔），調號拍號：C 2/4。提供原曲伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：リン、リン、チリリン、虫がなく。 松虫、鈴虫、涼しいこゑで、…"
+description: "〈虫のこゑ〉收錄於日治時期臺灣《大正幼年唱歌》（合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580））（作曲：小松耕輔），調號拍號：C 2/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：リン、リン、チリリン、虫がなく。 松虫、鈴虫、涼しいこゑで、…"
 keywords: "虫のこゑ, 大正幼年唱歌, 合本（第一～十二集）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 小松耕輔"
 schema_type: "MusicComposition"
 is_part_of: "《大正幼年唱歌》 合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580）"
@@ -19,17 +19,18 @@ image:
   - file: "P031.jpg"
 audio:
   - id: "mushi_no_koe"
-    label: "原曲伴奏版"
+    label: "鋼琴伴奏版"
     file: "mushi_no_koe.mp3"
 tmd_source:
   - "mushi_no_koe.tmd"
+  - "mushi_no_koe_piano.tmd"
 ---
 
 # 虫のこゑ
 
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
-- **原曲伴奏版**：<br><audio controls src="mushi_no_koe.mp3"></audio>
+- **鋼琴伴奏版**：<br><audio controls src="mushi_no_koe.mp3"></audio>
 
 - 作曲：小松耕輔
 - 出處：小松耕輔・梁田貞・葛原𦱳共編《大正幼年唱歌》合本（大正十四年／1925年11月，東京目黑書店，NDL PID 987580）第三集 第2曲（掃描 P031.jpg）
@@ -59,6 +60,7 @@ tmd_source:
 ## TMD 檔案連結
 
 - [主旋律 TMD 檔案](mushi_no_koe.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqScwszsiPr8zPS82LB7KyE5Xgysryc0pzU63SEwsK8vPiLS3MTS0MELLF-aVFyalWxfl56Un5-dnoEvEFiempVgEGxoYImYKi_LLUvMQ8oLaCosy8ktSU-JLUihKEgtSyzJRUkHRxcmJefFlqUWZaZmoKkotSi4pBroZaUVKUmFecXJRZAPIKQlV6al5RqlVKfmU-Qiy_KDM9E-5dIC5PjM9NzMzLScxDMj-_qCQjP70osSCj0iojs7gEqCs5MSc-OzEPKVhKMlKBoZKYl5mbmIMumpdYUlqUqsSlpaXwYubqx43rHjdOftw0UUFLi0vRVsHQwIDL3lbBmcvGSN_EDqT1afuuFzOnvt8z6-mG_mdz971omPpiz5THzbufLWp8PmXDi03zgOwXE2c_7Zv_YdnGzU9bNz7fvuJxQ9fTJcufrV38dOeepzu3PJ2y8dnanscN3U8ndDybs-b9ng6obG_j09mzgQre7-k3tDQyBbIMDZ_N6Xi_p-fZ3I1Pdq15Pnvdy90Tn83e8XTXdKCgn4uPQoCniwIknt_v6Xy-Zs2THZ0vZ7cpAFlGz2ZvAhr9rK_5WX-_Aiha9bIK0oGqwCHwZO8csDyKN5S4uPS1FGypBbgUFBSA4QB074vN7S9WdL3oaAf6-8XKeU9bVzyb1g50HKoP8AcTyE_ovuuBGP9yQaOCyaOGyaagkMLwL9CTIJe8WLX_WcNykBu6e1_MnA8UfdzcDxR8sqsHKPJ07QSge5wVfBOz8ouAxgCjG2R86woFQzMFYBg9X98ANArho-d7Nz2d0IsWfpBA5QKpetwwAaIQ4uPHDRPBos2rHjdvftzQiMSAsKFccBLsedy46nFj_-OGJpAekOlA0YbGlx1bIIxn2_Y8bpz-uLEFklQfNy4HCoKNb-x6umstMA2_6O0Eki_nbHrcOPNx45LHjcugKrBqxeEYsO2UpwIoUNDS5-LyBeZfq4DMxLx8hxqDmmouG0MzLTuuGgXDOAVdIDSKg7DMgBiHoClYzAxMGyOJQKABENZw-dSAAhosAPQIlA1igZQD_QiVWYUu09QAkWmcDsQ9YBZIHijT2I9kSTwQ1nABXQ1yEcgteJ1nBPGEgiGYBImAxEEYxEM4uHEf1PIlUIeAnAGxfCZUZhY-GbAYMGKhMpNBPGAxBhJbjuxokM0g-0EuBGGIN0AYFpAINSAXgtyNK5Abu6D2rwbi9WDWOqQAe9w4FS4GMRjkO7COpjao6yEiIJllSFYQDmJTqCOREgrCF0hCaA7GH2CQIIMEGNTB4LwA5UKSDiTRoEkhHF3LxaVrByxGMvMUdO2UuQA)]
+- [鋼琴伴奏 TMD 檔案](mushi_no_koe_piano.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqScwszsiPr8zPS82LB7KyE5Xgysryc0pzU63SEwsK8vPiLS3MTS0MELLF-aVFyalWxfl56Un5-dnoEvEFiempVgEGxoYImYKi_LLUvMQ8oLaCosy8ktSU-JLUihKEgtSyzJRUkHRicnJ-bkFiXmZuah6SfFlqUTHI1VArSooS84qTizILQF5BqEpPzStKtUrJr8xHiOUXZaZnwr0LxOWJ8bmJmXk5iXkpyKpKMvLTixILMiqtMjKLS4C6khNz4rMT85CCpSQjFRgqILcl5qCL5iWWlBalKnFpaSm8mLn6ceO6x42THzdNfL-n42X3nucTtjzZs-Xp0v7nnR3v93QqaGlxKdoqGBoYcNnbKjhz2Rjpm9iBzHvavuvFzKnv98x6uqH_2dx9Lxqmvtgz5XHz7meLGp9P2fBi0zwg-8XE2U_75n9YtnHz09aNz7eveNzQ9XTJ8mdrFz_duefpzi1Pp2x8trbncUP30wkdz-asAdoPle1tfDp7NlDB-z39hpZGpkCWoeGzOUDn9Dybu_HJrjXPZ697uXvis9k7nu6aDhT0c_FRCPB0UYBEPtDRz9esebKj8-XsNgUgy-jZ7E1Ao5_1NT_r71cAxbVeVkE6UBU4WJ7snQOWR_GGEheXvpaCLbUAl4KCAjAcgO59sbn9xYquFx3tQH-_WDnvaeuKZ9PagY5D9QH-YAL5Cd13PRDjXy5oVDB51DDZFBRSGP4FehLkkher9j9rWA5yQ3fvi5nzgaKPm_uBgk929QBFnq6dAHSPs4JvYlZ-EdAYYHSDjG9doWBopgAMo-frG4BGIXz0fO-mpxN60cIPEqhcIFWPGyZAFEJ8_LhhIli0edXj5s2PGxqRGBA2lAtOlz2PG1c9bux_3NAE0gMyHSja0PiyYwuE8WzbnseN0x83tkDS7-PG5UBBsPGNXU93rQUm7Be9nUDy5ZxNjxtnPm5c8rhxGVQFVq04HAO2nfJUAAUKWvpcXL7ATG0VkJmYlx_k4VBjUFPNZWNopmXHVaNgGKegC4RGcRCWGRDjEDQFi5mBaWMkEQg0AMIaLp8aUFCDBYBegbJBLJByoC-hMqvQZZoaIDKN04G4B8wCyQNlGvuRLIkHwhouoKtBLgK5Ba_zjCCeUDAEkyARkDgIg3gIBzfug1q-BOoQkDMgls-EyszCJwMWA0YtVGYymNcBJpcjOxpkM8h-kAtBGOINEIYFJEINyIUgd-MK5MYuqP2rgS4DBREw2SEF2OPGqXAxiMEg34F1NLVBXf-4cTFUZhmSFYSD2BTqSKSEgvAFkhCag_EHGCTIIAEGdTA4N0C5kKQDSTRoUghH1yKncx9YOjeBJPN4hWiTWJDzkBmGyAygKpN4DFlTkBBcnWk8RCFcGqwDJg1SC9UBU4jFREwhkMt17YBFYGaegq6dMhcA)]
 
 ## 分析
 

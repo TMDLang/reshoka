@@ -4,7 +4,7 @@ song_title: "おべんたう"
 song_id: "taisho_yonen_shoka_gappon_987580_5_05_obento"
 collection: "taisho_yonen_shoka"
 volume: "gappon_987580"
-description: "〈おべんたう〉收錄於日治時期臺灣《大正幼年唱歌》（合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580））（作曲：梁田貞），調號拍號：C 2/4。提供原曲伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：ほーら、　お午（ひる）になりました。 ちやうど、　おけいこすみました。…"
+description: "〈おべんたう〉收錄於日治時期臺灣《大正幼年唱歌》（合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580））（作曲：梁田貞），調號拍號：C 2/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：ほーら、　お午（ひる）になりました。 ちやうど、　おけいこすみました。…"
 keywords: "おべんたう, 大正幼年唱歌, 合本（第一～十二集）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 梁田貞"
 schema_type: "MusicComposition"
 is_part_of: "《大正幼年唱歌》 合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580）"
@@ -19,17 +19,18 @@ image:
   - file: "P058.jpg"
 audio:
   - id: "obento"
-    label: "原曲伴奏版"
+    label: "鋼琴伴奏版"
     file: "obento.mp3"
 tmd_source:
   - "obento.tmd"
+  - "obento_piano.tmd"
 ---
 
 # おべんたう
 
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
-- **原曲伴奏版**：<br><audio controls src="obento.mp3"></audio>
+- **鋼琴伴奏版**：<br><audio controls src="obento.mp3"></audio>
 
 - 作曲：梁田貞
 - 出處：小松耕輔・梁田貞・葛原𦱳共編《大正幼年唱歌》合本（大正十四年／1925年11月，東京目黑書店，NDL PID 987580）第五集 第5曲（掃描 P058.jpg）
@@ -62,6 +63,7 @@ tmd_source:
 ## TMD 檔案連結
 
 - [主旋律 TMD 檔案](obento.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqScwszsiPr8zPS82LB7KyE5Xgysryc0pzU63SEwsK8vPiLS3MTS0MELLF-aVFyalWxfl56Un5-dnoEvEFiempVgEGphYImYKi_LLUvMQ8oLaCosy8ktSU-JLUihKEgtSyzJRUkHRxcmJefFlqUWZaZmoKkotSi4pBroZaUVKUmFecXJRZAPIKQlV6al5RqlVKfmU-Qiy_KDM9E-5dIC5PjM9NzMzLScxDMj-_qCQjP70osSCj0iojs7gEqCs5MSc-OzEPKVhKMlKBoZKWn4-kESJWnJyRn58Tn5OZloouVZKZmxqfnxafklipxKWlpfC4setx487HTZMfN85_3NimoKXFpWirYGhgwGVvq-DMZWOkb2IHMuJp-64XM6e-3zPr6Yb-Z3P3vWiY-mLPlMfNu58tanw-ZcOLTfOA7BcTZz_tm_9h2cbNT1s3Pt--4nFD19Mly5-tXfx0556nO7c8nbLx2dqexw3dTyd0PJuz5v2eDqhsb-PT2bOBCt7v6Te0NDIFsgwNn83peL-n59ncjU92rXk-e93L3ROfzd7xdNd0oKCfi49CgKeLAiQhvN_T-XzNmie7pryc3aYAZJk-m70JaPSzvuZn_f0KoHjXyypIB6oCh8STvXPA8rPg7lbi4tLXUrClFuBSUFAABgLQsS82t79Y0fWiox3o6Rcr5z1tXfFsWjvQZajOxx9GIA-he60HYvzLBY3AaHrUMNnQEBRQGN4F-hHklher9j9rWA5yRXfvi5nzgaKPm_uBgk929QBFnq6dAHSRs0JuYlZ-EdAYYGyDLGhdoWBkoACM6efrG4BGIfz0fO-mpxN6kYMPEqAgFc8WLHyxYjdQDuhSBVOo7ucbFr5YO-flsmkv529-3NBj_Lih99me_qe9G17ObHm5ex7Qsif75gJ9-Hz7LJA6sCAoMXS0ATU8X7NMwdVE4cXiOUBbYBo6jPXAvpsNshMMnvYvg7juaf9mYKhAghviiBcLe57NWQ3UDbQbKaWvAKb0xw1NQMeAgm5FE9DqJzu6n03bCY2qznYMLaDMAVW_dgkwJzyd0AJ0OTRUWpe_7GkBGsgFctPjhgkQYYhhjxsmgkUbdz9u3vO4qfNxQ-PjhgagyU97gSm843HjpsdN3UAfPW5c_bhx1eMmoI37HjdOB9kINBCsc-HjphaQ9Y0r4ZofN0583AgUBLps5uPG_Zh6gCqA0kAhIInGRvZQI1T1s87uxw2tYPcsAyKQe5omPdsCzG5AkSags8EuXAKSBTsBGLBPW4BpAyjbB3NdH1gXUKQfbu5-sFWrHjcuBzm1CRig3aAgwIgJkGrK8x4UKGjpc3H5AstUq4DMxLx8hxqDmmouGwstO64aBaM4BV0gNIxTqFEwA0NTIMsYCE3BLCOwtIFCDZdPDSjOwFygk4FSQFcD8SYgrxtIrwaLrALyQKL7gHg6WGQ-WEc80ACgbcZgDshcM5CVukCqBmwRyGIQC8UyaDRDrGxcCbcSFNNgoclgoZmgcMVtJ8JXQBshCGKXGdQpEEfBbQXZ0AI2CkTjFgHFF9gV88FCEGdC7QR5yRRoMCj8QMYbgWwHBTMQQlhoFi6D4KZJYLOaQCEMTF1g45eBhaCJCizSB5TuAIv2owcuKNqggQv3J47QBSVFsHHAOGtcDjZuMtDgHiANjE-kGN4J5AFlMPxZy8Wla6cASlcKunbKXAA)]
+- [鋼琴伴奏 TMD 檔案](obento_piano.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqScwszsiPr8zPS82LB7KyE5Xgysryc0pzU63SEwsK8vPiLS3MTS0MELLF-aVFyalWxfl56Un5-dnoEvEFiempVgEGphYImYKi_LLUvMQ8oLaCosy8ktSU-JLUihKEgtSyzJRUkHRicnJ-bkFiXmZuah6SfFlqUTHI1VArSooS84qTizILQF5BqEpPzStKtUrJr8xHiOUXZaZnwr0LxOWJ8bmJmXk5iXkpyKpKMvLTixILMiqtMjKLS4C6khNz4rMT85CCpSQjFRgqafn5SBohYsXJGfn5OfE5mWmp6FIlQJ_E56fFpyRWKnFpaSk8bux63LjzcdPkx43zHze2vd_T8bJ7z_MJW57s2fJ0af_zzo73ezoVtLS4FG0VDA0MuOxtFZy5bIz0TexA5j5t3_Vi5tT3e2Y93dD_bO6-Fw1TX-yZ8rh597NFjc-nbHixaR6Q_WLi7Kd98z8s27j5aevG59tXPG7oerpk-bO1i5_u3PN055anUzY-W9vzuKH76YSOZ3PWAO2HyvY2Pp09G6jg_Z5-Q0sjUyDL0PDZHKBzep7N3fhk15rns9e93D3x2ewdT3dNBwr6ufgoBHi6KEBSB9DRz9esebJrysvZbQpAlumz2ZuARj_ra37W368ASgx6WQXpQFXg4Hmydw5Yfhbc3UpcXPpaCrbUAlwKCgrAQAA69sXm9hcrul50tAM9_WLlvKetK55Nawe6DNX5-MMI5CF0r_VAjH-5oBEYTY8aJhsaggIKw7tAP4Lc8mLV_mcNy0Gu6O59MXM-UPRxcz9Q8MmuHqDI07UTgC5yVshNzMovAhoDjG2QBa0rFIwMFIAx_Xx9A9AohJ-e7930dEIvcvBBAhSk4tmChS9W7AbKAV2qYArV_XzDwhdr57xcNu3l_M2PG3qMHzf0PtvT_7R3w8uZLS93zwNa9mTfXKAPn2-fBVIHFgQlho42oIbna5YpuJoovFg8B2gLTEOHsR7Yd7NBdoLB0_5lENc97d8MDBVIcEMc8WJhz7M5q4G6gXYjJf8VwOT_uKEJ6BhQ0K1oAlr9ZEf3s2k7oVHV2Y6hBZRjoOrXLgHmhKcTWoAuh4ZK6_KXPS1AA7lAbnrcMAEiDDHsccNEsGjj7sfNex43dT5uaHzc0AA0-WkvMIV3PG7c9LipG-ijx42rHzeuetwEtHHf48bpIBuBBoJ1Lnzc1AKyvnElXPPjxomPG4GCQJfNfNy4H1MPUAVQGigEJNHYyB5qhKp-1tn9uKEV7J5lQARyT9OkZ1uA2Q0o0gR0NtiFS0CyYCcAA_ZpCzBtAGX7YK7rA-sCivTDzd0PtmrV48blIKc2AQO0GxQEGDEBUk153oMCBS19Li5fYEFrFZCZmJcf5OFQY1BTDU4uNhZadmAGMMsb6pqAVIJ4NQpGcQq6QGgYB2SbgaEpkGUMhKZglhFY2kChBqzepwYUn2AhoHeA0kAfAfEmIK8bSK8Gi6wC8kCi-4B4OlhkPlhHPNAQmBtMdS0QbjAGS4NsMwM5RBdI1YCtBzkHxMJwAjBhtAMDEOKQxpVwh4DSBlhoMlhoJigmCLjEUtfQCOEURBAAHQJBECeYQV0IcSuKY0AWt4BtANG4RUARD3bcCrAQxPXITjE01jU0Q7gFFAKmQAtBkQCy1gjkKlBcASGEhcUhy6C4C2xHEyiaHjcuBlu7DCwETLXQoAOygdIdYNF-TMeY6wKLQpQ4AqUJaBzBwwVPJIHyANgaYIJoXA62ZjLQwh4gDUwsSMlnJ5AHlMEIl1rk1OyDnJpNoKkZaG98vIIRULGCCZARbRgLChkYAyQXbRoPZEIVw2XAik1giuEMkBxUKcI4FLVAhKEUxT4QRhLCpRS7A0DBB_S0rp0CyN8KunbKXAA)]
 
 ## 分析
 

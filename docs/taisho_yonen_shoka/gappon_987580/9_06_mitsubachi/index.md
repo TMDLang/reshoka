@@ -4,7 +4,7 @@ song_title: "蜜蜂"
 song_id: "taisho_yonen_shoka_gappon_987580_9_06_mitsubachi"
 collection: "taisho_yonen_shoka"
 volume: "gappon_987580"
-description: "〈蜜蜂〉收錄於日治時期臺灣《大正幼年唱歌》（合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580））（作曲：梁田貞），調號拍號：F 2/4。提供原曲伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：一、ブン〱〱〱、ブン〱〱。 可愛（かは）いゝ聲（こゑ）で、蜜蜂（みつはち）飛（と）ぶよ、…"
+description: "〈蜜蜂〉收錄於日治時期臺灣《大正幼年唱歌》（合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580））（作曲：梁田貞），調號拍號：F 2/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：一、ブン〱〱〱、ブン〱〱。 可愛（かは）いゝ聲（こゑ）で、蜜蜂（みつはち）飛（と）ぶよ、…"
 keywords: "蜜蜂, 大正幼年唱歌, 合本（第一～十二集）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 梁田貞"
 schema_type: "MusicComposition"
 is_part_of: "《大正幼年唱歌》 合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580）"
@@ -19,17 +19,18 @@ image:
   - file: "P107.jpg"
 audio:
   - id: "mitsubachi"
-    label: "原曲伴奏版"
+    label: "鋼琴伴奏版"
     file: "mitsubachi.mp3"
 tmd_source:
   - "mitsubachi.tmd"
+  - "mitsubachi_piano.tmd"
 ---
 
 # 蜜蜂
 
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
-- **原曲伴奏版**：<br><audio controls src="mitsubachi.mp3"></audio>
+- **鋼琴伴奏版**：<br><audio controls src="mitsubachi.mp3"></audio>
 
 - 作曲：梁田貞
 - 出處：小松耕輔・梁田貞・葛原𦱳共編《大正幼年唱歌》合本（大正十四年／1925年11月，東京目黑書店，NDL PID 987580）第九集 第6曲（掃描 P107.jpg）
@@ -64,6 +65,7 @@ tmd_source:
 ## TMD 檔案連結
 
 - [主旋律 TMD 檔案](mitsubachi.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqScwszsiPr8zPS82LB7KyE5Xgysryc0pzU63SEwsK8vPiLS3MTS0MELLF-aVFyalWxfl56Un5-dnoEvEFiempVgGGBuYImYKi_LLUvMQ8oLaCosy8ktSU-JLUihKEgtSyzJRUkHRxcmJefFlqUWZaZmoKkotSi4pBroZaUVKUmFecXJRZAPIKQlV6al5RqlVKfmU-Qiy_KDM9E-5dIC5PjM9NzMzLScxDMj-_qCQjP70osSCj0iojs7gEqCs5MSc-OzEPKVhKMlKBoZKYl5mbmIMuWgA0D8k_EMG8xJLSolQlLi0thRdz5ryY06SgpcWlaKtgaGDAZW-r4MZlY6RvYgfS9LR914uZU9_vmfV0Q_-zufteNEx9sWfK4-bdzxY1Pp-y4cWmeUD2i4mzn_bN_7Bs4-anrRufb1_xuKHr6ZLlz9Yufrpzz9OdW55O2fhsbc_jhu6nEzqezVnzfk8HVLa38ens2UAF7_f0G1oamQJZhobP5nS839PzbO7GJ7vWPJ-97uXuic9m73i6azpQ0M_FRyHA00UBEu3v93Q-X7Pmyc65L2e3KQBZZs9mbwIa_ayv-Vl_vwIolvWyCtKBqsB-f7J3Dlh-FtzdSlxc-loKttQCXAoKCsBAADr2xeb2Fyu6XnS0Az39YuW8p60rnk1rB7oM1fn4wwjkIXSv9UCMf7mgUcHQ6FHDZENjUEBheBfoR5BbXqza_6xhOcgV3b0vZs4Hij5ungEUfLKrByjydO0EoIvcFHITs_KLgMYAYxtkQesKoNEKwJh-vr4BaBTCT8_3bno6oRc5-CABygVS8rhhAkQVxMOPGyaCRJ_saHjc0Pi4edrj5s2PGzbCEJpIE8QAoNKGp_3rn7XMBjrrcWP348b1QPsfN7Y8bpr7ohEUr48bJz9umggWXA40BZJqweL7HzcuAap_3LgQKPtyMcSEFWCV2x43dQAVI-x40bURLA1UvQqsovtxUyeG4A4UPQgHo7i8EdWqzY8b94GMaOoGeQocALuA8UlKADzf3_py_maYU7qgJjdNer4aGB7LgCEB1Px0755n03aC1TQBfQx0Pdj2dQT88GztEpi2yYS0IbmIHK8DNVOem6BAQUufi8sXWCZaBWQm5uU71BjUVHPZWGjZcdUoGCoomMZDUY2CsQJIAIh0gRxTBRDfCMSvAVEQRUAZLh_DGgWIX7BTOGRBhj5uWg3k9gPpJWAMEgEp2AjE7RDDjcg3vHE9EHcB8QqgsZPAIvOBeBkYgwwH-tgsHuRB83gQA-jJeAUTsD9B-oGeRPgYogLFx0CzmluAeAIQN4Id0gGyHohXQOwHeawZaD_YkyuRRZpnIDzX2ATEC4GqOoH0Ori7VwHxDqg_JuNXAfIHMHp0gZECJmGRBeYhedEIyAHHJggZoMacLkrI4QxSsBeBzmmeB_YMSGQ1UEZXARh6yHFFpHGgmGkECjXuA_sJFP3dcONqubh07RRAKTXaxzBWAc42ArGVuQA)]
+- [鋼琴伴奏 TMD 檔案](mitsubachi_piano.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqScwszsiPr8zPS82LB7KyE5Xgysryc0pzU63SEwsK8vPiLS3MTS0MELLF-aVFyalWxfl56Un5-dnoEvEFiempVgGGBuYImYKi_LLUvMQ8oLaCosy8ktSU-JLUihKEgtSyzJRUkHRicnJ-bkFiXmZuah6SfFlqUTHI1VArSooS84qTizILQF5BqEpPzStKtUrJr8xHiOUXZaZnwr0LxOWJ8bmJmXk5iXkpyKpKMvLTixILMiqtMjKLS4C6khNz4rMT85CCpSQjFRgqILcl5qCLFgDNQ3IvRDAvsaS0KFWJS0tL4cWcOS_mNL3f0_Gye8_zCVue7NnydGn_886O93s6FbS0uBRtFQwNDLjsbRXcuGyM9E3sQCY9bd_1YubU93tmPd3Q_2zuvhcNU1_smfK4efezRY3Pp2x4sWkekP1i4uynffM_LNu4-WnrxufbVzxu6Hq6ZPmztYuf7tzzdOeWp1M2Plvb87ih--mEjmdz1gDth8r2Nj6dPRuo4P2efkNLI1Mgy9Dw2Rygc3qezd34ZNea57PXvdw98dnsHU93TQcK-rn4KAR4uihA0gLQ0c_XrHmyc-7L2W0KQJbZs9mbgEY_62t-1t-vAIp6vayCdKAqcIA82TsHLD8L7m4lLi59LQVbagEuBQUFYCAAHftic_uLFV0vOtqBnn6xct7T1hXPprUDXYbqfPxhBPIQutd6IMa_XNCoYGj0qGGyoTEooDC8C_QjyC0vVu1_1rAc5Iru3hcz5wNFHzfPAAo-2dUDFHm6dgLQRW4KuYlZ-UVAY4CxDbKgdQXQaAVgTD9f3wA0CuGn53s3PZ3Qixx8kADlAil53DABogri4ccNE0GiT3Y0PG5ofNw87XHz5scNG2EITaQJYgBQacPT_vXPWmYDnfW4sftx43qg_Y8bWx43zX3RCIrXx42THzdNBAsuB5oCT8qPG_c_blwCVP-4cSFQ9uViiAkrwCq3PW7qACpG2PGiayNYGqh6FVhF9-OmTgzBHSh6EA5GcXkjqlWbHzfuAxnR1A3yFDgAdgHjk5QAeL6_9eX8zTCndEFNbpr0fDUwPJYBQwKo-enePc-m7QSraQL6GOh6sO3rCPjh2dolMG2TCWlDchE5Xgdqpjw3QYGClj4Xly-woLQKyEzMyw_ycKgxqKkGWaFgY6FlB2YAM7GhrglIJYhXo2CooGAaD0U1CsYKIAEg0gVyTBVAfCMQvwZEQRQBZcBafQxrFCD-xE7hkAUZ_LhpNZC7HkgvAWOQCFBB0wqgaDvCAiPyLWgEGt7YBcRAI4E0SGQ-EC8DY5AFsLAw1bVAhIVZPMjr5vEgBtD78Qom4BAAmQj0PiIsICowwgJoQ3MLEE8A4kaw8zpAjgLiFRBXNfcDMdBVYO-vRBEBq0B4u7EJiBcCxTuB9Dq4j1YBcQfUh5Pxq4D70FIXWEbBvQiMU11gTIJJWAyDeUi-N4IkC6AKIDLAjG5dlKDGGQdg3wNd2TwPHNkgkdVAGV0FYOCiRzCRRoKjEyjUuA_o8X5wuumGG1mLnPZ9kNO-CTTtA70VrxBtGIuVYRoPZJnGA5lQtSZwAYgcQhV29ZhGIpkAEwO5UtdOAeTQaB-gAJxtBGIrcwEA)]
 
 ## 分析
 

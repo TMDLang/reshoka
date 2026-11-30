@@ -4,16 +4,16 @@ song_title: "野の幸"
 song_id: "kyoyusho_shoka_1935_kyoyusho_shoka_1935_7_13_no_no_sachi"
 collection: "kyoyusho_shoka_1935"
 volume: "kyoyusho_shoka_1935"
-description: "〈野の幸〉收錄於日治時期臺灣《教育所用 唱歌教材集》（昭和十年版・蕃地教育所用（國臺圖 0725 148））（作詞：葛原𦱳、作曲：小松耕輔），調號拍號：C 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：一三　野の幸 （一）…"
-keywords: "野の幸, 教育所用 唱歌教材集, 昭和十年（全一冊）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 葛原𦱳, 小松耕輔"
+description: "〈野の幸〉收錄於日治時期臺灣《教育所用 唱歌教材集》（昭和十年版・蕃地教育所用（國臺圖 0725 148））（lyricist: 葛原𦱳、composer: 小松耕輔、作詞：葛原𦱳、作曲：小松耕輔），調號拍號：C 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：一三　野の幸 （一）…"
+keywords: "野の幸, 教育所用 唱歌教材集, 昭和十年（全一冊）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, lyricist: 葛原𦱳, composer: 小松耕輔, 葛原𦱳, 小松耕輔"
 schema_type: "MusicComposition"
 is_part_of: "《教育所用 唱歌教材集》 昭和十年版・蕃地教育所用（國臺圖 0725 148）"
 credits:
+  - "lyricist: 葛原𦱳"
+  - "composer: 小松耕輔"
   - "作詞：葛原𦱳"
   - "作曲：小松耕輔"
 sources:
-  - "lyricist: 葛原𦱳"
-  - "composer: 小松耕輔"
   - "出處：大正時期童謠/歌曲，葛原しげる作詞、小松耕輔作曲（青年歌謠集）"
   - "臺灣總督府警務局《教育所用 唱歌教材集》（昭和十年，索書號 0725 148）"
 musical_key: "C"
@@ -41,10 +41,10 @@ tmd_source:
 - **鋼琴伴奏版**：<br><audio controls src="no_no_sachi.mp3"></audio>
 - **NEUTRINO 歌聲合成版**：<br><audio controls src="no_no_sachi_neutrino.mp3"></audio>
 
-- 作詞：葛原𦱳
-- 作曲：小松耕輔
 - lyricist: 葛原𦱳
 - composer: 小松耕輔
+- 作詞：葛原𦱳
+- 作曲：小松耕輔
 - 出處：大正時期童謠/歌曲，葛原しげる作詞、小松耕輔作曲（青年歌謠集）
 - 臺灣總督府警務局《教育所用 唱歌教材集》（昭和十年，索書號 0725 148）
 

@@ -4,11 +4,11 @@
 ~ "tag: volume:2"
 ~ "tag: source:utanohon_ge"
 ~ "tag: source_page:P043-P044"
-~ "tag: provenance:taiwan_governor_general"
-~ "tag: evidence:primary_document"
-~ "tag: version:vocal"
+~ "tag: provenance:printed_text"
+~ "tag: evidence:scan_verified"
+~ "tag: version:source_transcription"
 ~ "tag: orthography:historical_kana"
-~ "tag: theme:animals"
+~ "tag: theme:animal"
 ** 池の 鯉（池中的鯉魚） **
 != 104
 ?= F

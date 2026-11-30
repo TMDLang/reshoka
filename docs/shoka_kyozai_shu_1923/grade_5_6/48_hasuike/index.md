@@ -4,15 +4,16 @@ song_title: "蓮池"
 song_id: "shoka_kyozai_shu_1923_grade_5_6_48_hasuike"
 collection: "shoka_kyozai_shu_1923"
 volume: "grade_5_6"
-description: "〈蓮池〉收錄於日治時期臺灣《新編 小學校・公學校 唱歌教材集》（尋常科 第五、六學年（國臺圖 0725-41，pp. 222–335）），調號拍號：G 6/8。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。"
-keywords: "蓮池, 新編 小學校・公學校 唱歌教材集, 尋常科 第五、六學年, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD"
+description: "〈蓮池〉收錄於日治時期臺灣《新編 小學校・公學校 唱歌教材集》（尋常科 第五、六學年（國臺圖 0725-41，pp. 222–335））（lyricist: 文部省、composer: 文部省），調號拍號：G 6/8。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。"
+keywords: "蓮池, 新編 小學校・公學校 唱歌教材集, 尋常科 第五、六學年, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, lyricist: 文部省, composer: 文部省"
 schema_type: "MusicComposition"
 is_part_of: "《新編 小學校・公學校 唱歌教材集》 尋常科 第五、六學年（國臺圖 0725-41，pp. 222–335）"
+credits:
+  - "lyricist: 文部省"
+  - "composer: 文部省"
 sources:
   - "book: 新編 小學校・公學校 唱歌教材集（尋常科五・六學年用）"
   - "一條慎三郎 編《新編 小學校・公學校 唱歌教材集》（大正十二年十二月，索書號 0725-41）"
-  - "lyricist: 文部省"
-  - "composer: 文部省"
 musical_key: "G"
 meter: "6/8"
 tempo: "66"
@@ -38,10 +39,10 @@ tmd_source:
 - **鋼琴伴奏版**：<br><audio controls src="hasuike.mp3"></audio>
 - **NEUTRINO 歌聲合成版**：<br><audio controls src="hasuike_neutrino.mp3"></audio>
 
-- book: 新編 小學校・公學校 唱歌教材集（尋常科五・六學年用）
-- 一條慎三郎 編《新編 小學校・公學校 唱歌教材集》（大正十二年十二月，索書號 0725-41）
 - lyricist: 文部省
 - composer: 文部省
+- book: 新編 小學校・公學校 唱歌教材集（尋常科五・六學年用）
+- 一條慎三郎 編《新編 小學校・公學校 唱歌教材集》（大正十二年十二月，索書號 0725-41）
 
 ## 說明
 

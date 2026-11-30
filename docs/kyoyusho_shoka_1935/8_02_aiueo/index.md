@@ -4,16 +4,16 @@ song_title: "アイウエオ"
 song_id: "kyoyusho_shoka_1935_kyoyusho_shoka_1935_8_02_aiueo"
 collection: "kyoyusho_shoka_1935"
 volume: "kyoyusho_shoka_1935"
-description: "〈アイウエオ〉收錄於日治時期臺灣《教育所用 唱歌教材集》（昭和十年版・蕃地教育所用（國臺圖 0725 148））（詞：吉村繁、曲：岩田泉），調號拍號：E, 2/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：二　アイウエオ （一）…"
-keywords: "アイウエオ, 教育所用 唱歌教材集, 昭和十年（全一冊）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 吉村繁, 岩田泉"
+description: "〈アイウエオ〉收錄於日治時期臺灣《教育所用 唱歌教材集》（昭和十年版・蕃地教育所用（國臺圖 0725 148））（lyricist: 吉村繁、composer: 岩田泉、詞：吉村繁、曲：岩田泉），調號拍號：E, 2/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：二　アイウエオ （一）…"
+keywords: "アイウエオ, 教育所用 唱歌教材集, 昭和十年（全一冊）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, lyricist: 吉村繁, composer: 岩田泉, 吉村繁, 岩田泉"
 schema_type: "MusicComposition"
 is_part_of: "《教育所用 唱歌教材集》 昭和十年版・蕃地教育所用（國臺圖 0725 148）"
 credits:
+  - "lyricist: 吉村繁"
+  - "composer: 岩田泉"
   - "詞：吉村繁"
   - "曲：岩田泉"
 sources:
-  - "lyricist: 吉村繁"
-  - "composer: 岩田泉"
   - "臺灣總督府警務局《教育所用 唱歌教材集》（昭和十年，索書號 0725 148）"
 musical_key: "E,"
 meter: "2/4"
@@ -40,10 +40,10 @@ tmd_source:
 - **鋼琴伴奏版**：<br><audio controls src="aiueo.mp3"></audio>
 - **NEUTRINO 歌聲合成版**：<br><audio controls src="aiueo_neutrino.mp3"></audio>
 
-- 詞：吉村繁
-- 曲：岩田泉
 - lyricist: 吉村繁
 - composer: 岩田泉
+- 詞：吉村繁
+- 曲：岩田泉
 - 臺灣總督府警務局《教育所用 唱歌教材集》（昭和十年，索書號 0725 148）
 
 ## 說明

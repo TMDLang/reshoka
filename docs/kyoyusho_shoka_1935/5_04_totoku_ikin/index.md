@@ -4,13 +4,14 @@ song_title: "貴く生きん"
 song_id: "kyoyusho_shoka_1935_kyoyusho_shoka_1935_5_04_totoku_ikin"
 collection: "kyoyusho_shoka_1935"
 volume: "kyoyusho_shoka_1935"
-description: "〈貴く生きん〉收錄於日治時期臺灣《教育所用 唱歌教材集》（昭和十年版・蕃地教育所用（國臺圖 0725 148）），調號拍號：C 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：(一) 夕（ゆふべ）靜（しづ）けき森の中　月光木（こ）の間（ま）洩（も）る處…"
-keywords: "貴く生きん, 教育所用 唱歌教材集, 昭和十年（全一冊）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD"
+description: "〈貴く生きん〉收錄於日治時期臺灣《教育所用 唱歌教材集》（昭和十年版・蕃地教育所用（國臺圖 0725 148））（lyricist: 田澤義鋪、composer: 楠正一），調號拍號：C 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：(一) 夕（ゆふべ）靜（しづ）けき森の中　月光木（こ）の間（ま）洩（も）る處…"
+keywords: "貴く生きん, 教育所用 唱歌教材集, 昭和十年（全一冊）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, lyricist: 田澤義鋪, composer: 楠正一"
 schema_type: "MusicComposition"
 is_part_of: "《教育所用 唱歌教材集》 昭和十年版・蕃地教育所用（國臺圖 0725 148）"
-sources:
+credits:
   - "lyricist: 田澤義鋪"
   - "composer: 楠正一"
+sources:
   - "臺灣總督府警務局《教育所用 唱歌教材集》（昭和十年，索書號 0725 148）"
 musical_key: "C"
 meter: "4/4"

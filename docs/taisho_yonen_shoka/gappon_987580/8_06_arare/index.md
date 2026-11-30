@@ -4,7 +4,7 @@ song_title: "あられ"
 song_id: "taisho_yonen_shoka_gappon_987580_8_06_arare"
 collection: "taisho_yonen_shoka"
 volume: "gappon_987580"
-description: "〈あられ〉收錄於日治時期臺灣《大正幼年唱歌》（合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580））（作曲：梁田貞），調號拍號：F 2/4。提供原曲伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：コンコン、コンコン、霰が降る。 パラリ、パラリ、コンコンコンコンコン。…"
+description: "〈あられ〉收錄於日治時期臺灣《大正幼年唱歌》（合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580））（作曲：梁田貞），調號拍號：F 2/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：コンコン、コンコン、霰が降る。 パラリ、パラリ、コンコンコンコンコン。…"
 keywords: "あられ, 大正幼年唱歌, 合本（第一～十二集）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 梁田貞"
 schema_type: "MusicComposition"
 is_part_of: "《大正幼年唱歌》 合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580）"
@@ -19,17 +19,18 @@ image:
   - file: "P095.jpg"
 audio:
   - id: "arare"
-    label: "原曲伴奏版"
+    label: "鋼琴伴奏版"
     file: "arare.mp3"
 tmd_source:
   - "arare.tmd"
+  - "arare_piano.tmd"
 ---
 
 # あられ
 
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
-- **原曲伴奏版**：<br><audio controls src="arare.mp3"></audio>
+- **鋼琴伴奏版**：<br><audio controls src="arare.mp3"></audio>
 
 - 作曲：梁田貞
 - 出處：小松耕輔・梁田貞・葛原𦱳共編《大正幼年唱歌》合本（大正十四年／1925年11月，東京目黑書店，NDL PID 987580）第八集 第6曲（掃描 P095.jpg）
@@ -66,6 +67,7 @@ tmd_source:
 ## TMD 檔案連結
 
 - [主旋律 TMD 檔案](arare.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqScwszsiPr8zPS82LB7KyE5Xgysryc0pzU63SEwsK8vPiLS3MTS0MELLF-aVFyalWxfl56Un5-dnoEvEFiempVgEGlqYImYKi_LLUvMQ8oLaCosy8ktSU-JLUihKEgtSyzJRUkHRxcmJefFlqUWZaZmoKkotSi4pBroZaUVKUmFecXJRZAPIKQlV6al5RqlVKfmU-Qiy_KDM9E-5dIC5PjM9NzMzLScxDMj-_qCQjP70osSCj0iojs7gEqCs5MSc-OzEPKVhKMlKBoVKemghkFKEL5yWWlBalKnFpaSk8bmx63NT5uKlHQUuLS9FWwdDAgMveVsGNy8ZI38QOpO9p-64XM6e-3zPr6Yb-Z3P3vWiY-mLPlMfNu58tanw-ZcOLTfOA7BcTZz_tm_9h2cbNT1s3Pt--4nFD19Mly5-tXfx0556nO7c8nbLx2dqexw3dTyd0PJuz5v2eDqhsb-PT2bOBCt7v6Te0NDIFsgwNn83peL-n59ncjU92rXk-e93L3ROfzd7xdNd0oKCfi49CgKeLAiSW3-_pfL5mzdPW1S9ntykAWWbPZm8CGv2sr_lZf78CKFL1sgrSgarA3n-ydw5Yfhbc3UpcXPpaCrbUAlwKCgrAQAA69sXm9hcrul50tAM9_WLlvKetK55Nawe6DNX5-MMI5CF0r_VAjH-5oFHB0OhRw2RDY1BAYXgX6EeQW16s2v-sYTnIFd29L2bOB4o-bp4BFHyyqwco8nTtBKCL3BRyE7Pyi4DGAGNbASgMseTF2jkv5y5SMDJRAMb58_UNQNGXM1sUXPSC9RQScxTcMvNSFV6smAE2tefpup5nU7c82zPl6dL-5027FBwVHrVNUnCK9jGMBbOcYXyjWKDjEKH0fO-mpxOAFiIiRAESRyAlzxYsfLFiNyjRQdSuWaMAc8yzqTuerp3-fMNCoCufbmgHBtLTjraX8zc_X7PscUOP6eOG3md7-p_2bniytw8kt2vZy93zgM58vm3yswU7nm7ofbJryvPts4Can83oe75o17MVM58v2QV0-JMd3U-7FjzZ0QCUVXA2AYYOMOxAFhsaPW5oNDKAWv90Qs_Ted3gYAb6u_XpvnlwA4FBAgoA0_jHDU1gT4DDBOgPoAQo-BumPNu84llL_-OGqY-bNj9u3gwlG9cDLXjctPNx0_7HTasfN7c8bu543Lj6ceOyx41tjxvnP27c-rhx5-PG6SBzQQY_bpgACRdIAnvcMBEsimwmyEAU7ss5Gx43AqOx93FTN9R9jxsaHjdPfNy88nHzKpAGZDayZkwSqr-x6-nG7mcLgE5bjWp8IyHjEWyYSc86gfpaHzdNAkk3bnrc1Pu4cRIwCEAGN0162j_9cePEx00dMA3U9CuyYyBqqRFRQIMoL1SgQEFLn4vL0SogMzEv36HGoKaay8ZCy46rxlRBV8FYQbfGBEgbAWljYC4xVjCsAbKByVDBoIbLpwbidqAAjIFVZJECMAyAeA1QcE3N4-apIOnm1QrxNVxcNYZAw42BpoGMNwXSZkASaBHYGl2oLc0ToSasAupB40GswUYh3KILsqqWi8uJLF8aAg1aBXbyEpB3mnvB7G5CXvMxIi54GpuAnE4g7gEm1R4gfytYuht78ADZQBEDoDgseIDOwxc-QF48mA9ig7wBDgyQ40jXBQxCZ8wghAaVLoKBPalAwrANHIZAEsjeBGZPArPXgkMHKAJWA_Y7ZtzoKgD9XQOyA542gFEA0rISbNQahLFNy8DBuBEsvgLJB7p2wGoESEBqESDDGcozAvGUuQA)]
+- [鋼琴伴奏 TMD 檔案](arare_piano.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqScwszsiPr8zPS82LB7KyE5Xgysryc0pzU63SEwsK8vPiLS3MTS0MELLF-aVFyalWxfl56Un5-dnoEvEFiempVgEGlqYImYKi_LLUvMQ8oLaCosy8ktSU-JLUihKEgtSyzJRUkHRicnJ-bkFiXmZuah6SfFlqUTHI1VArSooS84qTizILQF5BqEpPzStKtUrJr8xHiOUXZaZnwr0LxOWJ8bmJmXk5iXkpyKpKMvLTixILMiqtMjKLS4C6khNz4rMT85CCpSQjFRgq5amJQEYRunBeYklpUaoSl5aWwuPGpsdNnY-bet7v6XjZvef5hC1P9mx5urT_eWfH-z2dClpaXIq2CoYGBlz2tgpuXDZG-iZ2IMOetu96MXPq-z2znm7ofzZ334uGqS_2THncvPvZosbnUza82DQPyH4xcfbTvvkflm3c_LR14_PtKx43dD1dsvzZ2sVPd-55unPL0ykbn63tedzQ_XRCx7M5a4D2Q2V7G5_Ong1U8H5Pv6GlkSmQZWj4bA7QOT3P5m58smvN89nrXu6e-Gz2jqe7pgMF_Vx8FAI8XRQgUQ909PM1a562rn45u00ByDJ7NnsT0Ohnfc3P-vsVQDGtl1WQDlQFDpMne-eA5WfB3a3ExaWvpWBLLcCloKAADASgY19sbn-xoutFRzvQ0y9WznvauuLZtHagy1Cdjz-MQB5C91oPxPiXCxoVDI0eNUw2NAYFFIZ3gX4EueXFqv3PGpaDXNHd-2LmfKDo4-YZQMEnu3qAIk_XTgC6yE0hNzErvwhoDDC2FYDCEEterJ3zcu4iBSMTBWCcP1_fABR9ObNFwUUvWE8hMUfBLTMvVeHFihlgU3uerut5NnXLsz1TQEmpaZeCo8KjtkkKTtE-hrFgljOMbxQLdBwilJ7v3fR0AtBCRIQoQOIIpOTZgoUvVuwGJTqI2jVrFGCOeTZ1x9O1059vWAh05dMN7cBAetrR9nL-5udrlj1u6DF93ND7bE__094NT_b2geR2LXu5ex7Qmc-3TX62YMfTDb1Pdk15vn0WUPOzGX3PF-16tmLm8yW7gA5_sqP7adeCJzsagLIKzibA0AGGHchiQ6PHDY1GBlDrn07oeTqvGxzMQH-3Pt03D24gMEhAAWAa_7ihCewJcJgA_QGUAAV_w5Rnm1c8a-l_3DD1cdPmx82boWTjeqAFj5t2Pm7a_7hp9ePmlsfNHY8bVz9uXPa4se1x4_zHjVsfN-583DgdZC7I4McNEyDhAklgjxsmgkWRzQQZiMJ9OWfD40ZgNPY-buqGuu9xQ8Pj5omPm1c-bl4F0oDMRtaMSUL1N3Y93dj9bAHQaatRjW8kZDyCDTPpWSdQX-vjpkkg6cZNj5t6HzdOAgYByOCmSU_7pz9unPi4qQOmgZp-RXYMRC01IgpoEOWFChQoaOlzcTlaBWQm5uUHeTjUGNRUc9lYaNlx1Zgq6CoYK-jWmABpIyBtDMwnxgqGNUA2MCEqGNRw-dRAXA8UgDGwiixSAIYCEK8BCq6pedw8FSTdvFohvoaLq8YQaLgx0DSQ8aZA2gxIAi0CW6MLtaV5ItSEVUA9aDyINdgohFt0QVbVwv3pA_UnMBwVbEyAfgUxahQM4xWigSVLjYJJPJBlGg9iwsVM4WLoqlG0GcWjqgVa6kRm4BoC3b8KHFJLQKHY3AtmdxMKUR8j4mKlsQnI6QTiHmAe6QHyt4Klu7HHCpANFDEAisNiBeg8fNEC5MWD-SA2yBvgOAA5jnRdiECkUcyBGKi6QHY6Y4s4aATpIhjY8wUk5trAMQckgSELFAGyJ4HF14LjZBNUDTjEMVOErgIwtGtAdsAzAjDiQVpWgo1agzC2aRmYvREsvgIp3KB-wBFuiKBBZhIRcgTCGWixrh2wugYSkNoayHCG8oxAPGUuAA)]
 
 ## 分析
 

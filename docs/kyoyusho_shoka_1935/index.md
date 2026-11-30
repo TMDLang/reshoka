@@ -26,7 +26,7 @@ image: "0_book_info/P001.jpg"
 | (4) | [**紀元節**](0_04_kigensetsu/index.md) | 詞：高崎正風 / 曲：伊澤修二 | `?=C` `<4/4>` `!=80` | P030.jpg |
 | (5) | [**一月一日**](0_05_ichigatsu_ichijitsu/index.md) | 詞：千家尊福 / 曲：上真行 | `?=D` `<4/4>` `!=96` | P031.jpg |
 | (6) | [**明治節**](0_06_meijisetsu/index.md) | 詞：堀澤周安 / 曲：杉江秀 | `?=D` `<4/4>` `!=96` | P032.jpg, P033.jpg |
-| (7) | [**金剛石**](0_07_kongoseki/index.md) | — | `?=C` `<4/4>` `!=92` | P034.jpg, P035.jpg |
+| (7) | [**金剛石**](0_07_kongoseki/index.md) | lyricist: 昭憲皇太后（御歌） | `?=C` `<4/4>` `!=92` | P034.jpg, P035.jpg |
 | (8) | [**仰げば尊し**](0_08_aogeba_totoshi/index.md) | — | `?=D` `<6/8>` `!=80` | P036.jpg |
 | (9) | [**始政記念日**](0_09_shisei_kinenbi/index.md) | 曲：宮島慎三郎 | `?=C` `<4/4>` `!=100` | P037.jpg |
 | (10) | [**令旨奉答の歌**](0_10_reishi_hoto_no_uta/index.md) | 詞：東京音樂學校 / 曲：東京音樂學校 | `?=G` `<4/4>` `!=100` | P038.jpg |
@@ -76,7 +76,7 @@ image: "0_book_info/P001.jpg"
 | (3) | [**わたしのくわだん**](2_03_watashi_no_kadan/index.md) | — | `?=F` `<4/4>` `!=108` | P074.jpg |
 | (4) | [**からすはかあかあ**](2_04_karasu_wa_kaakaa/index.md) | — | `?=F` `<2/4>` `!=100` | P075.jpg |
 | (5) | [**さよなら さよなら**](2_05_sayonara_sayonara/index.md) | 詞：西條八十 / 曲：中山晉平 | `?=F` `<2/4>` `!=96` | P076.jpg |
-| (6) | [**ちくおんき**](2_06_chikuonki/index.md) | — | `?=F` `<2/4>` `!=100` | P077.jpg |
+| (6) | [**ちくおんき**](2_06_chikuonki/index.md) | composer: 梁田貞 | `?=F` `<2/4>` `!=100` | P077.jpg |
 | (7) | [**じやんけんぽん**](2_07_janken/index.md) | 竹田英親 作詞（懸賞募集入選原題〈じやんけんぽん〉） | `?=G` `<2/4>` `!=120` | P078.jpg |
 | (8) | [**しやぼん玉**](2_08_shabondama/index.md) | 詞：野口雨情 / 曲：中山晋平 | `?=D` `<2/4>` `!=108` | P079.jpg |
 | (9) | [**虫のこゑ**](2_09_mushi_no_koe/index.md) | 曲：小松耕輔 | `?=C` `<2/4>` `!=96` | P080.jpg |
@@ -187,14 +187,14 @@ image: "0_book_info/P001.jpg"
 | (1) | [**御製**](5_01_gyosei/index.md) | 詞：明治天皇御製 | `?=E,` `<3/4>` `!=66` | P180.jpg |
 | (2) | [**勇ましき魂**](5_02_isamashiki_tamashii/index.md) | — | `?=G` `<4/4>` `!=96` | P181.jpg |
 | (3) | [**私の使命**](5_03_watashi_no_shimei/index.md) | 詞曲：片岡藤太郎 | `?=D` `<3/4>` `!=96` | P182.jpg |
-| (4) | [**貴く生きん**](5_04_totoku_ikin/index.md) | — | `?=C` `<4/4>` `!=88` | P183.jpg |
+| (4) | [**貴く生きん**](5_04_totoku_ikin/index.md) | lyricist: 田澤義鋪 / composer: 楠正一 | `?=C` `<4/4>` `!=88` | P183.jpg |
 | (5) | [**集會**](5_05_shukai/index.md) | 詞：吉丸一昌 / 曲：北村季晴 | `?=G` `<4/4>` `!=96` | P184.jpg |
 | (6) | [**一日の終**](5_06_ichinichi_no_owari/index.md) | — | `?=B,` `<4/4>` `!=76` | P185.jpg |
 | (7) | [**舊友**](5_07_kyuyu/index.md) | — | `?=A` `<2/4>` `!=84` | P186.jpg |
-| (8) | [**農村の歌**](5_08_noson_no_uta/index.md) | — | `?=C` `<2/4>` `!=100` | P187.jpg |
+| (8) | [**農村の歌**](5_08_noson_no_uta/index.md) | lyricist: 白鳥省吾 / composer: 赤尾寅吉 | `?=C` `<2/4>` `!=100` | P187.jpg |
 | (9) | [**樂しき我が家**](5_09_tanoshiki_wagaya/index.md) | — | `?=E` `<6/8>` `!=80` | P188.jpg |
-| (10) | [**ラヂオ體操の歌**](5_10_rajio_taiso_no_uta/index.md) | — | `?=G` `<2/4>` `!=108` | P189.jpg |
-| (11) | [**日本國民歌**](5_11_nihon_kokuminka/index.md) | — | `?=D` `<4/4>` `!=108` | P190.jpg |
+| (10) | [**ラヂオ體操の歌**](5_10_rajio_taiso_no_uta/index.md) | lyricist: ラヂオ体操の會撰歌 / composer: 堀内敬三 | `?=G` `<2/4>` `!=108` | P189.jpg |
+| (11) | [**日本國民歌**](5_11_nihon_kokuminka/index.md) | lyricist: 中山末一 / composer: 山田耕筰 | `?=D` `<4/4>` `!=108` | P190.jpg |
 | (12) | [**昭和の御代**](5_12_showa_no_miyo/index.md) | — | `?=G` `<4/4>` `!=120` | P191.jpg |
 | (13) | [**躍進日本**](5_13_yakushin_nihon/index.md) | 選歌：日本教育音樂協會撰 | `?=B,` `<4/4>` `!=112` | P192.jpg |
 | (14) | [**日の丸の歌**](5_14_hinomaru_no_uta/index.md) | 作詞：西條八十 / 作曲：中山晋平 | `?=E,` `<2/4>` `!=100` | P193.jpg |
@@ -210,20 +210,20 @@ image: "0_book_info/P001.jpg"
 | 編號 | 曲名 | 詞曲 / 出處 | 調號・拍號・速度 | 掃描頁 |
 | :--- | :--- | :--- | :--- | :--- |
 | (1) | [**青年の歌**](6_01_seinen_no_uta/index.md) | — | `?=D` `<4/4>` `!=112` | P204.jpg |
-| (2) | [**日本青年の歌**](6_02_nihon_seinen_no_uta/index.md) | — | `?=C` `<4/4>` `!=104` | P205.jpg, P206.jpg |
-| (3) | [**臺灣青年歌**](6_03_taiwan_seinen_ka/index.md) | — | `?=B,` `<4/4>` `!=108` | P207.jpg, P208.jpg |
-| (4) | [**空は青雲**](6_04_sora_wa_aogumo/index.md) | — | `?=C` `<2/4>` `!=100` | P209.jpg, P210.jpg |
-| (5) | [**青年團行進歌**](6_05_seinendan_koshinka/index.md) | — | `?=A` `<4/4>` `!=96` | P211.jpg |
-| (6) | [**進め健兒**](6_06_susume_kenji/index.md) | — | `?=G` `<4/4>` `!=108` | P212.jpg |
-| (7) | [**南國健兒**](6_07_nangoku_kenji/index.md) | 詞：石川彦太郎 / 曲：赤尾寅吉 | `?=F` `<4/4>` `!=108` | P213.jpg |
-| (8) | [**月下の營火**](6_08_gekka_no_eika/index.md) | 詞：中村知 / 曲：英國スカウトソング | `?=B,` `<4/4>` `!=84` | P214.jpg |
-| (9) | [**守れ臺灣**](6_09_mamore_taiwan/index.md) | 詞：小島富太郎 / 曲：古關裕而 | `?=F` `<4/4>` `!=108` | P215.jpg |
-| (10) | [**銀翼光る**](6_10_ginyoku_hikaru/index.md) | 詞：迎稔 / 曲：古關裕而 | `?=C` `<4/4>` `!=108` | P216.jpg |
-| (11) | [**臺灣軍の歌**](6_11_taiwangun_no_uta/index.md) | 詞：臺灣軍 / 曲：陸軍戸山學校軍樂隊 | `?=C` `<2/4>` `!=112` | P217.jpg, P218.jpg |
+| (2) | [**日本青年の歌**](6_02_nihon_seinen_no_uta/index.md) | lyricist: 文部省選 / composer: 東京音樂學校 | `?=C` `<4/4>` `!=104` | P205.jpg, P206.jpg |
+| (3) | [**臺灣青年歌**](6_03_taiwan_seinen_ka/index.md) | lyricist: 北原白秋 / composer: 山田耕筰 | `?=B,` `<4/4>` `!=108` | P207.jpg, P208.jpg |
+| (4) | [**空は青雲**](6_04_sora_wa_aogumo/index.md) | lyricist: 北原白秋 / composer: 山田耕筰 | `?=C` `<2/4>` `!=100` | P209.jpg, P210.jpg |
+| (5) | [**青年團行進歌**](6_05_seinendan_koshinka/index.md) | lyricist: 川路柳虹 / composer: 小松耕輔 | `?=A` `<4/4>` `!=96` | P211.jpg |
+| (6) | [**進め健兒**](6_06_susume_kenji/index.md) | lyricist: 堀内敬三 / composer: 英國古曲 | `?=G` `<4/4>` `!=108` | P212.jpg |
+| (7) | [**南國健兒**](6_07_nangoku_kenji/index.md) | 詞：石川彦太郎 / 曲：赤尾寅吉 / lyricist: 石川彦太郎 / composer: 赤尾寅吉 | `?=F` `<4/4>` `!=108` | P213.jpg |
+| (8) | [**月下の營火**](6_08_gekka_no_eika/index.md) | 詞：中村知 / 曲：英國スカウトソング / lyricist: 中村知 / composer: 英國スカウトソング | `?=B,` `<4/4>` `!=84` | P214.jpg |
+| (9) | [**守れ臺灣**](6_09_mamore_taiwan/index.md) | 詞：小島富太郎 / 曲：古關裕而 / lyricist: 小島富太郎 / composer: 古關裕而 | `?=F` `<4/4>` `!=108` | P215.jpg |
+| (10) | [**銀翼光る**](6_10_ginyoku_hikaru/index.md) | 詞：迎稔 / 曲：古關裕而 / lyricist: 迎稔 / composer: 古關裕而 | `?=C` `<4/4>` `!=108` | P216.jpg |
+| (11) | [**臺灣軍の歌**](6_11_taiwangun_no_uta/index.md) | 詞：臺灣軍 / 曲：陸軍戸山學校軍樂隊 / lyricist: 臺灣軍 / composer: 陸軍戸山學校軍樂隊 | `?=C` `<2/4>` `!=112` | P217.jpg, P218.jpg |
 | (12) | [**常夏の島**](6_12_tokonatsu_no_shima/index.md) | 作詞：萱島保之 / 作曲：柚木厚司 | `?=G` `<2/4>` `!=104` | P219.jpg |
 | (13) | [**岩をぶちわり**](6_13_iwa_wo_buchiwari/index.md) | — | `?=G` `<3/4>` `!=108` | P220.jpg |
 | (14) | [**臺灣行進歌**](6_14_taiwan_koshinka/index.md) | 作詞：山口充一 / 作曲：池田玉子 | `?=G` `<2/4>` `!=116` | P221.jpg, P222.jpg |
-| (15) | [**大日本行進曲**](6_15_dainippon_koshinkyoku/index.md) | — | `?=D` `<6/8>` `!=112` | P223.jpg, P224.jpg |
+| (15) | [**大日本行進曲**](6_15_dainippon_koshinkyoku/index.md) | lyricist: 林柳波 / composer: 江口夜詩 | `?=D` `<6/8>` `!=112` | P223.jpg, P224.jpg |
 | (16) | [**帝國青年の歌**](6_16_teikoku_seinen_no_uta/index.md) | 曲：島崎赤太郎 | `?=G` `<4/4>` `!=112` | P225.jpg, P226.jpg |
 | (17) | [**キヤンプの唄**](6_17_kyanpu_no_uta/index.md) | 詞：石川眞澄 / 曲：岩田泉 | `?=C` `<2/4>` `!=100` | P227.jpg, P228.jpg |
 | (18) | [**鉾ををさめて**](6_18_hoko_wo_osamete/index.md) | 詞：時雨音羽 / 曲：中山晋平 | `?=B,` `<4/4>` `!=80` | P229.jpg, P230.jpg |
@@ -235,34 +235,34 @@ image: "0_book_info/P001.jpg"
 | (1) | [**草花**](7_01_kusabana/index.md) | — | `?=D` `<4/4>` `!=92` | P232.jpg |
 | (2) | [**白百合の賦**](7_02_shirayuri_no_fu/index.md) | — | `?=B,` `<4/4>` `!=84` | P233.jpg |
 | (3) | [**女子青年團歌**](7_03_joshi_seinendanka/index.md) | — | `?=G` `<4/4>` `!=108` | P234.jpg |
-| (4) | [**臺灣女子青年團歌**](7_04_taiwan_joshi_seinendanka/index.md) | — | `?=F` `<4/4>` `!=108` | P235.jpg |
+| (4) | [**臺灣女子青年團歌**](7_04_taiwan_joshi_seinendanka/index.md) | lyricist: 中島朝雄 / composer: 臺灣教育會 | `?=F` `<4/4>` `!=108` | P235.jpg |
 | (5) | [**新興日本少女の歌**](7_05_shinko_nihon_shojo_no_uta/index.md) | 詞：藪田義雄 / 曲：中山晋平 | `?=C` `<4/4>` `!=96` | P236.jpg |
 | (6) | [**心**](7_06_kokoro/index.md) | — | `?=C` `<6/8>` `!=60` | P237.jpg |
 | (7) | [**食前の反省**](7_07_shokuzen_no_hansei/index.md) | 詞：大橋藤孝 / 曲：赤尾寅吉 | `?=C` `<3/4>` `!=84` | P238.jpg |
 | (8) | [**子守唄**](7_08_komoriuta/index.md) | — | `?=D` `<4/4>` `!=72` | P239.jpg |
-| (9) | [**里心**](7_09_satogokoro/index.md) | 作詞：北原白秋 / 作曲：山田耕筰 | `?=E,` `<4/4>` `!=76` | P240.jpg |
-| (10) | [**娘ごろ**](7_10_musumegoro/index.md) | 作詞：山口充一 / 作曲：臺灣教育會選曲 | `?=F` `<2/4>` `!=96` | P241.jpg |
+| (9) | [**里心**](7_09_satogokoro/index.md) | lyricist: 北原白秋 / composer: 山田耕筰 / 作詞：北原白秋 / 作曲：山田耕筰 | `?=E,` `<4/4>` `!=76` | P240.jpg |
+| (10) | [**娘ごろ**](7_10_musumegoro/index.md) | lyricist: 山口充一 / composer: 臺灣教育會 / 作詞：山口充一 / 作曲：臺灣教育會選曲 | `?=F` `<2/4>` `!=96` | P241.jpg |
 | (11) | [**一つとや**](7_11_hitotsutoya/index.md) | — | `?=C` `<2/4>` `!=96` | P242.jpg |
-| (12) | [**土に生きん**](7_12_tsuchi_ni_ikin/index.md) | 作詞：下平加賀雄 / 作曲：臺灣教育會選曲 | `?=E,` `<2/4>` `!=88` | P243.jpg, P244.jpg |
-| (13) | [**野の幸**](7_13_no_no_sachi/index.md) | 作詞：葛原𦱳 / 作曲：小松耕輔 | `?=C` `<4/4>` `!=96` | P245.jpg, P246.jpg |
-| (14) | [**田植歌**](7_14_taue_uta/index.md) | 作詞：土川五郎 / 作曲：梁田貞 | `?=C` `<4/4>` `!=96` | P247.jpg, P248.jpg |
-| (15) | [**茶摘歌**](7_15_chatsumi_uta/index.md) | 作詞：小谷野鐵五郎 / 作曲：宮良長包 | `?=E` `<4/4>` `!=100` | P249.jpg, P250.jpg |
-| (16) | [**さつき踊**](7_16_satsuki_odori/index.md) | 作詞：水谷武夫 / 作曲：水谷武夫 | `?=B,` `<2/4>` `!=96` | P251.jpg |
-| (17) | [**若き娘**](7_17_wakaki_musume/index.md) | 作詞：松崎仁三郎 / 作曲：臺灣教育會 | `?=G` `<3/4>` `!=96` | P252.jpg |
-| (18) | [**せんだん**](7_18_sendan/index.md) | 作詞：豐田繁雄 / 作曲：臺灣教育會 | `?=E,` `<6/8>` `!=80` | P253.jpg |
+| (12) | [**土に生きん**](7_12_tsuchi_ni_ikin/index.md) | lyricist: 下平加賀雄 / composer: 臺灣教育會 / 作詞：下平加賀雄 / 作曲：臺灣教育會選曲 | `?=E,` `<2/4>` `!=88` | P243.jpg, P244.jpg |
+| (13) | [**野の幸**](7_13_no_no_sachi/index.md) | lyricist: 葛原𦱳 / composer: 小松耕輔 / 作詞：葛原𦱳 / 作曲：小松耕輔 | `?=C` `<4/4>` `!=96` | P245.jpg, P246.jpg |
+| (14) | [**田植歌**](7_14_taue_uta/index.md) | lyricist: 土川五郎 / composer: 梁田貞 / 作詞：土川五郎 / 作曲：梁田貞 | `?=C` `<4/4>` `!=96` | P247.jpg, P248.jpg |
+| (15) | [**茶摘歌**](7_15_chatsumi_uta/index.md) | lyricist: 小谷野鐵五郎 / composer: 宮良長包 / 作詞：小谷野鐵五郎 / 作曲：宮良長包 | `?=E` `<4/4>` `!=100` | P249.jpg, P250.jpg |
+| (16) | [**さつき踊**](7_16_satsuki_odori/index.md) | lyricist: 水谷武夫 / composer: 水谷武夫 / 作詞：水谷武夫 / 作曲：水谷武夫 | `?=B,` `<2/4>` `!=96` | P251.jpg |
+| (17) | [**若き娘**](7_17_wakaki_musume/index.md) | lyricist: 松崎仁三郎 / composer: 臺灣教育會 / 作詞：松崎仁三郎 / 作曲：臺灣教育會 | `?=G` `<3/4>` `!=96` | P252.jpg |
+| (18) | [**せんだん**](7_18_sendan/index.md) | lyricist: 豐田繁雄 / composer: 臺灣教育會 / 作詞：豐田繁雄 / 作曲：臺灣教育會 | `?=E,` `<6/8>` `!=80` | P253.jpg |
 | (19) | [**舊師を憶ふ**](7_19_kyushi_o_omou/index.md) | — | `?=D` `<4/4>` `!=72` | P254.jpg |
-| (20) | [**エンヤラヤ節**](7_20_enyaraya_bushi/index.md) | 詞：赤尾寅吉 / 曲：赤尾寅吉 | `?=F` `<2/4>` `!=100` | P255.jpg |
-| (21) | [**蕃山踊の歌**](7_21_banzan_odori_no_uta/index.md) | 詞：小野正雄 / 曲：赤尾寅吉 | `?=D` `<2/4>` `!=120` | P256.jpg |
+| (20) | [**エンヤラヤ節**](7_20_enyaraya_bushi/index.md) | lyricist: 赤尾寅吉 / composer: 赤尾寅吉 / 詞：赤尾寅吉 / 曲：赤尾寅吉 | `?=F` `<2/4>` `!=100` | P255.jpg |
+| (21) | [**蕃山踊の歌**](7_21_banzan_odori_no_uta/index.md) | lyricist: 小野正雄 / composer: 赤尾寅吉 / 詞：小野正雄 / 曲：赤尾寅吉 | `?=D` `<2/4>` `!=120` | P256.jpg |
 | (22) | [**島の唄**](7_22_shima_no_uta/index.md) | 作詞：佐野文吾 / 作曲：中美春治 | `?=E,` `<2/4>` `!=72` | P257.jpg |
 
 ## 國語夜學會用（共 7 首）
 
 | 編號 | 曲名 | 詞曲 / 出處 | 調號・拍號・速度 | 掃描頁 |
 | :--- | :--- | :--- | :--- | :--- |
-| (1) | [**國語おぼえて**](8_01_kokugo_oboete/index.md) | 詞：酒森元平 / 曲：一條慎三郎 | `?=G` `<2/4>` `!=126` | P259.jpg |
-| (2) | [**アイウエオ**](8_02_aiueo/index.md) | 詞：吉村繁 / 曲：岩田泉 | `?=E,` `<2/4>` `!=104` | P260.jpg, P261.jpg |
-| (3) | [**若しもあなたが往來で**](8_03_moshimo_anata_ga_orai_de/index.md) | 詞：上村吐月 / 曲：高梨寛之助 | `?=F` `<4/4>` `!=96` | P262.jpg, P263.jpg |
-| (4) | [**お稽古の夜**](8_04_okeiko_no_yoru/index.md) | 詞：莊倩沛 / 曲：岩田泉 | `?=F` `<4/4>` `!=108` | P264.jpg |
-| (5) | [**國語を習ひませう**](8_05_kokugo_o_naraimasho/index.md) | 詞：岡本新市 / 曲：岡本新市 | `?=B,` `<2/4>` `!=108` | P265.jpg |
-| (6) | [**清く明るき**](8_06_kiyoku_akaruki/index.md) | 詞：萱島保之 / 曲：高梨寛之助 | `?=G` `<4/4>` `!=96` | P266.jpg |
-| (7) | [**國語夜學會の歌**](8_07_kokugo_yagakukai_no_uta/index.md) | 詞：輿水武 / 曲：赤尾寅吉 | `?=F` `<2/4>` `!=108` | P267.jpg |
+| (1) | [**國語おぼえて**](8_01_kokugo_oboete/index.md) | lyricist: 酒森元平 / composer: 一條慎三郎 / 詞：酒森元平 / 曲：一條慎三郎 | `?=G` `<2/4>` `!=126` | P259.jpg |
+| (2) | [**アイウエオ**](8_02_aiueo/index.md) | lyricist: 吉村繁 / composer: 岩田泉 / 詞：吉村繁 / 曲：岩田泉 | `?=E,` `<2/4>` `!=104` | P260.jpg, P261.jpg |
+| (3) | [**若しもあなたが往來で**](8_03_moshimo_anata_ga_orai_de/index.md) | lyricist: 上村吐月 / composer: 高梨寛之助 / 詞：上村吐月 / 曲：高梨寛之助 | `?=F` `<4/4>` `!=96` | P262.jpg, P263.jpg |
+| (4) | [**お稽古の夜**](8_04_okeiko_no_yoru/index.md) | lyricist: 莊倩沛 / composer: 岩田泉 / 詞：莊倩沛 / 曲：岩田泉 | `?=F` `<4/4>` `!=108` | P264.jpg |
+| (5) | [**國語を習ひませう**](8_05_kokugo_o_naraimasho/index.md) | lyricist: 岡本新市 / composer: 岡本新市 / 詞：岡本新市 / 曲：岡本新市 | `?=B,` `<2/4>` `!=108` | P265.jpg |
+| (6) | [**清く明るき**](8_06_kiyoku_akaruki/index.md) | lyricist: 萱島保之 / composer: 高梨寛之助 / 詞：萱島保之 / 曲：高梨寛之助 | `?=G` `<4/4>` `!=96` | P266.jpg |
+| (7) | [**國語夜學會の歌**](8_07_kokugo_yagakukai_no_uta/index.md) | lyricist: 輿水武 / composer: 赤尾寅吉 / 詞：輿水武 / 曲：赤尾寅吉 | `?=F` `<2/4>` `!=108` | P267.jpg |

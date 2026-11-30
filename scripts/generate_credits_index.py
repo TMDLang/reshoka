@@ -191,7 +191,11 @@ def parse_frontmatter(path: Path) -> dict[str, object]:
         if in_sources:
             if line.startswith("  - "):
                 val = _scalar(line[4:])
-                if re.match(r"^(?:composer|lyricist|arranger)\s*:", val, re.IGNORECASE):
+                if re.match(
+                    r"^(?:composer|lyricist|arranger|作歌)\s*[：:]",
+                    val,
+                    re.IGNORECASE,
+                ):
                     credits.append(val)
                 continue
             in_sources = False

@@ -4,13 +4,14 @@ song_title: "尊い寶"
 song_id: "shintei_jido_shoka_grade_6_2020.006.0847.0006_4_04_totoi_takara"
 collection: "shintei_jido_shoka"
 volume: "grade_6_2020.006.0847.0006"
-description: "〈尊い寶〉收錄於日治時期臺灣《新定兒童唱歌》（尋常科 第六學年用（臺史博 2020.006.0847.0006）），調號拍號：C 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：金より尊（たふと）い　寶（たから）は時間 再びかへらぬ　だいじな時間…"
-keywords: "尊い寶, 新定兒童唱歌, 尋常科 第六學年, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD"
+description: "〈尊い寶〉收錄於日治時期臺灣《新定兒童唱歌》（尋常科 第六學年用（臺史博 2020.006.0847.0006））（composer: 永井幸次），調號拍號：C 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：金より尊（たふと）い　寶（たから）は時間 再びかへらぬ　だいじな時間…"
+keywords: "尊い寶, 新定兒童唱歌, 尋常科 第六學年, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, composer: 永井幸次"
 schema_type: "MusicComposition"
 is_part_of: "《新定兒童唱歌》 尋常科 第六學年用（臺史博 2020.006.0847.0006）"
+credits:
+  - "composer: 永井幸次"
 sources:
   - "lyrics: 田淵巖"
-  - "composer: 永井幸次"
   - "臺灣教育會公認《新定兒童唱歌》尋常科第六學年用（2020.006.0847.0006）"
 musical_key: "C"
 meter: "4/4"
@@ -37,8 +38,8 @@ tmd_source:
 - **鋼琴伴奏版**：<br><audio controls src="totoi_takara.mp3"></audio>
 - **NEUTRINO 歌聲合成版**：<br><audio controls src="totoi_takara_neutrino.mp3"></audio>
 
-- lyrics: 田淵巖
 - composer: 永井幸次
+- lyrics: 田淵巖
 - 臺灣教育會公認《新定兒童唱歌》尋常科第六學年用（2020.006.0847.0006）
 
 ## 說明

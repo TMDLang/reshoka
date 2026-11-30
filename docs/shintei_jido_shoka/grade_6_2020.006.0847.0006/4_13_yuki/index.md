@@ -4,13 +4,14 @@ song_title: "勇氣"
 song_id: "shintei_jido_shoka_grade_6_2020.006.0847.0006_4_13_yuki"
 collection: "shintei_jido_shoka"
 volume: "grade_6_2020.006.0847.0006"
-description: "〈勇氣〉收錄於日治時期臺灣《新定兒童唱歌》（尋常科 第六學年用（臺史博 2020.006.0847.0006）），調號拍號：F 3/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：惑（まど）はず遲疑（ちぎ）せず　英斷（えいだん）果決（くわけつ） 事をば行（おこな）ふ　こはこれ勇氣…"
-keywords: "勇氣, 新定兒童唱歌, 尋常科 第六學年, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD"
+description: "〈勇氣〉收錄於日治時期臺灣《新定兒童唱歌》（尋常科 第六學年用（臺史博 2020.006.0847.0006））（composer: ブリス（米）），調號拍號：F 3/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：惑（まど）はず遲疑（ちぎ）せず　英斷（えいだん）果決（くわけつ） 事をば行（おこな）ふ　こはこれ勇氣…"
+keywords: "勇氣, 新定兒童唱歌, 尋常科 第六學年, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, composer: ブリス（米）"
 schema_type: "MusicComposition"
 is_part_of: "《新定兒童唱歌》 尋常科 第六學年用（臺史博 2020.006.0847.0006）"
+credits:
+  - "composer: ブリス（米）"
 sources:
   - "lyrics: 桑田春風"
-  - "composer: ブリス（米）"
   - "臺灣教育會公認《新定兒童唱歌》尋常科第六學年用（2020.006.0847.0006）"
 musical_key: "F"
 meter: "3/4"
@@ -36,8 +37,8 @@ tmd_source:
 - **鋼琴伴奏版**：<br><audio controls src="yuki.mp3"></audio>
 - **NEUTRINO 歌聲合成版**：<br><audio controls src="yuki_neutrino.mp3"></audio>
 
-- lyrics: 桑田春風
 - composer: ブリス（米）
+- lyrics: 桑田春風
 - 臺灣教育會公認《新定兒童唱歌》尋常科第六學年用（2020.006.0847.0006）
 
 ## 說明

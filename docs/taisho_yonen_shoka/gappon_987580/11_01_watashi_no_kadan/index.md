@@ -4,7 +4,7 @@ song_title: "私の花壇"
 song_id: "taisho_yonen_shoka_gappon_987580_11_01_watashi_no_kadan"
 collection: "taisho_yonen_shoka"
 volume: "gappon_987580"
-description: "〈私の花壇〉收錄於日治時期臺灣《大正幼年唱歌》（合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580））（作曲：英吉利），調號拍號：F 4/4。提供原曲伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：綺麗に咲いたよ、私の花壇。 紫、赤、白、桃色、黃色。…"
+description: "〈私の花壇〉收錄於日治時期臺灣《大正幼年唱歌》（合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580））（作曲：英吉利），調號拍號：F 4/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：綺麗に咲いたよ、私の花壇。 紫、赤、白、桃色、黃色。…"
 keywords: "私の花壇, 大正幼年唱歌, 合本（第一～十二集）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 英吉利"
 schema_type: "MusicComposition"
 is_part_of: "《大正幼年唱歌》 合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580）"
@@ -19,17 +19,18 @@ image:
   - file: "P126.jpg"
 audio:
   - id: "watashi_no_kadan"
-    label: "原曲伴奏版"
+    label: "鋼琴伴奏版"
     file: "watashi_no_kadan.mp3"
 tmd_source:
   - "watashi_no_kadan.tmd"
+  - "watashi_no_kadan_piano.tmd"
 ---
 
 # 私の花壇
 
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
-- **原曲伴奏版**：<br><audio controls src="watashi_no_kadan.mp3"></audio>
+- **鋼琴伴奏版**：<br><audio controls src="watashi_no_kadan.mp3"></audio>
 
 - 作曲：英吉利
 - 出處：小松耕輔・梁田貞・葛原𦱳共編《大正幼年唱歌》合本（大正十四年／1925年11月，東京目黑書店，NDL PID 987580）第十一集 第1曲（掃描 P126.jpg）
@@ -60,6 +61,7 @@ tmd_source:
 ## TMD 檔案連結
 
 - [主旋律 TMD 檔案](watashi_no_kadan.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqScwszsiPr8zPS82LB7KyE5Xgysryc0pzU63SEwsK8vPiLS3MTS0MELLF-aVFyalWxfl56Un5-dnoEvEFiempVgGGRmYImYKi_LLUvMQ8oLaCosy8ktSU-JLUihKEgtSyzJRUkHRxcmJefFlqUWZaZmoKkotSi4pBroZaUVKUmFecXJRZAPIKQlV6al5RqlVKfmU-Qiy_KDM9E-5dIC5PjM9NzMzLScxDMh-qqjy1uCS1KC8-NzUnP6USWbokIz-9KLEgo9IqI7O4BKg8OTEnPjsxDynUSjJSgYFWADQYyWMQwbzEktKiVCUuLS2F58sbHzeue9G18enidgUtLS5FWwVDAwMue1sFNy4bE30TO5DWp-27Xsyc-n7PrKcb-p_N3feiYeqLPVMeN-9-tqjx-ZQNLzbNA7JfTJz9tG_-h2UbNz9t3fh8-4rHDV1Plyx_tnbx0517nu7c8nTKxmdrex43dD-d0PFszpr3ezqgsr2NT2fPBip4v6ff0NLIFMgyNHw2p-P9np5nczc-2bXm-ex1L3dPfDZ7x9Nd04GCfi4-CgGeLgqQVPB-T-fzNWuAZjzZ0fBydpsCkGP4bPYmoOnP-pqf9fcrgOJdL6sgHagQHAhP9s4By8960b3x6YTOpx0rlbi49LUUbKkFuBQUFIDhAHTvi83tL1Z0vehoB_r7xcp5T1tXPJvWDnQZqg_wBxPIQ1h81wOx4eWCRgWjRw2TjUGBheFfoCdBjnmxav-zhuUgZ3T3vpg5Hyj6uHkGUBAY6kCRp2snAJ3kppCbmJVfBDQGGOMg41tXKBiaKQBj-_n6BhB_wuqneza-2LpdwVABqAloOMKbz_duejoBKIQIUZDcswULX6zYDRQFulnBGGoSiG0CMuD5hoUv1s552rsBGB2PG3rMHzcADeh4tqcfLNT3tHX1013LXu6eB_ZFz7MFO55u6H2ya8rz7bOA2p437VJwBbqyA-gnkIlA3Y2GplArnk7ogWh6sm8uXMeLvZ0ve1pA-szj3--ZDdJkge6kp_t6nvZ2wbUoOCWZAMN72dMN-4BuerF94fOpS59tXwgxGKj82dQdIOvB_gD6AOQckKs72l7O3wzUBnQD0E9we5GlHjc0cYFC6HHDBEgAQpLH44aJINHn23a93DX9cePqp5M2PW5sedw4_3FTB9CDyNkUZAJI6ZbVQIkXW5eApGfuBZLPFja_6NwEZLzcDWGA1T1ubHrc1AMlG4DGbHrc1Aklgfo75j1u3Aqx5MXcbY-bmmDGQ12y6nHD5scNW7G7gfL8AgUKWvpcXL7ActAqIDMxL9-hxqCmmsvGQsuOq0bBQEEXDo0VjBRqgKlQF4yNoLgGKA6Rh8iYxwOFzOKhsiAxoAhQGZdPjUI8EnzctFbhcfMaoOLHTUuACh43d4PIpq1gEiQCktkPNftx8wowuR4sBpLZDub3gVWvB0mAuA1gm4DuBtlLPXc_bt6MZN7j5gVAvBLsCohr14LJRWByNdTlIPdBVINlmxeBMcK3ED0QEuxbTGebAJWbAlkgbAbFEBFdoBzI-SBcA2RD1IB4IBOgbgaZDXcz0HWw0Aa7E8gGkZPA5EqIm8E8iJtBIo-b50HFp4J5kBhoA5MgEbCLQYFFnYBG8Two3UG9AXIuwhvoiaYLKgrzEkwG4g2wLFGJBi2OQSm0hquWi0vXTgGUNRR07ZS5AA)]
+- [鋼琴伴奏 TMD 檔案](watashi_no_kadan_piano.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqScwszsiPr8zPS82LB7KyE5Xgysryc0pzU63SEwsK8vPiLS3MTS0MELLF-aVFyalWxfl56Un5-dnoEvEFiempVgGGRmYImYKi_LLUvMQ8oLaCosy8ktSU-JLUihKEgtSyzJRUkHRicnJ-bkFiXmZuah6SfFlqUTHI1VArSooS84qTizILQF5BqEpPzStKtUrJr8xHiOUXZaZnwr0LxOWJ8bmJmXk5iXkpGKrKU4tLUovy4nNTc_JTKpGlSzLy04sSCzIqrTIyi0uAypMTc-KzE_OQQq0kIxUYaAVAg5EcDhHMSywpLUpV4tLSUni-vPFx47oXXRufLm5_v6fjZfee5xO2PNmz5enS_uedHe_3dCpoaXEp2ioYGhhw2dsquHHZmOib2IHMe9q-68XMqe_3zHq6of_Z3H0vGqa-2DPlcfPuZ4san0_Z8GLTPCD7xcTZT_vmf1i2cfPT1o3Pt6943ND1dMnyZ2sXP9255-nOLU-nbHy2tudxQ_fTCR3P5qwB2g-V7W18Ons2UMH7Pf2GlkamQJah4bM5QOf0PJu78cmuNc9nr3u5e-Kz2Tue7poOFPRz8VEI8HRRgCQNoKOfr1kDNOPJjoaXs9sUgBzDZ7M3AU1_1tf8rL9fAZQY9LIK0oEKwSHzZO8csPysF90bn07ofNqxUomLS19LwZZagEtBQQEYDkD3vtjc_mJF14uOdqC_X6yc97R1xbNpoHBH9QH-YAJ5CIvveiA2vFzQqGD0qGGyMSiwMPwL9CTIMS9W7X_WsBzkjO7eFzPnA0UfN88ACgJDHSjydO0EoJPcFHITs_KLgMYAYxxkfOsKBUMzBWBsP1_fAOJPWP10z8YXW7crGCoANQENR3jz-d5NTycAhRAhCpJ7tmDhixW7gaJANysYQ00CsU1ABjzfsPDF2jlPezcAo-NxQ4_54wagAR3P9vSDhfqetq5-umvZy93zwL7oebZgx9MNvU92TXm-fRZQ2_OmXQquQFd2AP0EMhGou9HQFGrF0wk9EE1P9s2F63ixt_NlTwtIn3n8-z2zQZos0J30dF_P094uuBYFpyQTYHgve7phH9BNL7YvfD516bPtCyEGA5U_m7oDZD3YH0AfgJwDcnVH28v5m4HagG4A-gluL7LU44YmLlAIPW6YAAlASPJ43DARJPp8266Xu6Y_blz9dNKmx40tjxvnP27qAHoQOe-CTAAp3bIaKPFi6xKQ9My9QPLZwuYXnZuAjJe7IQywuseNTY-beqBkA9CYTY-bOqEkUH_HvMeNWyGWvJi77XFTE8x4qEtWPW7Y_LhhK3Y3UJ5foEBBS5-LyxdYOFoFZCbm5Qd5ONQY1FSDrFCwsdCyAzOA2dRQ1wSkEsSrUTBQ0IVDYwUjoIghkAXCRlBcAxSHyENkzOOBQmbxUFmQGFAEqAxsoE-NQjwSfNy0VuFx8xqghsdNS4CKHjd3g8imrWASJAKS2Q81_3HzCjC5HiwGktkO5veBVa8GsxvAVsG8YqprgfAKyCnU9crj5s1IZj5uXgDEK8EOg3hgLZhcBHcezMkQ1WDZ5kVgjAgAiB4ICQ4AuGcsdQ2NcPnGBChiCmSBsBkUQ0R0gXIgX4FwDZANUQPigUxA8grISrhXgI6GxQvY-UA2iJwEJldCvALmQbwCEnncPA_qxWVgHiSuGh83LwcbCBJE-MXQWNfQHOEZUPBSJ2pQwgWUeJF8CPIJwofoKa8LKgrzLUwG4kOwLOGUh5YkQGm8hqsWOdf5IOc6E2iuA-UzCAR6IF4h2jBWwTQeSJvGxyJEgBRIEBhaQL5RLlgAogKWJODqQBR1TEJykQnIHBOoMSD9cIvAMiD9MBGoMXCbQQwy_YbqFlBY6topgIJTQddOmQsA)]
 
 ## 分析
 

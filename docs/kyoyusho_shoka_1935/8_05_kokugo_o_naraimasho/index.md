@@ -4,16 +4,16 @@ song_title: "國語を習ひませう"
 song_id: "kyoyusho_shoka_1935_kyoyusho_shoka_1935_8_05_kokugo_o_naraimasho"
 collection: "kyoyusho_shoka_1935"
 volume: "kyoyusho_shoka_1935"
-description: "〈國語を習ひませう〉收錄於日治時期臺灣《教育所用 唱歌教材集》（昭和十年版・蕃地教育所用（國臺圖 0725 148））（詞：岡本新市、曲：岡本新市），調號拍號：B, 2/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：五　國語を習ひませう （一）…"
-keywords: "國語を習ひませう, 教育所用 唱歌教材集, 昭和十年（全一冊）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 岡本新市"
+description: "〈國語を習ひませう〉收錄於日治時期臺灣《教育所用 唱歌教材集》（昭和十年版・蕃地教育所用（國臺圖 0725 148））（lyricist: 岡本新市、composer: 岡本新市、詞：岡本新市、曲：岡本新市），調號拍號：B, 2/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：五　國語を習ひませう （一）…"
+keywords: "國語を習ひませう, 教育所用 唱歌教材集, 昭和十年（全一冊）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, lyricist: 岡本新市, composer: 岡本新市, 岡本新市"
 schema_type: "MusicComposition"
 is_part_of: "《教育所用 唱歌教材集》 昭和十年版・蕃地教育所用（國臺圖 0725 148）"
 credits:
+  - "lyricist: 岡本新市"
+  - "composer: 岡本新市"
   - "詞：岡本新市"
   - "曲：岡本新市"
 sources:
-  - "lyricist: 岡本新市"
-  - "composer: 岡本新市"
   - "臺灣總督府警務局《教育所用 唱歌教材集》（昭和十年，索書號 0725 148）"
 musical_key: "B,"
 meter: "2/4"
@@ -39,10 +39,10 @@ tmd_source:
 - **鋼琴伴奏版**：<br><audio controls src="kokugo_o_naraimasho.mp3"></audio>
 - **NEUTRINO 歌聲合成版**：<br><audio controls src="kokugo_o_naraimasho_neutrino.mp3"></audio>
 
-- 詞：岡本新市
-- 曲：岡本新市
 - lyricist: 岡本新市
 - composer: 岡本新市
+- 詞：岡本新市
+- 曲：岡本新市
 - 臺灣總督府警務局《教育所用 唱歌教材集》（昭和十年，索書號 0725 148）
 
 ## 說明

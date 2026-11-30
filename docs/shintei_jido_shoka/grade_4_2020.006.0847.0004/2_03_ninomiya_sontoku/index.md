@@ -4,13 +4,14 @@ song_title: "二宮尊徳"
 song_id: "shintei_jido_shoka_grade_4_2020.006.0847.0004_2_03_ninomiya_sontoku"
 collection: "shintei_jido_shoka"
 volume: "grade_4_2020.006.0847.0004"
-description: "〈二宮尊徳〉收錄於日治時期臺灣《新定兒童唱歌》（尋常科 第四學年用（臺史博 2020.006.0847.0004）），調號拍號：B, 3/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：1. 弱起拍及各樂句連接拍（m.0, m.2, m.4, m.6, m.8, m.10, m.12, m.14 第 3 …"
-keywords: "二宮尊徳, 新定兒童唱歌, 尋常科 第四學年, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD"
+description: "〈二宮尊徳〉收錄於日治時期臺灣《新定兒童唱歌》（尋常科 第四學年用（臺史博 2020.006.0847.0004））（composer: 田村虎藏），調號拍號：B, 3/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：1. 弱起拍及各樂句連接拍（m.0, m.2, m.4, m.6, m.8, m.10, m.12, m.14 第 3 …"
+keywords: "二宮尊徳, 新定兒童唱歌, 尋常科 第四學年, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, composer: 田村虎藏"
 schema_type: "MusicComposition"
 is_part_of: "《新定兒童唱歌》 尋常科 第四學年用（臺史博 2020.006.0847.0004）"
+credits:
+  - "composer: 田村虎藏"
 sources:
   - "lyrics: 桑田春風"
-  - "composer: 田村虎藏"
   - "臺灣教育會公認《新定兒童唱歌》尋常科第四學年用（2020.006.0847.0004）"
 musical_key: "B,"
 meter: "3/4"
@@ -36,8 +37,8 @@ tmd_source:
 - **鋼琴伴奏版**：<br><audio controls src="ninomiya_sontoku.mp3"></audio>
 - **NEUTRINO 歌聲合成版**：<br><audio controls src="ninomiya_sontoku_neutrino.mp3"></audio>
 
-- lyrics: 桑田春風
 - composer: 田村虎藏
+- lyrics: 桑田春風
 - 臺灣教育會公認《新定兒童唱歌》尋常科第四學年用（2020.006.0847.0004）
 
 ## 說明

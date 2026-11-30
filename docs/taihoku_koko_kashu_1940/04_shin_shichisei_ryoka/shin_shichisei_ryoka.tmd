@@ -3,12 +3,12 @@
 ~ "tag: volume:1"
 ~ "tag: source:taihoku_koko_kashu_1940"
 ~ "tag: source_page:p8-p9"
-~ "tag: provenance:taihoku_koko_shichisei_ryo"
+~ "tag: provenance:printed_text"
 ~ "tag: evidence:scan_verified"
-~ "tag: version:vocal"
+~ "tag: version:source_transcription"
 ~ "tag: orthography:historical_kana"
 ~ "tag: origin:taiwan_official"
-~ "tag: theme:school"
+~ "tag: theme:school_life"
 ** 新七星寮々歌 **
 != 88
 ?= C

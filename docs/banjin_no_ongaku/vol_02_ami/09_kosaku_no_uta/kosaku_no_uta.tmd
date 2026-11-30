@@ -3,7 +3,7 @@
 ~ "tag: volume:vol_02_ami"
 ~ "tag: source:field_recording_transcription"
 ~ "tag: source_page:P009"
-~ "tag: provenance:printed_score"
+~ "tag: provenance:printed_text"
 ~ "tag: evidence:scan_verified"
 ~ "tag: version:source_transcription"
 ~ "tag: genre:indigenous_song"
@@ -11,7 +11,7 @@
 ~ "tag: community:maizuru"
 ~ "tag: collector:ichijo_shinzaburo"
 ~ "tag: publication_year:1925"
-~ "tag: orthography:katakana_phonetic"
+~ "tag: orthography:katakana"
 ** 耕作の歌（舞鶴社） **
 != 80
 ?= E,
