@@ -239,6 +239,7 @@ COLLECTION_EXTRA_NAV_ITEMS: dict[str, list[NavItem]] = {
     "kyoyusho_shoka_1935": [
         ("選曲特色與專題考證", "kyoyusho_shoka_1935/analysis.md"),
         ("教材統計專題", "kyoyusho_shoka_1935/statistics.md"),
+        ("與《公學校唱歌》曲目差異視覺化", "kyoyusho_shoka_1935/kogakko_comparison.md"),
         ("《教育所用唱歌教材集》與大正新童謠", "kyoyusho_shoka_1935/taisho_doyo.md"),
         (
             "蕃童教育所唱歌史料考釋",
