@@ -17,7 +17,7 @@ image: "0_book_info/P001.jpg"
 | :--- | :--- | :--- | :--- | :--- |
 | 第 1 課 | [**昭憲皇太后御歌**](1_shoken_kotaigo_gyoka/index.md) | 詞：昭憲皇太后 | `?=C` `<4/4>` `!=80` | P004.jpg, P005.jpg |
 | 第 2 課 | [**羽衣**](2_hagoromo/index.md) | — | `?=G` `<4/4>` `!=92` | P006.jpg, P007.jpg, P008.jpg, P009.jpg, P010.jpg, P011.jpg, P012.jpg, P013.jpg |
-| 第 3 課 | [**おんらいの丘**](3_onrai_no_oka/index.md) | — | `?=E,` `<4/4>` `!=120` | P014.jpg, P015.jpg |
+| 第 3 課 | [**おんらいの丘**](3_onrai_no_oka/index.md) | 作詞：岡田與志松（昭和10年公學校高等科唱歌懸賞募集入選原題〈オンライの丘〉） | `?=E,` `<4/4>` `!=120` | P014.jpg, P015.jpg |
 | 第 4 課 | [**ゐなか**](4_inaka/index.md) | — | `?=F` `<6/8>` `!=66` | P016.jpg, P017.jpg |
 | 第 5 課 | [**落日**](5_rakujitsu/index.md) | — | `?=G` `<4/4>` `!=80` | P018.jpg, P019.jpg |
 | 第 6 課 | [**螢**](6_hotaru/index.md) | — | `?=F` `<2/4>` `!=100` | P020.jpg, P021.jpg |

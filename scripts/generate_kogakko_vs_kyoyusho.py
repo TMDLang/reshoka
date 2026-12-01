@@ -13,6 +13,7 @@ import sys
 REPO_ROOT = Path(__file__).resolve().parent.parent
 DOCS_ROOT = REPO_ROOT / "docs"
 OUTPUT_PATH = DOCS_ROOT / "kyoyusho_shoka_1935" / "kogakko_comparison.md"
+ARCHIVE_OUTPUT_PATH = DOCS_ROOT / "archives" / "kogakko_vs_kyoyusho" / "index.md"
 
 sys.path.insert(0, str(REPO_ROOT / "scripts"))
 from song_markdown.tmd_parser import parse_metadata  # noqa: E402
@@ -22,10 +23,11 @@ ICHIJO_AKAO_RE = re.compile(r"一條[愼慎]三郎|宮島[愼慎]三郎|赤尾�
 
 CATEGORIES: list[tuple[str, str]] = [
     ("文部省唱歌", "#2563EB"),
-    ("1933年徵稿", "#D97706"),
+    ("1933/35年徵稿", "#D97706"),
     ("1929臺灣之歌", "#059669"),
     ("大正唱歌", "#7C3AED"),
     ("一條慎三郎＋赤尾創作", "#DC2626"),
+    ("1915公學校唱歌集", "#EA580C"),
     ("明治教科書", "#0891B2"),
     ("西洋曲", "#DB2777"),
     ("總督府他作", "#65A30D"),
@@ -84,6 +86,7 @@ def classify_song(
     tnu_gids: set[str],
     jinjo_gids: set[str],
     taisho_gids: set[str],
+    k1915_gids: set[str],
 ) -> tuple[str, list[str]]:
     """Return (primary_exclusive_category, all_matching_categories)."""
     origins: set[str] = song["origins"]
@@ -91,8 +94,8 @@ def classify_song(
     credit_str = " ".join(song["credits"])
 
     matched: list[str] = []
-    if "taiwan_contest_1933" in origins:
-        matched.append("1933年徵稿")
+    if "taiwan_contest_1933" in origins or "taiwan_contest_1935" in origins:
+        matched.append("1933/35年徵稿")
     if gid in tnu_gids:
         matched.append("1929臺灣之歌")
     if ICHIJO_AKAO_RE.search(credit_str):
@@ -105,8 +108,11 @@ def classify_song(
         matched.append("明治教科書")
     if "western_melody" in origins:
         matched.append("西洋曲")
+    if gid in k1915_gids:
+        matched.append("1915公學校唱歌集")
     if ("taiwan_official" in origins or "taiwan_teacher" in origins) and not any(
-        c in matched for c in ("1933年徵稿", "1929臺灣之歌", "一條慎三郎＋赤尾創作")
+        c in matched
+        for c in ("1933/35年徵稿", "1929臺灣之歌", "一條慎三郎＋赤尾創作", "1915公學校唱歌集")
     ):
         matched.append("總督府他作")
 
@@ -161,7 +167,30 @@ def svg_overlap_chart(
 </svg>"""
 
 
-def svg_stacked_categories(rows: list[tuple[str, int, Counter]]) -> str:
+def kogakko_tier(song: dict) -> str:
+    vol = song["folder"].split("/")[1]
+    if vol in ("grade_1", "grade_2", "grade_3", "grade_4"):
+        return "公學校 尋常科 1–4年"
+    if vol in ("grade_5", "grade_6"):
+        return "公學校 尋常科 5–6年"
+    return "公學校 高等科 1–2年"
+
+
+def kyoyusho_tier(song: dict) -> str:
+    sec = song["folder"].split("/")[1].split("_")[0]
+    if sec == "0":
+        return "教育所 式日用"
+    if sec in ("1", "2", "3", "4"):
+        return "教育所 1–4學年"
+    if sec in ("5", "6", "7"):
+        return "教育所 男女青年用"
+    return "教育所 國語夜學會"
+
+
+def svg_stacked_categories(
+    rows: list[tuple[str, int, Counter]],
+    title: str = "九大曲源分類比例結構（互斥主歸類，100% 堆疊）",
+) -> str:
     bar_x = 195
     bar_w = 515
     bar_h = 30
@@ -209,7 +238,7 @@ def svg_stacked_categories(rows: list[tuple[str, int, Counter]]) -> str:
     return (
         f'<svg viewBox="0 0 740 {svg_h}" width="100%" role="img" aria-label="五大曲源分類 100% 堆疊比例圖" '
         f'xmlns="http://www.w3.org/2000/svg" style="max-width:740px;font-family:-apple-system,BlinkMacSystemFont,\'Noto Sans TC\',sans-serif;">\n'
-        f'  <text x="16" y="22" font-size="15" font-weight="700" fill="currentColor">九大曲源分類比例結構（互斥主歸類，100% 堆疊）</text>\n'
+        f'  <text x="16" y="22" font-size="15" font-weight="700" fill="currentColor">{html.escape(title)}</text>\n'
         + "\n".join(legend_parts)
         + "\n"
         + "\n".join(body_parts)
@@ -288,12 +317,13 @@ def main() -> int:
     tnu_gids = col_gids("taiwan_no_uta") | col_gids("taiwan_no_uta_1930")
     jinjo_gids = col_gids("jinjo_shogaku_shoka")
     taisho_gids = col_gids("taisho_yonen_shoka")
+    k1915_gids = col_gids("kogakko_shokashu_1915")
 
     kog = load_collection_songs("kogakko_shoka", md_to_group)
     kyo = load_collection_songs("kyoyusho_shoka_1935", md_to_group)
 
     for s in kog + kyo:
-        primary, matched = classify_song(s, tnu_gids, jinjo_gids, taisho_gids)
+        primary, matched = classify_song(s, tnu_gids, jinjo_gids, taisho_gids, k1915_gids)
         s["primary"] = primary
         s["matched"] = matched
 
@@ -329,9 +359,40 @@ def main() -> int:
             ("兩書重複曲", len(kyo_shared), sh_pri),
             ("《公學校唱歌》獨有", len(kog_uniq), kog_u_pri),
             ("《教育所用》獨有", len(kyo_uniq), kyo_u_pri),
-        ]
+        ],
+        title="十大曲源分類比例結構（互斥主歸類，100% 堆疊）",
     )
     svg3 = svg_grouped_five_categories(len(kog), kog_mul, len(kyo), kyo_mul)
+
+    # Tier breakdown: elementary / higher course vs kyoyusho grades / youth / night school
+    kog_tiers_order = ["公學校 尋常科 1–4年", "公學校 尋常科 5–6年", "公學校 高等科 1–2年"]
+    kyo_tiers_order = ["教育所 式日用", "教育所 1–4學年", "教育所 男女青年用", "教育所 國語夜學會"]
+    tier_songs: dict[str, list[dict]] = defaultdict(list)
+    for s in kog:
+        tier_songs[kogakko_tier(s)].append(s)
+    for s in kyo:
+        tier_songs[kyoyusho_tier(s)].append(s)
+
+    all_tiers = kog_tiers_order + kyo_tiers_order
+    tier_rows: list[tuple[str, int, Counter]] = []
+    tier_multi: dict[str, Counter] = {}
+    for tname in all_tiers:
+        sub = tier_songs[tname]
+        tp, tm = tally(sub)
+        tier_rows.append((tname, len(sub), tp))
+        tier_multi[tname] = tm
+
+    svg4 = svg_stacked_categories(
+        tier_rows,
+        title="分學段十大曲源比例：低／中年級、高等科 vs 教育所學年、男女青年（100% 堆疊）",
+    )
+
+    # Overlap matrix between tiers
+    overlap_matrix: Counter[tuple[str, str]] = Counter()
+    for ks in kyo_shared:
+        kt = kyoyusho_tier(ks)
+        gt = kogakko_tier(kog_by_gid[ks["gid"]])
+        overlap_matrix[(gt, kt)] += 1
 
     lines: list[str] = [
         "---",
@@ -361,21 +422,22 @@ def main() -> int:
         "",
         "---",
         "",
-        "## 二、曲源分類比例對比（九大細分）",
+        "## 二、曲源分類比例對比（十大細分）",
         "",
-        "將兩書曲目細分為以下九類曲源進行統計：",
+        "將兩書曲目細分為以下十類曲源進行統計：",
         "",
         "1. **文部省唱歌**：`origin:monbusho` 或與《尋常小學唱歌》同源之曲目。",
-        "2. **1933年徵稿**：`origin:taiwan_contest_1933`（昭和 8 年總督府公開懸賞募集入選歌詞譜曲）。",
+        "2. **1933/35年徵稿**：`origin:taiwan_contest_1933`（昭和 8 年普通科懸賞募集）與 `origin:taiwan_contest_1935`（昭和 10 年高等科懸賞募集）。",
         "3. **1929臺灣之歌**：出自昭和 4 年臺灣教育會《臺灣の歌》及昭和 5 年審查員發表曲目。",
         "4. **大正唱歌**：`origin:taisho_showa_mainland` 或與《大正幼年唱歌》同源之大正至昭和初期內地新童謠／新式唱歌。",
         "5. **一條慎三郎＋赤尾創作**：詞曲標註為一條（宮島）慎三郎或赤尾寅吉作曲／作詞之原創曲。",
-        "6. **明治教科書**：`origin:meiji_textbook`（明治民間唱歌教科書、言文一致唱歌、軍歌等）。",
-        "7. **西洋曲**：`origin:western_melody`（歐美民謠與西洋古典改編曲）。",
-        "8. **總督府他作**：`origin:taiwan_official`／`taiwan_teacher` 中，除上述 1933 徵稿、1929《臺灣の歌》與一條／赤尾作品外之官定／在臺原創教材。",
-        "9. **待考**：`origin:unidentified`（原書未署詞曲且尚未比對出母本之曲目）。",
+        "6. **1915公學校唱歌集**：承襲自大正 4 年臺灣總督府《公學校唱歌集》（`kogakko_shokashu_1915`）之曲目（於多重來源欄呈現完整承襲數，於互斥主歸類則保留非文部省／非一條創作之 1915 承襲曲）。",
+        "7. **明治教科書**：`origin:meiji_textbook`（明治民間唱歌教科書、言文一致唱歌、軍歌等）。",
+        "8. **西洋曲**：`origin:western_melody`（歐美民謠與西洋古典改編曲）。",
+        "9. **總督府他作**：`origin:taiwan_official`／`taiwan_teacher` 中，除上述 1933/35 徵稿、1929《臺灣の歌》、一條／赤尾作品與 1915《公學校唱歌集》外之官定／在臺原創教材。",
+        "10. **待考**：`origin:unidentified`（原書未署詞曲且尚未比對出母本之曲目）。",
         "",
-        "> 註：部分歌曲兼具多重屬性（例如同時屬「文部省唱歌」又屬「西洋曲」，或同時屬「大正唱歌」與「總督府他作」）。上方 100% 堆疊圖採**互斥主歸類**（優先序：1933年徵稿 → 1929臺灣之歌 → 一條慎三郎＋赤尾創作 → 文部省唱歌 → 大正唱歌 → 明治教科書 → 西洋曲 → 總督府他作 → 待考），下方並排長條圖與表格則同步呈現**多重來源涵蓋數**。",
+        "> 註：部分歌曲兼具多重屬性（例如 1915《公學校唱歌集》承襲曲多數同時屬文部省唱歌或宮島慎三郎創作）。上方 100% 堆疊圖採**互斥主歸類**（優先序：1933/35年徵稿 → 1929臺灣之歌 → 一條慎三郎＋赤尾創作 → 文部省唱歌 → 大正唱歌 → 明治教科書 → 西洋曲 → 1915公學校唱歌集 → 總督府他作 → 待考），下方並排長條圖與表格則同步呈現**多重來源涵蓋數**。",
         "",
         svg2,
         "",
@@ -403,69 +465,145 @@ def main() -> int:
             "",
             "### 數據觀察",
             "",
-            f"- **《公學校唱歌》偏向文部省官定骨幹與 1933 年新徵稿**：文部省唱歌占 **{kog_mul['文部省唱歌']/len(kog)*100:.1f}%**（{kog_mul['文部省唱歌']} 首），1933 年總督府徵稿占 **{kog_mul['1933年徵稿']/len(kog)*100:.1f}%**（{kog_mul['1933年徵稿']} 首），大正內地童謠僅占 **{kog_mul['大正唱歌']/len(kog)*100:.1f}%**（{kog_mul['大正唱歌']} 首）。",
+            f"- **《公學校唱歌》偏向文部省官定骨幹與總督府懸賞徵稿**：文部省唱歌占 **{kog_mul['文部省唱歌']/len(kog)*100:.1f}%**（{kog_mul['文部省唱歌']} 首），1933/35 年總督府徵稿占 **{kog_mul['1933/35年徵稿']/len(kog)*100:.1f}%**（{kog_mul['1933/35年徵稿']} 首：普通科 16 首＋高等科 5 首），大正內地童謠僅占 **{kog_mul['大正唱歌']/len(kog)*100:.1f}%**（{kog_mul['大正唱歌']} 首）。",
             f"- **《教育所用 唱歌教材集》大量採用大正新童謠與在臺教諭創作**：大正唱歌涵蓋 **{kyo_mul['大正唱歌']/len(kyo)*100:.1f}%**（{kyo_mul['大正唱歌']} 首，互斥主歸類 {kyo_pri['大正唱歌']} 首／{kyo_pri['大正唱歌']/len(kyo)*100:.1f}%），明顯高於文部省唱歌（{kyo_mul['文部省唱歌']} 首／{kyo_mul['文部省唱歌']/len(kyo)*100:.1f}%）；此外並收錄 **12 首**一條慎三郎與赤尾寅吉作品（{kyo_mul['一條慎三郎＋赤尾創作']/len(kyo)*100:.1f}%）及 **6 首** 1929《臺灣の歌》曲目（{kyo_mul['1929臺灣之歌']/len(kyo)*100:.1f}%）。",
-            f"- **兩書交集集中於共通核心教材**：32 首重複曲中，文部省唱歌占 **{sh_pri['文部省唱歌']} 首（{sh_pri['文部省唱歌']/len(kyo_shared)*100:.1f}%）**、1933 年徵稿占 **{sh_pri['1933年徵稿']} 首（{sh_pri['1933年徵稿']/len(kyo_shared)*100:.1f}%）**、1929《臺灣の歌》占 **{sh_pri['1929臺灣之歌']} 首**（〈水牛〉、〈おまつり日〉）。",
+            f"- **兩書交集集中於共通核心教材**：32 首重複曲中，文部省唱歌占 **{sh_pri['文部省唱歌']} 首（{sh_pri['文部省唱歌']/len(kyo_shared)*100:.1f}%）**、1933/35 年徵稿占 **{sh_pri['1933/35年徵稿']} 首（{sh_pri['1933/35年徵稿']/len(kyo_shared)*100:.1f}%）**、1929《臺灣の歌》占 **{sh_pri['1929臺灣之歌']} 首**（〈水牛〉、〈おまつり日〉）。",
             "",
             "---",
             "",
-            "## 三、兩書重複曲目完整清單（共 32 首）",
+            "## 三、依學段拆解：低年級／高等科 vs 教育所學年／男女青年",
             "",
-            "| # | 《教育所用》曲名 | 《公學校唱歌》曲名 | 主歸類 |",
-            "| ---: | :--- | :--- | :--- |",
+            "將兩書按教學對象拆分為七個學段：《公學校唱歌》拆為**尋常科 1–4 年**（對應教育所學齡）、**尋常科 5–6 年**、**高等科 1–2 年**；《教育所用 唱歌教材集》拆為**式日用（單元 0）**、**1–4 學年（單元 1–4）**、**男女青年用（單元 5–7：男女青年、男子青年、女子青年）**、**國語夜學會（單元 8）**。",
+            "",
+            svg4,
+            "",
+            "### 分學段曲源分布表（互斥主歸類）",
+            "",
+            "| 學段 | 曲數 | 文部省 | 1933/35徵稿 | 1929臺灣之歌 | 大正唱歌 | 一條＋赤尾 | 1915唱歌集 | 明治教科書 | 西洋曲 | 總督府他作 | 待考 |",
+            "| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |",
         ]
     )
 
-    for idx, ks in enumerate(kyo_shared, 1):
-        gs = kog_by_gid[ks["gid"]]
-        kyo_rel = ks["md"].replace("kyoyusho_shoka_1935/", "")
-        kog_rel = "../" + gs["md"]
+    for tname, tcnt, tp in tier_rows:
+        cells = [
+            f"{tp.get(cat, 0)} ({tp.get(cat, 0)/tcnt*100:.0f}%)" if tp.get(cat, 0) else "—"
+            for cat, _ in CATEGORIES
+        ]
+        lines.append(f"| **{tname}** | {tcnt} | " + " | ".join(cells) + " |")
+
+    lines.extend(
+        [
+            "",
+            "### 學段對比重點",
+            "",
+            "- **學齡低中年級（公學校 1–4 年 vs 教育所 1–4 學年）**：兩者對應相同學齡，但選曲方向截然相反——公學校 1–4 年以**文部省唱歌（43%）＋總督府他作（25%）＋1933 徵稿（20%）**為骨幹，大正唱歌僅 6%；教育所 1–4 學年則以**大正唱歌（47%，60 首）**為主體，文部省唱歌降至 20%。",
+            "- **高等科（50 首）vs 教育所男女青年用（60 首）**：公學校高等科幾乎重新編寫（27 首待考＋5 首 1935 高等科徵稿，一條＋赤尾 0 首）；教育所男女青年用則幾乎不用文部省唱歌（僅 2 首／3%），轉而大量採用**大正唱歌（47%，28 首）**、**總督府他作（20%，12 首）**、**一條慎三郎＋赤尾寅吉創作（10%，6 首）**與 **1929《臺灣の歌》（7%，4 首）**。",
+            "- **國語夜學會（7 首）**：100% 為臺灣總督府與在臺教諭體系作品（總督府他作 5 首＋一條慎三郎／赤尾寅吉 2 首），文部省與大正童謠皆為 0。",
+            "- **式日用（11 首）**：唯一高度回歸官定儀式歌的區塊（文部省唱歌 8 首／73%＋宮島慎三郎 2 首）。",
+            "",
+            "### 跨學段重複曲目矩陣（32 筆重疊分布）",
+            "",
+            "| 公學校學段 \\ 教育所學段 | 式日用 | 1–4學年 | 男女青年用 | 國語夜學會 | 合計 |",
+            "| :--- | ---: | ---: | ---: | ---: | ---: |",
+        ]
+    )
+
+    for gt in kog_tiers_order:
+        row_vals = [overlap_matrix.get((gt, kt), 0) for kt in kyo_tiers_order]
+        row_sum = sum(row_vals)
         lines.append(
-            f"| {idx} | [{ks['title']}]({kyo_rel}) | [{gs['title']}]({kog_rel}) | {ks['primary']} |"
+            f"| **{gt}** | " + " | ".join(str(v) if v else "—" for v in row_vals) + f" | **{row_sum}** |"
         )
+    col_sums = [sum(overlap_matrix.get((gt, kt), 0) for gt in kog_tiers_order) for kt in kyo_tiers_order]
+    lines.append(
+        "| **合計** | " + " | ".join(f"**{v}**" if v else "—" for v in col_sums) + f" | **{sum(col_sums)}** |"
+    )
 
     lines.extend(
         [
             "",
             "---",
             "",
-            "## 四、特定曲源曲目對照",
+            "## 四、兩書重複曲目完整清單（共 32 筆／31 組同曲）",
             "",
-            "### 1. 一條慎三郎＋赤尾寅吉創作",
-            "",
-            f"- **《公學校唱歌》（{kog_mul['一條慎三郎＋赤尾創作']} 首）**："
-            + "、".join(
-                f"[{s['title']}](../{s['md']})"
-                for s in kog
-                if "一條慎三郎＋赤尾創作" in s["matched"]
-            ),
-            f"- **《教育所用 唱歌教材集》（{kyo_mul['一條慎三郎＋赤尾創作']} 首）**："
-            + "、".join(
-                f"[{s['title']}]({s['md'].replace('kyoyusho_shoka_1935/', '')})"
-                for s in kyo
-                if "一條慎三郎＋赤尾創作" in s["matched"]
-            ),
-            "",
-            "### 2. 1929《臺灣の歌》",
-            "",
-            f"- **《公學校唱歌》（{kog_mul['1929臺灣之歌']} 首）**："
-            + "、".join(
-                f"[{s['title']}](../{s['md']})"
-                for s in kog
-                if "1929臺灣之歌" in s["matched"]
-            ),
-            f"- **《教育所用 唱歌教材集》（{kyo_mul['1929臺灣之歌']} 首）**："
-            + "、".join(
-                f"[{s['title']}]({s['md'].replace('kyoyusho_shoka_1935/', '')})"
-                for s in kyo
-                if "1929臺灣之歌" in s["matched"]
-            ),
-            "",
+            "| # | 《教育所用》曲名 | 《公學校唱歌》曲名 | 主歸類 |",
+            "| ---: | :--- | :--- | :--- |",
         ]
     )
 
-    OUTPUT_PATH.write_text("\n".join(lines) + "\n", encoding="utf-8")
-    print(f"Generated {OUTPUT_PATH.relative_to(REPO_ROOT)}")
+    def render_page(prefix_to_docs: str, kyo_local: bool) -> str:
+        def md_link(rel_from_docs: str) -> str:
+            if kyo_local and rel_from_docs.startswith("kyoyusho_shoka_1935/"):
+                return rel_from_docs.replace("kyoyusho_shoka_1935/", "", 1)
+            return prefix_to_docs + rel_from_docs
+
+        page_lines = list(lines)
+        for idx, ks in enumerate(kyo_shared, 1):
+            gs = kog_by_gid[ks["gid"]]
+            page_lines.append(
+                f"| {idx} | [{ks['title']}]({md_link(ks['md'])}) | [{gs['title']}]({md_link(gs['md'])}) | {ks['primary']} |"
+            )
+
+        page_lines.extend(
+            [
+                "",
+                "---",
+                "",
+                "## 五、特定曲源曲目對照",
+                "",
+                "### 1. 一條慎三郎＋赤尾寅吉創作",
+                "",
+                f"- **《公學校唱歌》（{kog_mul['一條慎三郎＋赤尾創作']} 首）**："
+                + "、".join(
+                    f"[{s['title']}]({md_link(s['md'])})"
+                    for s in kog
+                    if "一條慎三郎＋赤尾創作" in s["matched"]
+                ),
+                f"- **《教育所用 唱歌教材集》（{kyo_mul['一條慎三郎＋赤尾創作']} 首）**："
+                + "、".join(
+                    f"[{s['title']}]({md_link(s['md'])})"
+                    for s in kyo
+                    if "一條慎三郎＋赤尾創作" in s["matched"]
+                ),
+                "",
+                "### 2. 1929《臺灣の歌》",
+                "",
+                f"- **《公學校唱歌》（{kog_mul['1929臺灣之歌']} 首）**："
+                + "、".join(
+                    f"[{s['title']}]({md_link(s['md'])})"
+                    for s in kog
+                    if "1929臺灣之歌" in s["matched"]
+                ),
+                f"- **《教育所用 唱歌教材集》（{kyo_mul['1929臺灣之歌']} 首）**："
+                + "、".join(
+                    f"[{s['title']}]({md_link(s['md'])})"
+                    for s in kyo
+                    if "1929臺灣之歌" in s["matched"]
+                ),
+                "",
+                "### 3. 1915 年《公學校唱歌集》承襲曲（多重來源完整清單）",
+                "",
+                f"- **《公學校唱歌》（{kog_mul['1915公學校唱歌集']} 首）**："
+                + "、".join(
+                    f"[{s['title']}]({md_link(s['md'])})"
+                    for s in kog
+                    if "1915公學校唱歌集" in s["matched"]
+                ),
+                f"- **《教育所用 唱歌教材集》（{kyo_mul['1915公學校唱歌集']} 首）**："
+                + "、".join(
+                    f"[{s['title']}]({md_link(s['md'])})"
+                    for s in kyo
+                    if "1915公學校唱歌集" in s["matched"]
+                ),
+                "",
+            ]
+        )
+        return "\n".join(page_lines) + "\n"
+
+    OUTPUT_PATH.write_text(render_page("../", kyo_local=True), encoding="utf-8")
+    ARCHIVE_OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
+    ARCHIVE_OUTPUT_PATH.write_text(render_page("../../", kyo_local=False), encoding="utf-8")
+    print(f"Generated {OUTPUT_PATH.relative_to(REPO_ROOT)} and {ARCHIVE_OUTPUT_PATH.relative_to(REPO_ROOT)}")
     print(f"Overlap: kogakko={len(kog_shared)}/{len(kog)}, kyoyusho={len(kyo_shared)}/{len(kyo)}, shared_gids={len(shared_gids)}")
     print("Kogakko exclusive:", dict(kog_pri))
     print("Kyoyusho exclusive:", dict(kyo_pri))

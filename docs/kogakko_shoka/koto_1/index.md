@@ -17,16 +17,16 @@ image: "0_book_info/P001.jpg"
 | :--- | :--- | :--- | :--- | :--- |
 | 第 1 課 | [**春の曲**](1_haru_no_kyoku/index.md) | — | `?=A` `<4/4>` `!=96` | P004.jpg, P005.jpg, P006.jpg, P007.jpg |
 | 第 2 課 | [**太平洋**](2_taiheiyo/index.md) | — | `?=C` `<4/4>` `!=112` | P008.jpg, P009.jpg, P010.jpg, P011.jpg |
-| 第 3 課 | [**よろこび**](3_yorokobi/index.md) | — | `?=B,` `<4/4>` `!=120` | P012.jpg, P013.jpg |
+| 第 3 課 | [**よろこび**](3_yorokobi/index.md) | 作詞：杉內一喜（昭和10年公學校高等科唱歌懸賞募集入選原題〈歡喜の歌〉） | `?=B,` `<4/4>` `!=120` | P012.jpg, P013.jpg |
 | 第 4 課 | [**五月晴**](4_satsukibare/index.md) | — | `?=C` `<4/4>` `!=108` | P014.jpg, P015.jpg |
-| 第 5 課 | [**風は光る**](5_kaze_wa_hikaru/index.md) | — | `?=E,` `<6/8>` `!=60` | P016.jpg, P017.jpg |
-| 第 6 課 | [**日々草**](6_nichinichiso/index.md) | — | `?=F` `<4/4>` `!=96` | P018.jpg, P019.jpg |
+| 第 5 課 | [**風は光る**](5_kaze_wa_hikaru/index.md) | 作詞：吉村守（昭和10年公學校高等科唱歌懸賞募集入選原題〈光風〉） | `?=E,` `<6/8>` `!=60` | P016.jpg, P017.jpg |
+| 第 6 課 | [**日々草**](6_nichinichiso/index.md) | 作詞：岡本新市（昭和10年公學校高等科唱歌懸賞募集入選） | `?=F` `<4/4>` `!=96` | P018.jpg, P019.jpg |
 | 第 7 課 | [**水泳**](7_suiei/index.md) | — | `?=C` `<4/4>` `!=116` | P020.jpg, P021.jpg |
 | 第 8 課 | [**鐘が鳴る**](8_kane_ga_naru/index.md) | — | `?=G` `<2/4>` `!=108` | P022.jpg, P023.jpg, P024.jpg, P025.jpg |
 | 第 9 課 | [**秋近し**](9_aki_chikashi/index.md) | — | `?=D` `<4/4>` `!=92` | P026.jpg, P027.jpg |
 | 第 10 課 | [**高嶺の月**](10_takane_no_tsuki/index.md) | — | `?=G` `<4/4>` `!=96` | P028.jpg, P029.jpg |
 | 第 11 課 | [**蜻蛉**](11_akitsu/index.md) | — | `?=D` `<2/4>` `!=100` | P030.jpg, P031.jpg |
-| 第 12 課 | [**農夫**](12_nofu/index.md) | — | `?=D` `<6/8>` `!=84` | P032.jpg, P033.jpg |
+| 第 12 課 | [**農夫**](12_nofu/index.md) | 作詞：平下加賀雄（昭和10年公學校高等科唱歌懸賞募集入選原題〈農夫われ〉） | `?=D` `<6/8>` `!=84` | P032.jpg, P033.jpg |
 | 第 13 課 | [**臺灣神社**](13_taiwan_jinja/index.md) | — | `?=F` `<4/4>` `!=112` | P034.jpg, P035.jpg |
 | 第 14 課 | [**去年今夜**](14_kyonen_konya/index.md) | — | `?=B,` `<4/4>` `!=88` | P036.jpg, P037.jpg |
 | 第 15 課 | [**紫式部**](15_murasaki_shikibu/index.md) | — | `?=F` `<4/4>` `!=84` | P038.jpg, P039.jpg, P040.jpg, P041.jpg |

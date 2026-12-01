@@ -619,6 +619,7 @@ def update_site_indexes_and_mkdocs(docs_dir: Path, mkdocs_path: Path) -> None:
         home_lines.append("")
 
     archives_items: list[NavItem] = [
+        ("《公學校唱歌》與《教育所用唱歌教材集》曲目對照", "archives/kogakko_vs_kyoyusho/index.md"),
         ("《小學校唱歌教授書》", "archives/kogakko_shoka_kyoju/index.md"),
         ("赤尾寅吉編《拔萃兒童唱歌集》（1933）", "archives/akao_torakichi_1933/index.md"),
         ("延伸館藏與日本國會圖書館調查筆記", "archives/index.md"),

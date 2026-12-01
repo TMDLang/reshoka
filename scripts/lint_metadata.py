@@ -56,6 +56,7 @@ ALLOWED_VALUES: dict[str, set[str]] = {
         "taiwan_official",
         "taiwan_teacher",
         "taiwan_contest_1933",
+        "taiwan_contest_1935",
         "traditional_east_asian",
         "unidentified",
     },

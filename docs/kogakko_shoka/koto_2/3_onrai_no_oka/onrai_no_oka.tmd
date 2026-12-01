@@ -9,11 +9,13 @@
 ~ "tag: orthography:historical_kana"
 ~ "tag: theme:nature"
 ~ "tag: theme:place"
-~ "tag: origin:unidentified"
+~ "tag: origin:taiwan_official"
+~ "tag: origin:taiwan_contest_1935"
 ** おんらいの丘 **
 != 120
 ?= E,
 <4/4>
+~ "作詞：岡田與志松（昭和10年公學校高等科唱歌懸賞募集入選原題〈オンライの丘〉）"
 ~ "臺灣總督府《公學校高等科唱歌》第二學年用（昭和十一年，索書號 0729 74）"
 
 /* =========================================================================
