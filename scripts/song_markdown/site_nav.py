@@ -244,10 +244,6 @@ COLLECTION_EXTRA_NAV_ITEMS: dict[str, list[NavItem]] = {
             "蕃童教育所唱歌史料考釋",
             [
                 (
-                    "〈臺灣青年歌募集〉與〈歌曲發表〉（昭和5年）",
-                    "kyoyusho_shoka_1935/kyoikusho_shoka/taiwan_seinen_ka_1930/index.md",
-                ),
-                (
                     "〈臺灣青年歌・少年行進曲・林投節〉發表與演奏會史料（1934–1935）",
                     "kyoyusho_shoka_1935/kyoikusho_shoka/taiwan_seinen_ka_1935/index.md",
                 ),
@@ -267,6 +263,14 @@ COLLECTION_EXTRA_NAV_ITEMS: dict[str, list[NavItem]] = {
                     "《教育所用 遊戲教材集》（昭和12年姐妹教材考釋）",
                     "kyoyusho_shoka_1935/kyoikusho_shoka/yugi_kyozai_1937/index.md",
                 ),
+                (
+                    "〈食前の反省〉出處考證（臺北第三高女，昭和8年）",
+                    "kyoyusho_shoka_1935/kyoikusho_shoka/shokuzen_no_hansei_1933/index.md",
+                ),
+                (
+                    "〈臺灣女子青年歌〉公募當選與簡譜初出（昭和7年）",
+                    "kyoyusho_shoka_1935/kyoikusho_shoka/taiwan_joshi_seinen_ka_1932/index.md",
+                ),
             ],
         ),
     ],
@@ -280,6 +284,9 @@ COLLECTION_EXTRA_NAV_ITEMS: dict[str, list[NavItem]] = {
     ],
     "hyojun_shoka_gakushucho": [
         ("專題導覽與各冊目錄", "hyojun_shoka_gakushucho/index.md"),
+    ],
+    "taiwan_seinen_ka_1930": [
+        ("〈臺灣青年歌募集〉與〈歌曲發表〉史料考證", "taiwan_seinen_ka_1930/history.md"),
     ],
     "taiwan_no_uta": [
         (
@@ -474,6 +481,7 @@ def update_site_indexes_and_mkdocs(docs_dir: Path, mkdocs_path: Path) -> None:
             "taiwan_shuyu_shoka",
             "taiwan_no_uta",
             "taiwan_no_uta_1930",
+            "taiwan_seinen_ka_1930",
             "kyoyusho_shoka_1935",
             "taiwan_banzoku_no_uta_1935",
             "kayocho_taiwan_angya",

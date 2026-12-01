@@ -24,6 +24,7 @@ COLLECTIONS_ORDER: list[tuple[str, str]] = [
     ("hyojun_shoka_gakushucho", "標準唱歌學習帖（昭和二年／1927）"),
     ("taiwan_no_uta", "臺灣の歌（昭和四年／1929）"),
     ("taiwan_no_uta_1930", "臺灣の歌 審査員の作曲發表（《臺灣教育》昭和五年／1930）"),
+    ("taiwan_seinen_ka_1930", "新作臺灣青年歌（《社會教育》昭和五年／1930）"),
     ("shintei_jido_shoka", "新定兒童唱歌（昭和五年／1930）"),
     ("kogakko_shoka", "公學校唱歌（昭和九年至昭和十七年／1934–1942）"),
     ("kyoyusho_shoka_1935", "教育所用唱歌教材集（昭和十年／1935）"),
@@ -41,6 +42,7 @@ COLLECTION_TITLES: dict[str, str] = {
     "taiwan_shuyu_shoka": "《臺灣周遊唱歌》",
     "taiwan_no_uta": "《臺灣の歌》",
     "taiwan_no_uta_1930": "《臺灣教育》〈臺灣の歌 審査員の作曲發表〉",
+    "taiwan_seinen_ka_1930": "《社會教育》〈新作臺灣青年歌〉",
     "kogakko_shoka": "《公學校唱歌》",
     "kyoyusho_shoka_1935": "《教育所用 唱歌教材集》",
     "taiwan_banzoku_no_uta_1935": "《台灣蕃族の歌》",
@@ -70,6 +72,7 @@ VOLUME_TITLES: dict[str, str] = {
     "taiwan_shuyu_shoka": "明治四十三年初版／大正元年八版（國臺圖 0786 10）",
     "taiwan_no_uta": "臺灣教育會御大典記念事業・昭和四年版（國臺圖 0786 8）",
     "taiwan_no_uta_1930": "《臺灣教育》第337號・昭和五年版（國臺圖 0705-6）",
+    "taiwan_seinen_ka_1930": "《社會教育》第7號・昭和五年版（國臺圖 0705_93）",
     "kyoyusho_shoka_1935": "昭和十年版・蕃地教育所用（國臺圖 0725 148）",
     "taiwan_banzoku_no_uta_1935": "第一集・ツウオ族（阿里山鄒族）（昭和10年／1935，竹中重雄著，國臺圖 0786-13）",
     "kayocho_taiwan_angya": "西川榮一編・《臺灣鐵道》第309–311號（昭和13年／1938，國臺圖 0705-12）",
@@ -972,6 +975,9 @@ VOLUME_BLOCKQUOTES: dict[tuple[str, str], str] = {
     ("taiwan_no_uta_1930", "taiwan_no_uta_1930"): (
         "國立臺灣圖書館典藏期刊**《臺灣教育》第 337 號**（昭和 5 年／1930 年，索書號 **`0705-6`**，pp. 79–83）〈**臺灣の歌審査員の作曲發表**〉。昭和 4 年（1929 年）臺灣教育會公募《臺灣の歌》時，審査員自身亦提出 18 首作曲交由東京音樂學校諸大家評審，隔年擇優發表其中 3 篇：赤尾寅吉作曲之〈蕃山の唄〉與〈蓬萊小唄〉，以及一條愼三郎改編自花蓮港紅座社阿美族歌謠之〈南の島〉（卷首附一條愼三郎親撰「附記」）。"
     ),
+    ("taiwan_seinen_ka_1930", "taiwan_seinen_ka_1930"): (
+        "昭和 5 年（1930 年）由臺灣總督府文教局社會課內「恩賜財團 臺灣教化事業獎勵會」懸賞募集並發表於**《社會教育》第 7 號**（昭和 5 年 11 月 1 日，國臺圖索書號 **`0705_93`**，第 8 頁）之初版**〈臺灣青年歌〉**（山口充一作歌、一條愼三郎作曲）。此為 1930 年初版，中段附 4 小節器樂間奏，並非 1934–1935 年北原白秋作詞之同名〈臺灣青年歌〉；昭和 10 年（1935）《教育所用 唱歌教材集》另將本曲改題為〈南の風〉收錄。"
+    ),
     ("banjin_no_ongaku", "vol_01_suisha"): BANJIN_NO_ONGAKU_VOL_01_NOTE,
     ("banjin_no_ongaku", "vol_02_ami"): BANJIN_NO_ONGAKU_VOL_02_NOTE,
     ("banjin_no_ongaku", "vol_03_paiwan_bunun_tayal"): BANJIN_NO_ONGAKU_VOL_03_NOTE,
@@ -1059,8 +1065,8 @@ _KYOYUSHO_YUGI_LINK = (
     "kyoikusho_shoka/yugi_kyozai_1937/index.md",
 )
 _KYOYUSHO_TAIWAN_SEINEN_1930_LINK = (
-    "- 📜 **[〈臺灣青年歌募集〉與〈歌曲發表〉（昭和5年／1930，一條愼三郎〈南の風〉與岩田泉〈キヤンプの唄〉初出）](kyoikusho_shoka/taiwan_seinen_ka_1930/index.md)**",
-    "kyoikusho_shoka/taiwan_seinen_ka_1930/index.md",
+    "- 📜 **[〈臺灣青年歌募集〉與〈歌曲發表〉（昭和5年／1930，一條愼三郎〈南の風〉與岩田泉〈キヤンプの唄〉初出）](../taiwan_seinen_ka_1930/index.md)**",
+    "../taiwan_seinen_ka_1930/index.md",
 )
 _KYOYUSHO_TAIWAN_SEINEN_1935_LINK = (
     "- 📜 **[〈臺灣青年歌・少年行進曲・林投節〉發表報導與奉祝演奏會紀錄（1934–1935，北原白秋三部作史料）](kyoikusho_shoka/taiwan_seinen_ka_1935/index.md)**",
@@ -1074,6 +1080,12 @@ _KAYOCHO_JOURNAL_NOTES_LINK = (
 VOLUME_EXTRA_LINKS: dict[tuple[str, str], list[tuple[str, str]]] = {
     ("kayocho_taiwan_angya", "kayocho_taiwan_angya"): [
         _KAYOCHO_JOURNAL_NOTES_LINK,
+    ],
+    ("taiwan_seinen_ka_1930", "taiwan_seinen_ka_1930"): [
+        (
+            "- 📜 **[〈臺灣青年歌募集〉與〈新作臺灣青年歌、歌曲發表〉史料考證（含《臺灣遞信協會雜誌》與《社會教育》原刊掃描與全文翻刻）](history.md)**",
+            "history.md",
+        ),
     ],
     ("kyoyusho_shoka_1935", "kyoyusho_shoka_1935"): [
         _KYOYUSHO_ANALYSIS_LINK,
@@ -1148,6 +1160,7 @@ FLAT_TABLE_FIRST_COL: dict[str, str] = {
     "hyojun_shoka_gakushucho": "課次",
     "taihoku_koko_kashu_1940": "曲次",
     "taiwan_no_uta_1930": "曲次",
+    "taiwan_seinen_ka_1930": "曲次",
     "taiwan_banzoku_no_uta_1935": "曲次",
 }
 
@@ -1252,6 +1265,9 @@ FLAT_NUMBER_FORMATTERS: dict[str, Callable[[str, list[str]], str]] = {
         f"第 {int(parts[0])} 曲" if parts[0].isdigit() else parts[0]
     ),
     "taiwan_no_uta_1930": lambda _, parts: (
+        f"第 {int(parts[0])} 曲" if parts[0].isdigit() else parts[0]
+    ),
+    "taiwan_seinen_ka_1930": lambda _, parts: (
         f"第 {int(parts[0])} 曲" if parts[0].isdigit() else parts[0]
     ),
     "taiwan_banzoku_no_uta_1935": lambda _, parts: (

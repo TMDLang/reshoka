@@ -1277,6 +1277,10 @@ nav:
       - "01 蕃山の唄": taiwan_no_uta_1930/01_banzan_no_uta/index.md
       - "02 南の島": taiwan_no_uta_1930/02_minami_no_shima/index.md
       - "03 蓬萊小唄": taiwan_no_uta_1930/03_horai_kouta/index.md
+  - 新作臺灣青年歌（《社會教育》昭和五年／1930）:
+      - 〈臺灣青年歌募集〉與〈歌曲發表〉史料考證: taiwan_seinen_ka_1930/history.md
+      - 總覽: taiwan_seinen_ka_1930/index.md
+      - "01 臺灣青年歌": taiwan_seinen_ka_1930/01_taiwan_seinen_ka/index.md
   - 新定兒童唱歌（昭和五年／1930）:
       - 專題統計: shintei_jido_shoka/index.md
       - 《新定兒童唱歌》與大正新童謠: shintei_jido_shoka/taisho_doyo.md
@@ -1924,12 +1928,13 @@ nav:
       - 教材統計專題: kyoyusho_shoka_1935/statistics.md
       - 《教育所用唱歌教材集》與大正新童謠: kyoyusho_shoka_1935/taisho_doyo.md
       - 蕃童教育所唱歌史料考釋:
-          - 〈臺灣青年歌募集〉與〈歌曲發表〉（昭和5年）: kyoyusho_shoka_1935/kyoikusho_shoka/taiwan_seinen_ka_1930/index.md
           - 〈臺灣青年歌・少年行進曲・林投節〉發表與演奏會史料（1934–1935）: kyoyusho_shoka_1935/kyoikusho_shoka/taiwan_seinen_ka_1935/index.md
           - 岡本新市《教育所の唱歌教授／教材論》（1933–1934）: kyoyusho_shoka_1935/kyoikusho_shoka/index.md
           - 〈唱歌遊戯教材集委員會開催〉與紀念合照（昭和9年）: kyoyusho_shoka_1935/kyoikusho_shoka/shoka_iinkai_1934/index.md
           - 〈國語普及唱歌入選發表〉（昭和8年）: kyoyusho_shoka_1935/kyoikusho_shoka/kokugo_fukyu_shoka_1933/index.md
           - 《教育所用 遊戲教材集》（昭和12年姐妹教材考釋）: kyoyusho_shoka_1935/kyoikusho_shoka/yugi_kyozai_1937/index.md
+          - 〈食前の反省〉出處考證（臺北第三高女，昭和8年）: kyoyusho_shoka_1935/kyoikusho_shoka/shokuzen_no_hansei_1933/index.md
+          - 〈臺灣女子青年歌〉公募當選與簡譜初出（昭和7年）: kyoyusho_shoka_1935/kyoikusho_shoka/taiwan_joshi_seinen_ka_1932/index.md
       - 總覽: kyoyusho_shoka_1935/index.md
       - 書訊與掃描頁: kyoyusho_shoka_1935/0_book_info/index.md
       - 式日用:

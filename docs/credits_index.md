@@ -4,7 +4,7 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 ---
 # 詞曲作者索引
 
-> 本頁由 `scripts/generate_credits_index.py` 產生；目前掃描 1862 首歌曲、整理 1725 筆作者標註，並自動合併同作者異體字／敬稱（如 `氏`、`君`、括號註記）與跨冊重複收錄曲目。
+> 本頁由 `scripts/generate_credits_index.py` 產生；目前掃描 1863 首歌曲、整理 1727 筆作者標註，並自動合併同作者異體字／敬稱（如 `氏`、`君`、括號註記）與跨冊重複收錄曲目。
 
 ## 作詞者
 
@@ -328,12 +328,13 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 
 - [瀧鶴臺の妻](shintei_jido_shoka/grade_5_2020.006.0847.0005/1_06_taki_kakudai_no_tsuma/index.md)
 
-### 山口充一（4 首，跨冊 6 筆）
+### 山口充一（5 首，跨冊 7 筆）
 
 - [どんこ節](taiwan_no_uta/9_donko_bushi/index.md)
 - [南の風](kyoyusho_shoka_1935/5_16_minami_no_kaze/index.md)
 - [娘ごろ](kyoyusho_shoka_1935/7_10_musumegoro/index.md)
 - **臺灣行進歌**（3 冊收錄）：[《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/6_14_taiwan_koshinka/index.md) ／ [《新定兒童唱歌》尋常科第三學年用（2020.006.0847.0003）](shintei_jido_shoka/grade_3_2020.006.0847.0003/2_07_taiwan_koshinka/index.md) ／ [《臺灣の歌》（昭和4年／1929，國臺圖 0786 8）](taiwan_no_uta/6_taiwan_koshinka/index.md)
+- [臺灣青年歌](taiwan_seinen_ka_1930/01_taiwan_seinen_ka/index.md)
 
 ### 山口次郎（1 首，跨冊 2 筆）
 
@@ -1277,12 +1278,13 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 
 - [銀婚式奉祝行進歌](shokacho/vol_03/p056_ginkonshiki_hoshuku_koshinka/index.md)
 
-### 一條愼三郎（4 首）
+### 一條愼三郎（5 首）
 
 - [南の島](taiwan_no_uta_1930/02_minami_no_shima/index.md)
 - [南の風](kyoyusho_shoka_1935/5_16_minami_no_kaze/index.md)
 - [國語おぼえて](kyoyusho_shoka_1935/8_01_kokugo_oboete/index.md)
 - [始政記念日](hyojun_shoka_gakushucho/grade_1/14_shisei_kinenbi/index.md)
+- [臺灣青年歌](taiwan_seinen_ka_1930/01_taiwan_seinen_ka/index.md)
 
 ### 丁抹（1 首）
 

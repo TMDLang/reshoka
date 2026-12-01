@@ -195,7 +195,7 @@ image: 0_book_info/P001.jpg
 - **其他跨單元合作創作**：
   - 男女青年用 **[〈農村の歌〉](5_08_noson_no_uta/index.md)**（白鳥省吾歌・赤尾寅吉曲，[`P187.jpg`](5_08_noson_no_uta/P187.jpg)）
   - 男子青年用 **[〈南國健兒〉](6_07_nangoku_kenji/index.md)**（石川彥太郎歌・赤尾寅吉曲，[`P213.jpg`](6_07_nangoku_kenji/P213.jpg)）
-  - 女子青年用 **[〈食前の反省〉](7_07_shokuzen_no_hansei/index.md)**（大橋藤孝歌・赤尾寅吉曲，[`P238.jpg`](7_07_shokuzen_no_hansei/P238.jpg)）
+  - 女子青年用 **[〈食前の反省〉](7_07_shokuzen_no_hansei/index.md)**（大橋藤孝歌・赤尾寅吉曲，[`P238.jpg`](7_07_shokuzen_no_hansei/P238.jpg)；原出自臺北第三高等女學校學寮「誠之寮」，見昭和 8 年《創立滿三十年記念誌》頁 174–175，詳見[出處考證](kyoikusho_shoka/shokuzen_no_hansei_1933/index.md)）
 
 這批作品涉及臺車勞動、高山自然、女子青年生活與成人夜學會環境，與卷首〈編纂趣旨〉所言「親赴蕃地視察實際生活、蒐集編纂資料」相互呼應，也是日治臺灣山地原住民音樂教育中少見的原創作品。
 
