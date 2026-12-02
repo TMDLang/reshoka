@@ -45,5 +45,16 @@ image: shokacho/vol_07/p246_ushi_yo_ushi_yo/P246.jpg
 - ⚙️ [內容產生過程](workflow.md)
 - 🧭 [日治時期臺灣公學校唱歌教材的流動與變化](shoka_genealogy.md)
 - 🔍 [全站歌曲去重統計](duplicate_songs.md)
+- 🎶 [同曲異詞歌曲（同一旋律、不同歌詞）](same_melody_songs.md)
+- ✍️ [同詞異曲歌曲（同一歌詞、不同旋律）](same_lyrics_songs.md)
 - 🔍 [同一歌名的多個版本](same_title_songs.md)
 - 📊 [各套教材專題統計](shintei_jido_shoka/index.md)
+
+## 三、如何使用 TMD 與 ABC 檔案
+
+本站每首曲目除了可以直接在網頁上聆聽 **MP3**（鋼琴伴奏版與部分 NEUTRINO 歌聲合成版）之外，也完整公開純文字樂譜原始檔（**`.tmd`** 與 **`.abc`**），方便教學、研究與二次創作：
+
+1. **用 [TMD Studio](https://tmdlang.github.io/Tmd-TS/){ target="_blank" } 編輯與轉檔**：每首曲目頁面都附有「在 TMD Studio 編輯」連結，點開就能在瀏覽器中直接檢視、移調、修改速度或編修伴奏，並轉出 **MIDI、MusicXML、ABC、音訊** 等常見格式，輕鬆匯入 MuseScore、Logic Pro、GarageBand 等軟體進一步編曲或印譜。
+2. **使用 ABC 樂譜檔**：`.abc` 為廣泛支援的純文字記譜格式，下載後可直接匯入各類 ABC 記譜器或教學工具，快速排版五線譜與製作移調講義。
+3. **以 Suno Cover 等工具進行聲音後製**：下載本站的鋼琴伴奏或歌聲合成 MP3 後，可以直接丟進 **Suno（Cover 功能）** 或其他音訊／AI 音樂工具，替百年前的旋律嘗試不同人聲、樂器編制或現代曲風，讓這些老歌以新的面貌重新被聽見。
+4. **進階批次處理與程式分析**：若想整批下載原始 `.tmd` 資料集、撰寫腳本批次轉檔或做音樂學統計，請參考專案的 [GitHub README](https://github.com/tmdlang/reshoka#readme){ target="_blank" } 與 [工具與腳本手冊](tooling_and_scripts.md)。
