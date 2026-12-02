@@ -209,6 +209,37 @@
       color: var(--gold);
       font-weight: 600;
     }
+    .mode-switch {
+      display: inline-flex;
+      background: rgba(0, 0, 0, 0.32);
+      border: 1px solid rgba(235, 194, 107, 0.32);
+      border-radius: 999px;
+      padding: 2px;
+      gap: 2px;
+    }
+    .mode-btn {
+      background: transparent;
+      border: none;
+      color: var(--cream);
+      font-size: 12px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.18s;
+      white-space: nowrap;
+    }
+    .mode-btn.active {
+      background: rgba(235, 194, 107, 0.26);
+      color: var(--gold);
+      font-weight: 600;
+      box-shadow: 0 0 10px rgba(235, 194, 107, 0.22);
+    }
+    .orbit-btn {
+      display: none;
+    }
+    .orbit-btn.visible {
+      display: inline-flex;
+    }
     .divider-v {
       width: 1px;
       height: 18px;
@@ -557,6 +588,14 @@
     </div>
 
     <div class="hud-card controls-bar">
+      <div class="mode-switch" role="group" aria-label="檢視維度">
+        <button class="mode-btn active" id="btn-mode-2d">2D 平面</button>
+        <button class="mode-btn" id="btn-mode-3d">3D 宇宙</button>
+      </div>
+      <button class="pill orbit-btn" id="btn-pan-3d" title="切換左鍵拖曳為平移鏡頭（或按住 Shift / 空白鍵拖曳）">✥ 平移</button>
+      <button class="pill orbit-btn" id="btn-auto-orbit" title="3D 自動緩慢巡航">↻ 巡航</button>
+      <button class="pill orbit-btn" id="btn-reset-3d" title="重置 3D 鏡頭角度與位置（快速鍵 R）">↺ 重置視角</button>
+      <span class="divider-v"></span>
       <button class="pill active" data-filter="all">全部曲目</button>
       <button class="pill" data-filter="cross">跨書目存活</button>
       <button class="pill" data-filter="span15">≥ 15 年</button>
@@ -580,7 +619,7 @@
       <button class="legend-reset" id="legend-reset">顯示全部曲源</button>
     </div>
     <div class="legend-grid" id="legend-grid"></div>
-    <div class="legend-hint">
+    <div class="legend-hint" id="legend-hint">
       <span>北天：日本內地 ／ 南天：臺灣在地</span>
       <span>星芒＝長壽經典</span>
     </div>
@@ -612,8 +651,29 @@
     let galaxyMap = {};
     let bgStars = [];
 
-    // Camera state (world -> screen: sx = wx * scale + tx)
+    // Camera state (2D)
     const cam = { tx: 0, ty: 0, scale: 0.45, minScale: 0.2, maxScale: 3.6 };
+
+    // 3D Orbit Camera state
+    const cam3 = {
+      px: 1700, py: 900, pz: 0,           // pivot target in world coords
+      yaw: -0.32, pitch: 0.34,            // radians
+      dist: 2450, minDist: 280, maxDist: 5600,
+      fov: 1100,
+      autoOrbit: false,
+      panMode: false,
+    };
+
+    // Cached 3D screen projections for accurate hit-testing
+    let projNodes = [];
+    let projGalLabels = [];
+
+    // Smooth animation state (2D <-> 3D morph & fly-to)
+    let mode = "2d";        // "2d" | "3d"
+    let morph = 0;          // 0 = pure 2D, 1 = full 3D
+    let morphTarget = 0;
+    let flyTarget = null;   // { px, py, pz, dist }
+    let animRunning = false;
 
     // Interaction & filter state
     const state = {
@@ -642,6 +702,7 @@
       canvas.height = Math.floor(viewH * dpr);
       canvas.style.width = viewW + "px";
       canvas.style.height = viewH + "px";
+      cam3.fov = Math.max(760, Math.min(1350, Math.min(viewW, viewH) * 1.15));
       requestDraw();
     }
 
@@ -657,7 +718,72 @@
       cam.scale = Math.max(cam.minScale, Math.min(sx, sy));
       cam.tx = (viewW - cw * cam.scale) / 2;
       cam.ty = padTop + (viewH - padTop - padBot - ch * cam.scale) / 2;
+
+      cam3.px = cw / 2;
+      cam3.py = ch / 2 + 20;
+      cam3.pz = 0;
+      cam3.yaw = -0.30;
+      cam3.pitch = 0.34;
+      const idealDist = Math.max(cw / Math.max(viewW, 400), ch / Math.max(viewH, 400)) * cam3.fov * 0.98;
+      cam3.dist = Math.max(1350, Math.min(3600, idealDist));
+      flyTarget = null;
       requestDraw();
+    }
+
+    function assign3DDepths() {
+      if (!DATA) return;
+      const hash01 = (str) => {
+        let h = 2166136261;
+        for (let i = 0; i < str.length; i++) {
+          h ^= str.charCodeAt(i);
+          h = Math.imul(h, 16777619) >>> 0;
+        }
+        return (h & 0xFFFF) / 65535;
+      };
+
+      // Assign gentle Z-depth to each galaxy for parallax separation
+      DATA.galaxies.forEach((g, idx) => {
+        const wave = ((idx % 3) - 1) * 135;
+        const regionOffset = g.region === "japan" ? -75 : 55;
+        g.cz = wave + regionOffset + (hash01(g.id) - 0.5) * 90;
+      });
+
+      // Assign spiral-disk / core-bulge 3D Z coordinate to every star
+      for (const n of DATA.nodes) {
+        const g = galaxyMap[n.c];
+        const distNorm = Math.min(1, Math.hypot(n.x - g.cx, n.py - g.cy) / Math.max(g.r, 1));
+        const thickness = (1 - distNorm * 0.65) * Math.min(115, g.r * 0.85 + 22);
+        const h1 = hash01(n.id) - 0.5;
+        const h2 = hash01(n.v + ":" + n.id) - 0.5;
+        n.pz = g.cz + (h1 * 1.4 + h2 * 0.6) * thickness;
+      }
+    }
+
+    function project3D(wx, wy, wz) {
+      const m = morph;
+      const x = wx - cam3.px;
+      const y = wy - cam3.py;
+      const z = wz * m - cam3.pz;
+
+      const yaw = cam3.yaw * m;
+      const pitch = cam3.pitch * m;
+      const cosY = Math.cos(yaw), sinY = Math.sin(yaw);
+      const cosP = Math.cos(pitch), sinP = Math.sin(pitch);
+
+      const x1 = x * cosY - z * sinY;
+      const z1 = x * sinY + z * cosY;
+      const y2 = y * cosP - z1 * sinP;
+      const z2 = y * sinP + z1 * cosP;
+
+      const depth = cam3.dist + z2;
+      if (depth < 70) return null;
+      const p = cam3.fov / depth;
+      return {
+        sx: viewW / 2 + x1 * p,
+        sy: viewH / 2 + y2 * p,
+        depth,
+        p,
+      };
     }
 
     function worldToScreen(wx, wy) {
@@ -674,12 +800,13 @@
         seed = (seed * 1664525 + 1013904223) >>> 0;
         return seed / 4294967296;
       };
-      for (let i = 0; i < 420; i++) {
+      for (let i = 0; i < 480; i++) {
         bgStars.push({
-          x: rand() * 3400,
-          y: rand() * 1800,
-          r: 0.4 + rand() * 1.1,
-          a: 0.08 + rand() * 0.25,
+          x: (rand() - 0.1) * 4080,
+          y: (rand() - 0.1) * 2160,
+          z: (rand() - 0.5) * 2400,
+          r: 0.4 + rand() * 1.15,
+          a: 0.08 + rand() * 0.28,
         });
       }
     }
@@ -777,7 +904,7 @@
 
     let rafPending = false;
     function requestDraw() {
-      if (rafPending) return;
+      if (rafPending || animRunning) return;
       rafPending = true;
       requestAnimationFrame(() => {
         rafPending = false;
@@ -785,8 +912,412 @@
       });
     }
 
+    function ensureAnimLoop() {
+      if (animRunning) return;
+      animRunning = true;
+      const tick = () => {
+        let needMore = false;
+        const dm = morphTarget - morph;
+        if (Math.abs(dm) > 0.002) {
+          morph += dm * 0.14;
+          needMore = true;
+        } else {
+          morph = morphTarget;
+        }
+
+        if (flyTarget) {
+          cam3.px += (flyTarget.px - cam3.px) * 0.14;
+          cam3.py += (flyTarget.py - cam3.py) * 0.14;
+          cam3.pz += (flyTarget.pz - cam3.pz) * 0.14;
+          cam3.dist += (flyTarget.dist - cam3.dist) * 0.14;
+          if (
+            Math.hypot(flyTarget.px - cam3.px, flyTarget.py - cam3.py, flyTarget.pz - cam3.pz) < 1.5 &&
+            Math.abs(flyTarget.dist - cam3.dist) < 2
+          ) {
+            flyTarget = null;
+          } else {
+            needMore = true;
+          }
+        }
+
+        if (cam3.autoOrbit && mode === "3d") {
+          cam3.yaw += 0.0022;
+          needMore = true;
+        }
+
+        draw();
+        if (needMore) {
+          requestAnimationFrame(tick);
+        } else {
+          animRunning = false;
+        }
+      };
+      requestAnimationFrame(tick);
+    }
+
+    function setMode(nextMode) {
+      if (mode === nextMode) return;
+      mode = nextMode;
+      morphTarget = mode === "3d" ? 1 : 0;
+      document.getElementById("btn-mode-2d").classList.toggle("active", mode === "2d");
+      document.getElementById("btn-mode-3d").classList.toggle("active", mode === "3d");
+      const orbitBtn = document.getElementById("btn-auto-orbit");
+      const panBtn = document.getElementById("btn-pan-3d");
+      const reset3dBtn = document.getElementById("btn-reset-3d");
+      orbitBtn.classList.toggle("visible", mode === "3d");
+      panBtn.classList.toggle("visible", mode === "3d");
+      reset3dBtn.classList.toggle("visible", mode === "3d");
+      if (mode === "2d") {
+        cam3.autoOrbit = false;
+        cam3.panMode = false;
+        orbitBtn.classList.remove("active");
+        panBtn.classList.remove("active");
+      }
+      const hint = document.getElementById("legend-hint");
+      if (hint) {
+        hint.innerHTML = mode === "3d"
+          ? `<span>左鍵旋轉 · ✥平移/空白鍵拖曳/WASD移動</span><span>滾輪飛入星系</span>`
+          : `<span>北天：日本內地 ／ 南天：臺灣在地</span><span>星芒＝長壽經典</span>`;
+      }
+      ensureAnimLoop();
+    }
+
+    function draw3D() {
+      ctx.save();
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      ctx.clearRect(0, 0, viewW, viewH);
+
+      // 1. 3D ambient starfield
+      for (const s of bgStars) {
+        const pr = project3D(s.x, s.y, s.z);
+        if (!pr) continue;
+        if (pr.sx < -10 || pr.sx > viewW + 10 || pr.sy < -10 || pr.sy > viewH + 10) continue;
+        const depthFade = Math.max(0.15, Math.min(1, 2800 / pr.depth));
+        ctx.fillStyle = `rgba(218, 228, 250, ${(s.a * depthFade).toFixed(3)})`;
+        ctx.beginPath();
+        ctx.arc(pr.sx, pr.sy, Math.max(0.5, s.r * pr.p * 1.4), 0, Math.PI * 2);
+        ctx.fill();
+      }
+
+      const cw = DATA.canvas.width;
+      const ch = DATA.canvas.height;
+
+      // 2. 3D Era meridian lines & North/South celestial equator
+      ctx.save();
+      ctx.strokeStyle = "rgba(235, 214, 167, 0.10)";
+      ctx.lineWidth = 1;
+      ctx.setLineDash([6, 8]);
+      for (const era of DATA.eras) {
+        const p1 = project3D(era.x1, 70, 0);
+        const p2 = project3D(era.x1, ch - 40, 0);
+        if (p1 && p2) {
+          ctx.beginPath();
+          ctx.moveTo(p1.sx, p1.sy);
+          ctx.lineTo(p2.sx, p2.sy);
+          ctx.stroke();
+        }
+      }
+      const eq1 = project3D(60, 665, 0);
+      const eq2 = project3D(cw - 40, 665, 0);
+      if (eq1 && eq2) {
+        ctx.strokeStyle = "rgba(124, 196, 255, 0.18)";
+        ctx.beginPath();
+        ctx.moveTo(eq1.sx, eq1.sy);
+        ctx.lineTo(eq2.sx, eq2.sy);
+        ctx.stroke();
+      }
+      ctx.setLineDash([]);
+
+      // Era titles in 3D space
+      ctx.textAlign = "center";
+      for (const era of DATA.eras) {
+        const ex = (era.x1 + era.x2) / 2;
+        const pe = project3D(ex, 108, 0);
+        if (!pe) continue;
+        const fz = Math.max(11, Math.min(22, 22 * pe.p * 1.6));
+        ctx.fillStyle = "rgba(235, 194, 107, 0.72)";
+        ctx.font = `600 ${fz}px "Hiragino Mincho ProN", serif`;
+        ctx.fillText(era.label, pe.sx, pe.sy);
+        ctx.fillStyle = "rgba(180, 192, 218, 0.55)";
+        ctx.font = `400 ${fz * 0.65}px -apple-system, sans-serif`;
+        ctx.fillText(era.years, pe.sx, pe.sy + fz * 0.95);
+      }
+
+      // Hemisphere labels
+      const pN = project3D(110, 642, -60);
+      const pS = project3D(110, 698, 45);
+      ctx.textAlign = "left";
+      if (pN) {
+        ctx.fillStyle = "rgba(124, 196, 255, 0.48)";
+        ctx.font = `600 ${Math.max(10, Math.min(16, 17 * pN.p * 1.5))}px "Hiragino Mincho ProN", serif`;
+        ctx.fillText("▲ 北天 · 日本內地書目與童謠集", pN.sx, pN.sy);
+      }
+      if (pS) {
+        ctx.fillStyle = "rgba(235, 194, 107, 0.54)";
+        ctx.font = `600 ${Math.max(10, Math.min(16, 17 * pS.p * 1.5))}px "Hiragino Mincho ProN", serif`;
+        ctx.fillText("▼ 南天 · 臺灣在地書目與手抄本", pS.sx, pS.sy);
+      }
+      ctx.restore();
+
+      const { hasFocus, focusNodes, focusLinks } = getFocusSets();
+      const filterActive = state.filter !== "all" || !!state.originFilter || !!state.searchQuery;
+
+      // 3. Project galaxies & draw far-to-near nebulae + 3D orbital rings
+      const galEntries = [];
+      projGalLabels = [];
+      for (const g of DATA.galaxies) {
+        const pc = project3D(g.cx, g.cy, g.cz || 0);
+        if (!pc) continue;
+        galEntries.push({ g, pc });
+      }
+      galEntries.sort((a, b) => b.pc.depth - a.pc.depth);
+
+      for (const { g, pc } of galEntries) {
+        const isSelGal = state.selectedGalaxy === g.id || state.hoverGalaxy === g.id;
+        const rx = (g.r * 1.18 + 18) * pc.p;
+        const ry = (g.r * 0.94 + 18) * pc.p;
+
+        if (rx > 4) {
+          const haloR = Math.max(rx, ry) * 1.25;
+          const grad = ctx.createRadialGradient(pc.sx, pc.sy, 2, pc.sx, pc.sy, haloR);
+          const haloAlpha = isSelGal ? 0.18 : 0.08;
+          if (g.region === "japan") {
+            grad.addColorStop(0, `rgba(96, 165, 250, ${haloAlpha})`);
+            grad.addColorStop(1, "rgba(96, 165, 250, 0)");
+          } else {
+            grad.addColorStop(0, `rgba(235, 194, 107, ${haloAlpha})`);
+            grad.addColorStop(1, "rgba(235, 194, 107, 0)");
+          }
+          ctx.fillStyle = grad;
+          ctx.beginPath();
+          ctx.arc(pc.sx, pc.sy, haloR, 0, Math.PI * 2);
+          ctx.fill();
+
+          // True 3D projected elliptical ring around the galaxy plane
+          ctx.strokeStyle = isSelGal
+            ? "rgba(235, 194, 107, 0.62)"
+            : "rgba(235, 214, 167, 0.13)";
+          ctx.lineWidth = isSelGal ? 1.6 : 0.9;
+          ctx.beginPath();
+          const steps = 32;
+          const wrx = g.r * 1.18 + 18;
+          const wry = g.r * 0.94 + 18;
+          let started = false;
+          for (let s = 0; s <= steps; s++) {
+            const ang = (s / steps) * Math.PI * 2;
+            const rp = project3D(g.cx + Math.cos(ang) * wrx, g.cy + Math.sin(ang) * wry, g.cz || 0);
+            if (!rp) continue;
+            if (!started) { ctx.moveTo(rp.sx, rp.sy); started = true; }
+            else ctx.lineTo(rp.sx, rp.sy);
+          }
+          ctx.stroke();
+        }
+
+        // Galaxy label projected slightly below the galaxy rim
+        const pl = project3D(g.cx, g.cy + g.r * 0.94 + 34, g.cz || 0);
+        if (pl) {
+          const depthAlpha = Math.max(0.28, Math.min(1, 2900 / pl.depth));
+          const labelAlpha = (hasFocus && !isSelGal ? 0.36 : 0.92) * depthAlpha;
+          const titlePx = Math.max(9.5, Math.min(18, 16 * pl.p * 1.55));
+          ctx.textAlign = "center";
+          ctx.fillStyle = isSelGal ? "#f5d487" : `rgba(244, 238, 224, ${labelAlpha.toFixed(3)})`;
+          ctx.font = `600 ${titlePx}px "Hiragino Mincho ProN", serif`;
+          ctx.fillText(g.title, pl.sx, pl.sy);
+          ctx.fillStyle = `rgba(176, 188, 212, ${(labelAlpha * 0.78).toFixed(3)})`;
+          ctx.font = `400 ${titlePx * 0.76}px -apple-system, sans-serif`;
+          const visCount = state.showCer ? g.count : (g.count - g.cerCount);
+          ctx.fillText(`${g.yearLabel} · ${visCount}首`, pl.sx, pl.sy + titlePx * 1.15);
+
+          projGalLabels.push({
+            id: g.id,
+            sx: pl.sx,
+            sy: pl.sy + titlePx * 0.35,
+            hw: Math.max(48, titlePx * g.title.length * 0.55),
+            hh: titlePx * 1.5,
+            depth: pl.depth,
+          });
+        }
+      }
+
+      // 4. Pre-project all visible nodes once (used by links, stars, and hit-testing)
+      const nodeProjById = new Array(DATA.nodes.length);
+      projNodes = [];
+      for (const n of DATA.nodes) {
+        if (!nodeVisible(n)) continue;
+        const pr = project3D(n.x, n.py, n.pz || 0);
+        if (!pr) continue;
+        nodeProjById[n.i] = pr;
+        projNodes.push({ n, pr });
+      }
+
+      // 5. 3D Curved trajectory arcs
+      DATA.links.forEach((lk, idx) => {
+        if (!linkVisible(lk)) return;
+        const a = DATA.nodes[lk.s];
+        const b = DATA.nodes[lk.t];
+        const pa = nodeProjById[a.i];
+        const pb = nodeProjById[b.i];
+        if (!pa || !pb) return;
+
+        const isFocus = focusLinks.has(idx);
+        const aMatch = nodeMatchesFilter(a);
+        const bMatch = nodeMatchesFilter(b);
+
+        if (hasFocus && !isFocus) return;
+        if (!hasFocus && filterActive && !(aMatch && bMatch)) {
+          if (state.filter !== "all") return;
+          if (state.originFilter && !(aMatch || bMatch)) return;
+        }
+
+        // 3D parabolic control point arching gracefully in Y and Z
+        const mx = (a.x + b.x) / 2;
+        const my = (a.py + b.py) / 2;
+        const mz = ((a.pz || 0) + (b.pz || 0)) / 2;
+        const dist3 = Math.hypot(b.x - a.x, b.py - a.py, (b.pz || 0) - (a.pz || 0)) || 1;
+        const arcLift = Math.min(180, dist3 * 0.18);
+        const liftSign = (a.py < 665 && b.py < 665) ? -1 : 1;
+        const pMid = project3D(mx, my + liftSign * arcLift * 0.55, mz - arcLift * 0.9);
+        if (!pMid) return;
+
+        ctx.save();
+        if (lk.k === "mel") ctx.setLineDash([6, 5]);
+        else if (lk.k === "lyr") ctx.setLineDash([2.5, 4.5]);
+
+        const avgDepth = (pa.depth + pb.depth) / 2;
+        const depthFade = Math.max(0.25, Math.min(1, 2600 / avgDepth));
+
+        if (isFocus) {
+          const g = ctx.createLinearGradient(pa.sx, pa.sy, pb.sx, pb.sy);
+          const colA = (spectralMap[a.o] || {}).color || "#ebc26b";
+          const colB = (spectralMap[b.o] || {}).color || "#ebc26b";
+          if (lk.k === "dup") {
+            g.addColorStop(0, colA);
+            g.addColorStop(0.5, "#fff2c6");
+            g.addColorStop(1, colB);
+            ctx.strokeStyle = g;
+            ctx.lineWidth = 2.4;
+          } else if (lk.k === "mel") {
+            ctx.strokeStyle = "#fb923c";
+            ctx.lineWidth = 2.0;
+          } else {
+            ctx.strokeStyle = "#38bdf8";
+            ctx.lineWidth = 2.0;
+          }
+          ctx.shadowColor = lk.k === "dup" ? "rgba(235, 194, 107, 0.75)" : "rgba(56, 189, 248, 0.65)";
+          ctx.shadowBlur = 10;
+        } else {
+          const isLong = lk.span >= 20;
+          const baseAlpha = (filterActive
+            ? (isLong ? 0.54 : 0.30)
+            : (isLong ? 0.22 : 0.095)) * depthFade;
+          if (lk.k === "dup") {
+            ctx.strokeStyle = isLong
+              ? `rgba(245, 206, 118, ${baseAlpha.toFixed(3)})`
+              : `rgba(220, 205, 175, ${baseAlpha.toFixed(3)})`;
+            ctx.lineWidth = isLong ? 1.35 : 0.85;
+          } else if (lk.k === "mel") {
+            ctx.strokeStyle = `rgba(251, 146, 60, ${Math.max(baseAlpha, 0.28).toFixed(3)})`;
+            ctx.lineWidth = 1.2;
+          } else {
+            ctx.strokeStyle = `rgba(56, 189, 248, ${Math.max(baseAlpha, 0.28).toFixed(3)})`;
+            ctx.lineWidth = 1.2;
+          }
+        }
+
+        ctx.beginPath();
+        ctx.moveTo(pa.sx, pa.sy);
+        ctx.quadraticCurveTo(pMid.sx, pMid.sy, pb.sx, pb.sy);
+        ctx.stroke();
+        ctx.restore();
+      });
+
+      // 6. Depth-sorted 3D stars (back to front)
+      projNodes.sort((a, b) => b.pr.depth - a.pr.depth);
+
+      for (const { n, pr } of projNodes) {
+        if (pr.sx < -40 || pr.sx > viewW + 40 || pr.sy < -40 || pr.sy > viewH + 40) continue;
+        const spec = spectralMap[n.o] || { color: "#94A3B8" };
+        const isFocus = focusNodes.has(n.i);
+        const isMatched = nodeMatchesFilter(n);
+        const isSel = state.selectedNode === n.i || state.hoverNode === n.i;
+
+        const depthFade = Math.max(0.32, Math.min(1, 2900 / pr.depth));
+        let alpha = 0.94 * depthFade;
+        if (hasFocus) {
+          alpha = isFocus ? 1.0 : 0.13 * depthFade;
+        } else if (filterActive) {
+          alpha = isMatched ? 1.0 : 0.11 * depthFade;
+        }
+
+        const cnt = n.cnt || 1;
+        const span = n.span || 0;
+        const isBright = cnt >= 4 || span >= 20;
+        let baseR = 2.4 + Math.min(3.4, (cnt - 1) * 0.85) + (span >= 25 ? 1.2 : 0);
+        if (isSel) baseR += 2.2;
+        const r = Math.max(1.2, Math.min(16, baseR * pr.p * 1.75));
+
+        ctx.save();
+        ctx.globalAlpha = alpha;
+
+        if (isSel || isFocus || (isBright && alpha > 0.45)) {
+          const glowR = r * (isSel ? 4.4 : 2.8);
+          const gg = ctx.createRadialGradient(pr.sx, pr.sy, 0, pr.sx, pr.sy, glowR);
+          gg.addColorStop(0, spec.color);
+          gg.addColorStop(1, "rgba(0,0,0,0)");
+          ctx.fillStyle = gg;
+          ctx.beginPath();
+          ctx.arc(pr.sx, pr.sy, glowR, 0, Math.PI * 2);
+          ctx.fill();
+        }
+
+        ctx.fillStyle = isSel ? "#ffffff" : spec.color;
+        if (n.cer) {
+          ctx.beginPath();
+          ctx.moveTo(pr.sx, pr.sy - r * 1.25);
+          ctx.lineTo(pr.sx + r * 1.1, pr.sy);
+          ctx.lineTo(pr.sx, pr.sy + r * 1.25);
+          ctx.lineTo(pr.sx - r * 1.1, pr.sy);
+          ctx.closePath();
+          ctx.fill();
+        } else {
+          ctx.beginPath();
+          ctx.arc(pr.sx, pr.sy, r, 0, Math.PI * 2);
+          ctx.fill();
+        }
+
+        if ((isBright || isSel) && alpha > 0.45) {
+          const sp = r * (isSel ? 3.2 : 2.2);
+          ctx.strokeStyle = isSel ? "#fff8e1" : spec.color;
+          ctx.lineWidth = 0.9;
+          ctx.beginPath();
+          ctx.moveTo(pr.sx - sp, pr.sy);
+          ctx.lineTo(pr.sx + sp, pr.sy);
+          ctx.moveTo(pr.sx, pr.sy - sp);
+          ctx.lineTo(pr.sx, pr.sy + sp);
+          ctx.stroke();
+        }
+
+        // Labels for focused stars or close fly-in stars
+        if (isFocus || (pr.p > 1.25 && isMatched)) {
+          ctx.fillStyle = isSel ? "#fff6d6" : "rgba(246, 241, 229, 0.92)";
+          const fz = Math.max(10, Math.min(15, 11.5 * Math.pow(pr.p, 0.35)));
+          ctx.font = `${isSel ? 600 : 400} ${fz}px "Hiragino Mincho ProN", serif`;
+          ctx.textAlign = "left";
+          ctx.fillText(n.t, pr.sx + r + 5, pr.sy + fz * 0.35);
+        }
+
+        ctx.restore();
+      }
+
+      ctx.restore();
+    }
+
     function draw() {
       if (!DATA) return;
+      if (mode === "3d" || morph > 0.001) {
+        draw3D();
+        return;
+      }
       ctx.save();
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
       ctx.clearRect(0, 0, viewW, viewH);
@@ -1038,9 +1569,30 @@
       ctx.restore();
     }
 
-    // Hit testing
+    // Hit testing (supports both 2D and 3D screen-projected hits)
     function hitTest(sx, sy) {
       if (!DATA) return { node: null, galaxy: null };
+      if (mode === "3d" || morph > 0.001) {
+        let bestNode = null;
+        let bestScore = Infinity;
+        for (let i = projNodes.length - 1; i >= 0; i--) {
+          const { n, pr } = projNodes[i];
+          const d = Math.hypot(pr.sx - sx, pr.sy - sy);
+          if (d < 13 && d < bestScore) {
+            bestScore = d;
+            bestNode = n.i;
+          }
+        }
+        if (bestNode !== null) return { node: bestNode, galaxy: null };
+
+        for (const gl of projGalLabels) {
+          if (Math.abs(sx - gl.sx) <= gl.hw && Math.abs(sy - gl.sy) <= gl.hh) {
+            return { node: null, galaxy: gl.id };
+          }
+        }
+        return { node: null, galaxy: null };
+      }
+
       const [wx, wy] = screenToWorld(sx, sy);
       const hitDist = 11 / cam.scale;
       let bestNode = null;
@@ -1284,9 +1836,19 @@
       openNodeInspector(idx);
       if (panTo) {
         const n = DATA.nodes[idx];
-        cam.scale = Math.max(cam.scale, 0.85);
-        cam.tx = (viewW - 320) / 2 - n.x * cam.scale;
-        cam.ty = viewH / 2 - n.py * cam.scale;
+        if (mode === "3d") {
+          flyTarget = {
+            px: n.x,
+            py: n.py,
+            pz: n.pz || 0,
+            dist: Math.min(cam3.dist, 1050),
+          };
+          ensureAnimLoop();
+        } else {
+          cam.scale = Math.max(cam.scale, 0.85);
+          cam.tx = (viewW - 320) / 2 - n.x * cam.scale;
+          cam.ty = viewH / 2 - n.py * cam.scale;
+        }
       }
       requestDraw();
     }
@@ -1310,14 +1872,33 @@
     // Pointer / Drag / Zoom interactions
     let isDragging = false;
     let dragMoved = false;
+    let dragPan3D = false;
+    let spaceHeld = false;
     let lastX = 0;
     let lastY = 0;
+
+    function panCamera3D(dx, dy) {
+      const panScale = cam3.dist / cam3.fov;
+      const cosY = Math.cos(cam3.yaw);
+      const sinY = Math.sin(cam3.yaw);
+      const cosP = Math.cos(cam3.pitch);
+      const sinP = Math.sin(cam3.pitch);
+      cam3.px -= (dx * cosY - dy * sinP * sinY) * panScale;
+      cam3.py -= (dy * cosP) * panScale;
+      cam3.pz -= (-dx * sinY - dy * sinP * cosY) * panScale;
+    }
+
+    canvas.addEventListener("contextmenu", (e) => {
+      if (mode === "3d") e.preventDefault();
+    });
 
     canvas.addEventListener("mousedown", (e) => {
       isDragging = true;
       dragMoved = false;
+      dragPan3D = mode === "3d" && (cam3.panMode || spaceHeld || e.shiftKey || e.altKey || e.button === 1 || e.button === 2);
       lastX = e.clientX;
       lastY = e.clientY;
+      flyTarget = null;
       canvas.classList.add("dragging");
     });
 
@@ -1326,8 +1907,17 @@
         const dx = e.clientX - lastX;
         const dy = e.clientY - lastY;
         if (Math.hypot(dx, dy) > 3) dragMoved = true;
-        cam.tx += dx;
-        cam.ty += dy;
+        if (mode === "3d") {
+          if (dragPan3D || cam3.panMode || spaceHeld || e.shiftKey || e.altKey) {
+            panCamera3D(dx, dy);
+          } else {
+            cam3.yaw += dx * 0.0055;
+            cam3.pitch = Math.max(-1.25, Math.min(1.25, cam3.pitch + dy * 0.0055));
+          }
+        } else {
+          cam.tx += dx;
+          cam.ty += dy;
+        }
         lastX = e.clientX;
         lastY = e.clientY;
         tooltipEl.classList.remove("visible");
@@ -1347,6 +1937,7 @@
     window.addEventListener("mouseup", (e) => {
       if (!isDragging) return;
       isDragging = false;
+      dragPan3D = false;
       canvas.classList.remove("dragging");
       if (!dragMoved && e.target === canvas) {
         const hit = hitTest(e.clientX, e.clientY);
@@ -1367,6 +1958,12 @@
     }, { passive: false });
 
     function zoomAt(sx, sy, factor) {
+      if (mode === "3d") {
+        flyTarget = null;
+        cam3.dist = Math.max(cam3.minDist, Math.min(cam3.maxDist, cam3.dist / factor));
+        requestDraw();
+        return;
+      }
       const nextScale = Math.max(cam.minScale, Math.min(cam.maxScale, cam.scale * factor));
       const ratio = nextScale / cam.scale;
       cam.tx = sx - (sx - cam.tx) * ratio;
@@ -1375,7 +1972,7 @@
       requestDraw();
     }
 
-    // Touch pan support
+    // Touch pan / orbit support
     let touchLast = null;
     canvas.addEventListener("touchstart", (e) => {
       if (e.touches.length === 1) {
@@ -1387,8 +1984,13 @@
         const dx = e.touches[0].clientX - touchLast.x;
         const dy = e.touches[0].clientY - touchLast.y;
         if (Math.hypot(dx, dy) > 4) touchLast.moved = true;
-        cam.tx += dx;
-        cam.ty += dy;
+        if (mode === "3d") {
+          cam3.yaw += dx * 0.006;
+          cam3.pitch = Math.max(-1.25, Math.min(1.25, cam3.pitch + dy * 0.006));
+        } else {
+          cam.tx += dx;
+          cam.ty += dy;
+        }
         touchLast.x = e.touches[0].clientX;
         touchLast.y = e.touches[0].clientY;
         requestDraw();
@@ -1401,6 +2003,52 @@
         else if (hit.galaxy) selectGalaxy(hit.galaxy);
       }
       touchLast = null;
+    });
+
+    // Mode 2D / 3D, pan mode & auto-orbit controls
+    document.getElementById("btn-mode-2d").addEventListener("click", () => setMode("2d"));
+    document.getElementById("btn-mode-3d").addEventListener("click", () => setMode("3d"));
+    document.getElementById("btn-pan-3d").addEventListener("click", (e) => {
+      cam3.panMode = !cam3.panMode;
+      e.currentTarget.classList.toggle("active", cam3.panMode);
+    });
+    document.getElementById("btn-auto-orbit").addEventListener("click", (e) => {
+      cam3.autoOrbit = !cam3.autoOrbit;
+      e.currentTarget.classList.toggle("active", cam3.autoOrbit);
+      if (cam3.autoOrbit) ensureAnimLoop();
+    });
+    document.getElementById("btn-reset-3d").addEventListener("click", () => {
+      cam3.autoOrbit = false;
+      document.getElementById("btn-auto-orbit").classList.remove("active");
+      fitCamera();
+    });
+
+    // Keyboard shortcuts for 3D camera movement (Space+drag, WASD / Arrows)
+    window.addEventListener("keydown", (e) => {
+      if (e.target && (e.target.tagName === "INPUT" || e.target.tagName === "TEXTAREA")) return;
+      if (e.code === "Space") {
+        spaceHeld = true;
+        if (mode === "3d") e.preventDefault();
+        return;
+      }
+      if (mode !== "3d") return;
+      const step = 42;
+      if (e.key === "ArrowLeft" || e.key === "a" || e.key === "A") {
+        flyTarget = null; panCamera3D(step, 0); requestDraw();
+      } else if (e.key === "ArrowRight" || e.key === "d" || e.key === "D") {
+        flyTarget = null; panCamera3D(-step, 0); requestDraw();
+      } else if (e.key === "ArrowUp" || e.key === "w" || e.key === "W") {
+        flyTarget = null; panCamera3D(0, step); requestDraw();
+      } else if (e.key === "ArrowDown" || e.key === "s" || e.key === "S") {
+        flyTarget = null; panCamera3D(0, -step); requestDraw();
+      } else if (e.key === "r" || e.key === "R") {
+        cam3.autoOrbit = false;
+        document.getElementById("btn-auto-orbit").classList.remove("active");
+        fitCamera();
+      }
+    });
+    window.addEventListener("keyup", (e) => {
+      if (e.code === "Space") spaceHeld = false;
     });
 
     // HUD controls
@@ -1550,6 +2198,7 @@
         DATA = json;
         for (const s of DATA.spectral) spectralMap[s.id] = s;
         for (const g of DATA.galaxies) galaxyMap[g.id] = g;
+        assign3DDepths();
         buildLegend();
         updateStatsHeader();
         fitCamera();
