@@ -4,7 +4,7 @@ song_title: "護鄉兵凱旋の歌（卑南社）"
 song_id: "banjin_no_ongaku_vol_03_paiwan_bunun_tayal_02_gokyohei_kaisen_no_uta"
 collection: "banjin_no_ongaku"
 volume: "vol_03_paiwan_bunun_tayal"
-description: "〈護鄉兵凱旋の歌（卑南社）〉收錄於日治時期臺灣《蕃人ノ音樂》（第三集・パイワン・ブヌン・タイヤル族蕃謠歌曲（大正14年／1925，國臺圖 0786 7）），調號拍號：C 4/4。提供原曲伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：【原書說明與中譯】（P004.jpg 底欄註記） 原書腳註說明：…"
+description: "〈護鄉兵凱旋の歌（卑南社）〉收錄於日治時期臺灣《蕃人ノ音樂》（第三集・パイワン・ブヌン・タイヤル族蕃謠歌曲（大正14年／1925，國臺圖 0786 7）），調號拍號：C 4/4。提供原曲伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：【原書說明與中譯】（P004.jpg 底欄註記） 原書腳註說明：…"
 keywords: "護鄉兵凱旋の歌（卑南社）, 蕃人ノ音樂, 第三集：パイワン・ブヌン・タイヤル族蕃謠歌曲, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD"
 schema_type: "MusicComposition"
 is_part_of: "《蕃人ノ音樂》 第三集・パイワン・ブヌン・タイヤル族蕃謠歌曲（大正14年／1925，國臺圖 0786 7）"
@@ -22,6 +22,9 @@ audio:
   - id: "gokyohei_kaisen_no_uta"
     label: "原曲伴奏版"
     file: "gokyohei_kaisen_no_uta.mp3"
+  - id: "gokyohei_kaisen_no_uta_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "gokyohei_kaisen_no_uta_neutrino.mp3"
 tmd_source:
   - "gokyohei_kaisen_no_uta.tmd"
 ---
@@ -31,6 +34,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **原曲伴奏版**：<br><audio controls src="gokyohei_kaisen_no_uta.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="gokyohei_kaisen_no_uta_neutrino.mp3"></audio>
 
 - 出處：臺灣教育會《蕃人ノ音樂 第三集・パイワン・ブヌン・タイヤル族蕃謠歌曲》（大正十四年／1925年11月）第二曲（第3–4頁）
 - 採譜：臺北師範學校教諭 一條愼三郎 實地採譜

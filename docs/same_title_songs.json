@@ -1,6 +1,6 @@
 {
-  "total_corpus_songs": 1862,
-  "same_title_group_count": 169,
+  "total_corpus_songs": 1951,
+  "same_title_group_count": 175,
   "groups": [
     {
       "title_key": "いかだかずら",
@@ -1820,6 +1820,38 @@
       ]
     },
     {
+      "title_key": "がいせん",
+      "title": "凱旋",
+      "versions": [
+        {
+          "id": "single:shintei_jido_shoka/koto_boys_2020.006.0848/1_1_09_gaisen",
+          "year": 1934,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jido_shoka/koto_boys_2020.006.0848/1_1_09_gaisen",
+              "md_file": "shintei_jido_shoka/koto_boys_2020.006.0848/1_1_09_gaisen/index.md",
+              "book_label": "《新定兒童唱歌》高等科男子用（2020.006.0848）",
+              "raw_title": "凱旋",
+              "year": 1934
+            }
+          ]
+        },
+        {
+          "id": "single:seinen_shokashu_1939/25_gaisen",
+          "year": 9999,
+          "occurrences": [
+            {
+              "rel_dir": "seinen_shokashu_1939/25_gaisen",
+              "md_file": "seinen_shokashu_1939/25_gaisen/index.md",
+              "book_label": "《臺中州下青年團用 青年唱歌集》",
+              "raw_title": "凱旋",
+              "year": 9999
+            }
+          ]
+        }
+      ]
+    },
+    {
       "title_key": "ほうとう",
       "title": "勅語奉答",
       "versions": [
@@ -2080,6 +2112,38 @@
               "book_label": "《新定兒童唱歌》高等科男子用（2020.006.0848）",
               "raw_title": "同窓會",
               "year": 1934
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title_key": "くんこく",
+      "title": "君國",
+      "versions": [
+        {
+          "id": "single:hyojun_shoka_gakushucho/grade_6/11_kimi_no_kuni",
+          "year": 1927,
+          "occurrences": [
+            {
+              "rel_dir": "hyojun_shoka_gakushucho/grade_6/11_kimi_no_kuni",
+              "md_file": "hyojun_shoka_gakushucho/grade_6/11_kimi_no_kuni/index.md",
+              "book_label": "《標準唱歌學習帖》第六學年 兒童用（昭和2年／1927，國臺圖 0729 47）",
+              "raw_title": "君國",
+              "year": 1927
+            }
+          ]
+        },
+        {
+          "id": "single:seinen_shokashu_1939/36_kunkoku",
+          "year": 9999,
+          "occurrences": [
+            {
+              "rel_dir": "seinen_shokashu_1939/36_kunkoku",
+              "md_file": "seinen_shokashu_1939/36_kunkoku/index.md",
+              "book_label": "《臺中州下青年團用 青年唱歌集》",
+              "raw_title": "君國",
+              "year": 9999
             }
           ]
         }
@@ -2655,6 +2719,13 @@
               "book_label": "《公學校高等科唱歌》第一學年用（昭和11年／1936，國臺圖 0729 74）",
               "raw_title": "子守歌",
               "year": 1936
+            },
+            {
+              "rel_dir": "seinen_shokashu_1939/67_komoriuta",
+              "md_file": "seinen_shokashu_1939/67_komoriuta/index.md",
+              "book_label": "《臺中州下青年團用 青年唱歌集》",
+              "raw_title": "子守歌",
+              "year": 9999
             }
           ]
         },
@@ -2967,6 +3038,38 @@
               "book_label": "《新定兒童唱歌》高等科女子用（2020.006.0849）",
               "raw_title": "懷友",
               "year": 1934
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title_key": "わがにっぽん",
+      "title": "我日本／我が日本",
+      "versions": [
+        {
+          "id": "single:izawa_shogaku_shoka/kan_5_3152/20_waga_nihon",
+          "year": 1892,
+          "occurrences": [
+            {
+              "rel_dir": "izawa_shogaku_shoka/kan_5_3152/20_waga_nihon",
+              "md_file": "izawa_shogaku_shoka/kan_5_3152/20_waga_nihon/index.md",
+              "book_label": "《小學唱歌》巻五（明治26年／1893）",
+              "raw_title": "我日本",
+              "year": 1892
+            }
+          ]
+        },
+        {
+          "id": "single:seinen_shokashu_1939/45_waga_nihon",
+          "year": 9999,
+          "occurrences": [
+            {
+              "rel_dir": "seinen_shokashu_1939/45_waga_nihon",
+              "md_file": "seinen_shokashu_1939/45_waga_nihon/index.md",
+              "book_label": "《臺中州下青年團用 青年唱歌集》",
+              "raw_title": "我が日本",
+              "year": 9999
             }
           ]
         }
@@ -4147,7 +4250,7 @@
           ]
         },
         {
-          "id": "single:kogakko_shoka/koto_2/13_tanoshiki_nofu",
+          "id": "same-song:tanoshikinofu:kogakko_shoka/koto_2/13_tanoshiki_nofu",
           "year": 1936,
           "occurrences": [
             {
@@ -4156,6 +4259,45 @@
               "book_label": "《公學校高等科唱歌》第二學年用（昭和11年／1936，國臺圖 0729 74）",
               "raw_title": "たのしき農夫",
               "year": 1936
+            },
+            {
+              "rel_dir": "seinen_shokashu_1939/84_tanoshiki_nofu",
+              "md_file": "seinen_shokashu_1939/84_tanoshiki_nofu/index.md",
+              "book_label": "《臺中州下青年團用 青年唱歌集》",
+              "raw_title": "樂しき農夫",
+              "year": 9999
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title_key": "たちばなちゅうさ",
+      "title": "橘中佐",
+      "versions": [
+        {
+          "id": "single:jinjo_shogaku_shoka/grade_4_4080/20_tachibana_chusa",
+          "year": 1912,
+          "occurrences": [
+            {
+              "rel_dir": "jinjo_shogaku_shoka/grade_4_4080/20_tachibana_chusa",
+              "md_file": "jinjo_shogaku_shoka/grade_4_4080/20_tachibana_chusa/index.md",
+              "book_label": "文部省《尋常小學唱歌》第四學年用（大正元年／1912）",
+              "raw_title": "橘中佐",
+              "year": 1912
+            }
+          ]
+        },
+        {
+          "id": "single:seinen_shokashu_1939/20_tachibana_chusa",
+          "year": 9999,
+          "occurrences": [
+            {
+              "rel_dir": "seinen_shokashu_1939/20_tachibana_chusa",
+              "md_file": "seinen_shokashu_1939/20_tachibana_chusa/index.md",
+              "book_label": "《臺中州下青年團用 青年唱歌集》",
+              "raw_title": "橘中佐",
+              "year": 9999
             }
           ]
         }
@@ -5058,6 +5200,38 @@
               "book_label": "《新定兒童唱歌》高等科男子用（2020.006.0848）",
               "raw_title": "田舍の夕暮",
               "year": 1934
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title_key": "しらゆりのふ",
+      "title": "白百合の賦",
+      "versions": [
+        {
+          "id": "single:kyoyusho_shoka_1935/7_02_shirayuri_no_fu",
+          "year": 1935,
+          "occurrences": [
+            {
+              "rel_dir": "kyoyusho_shoka_1935/7_02_shirayuri_no_fu",
+              "md_file": "kyoyusho_shoka_1935/7_02_shirayuri_no_fu/index.md",
+              "book_label": "《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）",
+              "raw_title": "白百合の賦",
+              "year": 1935
+            }
+          ]
+        },
+        {
+          "id": "single:seinen_shokashu_1939/32_shirayuri_no_fu",
+          "year": 9999,
+          "occurrences": [
+            {
+              "rel_dir": "seinen_shokashu_1939/32_shirayuri_no_fu",
+              "md_file": "seinen_shokashu_1939/32_shirayuri_no_fu/index.md",
+              "book_label": "《臺中州下青年團用 青年唱歌集》",
+              "raw_title": "白百合の賦",
+              "year": 9999
             }
           ]
         }
@@ -7137,6 +7311,19 @@
               "year": 1943
             }
           ]
+        },
+        {
+          "id": "single:seinen_shokashu_1939/19_gunkan",
+          "year": 9999,
+          "occurrences": [
+            {
+              "rel_dir": "seinen_shokashu_1939/19_gunkan",
+              "md_file": "seinen_shokashu_1939/19_gunkan/index.md",
+              "book_label": "《臺中州下青年團用 青年唱歌集》",
+              "raw_title": "軍艦",
+              "year": 9999
+            }
+          ]
         }
       ]
     },
@@ -7280,6 +7467,19 @@
               "year": 1934
             }
           ]
+        },
+        {
+          "id": "single:seinen_shokashu_1939/08_shingun",
+          "year": 9999,
+          "occurrences": [
+            {
+              "rel_dir": "seinen_shokashu_1939/08_shingun",
+              "md_file": "seinen_shokashu_1939/08_shingun/index.md",
+              "book_label": "《臺中州下青年團用 青年唱歌集》",
+              "raw_title": "進軍",
+              "year": 9999
+            }
+          ]
         }
       ]
     },
@@ -7361,6 +7561,38 @@
               "md_file": "taihoku_koko_kashu_1940/29_yakyu_buka_oenka/index.md",
               "book_label": "《臺北高等學校 歌曲集》",
               "raw_title": "野球部應援歌",
+              "year": 9999
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title_key": "ほこおおさめて",
+      "title": "鉾ををさめて",
+      "versions": [
+        {
+          "id": "single:kyoyusho_shoka_1935/6_18_hoko_wo_osamete",
+          "year": 1935,
+          "occurrences": [
+            {
+              "rel_dir": "kyoyusho_shoka_1935/6_18_hoko_wo_osamete",
+              "md_file": "kyoyusho_shoka_1935/6_18_hoko_wo_osamete/index.md",
+              "book_label": "《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）",
+              "raw_title": "鉾ををさめて",
+              "year": 1935
+            }
+          ]
+        },
+        {
+          "id": "single:seinen_shokashu_1939/66_hoko_o_osamete",
+          "year": 9999,
+          "occurrences": [
+            {
+              "rel_dir": "seinen_shokashu_1939/66_hoko_o_osamete",
+              "md_file": "seinen_shokashu_1939/66_hoko_o_osamete/index.md",
+              "book_label": "《臺中州下青年團用 青年唱歌集》",
+              "raw_title": "鉾ををさめて",
               "year": 9999
             }
           ]
@@ -7720,6 +7952,19 @@
               "book_label": "《新定兒童唱歌》尋常科第二學年用（2020.006.0847.0002）",
               "raw_title": "ヒバリ（雲雀）",
               "year": 1934
+            }
+          ]
+        },
+        {
+          "id": "single:seinen_shokashu_1939/68_hibari",
+          "year": 9999,
+          "occurrences": [
+            {
+              "rel_dir": "seinen_shokashu_1939/68_hibari",
+              "md_file": "seinen_shokashu_1939/68_hibari/index.md",
+              "book_label": "《臺中州下青年團用 青年唱歌集》",
+              "raw_title": "雲雀",
+              "year": 9999
             }
           ]
         }

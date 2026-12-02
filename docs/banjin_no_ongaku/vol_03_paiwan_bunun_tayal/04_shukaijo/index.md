@@ -4,7 +4,7 @@ song_title: "集會所（卑南社知本社共通童謠之二）"
 song_id: "banjin_no_ongaku_vol_03_paiwan_bunun_tayal_04_shukaijo"
 collection: "banjin_no_ongaku"
 volume: "vol_03_paiwan_bunun_tayal"
-description: "〈集會所（卑南社知本社共通童謠之二）〉收錄於日治時期臺灣《蕃人ノ音樂》（第三集・パイワン・ブヌン・タイヤル族蕃謠歌曲（大正14年／1925，國臺圖 0786 7）），調號拍號：D 4/4。提供原曲伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。"
+description: "〈集會所（卑南社知本社共通童謠之二）〉收錄於日治時期臺灣《蕃人ノ音樂》（第三集・パイワン・ブヌン・タイヤル族蕃謠歌曲（大正14年／1925，國臺圖 0786 7）），調號拍號：D 4/4。提供原曲伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。"
 keywords: "集會所（卑南社知本社共通童謠之二）, 蕃人ノ音樂, 第三集：パイワン・ブヌン・タイヤル族蕃謠歌曲, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD"
 schema_type: "MusicComposition"
 is_part_of: "《蕃人ノ音樂》 第三集・パイワン・ブヌン・タイヤル族蕃謠歌曲（大正14年／1925，國臺圖 0786 7）"
@@ -21,6 +21,9 @@ audio:
   - id: "shukaijo"
     label: "原曲伴奏版"
     file: "shukaijo.mp3"
+  - id: "shukaijo_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "shukaijo_neutrino.mp3"
 tmd_source:
   - "shukaijo.tmd"
 ---
@@ -30,6 +33,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **原曲伴奏版**：<br><audio controls src="shukaijo.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="shukaijo_neutrino.mp3"></audio>
 
 - 出處：臺灣教育會《蕃人ノ音樂 第三集・パイワン・ブヌン・タイヤル族蕃謠歌曲》（大正十四年／1925年11月）第四曲（第6頁）
 - 採譜：臺北師範學校教諭 一條愼三郎 實地採譜

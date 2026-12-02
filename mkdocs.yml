@@ -1,5 +1,5 @@
 site_name: Re:shoka — 日治時期唱歌教材數位重建計畫
-site_description: Re:shoka 是 TMD 電腦音樂語言的非官方子計畫，運用 AI 協助重建 1902–1945 年臺灣與日本唱歌教材的音樂史，收錄 59 冊、1,741 首歷史曲目，提供 MP3、五線譜、歌詞檢索與純文字 TMD 樂譜。
+site_description: Re:shoka 是 TMD 電腦音樂語言的非官方子計畫，運用 AI 協助重建 1892–1945 年臺灣與日本唱歌教材的音樂史，收錄 62 冊、1,951 首歷史曲目，提供 MP3、五線譜、歌詞檢索與純文字 TMD 樂譜。
 site_author: TMD Contributors
 site_url: https://tmdlang.github.io/reshoka/
 copyright: Released under the MIT License. In memory of Chen, Chih-Han / aguai (阿怪, 1974–2019)
@@ -100,13 +100,15 @@ nav:
           - 006 明治天皇御製: same_melody_songs/006_1_meiji_tenno_gyosei.md
           - 007 螢の光／送別の歌／告別: same_melody_songs/007_p042_hotaru_no_hikari.md
           - 008 オサル／おさる: same_melody_songs/008_p069_osaru.md
-          - 009 同窓會／同窓會（二部合唱）／誠實: same_melody_songs/009_20_dosokai.md
-          - 010 ピアノ: same_melody_songs/010_p072_piano.md
-          - 011 行けども／樂シキ我家: same_melody_songs/011_p043_yukedomo.md
-          - 012 三羽ノ雀／三羽の雀: same_melody_songs/012_p235_sanba_no_suzume.md
-          - 013 花瓶の花／一日の終: same_melody_songs/013_11_04_kabin_no_hana.md
-          - 014 大和魂／殖民の歌: same_melody_songs/014_1_2_05_yamato_damashii.md
-          - 015 助船: same_melody_songs/015_2_07_tasukebune.md
+          - 009 雲雀の歌／夏の海: same_melody_songs/009_01_hibari_no_uta.md
+          - 010 同窓會／同窓會（二部合唱）／誠實: same_melody_songs/010_20_dosokai.md
+          - 011 ピアノ: same_melody_songs/011_p072_piano.md
+          - 012 行けども／樂シキ我家: same_melody_songs/012_p043_yukedomo.md
+          - 013 三羽ノ雀／三羽の雀: same_melody_songs/013_p235_sanba_no_suzume.md
+          - 014 花瓶の花／一日の終: same_melody_songs/014_11_04_kabin_no_hana.md
+          - 015 大和魂／殖民の歌: same_melody_songs/015_1_2_05_yamato_damashii.md
+          - 016 助船: same_melody_songs/016_2_07_tasukebune.md
+          - 017 櫻田門外／進軍: same_melody_songs/017_1_3_05_sakuradamon_gai.md
       - 《小學校唱歌教授書》: archives/kogakko_shoka_kyoju/index.md
       - 赤尾寅吉編《拔萃兒童唱歌集》（1933）: archives/akao_torakichi_1933/index.md
       - 延伸館藏與日本國會圖書館調查筆記: archives/index.md
@@ -2182,6 +2184,104 @@ nav:
       - "08 三十一里の旅（東海バスの歌）": kayocho_taiwan_angya/08_sanjuichiri_no_tabi/index.md
       - "09 双溪小唄": kayocho_taiwan_angya/09_sokei_kouta/index.md
       - "10 瑞芳小唄": kayocho_taiwan_angya/10_zuiho_kouta/index.md
+  - 臺中州下青年團用 青年唱歌集（昭和十四年／1939）:
+      - 總覽: seinen_shokashu_1939/index.md
+      - 書訊與掃描頁: seinen_shokashu_1939/0_book_info/index.md
+      - 式歌:
+          - "01 君が代": seinen_shokashu_1939/01_kimigayo/index.md
+          - "02 金剛石": seinen_shokashu_1939/02_kongoseki/index.md
+          - "03 令旨奉答の歌": seinen_shokashu_1939/03_reishi_hoto_no_uta/index.md
+      - 臺中州選定歌:
+          - "04 臺中州歌": seinen_shokashu_1939/04_taichu_shuka/index.md
+          - "05 臺中州聯合青年團歌": seinen_shokashu_1939/05_taichu_shu_rengo_seinendanka/index.md
+          - "06 島の總動員": seinen_shokashu_1939/06_shima_no_sodoin/index.md
+          - "07 皇軍を讚ふる歌": seinen_shokashu_1939/07_kogun_o_tatauru_uta/index.md
+      - 軍歌:
+          - "08 進軍": seinen_shokashu_1939/08_shingun/index.md
+          - "09 日本陸軍": seinen_shokashu_1939/09_nihon_rikugun/index.md
+          - "10 軍艦旗の歌": seinen_shokashu_1939/10_gunkanki_no_uta/index.md
+          - "11 愛馬進軍歌": seinen_shokashu_1939/11_aiba_shingunka/index.md
+          - "12 露營の歌": seinen_shokashu_1939/12_roei_no_uta/index.md
+          - "13 海ゆかば": seinen_shokashu_1939/13_umi_yukaba/index.md
+          - "14 進軍の曲": seinen_shokashu_1939/14_shingun_no_kyoku/index.md
+          - "15 進軍の歌": seinen_shokashu_1939/15_shingun_no_uta/index.md
+          - "16 傷痍の勇士": seinen_shokashu_1939/16_shoi_no_yushi/index.md
+          - "17 皇軍大捷の歌": seinen_shokashu_1939/17_kogun_taisho_no_uta/index.md
+          - "18 討匪行": seinen_shokashu_1939/18_tohiko/index.md
+          - "19 軍艦": seinen_shokashu_1939/19_gunkan/index.md
+          - "20 橘中佐": seinen_shokashu_1939/20_tachibana_chusa/index.md
+          - "21 つはものの歌": seinen_shokashu_1939/21_tsuwamono_no_uta/index.md
+          - "22 陸軍記念日を祝ふ歌": seinen_shokashu_1939/22_rikugun_kinenbi_o_iwau_uta/index.md
+          - "23 海軍記念日の歌": seinen_shokashu_1939/23_kaigun_kinenbi_no_uta/index.md
+          - "24 爆彈三勇士": seinen_shokashu_1939/24_bakudan_sanyushi/index.md
+          - "25 凱旋": seinen_shokashu_1939/25_gaisen/index.md
+      - 青年歌:
+          - "26 大日本青年團歌": seinen_shokashu_1939/26_dainippon_seinendanka/index.md
+          - "27 青年團行進歌": seinen_shokashu_1939/27_seinendan_koshinka/index.md
+          - "28 青年の歌": seinen_shokashu_1939/28_seinen_no_uta/index.md
+          - "29 女子青年團歌": seinen_shokashu_1939/29_joshi_seinendanka/index.md
+          - "30 貴く生きん": seinen_shokashu_1939/30_totoku_ikin/index.md
+          - "31 修養團歌": seinen_shokashu_1939/31_shuyodanka/index.md
+          - "32 白百合の賦": seinen_shokashu_1939/32_shirayuri_no_fu/index.md
+          - "33 打ち込め": seinen_shokashu_1939/33_uchikome/index.md
+          - "34 愉快なスカウト": seinen_shokashu_1939/34_yukai_na_sukauto/index.md
+          - "35 山の唄": seinen_shokashu_1939/35_yama_no_uta/index.md
+      - 國民歌:
+          - "36 君國": seinen_shokashu_1939/36_kunkoku/index.md
+          - "37 愛國行進曲": seinen_shokashu_1939/37_aikoku_koshinkyoku/index.md
+          - "38 紀元二千六百年頌歌": seinen_shokashu_1939/38_kigen_nisen_roppyakunen_shoka/index.md
+          - "39 國民歌": seinen_shokashu_1939/39_kokuminka/index.md
+          - "40 日本國民歌": seinen_shokashu_1939/40_nihon_kokuminka/index.md
+          - "41 櫻花": seinen_shokashu_1939/41_oka/index.md
+          - "42 臺灣防衛の歌": seinen_shokashu_1939/42_taiwan_boei_no_uta/index.md
+          - "43 守れ臺灣": seinen_shokashu_1939/43_mamore_taiwan/index.md
+          - "44 日の丸行進曲": seinen_shokashu_1939/44_hinomaru_koshinkyoku/index.md
+          - "45 我が日本": seinen_shokashu_1939/45_waga_nihon/index.md
+          - "46 大陸行進曲": seinen_shokashu_1939/46_tairiku_koshinkyoku/index.md
+          - "47 日章旗の下に": seinen_shokashu_1939/47_nisshoki_no_moto_ni/index.md
+          - "48 一億の合唱": seinen_shokashu_1939/48_ichioku_no_gassho/index.md
+          - "49 日の丸音頭": seinen_shokashu_1939/49_hinomaru_ondo/index.md
+          - "50 父よあなたは強かつた": seinen_shokashu_1939/50_chichi_yo_anata_wa_tsuyokatta/index.md
+          - "51 日本よい國": seinen_shokashu_1939/51_nihon_yoi_kuni/index.md
+          - "52 婦人愛國の歌": seinen_shokashu_1939/52_fujin_aikoku_no_uta/index.md
+          - "53 伸び行く日本": seinen_shokashu_1939/53_nobiyuku_nihon/index.md
+          - "54 我が國兵士": seinen_shokashu_1939/54_wagakuni_heishi/index.md
+          - "55 國旗揭揚の歌": seinen_shokashu_1939/55_kokki_keiyo_no_uta/index.md
+          - "56 我等の國旗": seinen_shokashu_1939/56_warera_no_kokki/index.md
+          - "57 皇國日本": seinen_shokashu_1939/57_kokoku_nihon/index.md
+          - "58 臺灣行進曲": seinen_shokashu_1939/58_taiwan_koshinkyoku/index.md
+          - "59 亞細亞行進曲": seinen_shokashu_1939/59_ajia_koshinkyoku/index.md
+          - "60 朝日に匂ふ櫻花": seinen_shokashu_1939/60_asahi_ni_niou_sakurabana/index.md
+          - "61 若い日本だよ": seinen_shokashu_1939/61_wakai_nihon_da_yo/index.md
+          - "62 吾等の日本": seinen_shokashu_1939/62_warera_no_nihon/index.md
+          - "63 青春の皇國": seinen_shokashu_1939/63_seishun_no_kokoku/index.md
+          - "64 太平洋行進曲": seinen_shokashu_1939/64_taiheiyo_koshinkyoku/index.md
+          - "65 部落振興會の歌": seinen_shokashu_1939/65_buraku_shinkokai_no_uta/index.md
+      - 一般歌:
+          - "66 鉾ををさめて": seinen_shokashu_1939/66_hoko_o_osamete/index.md
+          - "67 子守歌": seinen_shokashu_1939/67_komoriuta/index.md
+          - "68 雲雀": seinen_shokashu_1939/68_hibari/index.md
+          - "69 湖上の月": seinen_shokashu_1939/69_kojo_no_tsuki/index.md
+          - "70 湖上の花": seinen_shokashu_1939/70_kojo_no_hana/index.md
+          - "71 ベニスの舟唄": seinen_shokashu_1939/71_benisu_no_funauta/index.md
+          - "72 村の道ぶしん": seinen_shokashu_1939/72_mura_no_michibushin/index.md
+          - "73 月下の營火": seinen_shokashu_1939/73_gekka_no_eika/index.md
+          - "74 乙女の唄": seinen_shokashu_1939/74_otome_no_uta/index.md
+          - "75 呼ぶは地平か": seinen_shokashu_1939/75_yobu_wa_chihei_ka/index.md
+          - "76 平和な村": seinen_shokashu_1939/76_heiwa_na_mura/index.md
+          - "77 キヤンプの唄": seinen_shokashu_1939/77_kyanpu_no_uta/index.md
+          - "78 野の幸": seinen_shokashu_1939/78_no_no_sachi/index.md
+          - "79 夏の海": seinen_shokashu_1939/79_natsu_no_umi/index.md
+          - "80 鍛冶屋さんの唄": seinen_shokashu_1939/80_kajiyasan_no_uta/index.md
+          - "81 彌生の空に": seinen_shokashu_1939/81_yayoi_no_sora_ni/index.md
+          - "82 萬綠の島": seinen_shokashu_1939/82_banryoku_no_shima/index.md
+          - "83 森の小鳥": seinen_shokashu_1939/83_mori_no_kotori/index.md
+          - "84 樂しき農夫": seinen_shokashu_1939/84_tanoshiki_nofu/index.md
+          - "85 埴生の宿": seinen_shokashu_1939/85_hanyu_no_yado/index.md
+          - "86 箱根八里": seinen_shokashu_1939/86_hakone_hachiri/index.md
+          - "87 星の界": seinen_shokashu_1939/87_hoshi_no_yo/index.md
+          - "88 稼げ朗らに": seinen_shokashu_1939/88_kasege_hogaraka_ni/index.md
+          - "89 林投節": seinen_shokashu_1939/89_rinto_bushi/index.md
   - 臺北高等學校 歌曲集（昭和十五年／1940）:
       - 總覽: taihoku_koko_kashu_1940/index.md
       - "01 校歌（第一）": taihoku_koko_kashu_1940/01_koko_kashu_koka_1/index.md

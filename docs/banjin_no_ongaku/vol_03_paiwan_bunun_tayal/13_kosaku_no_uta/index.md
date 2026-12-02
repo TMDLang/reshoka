@@ -4,7 +4,7 @@ song_title: "耕作の歌（太麻里社）"
 song_id: "banjin_no_ongaku_vol_03_paiwan_bunun_tayal_13_kosaku_no_uta"
 collection: "banjin_no_ongaku"
 volume: "vol_03_paiwan_bunun_tayal"
-description: "〈耕作の歌（太麻里社）〉收錄於日治時期臺灣《蕃人ノ音樂》（第三集・パイワン・ブヌン・タイヤル族蕃謠歌曲（大正14年／1925，國臺圖 0786 7）），調號拍號：G 2/4。提供原曲伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：第一段（Staff 1，m.1–m.5）： イヌダ　ヤ　アーイ　ヤアー　ガーア…"
+description: "〈耕作の歌（太麻里社）〉收錄於日治時期臺灣《蕃人ノ音樂》（第三集・パイワン・ブヌン・タイヤル族蕃謠歌曲（大正14年／1925，國臺圖 0786 7）），調號拍號：G 2/4。提供原曲伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：第一段（Staff 1，m.1–m.5）： イヌダ　ヤ　アーイ　ヤアー　ガーア…"
 keywords: "耕作の歌（太麻里社）, 蕃人ノ音樂, 第三集：パイワン・ブヌン・タイヤル族蕃謠歌曲, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD"
 schema_type: "MusicComposition"
 is_part_of: "《蕃人ノ音樂》 第三集・パイワン・ブヌン・タイヤル族蕃謠歌曲（大正14年／1925，國臺圖 0786 7）"
@@ -22,6 +22,9 @@ audio:
   - id: "kosaku_no_uta"
     label: "原曲伴奏版"
     file: "kosaku_no_uta.mp3"
+  - id: "kosaku_no_uta_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "kosaku_no_uta_neutrino.mp3"
 tmd_source:
   - "kosaku_no_uta.tmd"
 ---
@@ -31,6 +34,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **原曲伴奏版**：<br><audio controls src="kosaku_no_uta.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="kosaku_no_uta_neutrino.mp3"></audio>
 
 - 出處：一條愼三郎採譜《パイワン族 ブヌン族 タイヤル族蕃謠歌曲》（蕃人ノ音樂 第三集，大正14年／1925年11月，臺灣教育會發行）第十三曲（第15頁）
 - 採譜地點：臺東廳太麻里社（今臺東縣太麻里鄉，排灣族部落）

@@ -1,6 +1,6 @@
 {
-  "total_corpus_songs": 1862,
-  "same_melody_different_lyrics_group_count": 15,
+  "total_corpus_songs": 1951,
+  "same_melody_different_lyrics_group_count": 17,
   "groups": [
     {
       "versions": [
@@ -416,6 +416,52 @@
     {
       "versions": [
         {
+          "id": "shoka_kyozai_shu_1923/grade_5_6/01_hibari_no_uta",
+          "lyrics": "あけゆくみそらにとくおきいでてくもまにあそべるわれはあさひばりたのしきのぞみもちてとびゆくすがたおみよや",
+          "titles": [
+            "雲雀の歌"
+          ],
+          "year": 1923,
+          "occurrences": [
+            {
+              "rel_dir": "shoka_kyozai_shu_1923/grade_5_6/01_hibari_no_uta",
+              "md_file": "shoka_kyozai_shu_1923/grade_5_6/01_hibari_no_uta/index.md",
+              "book_label": "《新編小公學校唱歌教材集》第五、六學年（大正12年／1923，國臺圖 0725-41）",
+              "raw_title": "雲雀の歌",
+              "year": 1923
+            },
+            {
+              "rel_dir": "shokacho/vol_01/p150_hibari_no_uta",
+              "md_file": "shokacho/vol_01/p150_hibari_no_uta/index.md",
+              "book_label": "楊金土手抄《唱歌帖》第 1 冊（2020.006.0843）",
+              "raw_title": "雲雀の歌",
+              "year": 1923
+            }
+          ]
+        },
+        {
+          "id": "seinen_shokashu_1939/79_natsu_no_umi",
+          "lyrics": "みどりのうなばらしほかぜわたるひらひらとべとべましろきかもめうたふはまつふくかぜかはしるはわれらのほぶね",
+          "titles": [
+            "夏の海"
+          ],
+          "year": 9999,
+          "occurrences": [
+            {
+              "rel_dir": "seinen_shokashu_1939/79_natsu_no_umi",
+              "md_file": "seinen_shokashu_1939/79_natsu_no_umi/index.md",
+              "book_label": "《臺中州下青年團用 青年唱歌集》",
+              "raw_title": "夏の海",
+              "year": 9999
+            }
+          ]
+        }
+      ],
+      "id": "009_01_hibari_no_uta"
+    },
+    {
+      "versions": [
+        {
           "id": "shoka_kyozai_shu_1923/koto_1_2/20_dosokai",
           "lyrics": "まなびのまどのあけくれにつくえならべちょうみおよみはなにもみじにあそびしもあああのやまよこのかはよ",
           "titles": [
@@ -458,7 +504,7 @@
           ]
         }
       ],
-      "id": "009_20_dosokai"
+      "id": "010_20_dosokai"
     },
     {
       "versions": [
@@ -497,7 +543,7 @@
           ]
         }
       ],
-      "id": "010_p072_piano"
+      "id": "011_p072_piano"
     },
     {
       "versions": [
@@ -536,7 +582,7 @@
           ]
         }
       ],
-      "id": "011_p043_yukedomo"
+      "id": "012_p043_yukedomo"
     },
     {
       "versions": [
@@ -575,7 +621,7 @@
           ]
         }
       ],
-      "id": "012_p235_sanba_no_suzume"
+      "id": "013_p235_sanba_no_suzume"
     },
     {
       "versions": [
@@ -628,7 +674,7 @@
           ]
         }
       ],
-      "id": "013_11_04_kabin_no_hana"
+      "id": "014_11_04_kabin_no_hana"
     },
     {
       "versions": [
@@ -674,7 +720,7 @@
           ]
         }
       ],
-      "id": "014_1_2_05_yamato_damashii"
+      "id": "015_1_2_05_yamato_damashii"
     },
     {
       "versions": [
@@ -713,7 +759,46 @@
           ]
         }
       ],
-      "id": "015_2_07_tasukebune"
+      "id": "016_2_07_tasukebune"
+    },
+    {
+      "versions": [
+        {
+          "id": "shintei_jido_shoka/koto_boys_2020.006.0848/1_3_05_sakuradamon_gai",
+          "lyrics": "さくらだもんがいのゆきおおかしてすすみしますらおじゅうはちしつひにかもんおさしぬこおりなせるやいばさくらよりもあかきちじほみよやよよにのこすいしんれきしのかたみ",
+          "titles": [
+            "櫻田門外"
+          ],
+          "year": 1934,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jido_shoka/koto_boys_2020.006.0848/1_3_05_sakuradamon_gai",
+              "md_file": "shintei_jido_shoka/koto_boys_2020.006.0848/1_3_05_sakuradamon_gai/index.md",
+              "book_label": "《新定兒童唱歌》高等科男子用（2020.006.0848）",
+              "raw_title": "櫻田門外",
+              "year": 1934
+            }
+          ]
+        },
+        {
+          "id": "seinen_shokashu_1939/08_shingun",
+          "lyrics": "いさむひずめのおとそらにひびくはらつぱのねかぜになびくぐんきひかりかがやくかぶとあさひおうけてぞじうけんきらめきわたりてわれらのぐんたいいまぞかなたにすすむ",
+          "titles": [
+            "進軍"
+          ],
+          "year": 9999,
+          "occurrences": [
+            {
+              "rel_dir": "seinen_shokashu_1939/08_shingun",
+              "md_file": "seinen_shokashu_1939/08_shingun/index.md",
+              "book_label": "《臺中州下青年團用 青年唱歌集》",
+              "raw_title": "進軍",
+              "year": 9999
+            }
+          ]
+        }
+      ],
+      "id": "017_1_3_05_sakuradamon_gai"
     }
   ]
 }

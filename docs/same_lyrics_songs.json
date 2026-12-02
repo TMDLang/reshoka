@@ -1,6 +1,6 @@
 {
-  "total_corpus_songs": 1862,
-  "same_lyrics_different_melody_group_count": 27,
+  "total_corpus_songs": 1951,
+  "same_lyrics_different_melody_group_count": 29,
   "groups": [
     {
       "lyrics": "あさかぜさつとふいてきておおはたひらひらこはたひらひろうんどうかいがいまはじまつたあかほうしろぼうみどりのぼうしならぶせいとはけんきにみちてかけだすあしなみいさ",
@@ -740,6 +740,40 @@
       ]
     },
     {
+      "lyrics": "せせらぎきよきたにがはのみずのながれにかげすみてちりおもとめぬしらゆりのきしべにえめりほしのごと",
+      "titles": [
+        "白百合の賦"
+      ],
+      "versions": [
+        {
+          "id": "kyoyusho_shoka_1935/7_02_shirayuri_no_fu",
+          "year": 1935,
+          "occurrences": [
+            {
+              "rel_dir": "kyoyusho_shoka_1935/7_02_shirayuri_no_fu",
+              "md_file": "kyoyusho_shoka_1935/7_02_shirayuri_no_fu/index.md",
+              "book_label": "《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）",
+              "raw_title": "白百合の賦",
+              "year": 1935
+            }
+          ]
+        },
+        {
+          "id": "seinen_shokashu_1939/32_shirayuri_no_fu",
+          "year": 9999,
+          "occurrences": [
+            {
+              "rel_dir": "seinen_shokashu_1939/32_shirayuri_no_fu",
+              "md_file": "seinen_shokashu_1939/32_shirayuri_no_fu/index.md",
+              "book_label": "《臺中州下青年團用 青年唱歌集》",
+              "raw_title": "白百合の賦",
+              "year": 9999
+            }
+          ]
+        }
+      ]
+    },
+    {
       "lyrics": "つゆがちるつゆがちるつきのひかりのてるにはにきらきらきらとつゆがちるさやさやゆれるはかげではつゆのちるのごうれしいかころろころろとむしがなく",
       "titles": [
         "つゆと虫"
@@ -1168,6 +1202,47 @@
               "book_label": "《公學校唱歌》第六學年用（昭和15年／1940，國臺圖 523.37 4322-4）",
               "raw_title": "軍艦",
               "year": 1940
+            },
+            {
+              "rel_dir": "seinen_shokashu_1939/19_gunkan",
+              "md_file": "seinen_shokashu_1939/19_gunkan/index.md",
+              "book_label": "《臺中州下青年團用 青年唱歌集》",
+              "raw_title": "軍艦",
+              "year": 9999
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lyrics": "みよきよきひのもとわがそこくひのもとやまかはひいでくにとおくつらなるああおおみくにああたふとしやひにつきにさかゆくこのうましみくに",
+      "titles": [
+        "君國"
+      ],
+      "versions": [
+        {
+          "id": "hyojun_shoka_gakushucho/grade_6/11_kimi_no_kuni",
+          "year": 1927,
+          "occurrences": [
+            {
+              "rel_dir": "hyojun_shoka_gakushucho/grade_6/11_kimi_no_kuni",
+              "md_file": "hyojun_shoka_gakushucho/grade_6/11_kimi_no_kuni/index.md",
+              "book_label": "《標準唱歌學習帖》第六學年 兒童用（昭和2年／1927，國臺圖 0729 47）",
+              "raw_title": "君國",
+              "year": 1927
+            }
+          ]
+        },
+        {
+          "id": "seinen_shokashu_1939/36_kunkoku",
+          "year": 9999,
+          "occurrences": [
+            {
+              "rel_dir": "seinen_shokashu_1939/36_kunkoku",
+              "md_file": "seinen_shokashu_1939/36_kunkoku/index.md",
+              "book_label": "《臺中州下青年團用 青年唱歌集》",
+              "raw_title": "君國",
+              "year": 9999
             }
           ]
         }

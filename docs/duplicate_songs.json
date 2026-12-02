@@ -1,8 +1,8 @@
 {
-  "total_corpus_songs": 1862,
-  "unique_song_count": 1320,
-  "duplicate_group_count": 299,
-  "duplicate_occurrence_count": 841,
+  "total_corpus_songs": 1951,
+  "unique_song_count": 1388,
+  "duplicate_group_count": 313,
+  "duplicate_occurrence_count": 876,
   "theme_categories": [
     {
       "id": "ritual_and_commemoration",
@@ -52,7 +52,7 @@
     {
       "id": "other",
       "label": "其他",
-      "duplicate_group_count": 158
+      "duplicate_group_count": 172
     }
   ],
   "duplicate_groups": [
@@ -497,6 +497,26 @@
           "md_file": "shoka_kyozai_shu_1923/grade_1_2/36_sentaku/index.md",
           "book_label": "《新編小公學校唱歌教材集》第一、二學年（大正12年／1923，國臺圖 0725-41）",
           "raw_title": "せんたく"
+        }
+      ]
+    },
+    {
+      "id": "tanoshikinofu",
+      "title": "たのしき農夫／樂しき農夫",
+      "theme_category": "other",
+      "theme_category_label": "其他",
+      "entries": [
+        {
+          "rel_dir": "kogakko_shoka/koto_2/13_tanoshiki_nofu",
+          "md_file": "kogakko_shoka/koto_2/13_tanoshiki_nofu/index.md",
+          "book_label": "《公學校高等科唱歌》第二學年用（昭和11年／1936，國臺圖 0729 74）",
+          "raw_title": "たのしき農夫"
+        },
+        {
+          "rel_dir": "seinen_shokashu_1939/84_tanoshiki_nofu",
+          "md_file": "seinen_shokashu_1939/84_tanoshiki_nofu/index.md",
+          "book_label": "《臺中州下青年團用 青年唱歌集》",
+          "raw_title": "樂しき農夫"
         }
       ]
     },
@@ -1137,6 +1157,26 @@
           "md_file": "shintei_jido_shoka/grade_3_2020.006.0847.0003/4_21_kyabetsu/index.md",
           "book_label": "《新定兒童唱歌》尋常科第三學年用（2020.006.0847.0003）",
           "raw_title": "キャベツ"
+        }
+      ]
+    },
+    {
+      "id": "kyanpunouta",
+      "title": "キヤンプの唄",
+      "theme_category": "other",
+      "theme_category_label": "其他",
+      "entries": [
+        {
+          "rel_dir": "kyoyusho_shoka_1935/6_17_kyanpu_no_uta",
+          "md_file": "kyoyusho_shoka_1935/6_17_kyanpu_no_uta/index.md",
+          "book_label": "《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）",
+          "raw_title": "キヤンプの唄"
+        },
+        {
+          "rel_dir": "seinen_shokashu_1939/77_kyanpu_no_uta",
+          "md_file": "seinen_shokashu_1939/77_kyanpu_no_uta/index.md",
+          "book_label": "《臺中州下青年團用 青年唱歌集》",
+          "raw_title": "キヤンプの唄"
         }
       ]
     },
@@ -1951,6 +1991,26 @@
       ]
     },
     {
+      "id": "reishihotonouta",
+      "title": "令旨奉答の歌",
+      "theme_category": "other",
+      "theme_category_label": "其他",
+      "entries": [
+        {
+          "rel_dir": "kyoyusho_shoka_1935/0_10_reishi_hoto_no_uta",
+          "md_file": "kyoyusho_shoka_1935/0_10_reishi_hoto_no_uta/index.md",
+          "book_label": "《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）",
+          "raw_title": "令旨奉答の歌"
+        },
+        {
+          "rel_dir": "seinen_shokashu_1939/03_reishi_hoto_no_uta",
+          "md_file": "seinen_shokashu_1939/03_reishi_hoto_no_uta/index.md",
+          "book_label": "《臺中州下青年團用 青年唱歌集》",
+          "raw_title": "令旨奉答の歌"
+        }
+      ]
+    },
+    {
       "id": "aogebatotoshi",
       "title": "仰げば尊し",
       "theme_category": "other",
@@ -2621,6 +2681,12 @@
           "md_file": "hyojun_shoka_gakushucho/grade_6/12_kimigayo/index.md",
           "book_label": "《標準唱歌學習帖》第六學年 兒童用（昭和2年／1927，國臺圖 0729 47）",
           "raw_title": "君が代"
+        },
+        {
+          "rel_dir": "seinen_shokashu_1939/01_kimigayo",
+          "md_file": "seinen_shokashu_1939/01_kimigayo/index.md",
+          "book_label": "《臺中州下青年團用 青年唱歌集》",
+          "raw_title": "君が代"
         }
       ]
     },
@@ -2732,6 +2798,12 @@
           "rel_dir": "kogakko_shoka/grade_6/13_hanyu_no_yado",
           "md_file": "kogakko_shoka/grade_6/13_hanyu_no_yado/index.md",
           "book_label": "《公學校唱歌》第六學年用（昭和15年／1940，國臺圖 523.37 4322-4）",
+          "raw_title": "埴生の宿"
+        },
+        {
+          "rel_dir": "seinen_shokashu_1939/85_hanyu_no_yado",
+          "md_file": "seinen_shokashu_1939/85_hanyu_no_yado/index.md",
+          "book_label": "《臺中州下青年團用 青年唱歌集》",
           "raw_title": "埴生の宿"
         }
       ]
@@ -3167,6 +3239,26 @@
       ]
     },
     {
+      "id": "joshiseinendanka",
+      "title": "女子青年團歌",
+      "theme_category": "other",
+      "theme_category_label": "其他",
+      "entries": [
+        {
+          "rel_dir": "kyoyusho_shoka_1935/7_03_joshi_seinendanka",
+          "md_file": "kyoyusho_shoka_1935/7_03_joshi_seinendanka/index.md",
+          "book_label": "《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）",
+          "raw_title": "女子青年團歌"
+        },
+        {
+          "rel_dir": "seinen_shokashu_1939/29_joshi_seinendanka",
+          "md_file": "seinen_shokashu_1939/29_joshi_seinendanka/index.md",
+          "book_label": "《臺中州下青年團用 青年唱歌集》",
+          "raw_title": "女子青年團歌"
+        }
+      ]
+    },
+    {
       "id": "myogisan",
       "title": "妙義山",
       "theme_category": "other",
@@ -3309,6 +3401,12 @@
           "md_file": "kogakko_shoka/koto_1/20_komoriuta/index.md",
           "book_label": "《公學校高等科唱歌》第一學年用（昭和11年／1936，國臺圖 0729 74）",
           "raw_title": "子守歌"
+        },
+        {
+          "rel_dir": "seinen_shokashu_1939/67_komoriuta",
+          "md_file": "seinen_shokashu_1939/67_komoriuta/index.md",
+          "book_label": "《臺中州下青年團用 青年唱歌集》",
+          "raw_title": "子守歌"
         }
       ]
     },
@@ -3329,6 +3427,26 @@
           "md_file": "shintei_jido_shoka/koto_boys_2020.006.0848/1_1_01_gakuyu/index.md",
           "book_label": "《新定兒童唱歌》高等科男子用（2020.006.0848）",
           "raw_title": "學友"
+        }
+      ]
+    },
+    {
+      "id": "mamoretaiwan",
+      "title": "守れ臺灣",
+      "theme_category": "other",
+      "theme_category_label": "其他",
+      "entries": [
+        {
+          "rel_dir": "kyoyusho_shoka_1935/6_09_mamore_taiwan",
+          "md_file": "kyoyusho_shoka_1935/6_09_mamore_taiwan/index.md",
+          "book_label": "《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）",
+          "raw_title": "守れ臺灣"
+        },
+        {
+          "rel_dir": "seinen_shokashu_1939/43_mamore_taiwan",
+          "md_file": "seinen_shokashu_1939/43_mamore_taiwan/index.md",
+          "book_label": "《臺中州下青年團用 青年唱歌集》",
+          "raw_title": "守れ臺灣"
         }
       ]
     },
@@ -3694,7 +3812,7 @@
     },
     {
       "id": "wagakuniheishi",
-      "title": "我國兵士",
+      "title": "我國兵士／我が國兵士",
       "theme_category": "national_military",
       "theme_category_label": "國家、軍事與忠烈",
       "entries": [
@@ -3715,6 +3833,12 @@
           "md_file": "shintei_jido_shoka/grade_6_2020.006.0847.0006/1_10_wagakuni_heishi/index.md",
           "book_label": "《新定兒童唱歌》尋常科第六學年用（2020.006.0847.0006）",
           "raw_title": "我國兵士"
+        },
+        {
+          "rel_dir": "seinen_shokashu_1939/54_wagakuni_heishi",
+          "md_file": "seinen_shokashu_1939/54_wagakuni_heishi/index.md",
+          "book_label": "《臺中州下青年團用 青年唱歌集》",
+          "raw_title": "我が國兵士"
         }
       ]
     },
@@ -3861,6 +3985,26 @@
       ]
     },
     {
+      "id": "hinomaruondo",
+      "title": "日の丸音頭",
+      "theme_category": "other",
+      "theme_category_label": "其他",
+      "entries": [
+        {
+          "rel_dir": "kyoyusho_shoka_1935/5_19_hinomaru_ondo",
+          "md_file": "kyoyusho_shoka_1935/5_19_hinomaru_ondo/index.md",
+          "book_label": "《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）",
+          "raw_title": "日の丸音頭"
+        },
+        {
+          "rel_dir": "seinen_shokashu_1939/49_hinomaru_ondo",
+          "md_file": "seinen_shokashu_1939/49_hinomaru_ondo/index.md",
+          "book_label": "《臺中州下青年團用 青年唱歌集》",
+          "raw_title": "日の丸音頭"
+        }
+      ]
+    },
+    {
       "id": "nihonnokuni",
       "title": "日本の國",
       "theme_category": "other",
@@ -3883,6 +4027,26 @@
           "md_file": "shoka_kyozai_shu_1923/grade_5_6/07_nihon_koku/index.md",
           "book_label": "《新編小公學校唱歌教材集》第五、六學年（大正12年／1923，國臺圖 0725-41）",
           "raw_title": "日本の國"
+        }
+      ]
+    },
+    {
+      "id": "nihonkokuminka",
+      "title": "日本國民歌",
+      "theme_category": "other",
+      "theme_category_label": "其他",
+      "entries": [
+        {
+          "rel_dir": "kyoyusho_shoka_1935/5_11_nihon_kokuminka",
+          "md_file": "kyoyusho_shoka_1935/5_11_nihon_kokuminka/index.md",
+          "book_label": "《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）",
+          "raw_title": "日本國民歌"
+        },
+        {
+          "rel_dir": "seinen_shokashu_1939/40_nihon_kokuminka",
+          "md_file": "seinen_shokashu_1939/40_nihon_kokuminka/index.md",
+          "book_label": "《臺中州下青年團用 青年唱歌集》",
+          "raw_title": "日本國民歌"
         }
       ]
     },
@@ -3973,6 +4137,26 @@
           "md_file": "kyoyusho_shoka_1935/0_06_meijisetsu/index.md",
           "book_label": "《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）",
           "raw_title": "明治節"
+        }
+      ]
+    },
+    {
+      "id": "hoshinoyo",
+      "title": "星の界",
+      "theme_category": "other",
+      "theme_category_label": "其他",
+      "entries": [
+        {
+          "rel_dir": "shintei_jido_shoka/grade_5_2020.006.0847.0005/1_09_hoshi_no_yo",
+          "md_file": "shintei_jido_shoka/grade_5_2020.006.0847.0005/1_09_hoshi_no_yo/index.md",
+          "book_label": "《新定兒童唱歌》尋常科第五學年用（2020.006.0847.0005）",
+          "raw_title": "星の界"
+        },
+        {
+          "rel_dir": "seinen_shokashu_1939/87_hoshi_no_yo",
+          "md_file": "seinen_shokashu_1939/87_hoshi_no_yo/index.md",
+          "book_label": "《臺中州下青年團用 青年唱歌集》",
+          "raw_title": "星の界"
         }
       ]
     },
@@ -4135,6 +4319,26 @@
           "md_file": "shintei_jido_shoka/koto_girls_2020.006.0849/1_3_06_tsuki_no_se/index.md",
           "book_label": "《新定兒童唱歌》高等科女子用（2020.006.0849）",
           "raw_title": "月の瀨"
+        }
+      ]
+    },
+    {
+      "id": "gekkanoeika",
+      "title": "月下の營火",
+      "theme_category": "other",
+      "theme_category_label": "其他",
+      "entries": [
+        {
+          "rel_dir": "kyoyusho_shoka_1935/6_08_gekka_no_eika",
+          "md_file": "kyoyusho_shoka_1935/6_08_gekka_no_eika/index.md",
+          "book_label": "《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）",
+          "raw_title": "月下の營火"
+        },
+        {
+          "rel_dir": "seinen_shokashu_1939/73_gekka_no_eika",
+          "md_file": "seinen_shokashu_1939/73_gekka_no_eika/index.md",
+          "book_label": "《臺中州下青年團用 青年唱歌集》",
+          "raw_title": "月下の營火"
         }
       ]
     },
@@ -4551,6 +4755,26 @@
       ]
     },
     {
+      "id": "rintobushi",
+      "title": "林投節",
+      "theme_category": "other",
+      "theme_category_label": "其他",
+      "entries": [
+        {
+          "rel_dir": "kyoyusho_shoka_1935/5_20_rinto_bushi",
+          "md_file": "kyoyusho_shoka_1935/5_20_rinto_bushi/index.md",
+          "book_label": "《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）",
+          "raw_title": "林投節"
+        },
+        {
+          "rel_dir": "seinen_shokashu_1939/89_rinto_bushi",
+          "md_file": "seinen_shokashu_1939/89_rinto_bushi/index.md",
+          "book_label": "《臺中州下青年團用 青年唱歌集》",
+          "raw_title": "林投節"
+        }
+      ]
+    },
+    {
       "id": "momotaro",
       "title": "桃太郎／モモタラウ",
       "theme_category": "history_and_legend",
@@ -4657,6 +4881,12 @@
           "md_file": "shokacho/vol_10/p214_mori_no_kotori/index.md",
           "book_label": "楊金土手抄《唱歌帖》第 10 冊・X（2020.006.0843）",
           "raw_title": "森の小鳥 (森林的小鳥)"
+        },
+        {
+          "rel_dir": "seinen_shokashu_1939/83_mori_no_kotori",
+          "md_file": "seinen_shokashu_1939/83_mori_no_kotori/index.md",
+          "book_label": "《臺中州下青年團用 青年唱歌集》",
+          "raw_title": "森の小鳥"
         }
       ]
     },
@@ -5759,6 +5989,26 @@
       ]
     },
     {
+      "id": "hakonehachiri",
+      "title": "箱根八里",
+      "theme_category": "other",
+      "theme_category_label": "其他",
+      "entries": [
+        {
+          "rel_dir": "shintei_jido_shoka/koto_boys_2020.006.0848/2_2_06_hakone_hachiri",
+          "md_file": "shintei_jido_shoka/koto_boys_2020.006.0848/2_2_06_hakone_hachiri/index.md",
+          "book_label": "《新定兒童唱歌》高等科男子用（2020.006.0848）",
+          "raw_title": "箱根八里"
+        },
+        {
+          "rel_dir": "seinen_shokashu_1939/86_hakone_hachiri",
+          "md_file": "seinen_shokashu_1939/86_hakone_hachiri/index.md",
+          "book_label": "《臺中州下青年團用 青年唱歌集》",
+          "raw_title": "箱根八里"
+        }
+      ]
+    },
+    {
       "id": "kigensetsu",
       "title": "紀元節",
       "theme_category": "ritual_and_commemoration",
@@ -6609,6 +6859,26 @@
       ]
     },
     {
+      "id": "totokuikin",
+      "title": "貴く生きん",
+      "theme_category": "other",
+      "theme_category_label": "其他",
+      "entries": [
+        {
+          "rel_dir": "kyoyusho_shoka_1935/5_04_totoku_ikin",
+          "md_file": "kyoyusho_shoka_1935/5_04_totoku_ikin/index.md",
+          "book_label": "《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）",
+          "raw_title": "貴く生きん"
+        },
+        {
+          "rel_dir": "seinen_shokashu_1939/30_totoku_ikin",
+          "md_file": "seinen_shokashu_1939/30_totoku_ikin/index.md",
+          "book_label": "《臺中州下青年團用 青年唱歌集》",
+          "raw_title": "貴く生きん"
+        }
+      ]
+    },
+    {
       "id": "ashigarayama",
       "title": "足柄山",
       "theme_category": "other",
@@ -6917,6 +7187,26 @@
       ]
     },
     {
+      "id": "nonosachi",
+      "title": "野の幸",
+      "theme_category": "other",
+      "theme_category_label": "其他",
+      "entries": [
+        {
+          "rel_dir": "kyoyusho_shoka_1935/7_13_no_no_sachi",
+          "md_file": "kyoyusho_shoka_1935/7_13_no_no_sachi/index.md",
+          "book_label": "《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）",
+          "raw_title": "野の幸"
+        },
+        {
+          "rel_dir": "seinen_shokashu_1939/78_no_no_sachi",
+          "md_file": "seinen_shokashu_1939/78_no_no_sachi/index.md",
+          "book_label": "《臺中州下青年團用 青年唱歌集》",
+          "raw_title": "野の幸"
+        }
+      ]
+    },
+    {
       "id": "kongoseki",
       "title": "金剛石・水はうつは／金剛石・水は器／金剛石、水は器／金剛石",
       "theme_category": "ritual_and_commemoration",
@@ -6963,6 +7253,12 @@
           "md_file": "kogakko_shoka/grade_5/1_kongoseki_mizu_wa_utsuwa/index.md",
           "book_label": "《公學校唱歌》第五學年用（昭和13年／1938）",
           "raw_title": "金剛石・水はうつは"
+        },
+        {
+          "rel_dir": "seinen_shokashu_1939/02_kongoseki",
+          "md_file": "seinen_shokashu_1939/02_kongoseki/index.md",
+          "book_label": "《臺中州下青年團用 青年唱歌集》",
+          "raw_title": "金剛石"
         }
       ]
     },
@@ -7267,6 +7563,32 @@
           "md_file": "kogakko_shoka/koto_1/23_seinen_no_uta/index.md",
           "book_label": "《公學校高等科唱歌》第一學年用（昭和11年／1936，國臺圖 0729 74）",
           "raw_title": "青年の歌"
+        },
+        {
+          "rel_dir": "seinen_shokashu_1939/28_seinen_no_uta",
+          "md_file": "seinen_shokashu_1939/28_seinen_no_uta/index.md",
+          "book_label": "《臺中州下青年團用 青年唱歌集》",
+          "raw_title": "青年の歌"
+        }
+      ]
+    },
+    {
+      "id": "seinendankoshinka",
+      "title": "青年團行進歌",
+      "theme_category": "other",
+      "theme_category_label": "其他",
+      "entries": [
+        {
+          "rel_dir": "kyoyusho_shoka_1935/6_05_seinendan_koshinka",
+          "md_file": "kyoyusho_shoka_1935/6_05_seinendan_koshinka/index.md",
+          "book_label": "《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）",
+          "raw_title": "青年團行進歌"
+        },
+        {
+          "rel_dir": "seinen_shokashu_1939/27_seinendan_koshinka",
+          "md_file": "seinen_shokashu_1939/27_seinendan_koshinka/index.md",
+          "book_label": "《臺中州下青年團用 青年唱歌集》",
+          "raw_title": "青年團行進歌"
         }
       ]
     },

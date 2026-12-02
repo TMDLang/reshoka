@@ -14,6 +14,7 @@ from .catalog import (
     TAISHO_YONEN_SECTIONS,
     VOLUME_NAV_TITLES,
     VOLUME_TITLES,
+    classify_song_section,
     get_volume_nav_title,
     get_volume_title,
     resolve_col_and_vol,
@@ -24,7 +25,7 @@ from .volume_page import generate_volume_index
 
 MKDOCS_CONFIG_HEADER: list[str] = [
     "site_name: Re:shoka — 日治時期唱歌教材數位重建計畫",
-    "site_description: Re:shoka 是 TMD 電腦音樂語言的非官方子計畫，運用 AI 協助重建 1902–1945 年臺灣與日本唱歌教材的音樂史，收錄 59 冊、1,741 首歷史曲目，提供 MP3、五線譜、歌詞檢索與純文字 TMD 樂譜。",
+    "site_description: Re:shoka 是 TMD 電腦音樂語言的非官方子計畫，運用 AI 協助重建 1892–1945 年臺灣與日本唱歌教材的音樂史，收錄 62 冊、1,951 首歷史曲目，提供 MP3、五線譜、歌詞檢索與純文字 TMD 樂譜。",
     "site_author: TMD Contributors",
     "site_url: https://tmdlang.github.io/reshoka/",
     "copyright: Released under the MIT License. In memory of Chen, Chih-Han / aguai (阿怪, 1974–2019)",
@@ -412,7 +413,7 @@ def update_site_indexes_and_mkdocs(docs_dir: Path, mkdocs_path: Path) -> None:
         "    <strong>隨機聽見一段歷史</strong>",
         '    <button type="button" data-lucky-song-button>讓命運選一首</button>',
         "  </div>",
-        "  <p data-lucky-song-result>從 1,643 首歷史曲目中隨機探索。</p>",
+        "  <p data-lucky-song-result>從 1,847 首歷史曲目中隨機探索。</p>",
         "</div>",
         "",
     ]
@@ -486,6 +487,7 @@ def update_site_indexes_and_mkdocs(docs_dir: Path, mkdocs_path: Path) -> None:
             "kyoyusho_shoka_1935",
             "taiwan_banzoku_no_uta_1935",
             "kayocho_taiwan_angya",
+            "seinen_shokashu_1939",
             "taihoku_koko_kashu_1940",
         ):
             generate_volume_index(col_dir)
@@ -524,6 +526,21 @@ def update_site_indexes_and_mkdocs(docs_dir: Path, mkdocs_path: Path) -> None:
                 for sdir in song_dirs:
                     sec_key = sdir.name.split("_", 1)[0]
                     sec_title = KYOYUSHO_1935_SECTIONS.get(sec_key, f"單元 {sec_key}")
+                    if sec_title != current_sec:
+                        nav_lines.append(f"      - {sec_title}:")
+                        current_sec = sec_title
+                    main_tmd = choose_main_tmd(sdir)
+                    title, _, _, _ = parse_metadata(main_tmd.read_text(encoding="utf-8"))
+                    prefix = _format_song_nav_prefix(col_slug, sdir.name)
+                    label = f"{prefix} {title}".replace(":", "：").replace('"', '\\"')
+                    nav_lines.append(
+                        f'          - "{label}": {col_slug}/{sdir.name}/index.md'
+                    )
+            elif col_slug == "seinen_shokashu_1939":
+                current_sec = None
+                for sdir in song_dirs:
+                    _, sec_title, _ = classify_song_section(col_slug, col_slug, sdir.name)
+                    sec_title = sec_title or "其他"
                     if sec_title != current_sec:
                         nav_lines.append(f"      - {sec_title}:")
                         current_sec = sec_title

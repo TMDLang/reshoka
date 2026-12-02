@@ -1,0 +1,32 @@
+X:1
+T:國民歌
+M:4/4
+L:1/16
+Q:1/4=104
+K:C
+V:V1 name="Piano" snm="Pia"
+[V:V1]
+z12 G4 | G8 E4 C3 D | E8 C4 E3 E | G6 B2 B4 A3 G |
+w: ア | マ _ テ _ | ラ ス ヒ _ | ヲ 名 ニ オ ヒ
+E8 z4 G4 | G8 E4 C3 D | E8 C4 E3 E | D6 D2 D4 C3 D |
+w: テ ア | メ _ ツ _ | チ ト ト モ | ニ ク ニ ア _
+E8 z4 E3 D | C8 D4 E3 F | G8 E4 A3 A | G6 E2 E4 D4 |
+w: リ ア _ | メ ツ _ _ | チ ト ト モ | ニ キ ミ ア
+G8 z4 G3 F | E8 G4 A3 B | c8 G4 e3 e | d6 d2 d4 e4 |
+w: リ ア _ | メ ツ _ _ | チ ト ト モ | ニ タ ミ ア
+c8 z4 G4 | !f! c8 z4 e3 d | c8 z4 c3 B | A6 B2 c4 B3 A |
+w: リ オ | オ オ _ | オ ヒ _ | ノ ク ニ ヒ _
+G6 E2 G4 G4 | !ff! e12 e3 d | c8 z4 z4 | z12 G4 |
+w: ノ キ ミ ヒ | ノ タ _ | ミ | あ
+G8 E4 C3 D | E8 C4 E3 E | G6 B2 B4 A3 G | E8 z4 G4 |
+w: ま _ て _ | ら す ひ _ | を し る し と | し り
+G8 E4 C3 D | E8 C4 E3 E | D6 D2 D4 C3 D | E8 z4 E3 D |
+w: く _ が ふ | に あ ま ね | き み い _ _ | づ と _
+C8 D4 E3 F | G8 E4 A3 A | G6 E2 E4 D4 | G8 z4 G3 F |
+w: こ わ _ _ | か き み く | に の い の | ち け _
+E8 G4 A3 B | c8 G4 e3 e | d6 d2 d4 e4 | c8 z4 G4 |
+w: が _ れ _ | な き う が | ら の ち し | ほ お
+!f! c8 z4 e3 d | c8 z4 c3 B | A6 B2 c4 B3 A | G6 E2 G4 G4 |
+w: お お _ | お ひ _ | の く に ひ _ | の き み ひ
+!ff! e12 e3 d | c8 z4 z4 |]
+w: の た _ | み

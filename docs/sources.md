@@ -5,15 +5,15 @@ description: Re:shōka 收錄的日治時期臺灣與日本唱歌教材、手抄
 
 # 資料來源與各冊導覽
 
-本專案目前已收錄日治時期臺灣與日本唱歌教材、公學校與小學校教科書、手抄筆記本、原住民族音樂文獻及民間出版歌集，共計 **59 冊、1,741 首（次）曲目**。
+本專案目前已收錄日治時期臺灣與日本唱歌教材、公學校與小學校教科書、手抄筆記本、原住民族音樂文獻及民間出版歌集，共計 **62 冊、1,951 首（次）曲目**。
 
 ## 資料索引與延伸閱讀
 
 - 🧭 [日治時期臺灣公學校唱歌教材的流動與變化](shoka_genealogy.md)
-- 🔍 [全站歌曲去重統計（1,230 首不重複歌曲、277 組重複歌曲）](duplicate_songs.md)
-- 🔍 [同一歌名的多個版本（152 組）](same_title_songs.md)
-- 🔍 [同詞異曲歌曲（26 組）](same_lyrics_songs.md)
-- 🔍 [同曲異詞歌曲（12 組）](same_melody_songs.md)
+- 🔍 [全站歌曲去重統計（1,388 首不重複歌曲、313 組重複歌曲）](duplicate_songs.md)
+- 🔍 [同一歌名的多個版本（175 組）](same_title_songs.md)
+- 🔍 [同詞異曲歌曲（29 組）](same_lyrics_songs.md)
+- 🔍 [同曲異詞歌曲（17 組）](same_melody_songs.md)
 - ✍️ [全站作詞者、作曲者與採譜者人名索引](credits_index.md)
 - 📜 [〈懸賞募集 公學校唱歌教材入選歌詞〉與作詞者名單](kogakko_shoka/lyrics_contest/index.md)
 - 📊 [《尋常小學唱歌》專題統計](jinjo_shogaku_shoka/index.md)
@@ -66,9 +66,11 @@ description: Re:shōka 收錄的日治時期臺灣與日本唱歌教材、手抄
 | 《楊金土筆記本》 | [原編第 8 冊・蓬萊唱歌集下](shokacho/vol_08/index.md) | 楊金土手抄（1923–1927） | 臺史博 `2020.006.0843` `P001–P030` | 22 首 | [書訊與掃描頁](shokacho/vol_08/0_book_info/index.md) |
 | 《楊金土筆記本》 | [原編第 9 冊・支那曲](shokacho/vol_09/index.md) | 楊金土手抄（1923–1927） | 臺史博 `2020.006.0844` `P001–P014` | 4 首 | [書訊與掃描頁](shokacho/vol_09/0_book_info/index.md) |
 | 《楊金土筆記本》 | [原編第 10 冊](shokacho/vol_10/index.md) | 楊金土手抄（1923–1927） | 臺史博 `2020.006.0843` `P188–P223` | 31 首 | [書訊與掃描頁](shokacho/vol_10/0_book_info/index.md) |
+| 《大正幼年唱歌》 | [合本（第一集至第十二集）](taisho_yonen_shoka/gappon_987580/index.md) | 小松耕輔・梁田貞・葛原𦱳共編、東京目黑書店發行（1925） | NDL `987580` | 120 首 | [書訊與掃描頁](taisho_yonen_shoka/gappon_987580/0_book_info/index.md) |
 | 《標準唱歌學習帖》 | [第一至第六學年 兒童用（全六冊）](hyojun_shoka_gakushucho/index.md) | 臺北師範學校附屬小學校內正榕會編、臺灣子供世界社發行（1927） | 國臺圖 `0729 47` | 93 首（目次） | [專題導覽與各冊目錄](hyojun_shoka_gakushucho/index.md) |
 | 《臺灣の歌》 | [全一冊（御大典記念事業・昭和四年版）](taiwan_no_uta/index.md) | 臺灣教育會編（1929） | 國臺圖 `0786 8` | 12 首 | [書訊與各曲試聽](taiwan_no_uta/index.md) |
 | 《臺灣教育》〈臺灣の歌 審査員の作曲發表〉 | [第 337 號（昭和五年版）](taiwan_no_uta_1930/index.md) | 赤尾寅吉、一條愼三郎作曲（1930） | 國臺圖 `0705-6` | 3 首 | [書訊與各曲試聽](taiwan_no_uta_1930/index.md) |
+| 《社會教育》〈新作臺灣青年歌〉 | [第 7 號（昭和五年版）](taiwan_seinen_ka_1930/index.md) | 臺灣教育會募集・一條愼三郎作曲（1930） | 國臺圖 `0705_93` | 1 首 | [書訊與各曲試聽](taiwan_seinen_ka_1930/index.md) |
 | 《新定兒童唱歌》 | [尋常科第一學年用](shintei_jido_shoka/grade_1_2020.006.0847.0001/index.md) | 臺灣教育會公認（1930） | 臺史博 `2020.006.0847.0001` | 59 首 | [書訊與掃描頁](shintei_jido_shoka/grade_1_2020.006.0847.0001/0_book_info/index.md) |
 | 《新定兒童唱歌》 | [尋常科第二學年用](shintei_jido_shoka/grade_2_2020.006.0847.0002/index.md) | 臺灣教育會公認（1930） | 臺史博 `2020.006.0847.0002` | 47 首 | [書訊與掃描頁](shintei_jido_shoka/grade_2_2020.006.0847.0002/0_book_info/index.md) |
 | 《新定兒童唱歌》 | [尋常科第三學年用](shintei_jido_shoka/grade_3_2020.006.0847.0003/index.md) | 臺灣教育會公認（1930） | 臺史博 `2020.006.0847.0003` | 53 首 | [書訊與掃描頁](shintei_jido_shoka/grade_3_2020.006.0847.0003/0_book_info/index.md) |
@@ -88,6 +90,7 @@ description: Re:shōka 收錄的日治時期臺灣與日本唱歌教材、手抄
 | 《教育所用 唱歌教材集》 | [全一冊（昭和十年版・蕃地教育所用）](kyoyusho_shoka_1935/index.md) | 臺灣總督府警務局編（1935） | 國臺圖 `0725 148` | 206 首 | [書訊與掃描頁](kyoyusho_shoka_1935/0_book_info/index.md) |
 | 《台灣蕃族の歌》 | [第一集・ツウオ族（昭和十年版）](taiwan_banzoku_no_uta_1935/index.md) | 竹中重雄著・大阪不倒樂社發行（1935） | 國臺圖 `0786-13` | 12 首 | [書訊與序言釋讀](taiwan_banzoku_no_uta_1935/0_book_info/index.md) |
 | 《臺灣鐵道》〈歌謠調臺灣行腳〉 | [全三回（昭和十三年 3–5 月號）](kayocho_taiwan_angya/index.md) | 西川榮一編、臺灣鐵道會發行（1938） | 國臺圖 `0705-12` | 10 首（附簡譜）＋4 首無譜 | [期刊考錄與掃描頁](kayocho_taiwan_angya/journal_notes.md) |
+| 《臺中州下青年團用 青年唱歌集》 | [全一冊（昭和十四年版）](seinen_shokashu_1939/index.md) | 臺中州・臺中州教化聯合會・臺中州聯合青年團編、臺中州教化聯合會發行（1939） | 國臺圖 `0728 117` | 89 首 | [書訊與掃描頁](seinen_shokashu_1939/0_book_info/index.md) |
 | 《臺北高等學校 歌曲集》 | [全一冊（昭和十五年版）](taihoku_koko_kashu_1940/index.md) | 臺北高等學校七星寮編纂發行（1940） | 國臺圖 `0726-53` | 27 首（附簡譜）＋2 筆無譜／總頁 | [各曲總覽與試聽](taihoku_koko_kashu_1940/index.md) |
 | 《うたのほん》 | [下卷](utanohon/ge_2006.006.0878/index.md) | 臺灣總督府編（1943） | 臺史博 `2006.006.0878` | 20 首 | [書訊與掃描頁](utanohon/ge_2006.006.0878/0_book_info/index.md) |
 
