@@ -4,7 +4,7 @@ song_title: "ピアノ"
 song_id: "shokacho_vol_02_p072_piano"
 collection: "shokacho"
 volume: "vol_02"
-description: "〈ピアノ〉收錄於日治時期臺灣《楊金土手抄唱歌帖》（原編第 2 冊・II（2020.006.0843，P065–P112））（曲：大正幼年唱歌 第二集），調號拍號：A 4/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：ポン ポン ポン ポン ポン ポン ピアノガ ポン ポン ポン 手ヲ タタキ ウタヘ コヱ タカク ウタヘ…"
+description: "〈ピアノ〉收錄於日治時期臺灣《楊金土手抄唱歌帖》（原編第 2 冊・II（2020.006.0843，P065–P112））（曲：大正幼年唱歌 第二集），調號拍號：A 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：ポン ポン ポン ポン ポン ポン ピアノガ ポン ポン ポン 手ヲ タタキ ウタヘ コヱ タカク ウタヘ…"
 keywords: "ピアノ, 楊金土手抄唱歌帖, 第 2 冊（II）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 楊金土, 唱歌帖, 大正幼年唱歌 第二集"
 schema_type: "MusicComposition"
 is_part_of: "《楊金土手抄唱歌帖》 原編第 2 冊・II（2020.006.0843，P065–P112）"
@@ -19,6 +19,9 @@ audio:
   - id: "piano"
     label: "鋼琴伴奏版"
     file: "piano.mp3"
+  - id: "piano_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "piano_neutrino.mp3"
 tmd_source:
   - "piano.tmd"
   - "piano_piano.tmd"
@@ -29,6 +32,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="piano.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="piano_neutrino.mp3"></audio>
 
 - 曲：大正幼年唱歌 第二集
 
