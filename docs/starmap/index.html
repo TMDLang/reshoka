@@ -1,0 +1,1563 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>歌謠星圖（1892–1945）— Re:shōka</title>
+  <meta name="description" content="Re:shōka 日治時期臺灣與日本唱歌書目互動星圖：依時代展開 21 種書目星系、以光譜色呈現 8 大曲源，並以生命軌跡連線看見哪些歌跨越數十年活了下來。" />
+  <!-- Google tag (gtag.js) -->
+  <script>
+    (function() {
+      var hostname = window.location.hostname;
+      var isLocalhost = hostname === "localhost" ||
+                        hostname === "127.0.0.1" ||
+                        hostname === "[::1]" ||
+                        hostname.endsWith(".localhost") ||
+                        window.location.protocol === "file:";
+
+      if (isLocalhost) {
+        window["ga-disable-G-7XECRF6SXK"] = true;
+        window.gtag = function() {};
+        return;
+      }
+
+      var script = document.createElement("script");
+      script.async = true;
+      script.src = "https://www.googletagmanager.com/gtag/js?id=G-7XECRF6SXK";
+      document.head.appendChild(script);
+
+      window.dataLayer = window.dataLayer || [];
+      function gtag() { dataLayer.push(arguments); }
+      window.gtag = gtag;
+      gtag("js", new Date());
+      gtag("config", "G-7XECRF6SXK");
+    })();
+  </script>
+  <style>
+    :root {
+      --bg-deep: #070b14;
+      --bg-mid: #0c1324;
+      --panel-bg: rgba(11, 17, 32, 0.86);
+      --panel-border: rgba(235, 214, 167, 0.22);
+      --ivory: #f6f1e5;
+      --cream: #d8d0c0;
+      --muted: #8f9bb3;
+      --gold: #ebc26b;
+      --gold-dim: rgba(235, 194, 107, 0.28);
+      --serif: "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif TC", "Songti TC", Georgia, serif;
+      --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC", "Noto Sans TC", sans-serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: radial-gradient(ellipse at 50% 42%, #111b33 0%, #090e1c 58%, #050811 100%);
+      color: var(--ivory);
+      font-family: var(--sans);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    #sky {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      display: block;
+      cursor: grab;
+    }
+    #sky.dragging { cursor: grabbing; }
+    #sky.pointer { cursor: pointer; }
+
+    /* Top HUD */
+    .hud-top {
+      position: fixed;
+      top: 14px;
+      left: 16px;
+      right: 16px;
+      z-index: 20;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      pointer-events: none;
+    }
+    .hud-card {
+      pointer-events: auto;
+      background: var(--panel-bg);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid var(--panel-border);
+      border-radius: 10px;
+      padding: 8px 13px;
+      box-shadow: 0 8px 28px rgba(0, 0, 0, 0.45);
+    }
+
+    .brand-bar {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .back-link {
+      color: var(--gold);
+      text-decoration: none;
+      font-size: 13px;
+      letter-spacing: 0.04em;
+      padding: 4px 8px;
+      border-radius: 6px;
+      border: 1px solid rgba(235, 194, 107, 0.32);
+      transition: background 0.15s;
+      white-space: nowrap;
+    }
+    .back-link:hover { background: rgba(235, 194, 107, 0.14); }
+    .brand-title {
+      font-family: var(--serif);
+      font-size: 16px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      color: var(--ivory);
+      white-space: nowrap;
+    }
+    .brand-sub {
+      font-size: 11.5px;
+      color: var(--muted);
+      margin-top: 1px;
+    }
+
+    /* Search */
+    .search-wrap {
+      position: relative;
+      display: flex;
+      align-items: center;
+      padding: 4px 10px;
+      gap: 6px;
+    }
+    .search-wrap input {
+      background: transparent;
+      border: none;
+      outline: none;
+      color: var(--ivory);
+      font-size: 13px;
+      width: 190px;
+    }
+    .search-wrap input::placeholder { color: #71809e; }
+    .search-clear {
+      background: none;
+      border: none;
+      color: var(--muted);
+      cursor: pointer;
+      font-size: 14px;
+      display: none;
+    }
+    .search-clear.visible { display: inline; }
+    .search-results {
+      position: absolute;
+      top: calc(100% + 6px);
+      left: 0;
+      width: 310px;
+      max-height: 320px;
+      overflow-y: auto;
+      background: rgba(9, 14, 27, 0.96);
+      border: 1px solid var(--panel-border);
+      border-radius: 10px;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.65);
+      display: none;
+      z-index: 40;
+    }
+    .search-results.open { display: block; }
+    .search-item {
+      padding: 8px 12px;
+      cursor: pointer;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .search-item:hover { background: rgba(235, 194, 107, 0.12); }
+    .search-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+    .search-item-title { font-size: 13px; color: var(--ivory); }
+    .search-item-meta { font-size: 11px; color: var(--muted); }
+
+    /* Filter bar */
+    .controls-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+    .pill {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      color: var(--cream);
+      font-size: 12px;
+      padding: 5px 10px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.15s;
+      white-space: nowrap;
+    }
+    .pill:hover { border-color: rgba(235, 194, 107, 0.5); color: var(--ivory); }
+    .pill.active {
+      background: rgba(235, 194, 107, 0.2);
+      border-color: var(--gold);
+      color: var(--gold);
+      font-weight: 600;
+    }
+    .divider-v {
+      width: 1px;
+      height: 18px;
+      background: rgba(255, 255, 255, 0.14);
+      margin: 0 2px;
+    }
+    .toggle-lbl {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 12px;
+      color: var(--cream);
+      cursor: pointer;
+      user-select: none;
+      padding: 4px 6px;
+      border-radius: 6px;
+      white-space: nowrap;
+    }
+    .toggle-lbl:hover { background: rgba(255, 255, 255, 0.05); }
+    .toggle-lbl input { accent-color: var(--gold); cursor: pointer; }
+
+    /* Bottom-left spectral legend */
+    .legend-box {
+      position: fixed;
+      left: 16px;
+      bottom: 16px;
+      z-index: 20;
+      max-width: 390px;
+      padding: 10px 13px;
+    }
+    .legend-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 7px;
+      gap: 10px;
+    }
+    .legend-title {
+      font-family: var(--serif);
+      font-size: 12.5px;
+      color: var(--gold);
+      letter-spacing: 0.08em;
+    }
+    .legend-reset {
+      background: none;
+      border: none;
+      color: var(--muted);
+      font-size: 11px;
+      cursor: pointer;
+      display: none;
+    }
+    .legend-reset.visible { display: inline; }
+    .legend-reset:hover { color: var(--gold); }
+    .legend-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 4px 10px;
+    }
+    .legend-item {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 11.5px;
+      color: var(--cream);
+      cursor: pointer;
+      padding: 3px 5px;
+      border-radius: 5px;
+      transition: background 0.15s, opacity 0.15s;
+    }
+    .legend-item:hover { background: rgba(255, 255, 255, 0.07); }
+    .legend-item.dimmed { opacity: 0.34; }
+    .legend-item.selected { background: rgba(235, 194, 107, 0.15); color: var(--ivory); }
+    .legend-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      flex-shrink: 0;
+      box-shadow: 0 0 8px currentColor;
+    }
+    .legend-hint {
+      margin-top: 7px;
+      padding-top: 6px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      font-size: 11px;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    /* Bottom-right zoom controls */
+    .zoom-box {
+      position: fixed;
+      right: 16px;
+      bottom: 16px;
+      z-index: 20;
+      display: flex;
+      gap: 6px;
+      padding: 6px;
+    }
+    .zoom-btn {
+      width: 32px;
+      height: 32px;
+      border-radius: 7px;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      background: rgba(255, 255, 255, 0.04);
+      color: var(--ivory);
+      font-size: 15px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .zoom-btn:hover { border-color: var(--gold); color: var(--gold); }
+    .zoom-btn.wide { width: auto; padding: 0 10px; font-size: 12px; }
+
+    /* Inspector drawer */
+    .inspector {
+      position: fixed;
+      top: 76px;
+      right: 16px;
+      bottom: 68px;
+      width: 350px;
+      max-width: calc(100vw - 32px);
+      z-index: 25;
+      display: none;
+      flex-direction: column;
+      overflow: hidden;
+      padding: 0;
+    }
+    .inspector.open { display: flex; }
+    .insp-head {
+      padding: 14px 16px 12px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .insp-title {
+      font-family: var(--serif);
+      font-size: 20px;
+      line-height: 1.3;
+      color: var(--ivory);
+    }
+    .insp-close {
+      background: none;
+      border: none;
+      color: var(--muted);
+      font-size: 20px;
+      line-height: 1;
+      cursor: pointer;
+      padding: 2px 4px;
+    }
+    .insp-close:hover { color: var(--ivory); }
+    .insp-body {
+      padding: 13px 16px 16px;
+      overflow-y: auto;
+      flex: 1;
+    }
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 10px;
+    }
+    .badge {
+      font-size: 11px;
+      padding: 3px 8px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      color: var(--cream);
+      background: rgba(255, 255, 255, 0.05);
+    }
+    .badge.gold {
+      border-color: rgba(235, 194, 107, 0.55);
+      color: var(--gold);
+      background: rgba(235, 194, 107, 0.12);
+    }
+    .insp-meta {
+      font-size: 12.5px;
+      color: var(--cream);
+      line-height: 1.6;
+      margin-bottom: 12px;
+    }
+    .insp-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    .btn-primary, .btn-secondary {
+      font-size: 12.5px;
+      padding: 6px 12px;
+      border-radius: 7px;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      transition: all 0.15s;
+    }
+    .btn-primary {
+      background: rgba(235, 194, 107, 0.2);
+      border: 1px solid var(--gold);
+      color: var(--gold);
+      font-weight: 600;
+    }
+    .btn-primary:hover { background: rgba(235, 194, 107, 0.32); }
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      color: var(--ivory);
+    }
+    .btn-secondary:hover { border-color: var(--gold); color: var(--gold); }
+
+    .audio-box {
+      margin-bottom: 14px;
+      padding: 8px 10px;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      display: none;
+    }
+    .audio-box.visible { display: block; }
+    .audio-label { font-size: 11px; color: var(--muted); margin-bottom: 5px; }
+    .audio-box audio { width: 100%; height: 32px; }
+
+    .section-h {
+      font-family: var(--serif);
+      font-size: 13px;
+      color: var(--gold);
+      letter-spacing: 0.06em;
+      margin: 12px 0 8px;
+      padding-bottom: 4px;
+      border-bottom: 1px solid rgba(235, 194, 107, 0.2);
+    }
+
+    /* Timeline list */
+    .timeline {
+      list-style: none;
+      position: relative;
+      padding-left: 16px;
+    }
+    .timeline::before {
+      content: "";
+      position: absolute;
+      left: 4px;
+      top: 6px;
+      bottom: 6px;
+      width: 1.5px;
+      background: linear-gradient(to bottom, var(--gold), rgba(235, 194, 107, 0.2));
+    }
+    .tl-item {
+      position: relative;
+      padding: 5px 8px;
+      margin-bottom: 6px;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background 0.15s;
+    }
+    .tl-item:hover { background: rgba(255, 255, 255, 0.06); }
+    .tl-item.current { background: rgba(235, 194, 107, 0.14); }
+    .tl-item::before {
+      content: "";
+      position: absolute;
+      left: -15px;
+      top: 11px;
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--gold);
+      box-shadow: 0 0 8px var(--gold);
+    }
+    .tl-year { font-size: 11px; color: var(--gold); font-weight: 600; }
+    .tl-book { font-size: 12.5px; color: var(--ivory); }
+    .tl-sub { font-size: 11px; color: var(--muted); }
+    .tl-link {
+      font-size: 11px;
+      color: #7cc4ff;
+      text-decoration: none;
+      margin-left: 6px;
+    }
+    .tl-link:hover { text-decoration: underline; }
+
+    /* Galaxy composition bar */
+    .comp-bar {
+      display: flex;
+      height: 10px;
+      border-radius: 999px;
+      overflow: hidden;
+      background: rgba(255, 255, 255, 0.08);
+      margin-bottom: 8px;
+    }
+    .comp-list {
+      font-size: 11.5px;
+      color: var(--cream);
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 3px 10px;
+      margin-bottom: 10px;
+    }
+
+    /* Tooltip */
+    .tooltip {
+      position: fixed;
+      pointer-events: none;
+      z-index: 30;
+      background: rgba(7, 11, 22, 0.94);
+      border: 1px solid rgba(235, 194, 107, 0.38);
+      border-radius: 8px;
+      padding: 7px 10px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.6);
+      max-width: 280px;
+      display: none;
+    }
+    .tooltip.visible { display: block; }
+    .tt-title { font-family: var(--serif); font-size: 14px; color: var(--ivory); }
+    .tt-meta { font-size: 11.5px; color: var(--cream); margin-top: 2px; }
+    .tt-span { font-size: 11px; color: var(--gold); margin-top: 3px; }
+
+    @media (max-width: 820px) {
+      .legend-box { display: none; }
+      .search-wrap input { width: 130px; }
+      .brand-sub { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <canvas id="sky"></canvas>
+
+  <div class="hud-top">
+    <div class="hud-card brand-bar">
+      <a class="back-link" href="../">← 返回網站</a>
+      <div>
+        <div class="brand-title">RE:SHŌKA 歌謠星圖 · 1892–1945</div>
+        <div class="brand-sub" id="stats-sub">載入星圖資料中…</div>
+      </div>
+    </div>
+
+    <div class="hud-card search-wrap">
+      <span style="color:var(--muted);font-size:13px;">⌕</span>
+      <input id="search-input" type="text" placeholder="搜尋曲名或作者（如 陳英聲）" autocomplete="off" />
+      <button id="search-clear" class="search-clear" title="清除">✕</button>
+      <div id="search-results" class="search-results"></div>
+    </div>
+
+    <div class="hud-card controls-bar">
+      <button class="pill active" data-filter="all">全部曲目</button>
+      <button class="pill" data-filter="cross">跨書目存活</button>
+      <button class="pill" data-filter="span15">≥ 15 年</button>
+      <button class="pill" data-filter="span25">≥ 25 年長壽經典</button>
+      <span class="divider-v"></span>
+      <label class="toggle-lbl" title="國家與學校祝日大祭日儀式歌（預設隱藏）">
+        <input type="checkbox" id="toggle-cer" /> 顯示儀式歌
+      </label>
+      <label class="toggle-lbl" title="同一旋律重新填詞">
+        <input type="checkbox" id="toggle-mel" /> 換詞續命
+      </label>
+      <label class="toggle-lbl" title="同一歌詞重新譜曲">
+        <input type="checkbox" id="toggle-lyr" /> 重新譜曲
+      </label>
+    </div>
+  </div>
+
+  <div class="hud-card legend-box" id="legend-box">
+    <div class="legend-header">
+      <span class="legend-title">曲源光譜（點擊篩選）</span>
+      <button class="legend-reset" id="legend-reset">顯示全部曲源</button>
+    </div>
+    <div class="legend-grid" id="legend-grid"></div>
+    <div class="legend-hint">
+      <span>北天：日本內地 ／ 南天：臺灣在地</span>
+      <span>星芒＝長壽經典</span>
+    </div>
+  </div>
+
+  <div class="hud-card zoom-box">
+    <button class="zoom-btn" id="btn-zoom-in" title="放大">+</button>
+    <button class="zoom-btn" id="btn-zoom-out" title="縮小">−</button>
+    <button class="zoom-btn wide" id="btn-reset" title="重設視角">全覽</button>
+  </div>
+
+  <aside class="hud-card inspector" id="inspector">
+    <div class="insp-head">
+      <div class="insp-title" id="insp-title"></div>
+      <button class="insp-close" id="insp-close" title="關閉">×</button>
+    </div>
+    <div class="insp-body" id="insp-body"></div>
+  </aside>
+
+  <div class="tooltip" id="tooltip"></div>
+
+  <script>
+  (() => {
+    const canvas = document.getElementById("sky");
+    const ctx = canvas.getContext("2d");
+
+    let DATA = null;
+    let spectralMap = {};
+    let galaxyMap = {};
+    let bgStars = [];
+
+    // Camera state (world -> screen: sx = wx * scale + tx)
+    const cam = { tx: 0, ty: 0, scale: 0.45, minScale: 0.2, maxScale: 3.6 };
+
+    // Interaction & filter state
+    const state = {
+      filter: "all",        // all | cross | span15 | span25
+      showCer: false,       // default OFF
+      showMel: false,
+      showLyr: false,
+      originFilter: null,   // null or spectral id
+      searchQuery: "",
+      searchMatches: new Set(),
+      hoverNode: null,
+      hoverGalaxy: null,
+      selectedNode: null,
+      selectedGalaxy: null,
+    };
+
+    let dpr = Math.min(window.devicePixelRatio || 1, 2);
+    let viewW = window.innerWidth;
+    let viewH = window.innerHeight;
+
+    function resize() {
+      dpr = Math.min(window.devicePixelRatio || 1, 2);
+      viewW = window.innerWidth;
+      viewH = window.innerHeight;
+      canvas.width = Math.floor(viewW * dpr);
+      canvas.height = Math.floor(viewH * dpr);
+      canvas.style.width = viewW + "px";
+      canvas.style.height = viewH + "px";
+      requestDraw();
+    }
+
+    function fitCamera() {
+      if (!DATA) return;
+      const cw = DATA.canvas.width;
+      const ch = DATA.canvas.height;
+      const padX = 40;
+      const padTop = 86;
+      const padBot = 36;
+      const sx = (viewW - padX * 2) / cw;
+      const sy = (viewH - padTop - padBot) / ch;
+      cam.scale = Math.max(cam.minScale, Math.min(sx, sy));
+      cam.tx = (viewW - cw * cam.scale) / 2;
+      cam.ty = padTop + (viewH - padTop - padBot - ch * cam.scale) / 2;
+      requestDraw();
+    }
+
+    function worldToScreen(wx, wy) {
+      return [wx * cam.scale + cam.tx, wy * cam.scale + cam.ty];
+    }
+    function screenToWorld(sx, sy) {
+      return [(sx - cam.tx) / cam.scale, (sy - cam.ty) / cam.scale];
+    }
+
+    function initBgStars() {
+      bgStars = [];
+      let seed = 421922;
+      const rand = () => {
+        seed = (seed * 1664525 + 1013904223) >>> 0;
+        return seed / 4294967296;
+      };
+      for (let i = 0; i < 420; i++) {
+        bgStars.push({
+          x: rand() * 3400,
+          y: rand() * 1800,
+          r: 0.4 + rand() * 1.1,
+          a: 0.08 + rand() * 0.25,
+        });
+      }
+    }
+
+    function nodeVisible(n) {
+      if (!state.showCer && n.cer) return false;
+      return true;
+    }
+
+    function nodeMatchesFilter(n) {
+      if (!nodeVisible(n)) return false;
+      if (state.originFilter && n.o !== state.originFilter) return false;
+      if (state.searchQuery && !state.searchMatches.has(n.i)) return false;
+      if (state.filter === "cross") return (n.cnt || 1) >= 2;
+      if (state.filter === "span15") return (n.span || 0) >= 15 && (n.cnt || 1) >= 2;
+      if (state.filter === "span25") return (n.span || 0) >= 25 && (n.cnt || 1) >= 2;
+      return true;
+    }
+
+    function linkVisible(lk) {
+      const a = DATA.nodes[lk.s];
+      const b = DATA.nodes[lk.t];
+      if (!nodeVisible(a) || !nodeVisible(b)) return false;
+      if (lk.k === "mel" && !state.showMel) return false;
+      if (lk.k === "lyr" && !state.showLyr) return false;
+      return true;
+    }
+
+    function getFocusSets() {
+      const focusNodes = new Set();
+      const focusLinks = new Set();
+
+      const activeNode = state.selectedNode !== null ? state.selectedNode : state.hoverNode;
+      if (activeNode !== null) {
+        const n = DATA.nodes[activeNode];
+        focusNodes.add(n.i);
+        if (n.dg && DATA.groups[n.dg]) {
+          for (const m of DATA.groups[n.dg].m) {
+            if (nodeVisible(DATA.nodes[m])) focusNodes.add(m);
+          }
+        }
+        DATA.links.forEach((lk, idx) => {
+          if (!linkVisible(lk)) return;
+          if (
+            (n.dg && lk.g === n.dg) ||
+            lk.s === n.i ||
+            lk.t === n.i
+          ) {
+            focusLinks.add(idx);
+            focusNodes.add(lk.s);
+            focusNodes.add(lk.t);
+          }
+        });
+        return { hasFocus: true, focusNodes, focusLinks };
+      }
+
+      const activeGal = state.selectedGalaxy || state.hoverGalaxy;
+      if (activeGal) {
+        for (const n of DATA.nodes) {
+          if (n.c === activeGal && nodeVisible(n)) focusNodes.add(n.i);
+        }
+        DATA.links.forEach((lk, idx) => {
+          if (!linkVisible(lk)) return;
+          const a = DATA.nodes[lk.s];
+          const b = DATA.nodes[lk.t];
+          if (a.c === activeGal || b.c === activeGal) {
+            focusLinks.add(idx);
+            focusNodes.add(a.i);
+            focusNodes.add(b.i);
+          }
+        });
+        return { hasFocus: true, focusNodes, focusLinks };
+      }
+
+      return { hasFocus: false, focusNodes, focusLinks };
+    }
+
+    function drawCurve(a, b, liftSign = 1) {
+      const mx = (a.x + b.x) / 2;
+      const my = (a.py + b.py) / 2;
+      const dx = b.x - a.x;
+      const dy = b.py - a.py;
+      const dist = Math.hypot(dx, dy) || 1;
+      const bend = Math.min(130, dist * 0.16) * liftSign;
+      const nx = -dy / dist;
+      const ny = dx / dist;
+      const cpx = mx + nx * bend;
+      const cpy = my + ny * bend;
+      ctx.beginPath();
+      ctx.moveTo(a.x, a.py);
+      ctx.quadraticCurveTo(cpx, cpy, b.x, b.py);
+      ctx.stroke();
+      return { cpx, cpy };
+    }
+
+    let rafPending = false;
+    function requestDraw() {
+      if (rafPending) return;
+      rafPending = true;
+      requestAnimationFrame(() => {
+        rafPending = false;
+        draw();
+      });
+    }
+
+    function draw() {
+      if (!DATA) return;
+      ctx.save();
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      ctx.clearRect(0, 0, viewW, viewH);
+
+      ctx.translate(cam.tx, cam.ty);
+      ctx.scale(cam.scale, cam.scale);
+
+      // 1. Ambient background starfield
+      for (const s of bgStars) {
+        ctx.fillStyle = `rgba(218, 228, 250, ${s.a})`;
+        ctx.beginPath();
+        ctx.arc(s.x, s.y, s.r / Math.sqrt(cam.scale), 0, Math.PI * 2);
+        ctx.fill();
+      }
+
+      // 2. Era meridians & North/South celestial equator
+      const cw = DATA.canvas.width;
+      const ch = DATA.canvas.height;
+      ctx.save();
+      ctx.strokeStyle = "rgba(235, 214, 167, 0.09)";
+      ctx.lineWidth = 1.2 / cam.scale;
+      ctx.setLineDash([8 / cam.scale, 10 / cam.scale]);
+      for (const era of DATA.eras) {
+        ctx.beginPath();
+        ctx.moveTo(era.x1, 70);
+        ctx.lineTo(era.x1, ch - 40);
+        ctx.stroke();
+      }
+      // Celestial equator separating Japan (North Sky) and Taiwan (South Sky)
+      ctx.strokeStyle = "rgba(124, 196, 255, 0.16)";
+      ctx.beginPath();
+      ctx.moveTo(60, 665);
+      ctx.lineTo(cw - 40, 665);
+      ctx.stroke();
+      ctx.setLineDash([]);
+
+      // Era labels at top of chart
+      ctx.textAlign = "center";
+      for (const era of DATA.eras) {
+        const ex = (era.x1 + era.x2) / 2;
+        ctx.fillStyle = "rgba(235, 194, 107, 0.72)";
+        ctx.font = `600 ${Math.max(18, 24 / Math.pow(cam.scale, 0.35))}px "Hiragino Mincho ProN", serif`;
+        ctx.fillText(era.label, ex, 108);
+        ctx.fillStyle = "rgba(180, 192, 218, 0.55)";
+        ctx.font = `400 ${Math.max(13, 15 / Math.pow(cam.scale, 0.35))}px -apple-system, sans-serif`;
+        ctx.fillText(era.years, ex, 134);
+      }
+
+      // Sky hemisphere labels
+      ctx.textAlign = "left";
+      ctx.fillStyle = "rgba(124, 196, 255, 0.48)";
+      ctx.font = `600 18px "Hiragino Mincho ProN", serif`;
+      ctx.fillText("▲ 北天 · 日本內地書目與童謠集", 95, 646);
+      ctx.fillStyle = "rgba(235, 194, 107, 0.54)";
+      ctx.fillText("▼ 南天 · 臺灣在地書目與手抄本", 95, 695);
+      ctx.restore();
+
+      const { hasFocus, focusNodes, focusLinks } = getFocusSets();
+      const filterActive = state.filter !== "all" || !!state.originFilter || !!state.searchQuery;
+
+      // 3. Galaxy nebulae & labels
+      for (const g of DATA.galaxies) {
+        const isSelGal = state.selectedGalaxy === g.id || state.hoverGalaxy === g.id;
+        const rx = g.r * 1.18 + 18;
+        const ry = g.r * 0.94 + 18;
+
+        // Soft radial nebula glow
+        const grad = ctx.createRadialGradient(g.cx, g.cy, 6, g.cx, g.cy, rx * 1.2);
+        const haloAlpha = isSelGal ? 0.16 : 0.07;
+        if (g.region === "japan") {
+          grad.addColorStop(0, `rgba(96, 165, 250, ${haloAlpha})`);
+          grad.addColorStop(1, "rgba(96, 165, 250, 0)");
+        } else {
+          grad.addColorStop(0, `rgba(235, 194, 107, ${haloAlpha})`);
+          grad.addColorStop(1, "rgba(235, 194, 107, 0)");
+        }
+        ctx.fillStyle = grad;
+        ctx.beginPath();
+        ctx.ellipse(g.cx, g.cy, rx * 1.2, ry * 1.2, 0, 0, Math.PI * 2);
+        ctx.fill();
+
+        // Delicate orbital ellipse ring
+        ctx.strokeStyle = isSelGal
+          ? "rgba(235, 194, 107, 0.58)"
+          : "rgba(235, 214, 167, 0.12)";
+        ctx.lineWidth = (isSelGal ? 1.8 : 1.0) / cam.scale;
+        ctx.beginPath();
+        ctx.ellipse(g.cx, g.cy, rx, ry, 0, 0, Math.PI * 2);
+        ctx.stroke();
+
+        // Galaxy label below ellipse
+        const labelAlpha = hasFocus && !isSelGal ? 0.42 : 0.92;
+        ctx.textAlign = "center";
+        ctx.fillStyle = isSelGal
+          ? "#f5d487"
+          : `rgba(244, 238, 224, ${labelAlpha})`;
+        const titlePx = Math.max(13, Math.min(20, 15 / Math.pow(cam.scale, 0.25)));
+        ctx.font = `600 ${titlePx}px "Hiragino Mincho ProN", serif`;
+        ctx.fillText(g.title, g.cx, g.cy + ry + 20);
+        ctx.fillStyle = `rgba(176, 188, 212, ${labelAlpha * 0.78})`;
+        ctx.font = `400 ${titlePx * 0.76}px -apple-system, sans-serif`;
+        const visCount = state.showCer ? g.count : (g.count - g.cerCount);
+        ctx.fillText(`${g.yearLabel} · ${visCount}首`, g.cx, g.cy + ry + 37);
+      }
+
+      // 4. Cross-textbook trajectory links
+      DATA.links.forEach((lk, idx) => {
+        if (!linkVisible(lk)) return;
+        const a = DATA.nodes[lk.s];
+        const b = DATA.nodes[lk.t];
+        const isFocus = focusLinks.has(idx);
+        const aMatch = nodeMatchesFilter(a);
+        const bMatch = nodeMatchesFilter(b);
+
+        if (hasFocus && !isFocus) return; // Keep focused view razor sharp
+        if (!hasFocus && filterActive && !(aMatch && bMatch)) {
+          if (state.filter !== "all") return;
+          if (state.originFilter && !(aMatch || bMatch)) return;
+        }
+
+        ctx.save();
+        if (lk.k === "mel") {
+          ctx.setLineDash([7 / cam.scale, 6 / cam.scale]);
+        } else if (lk.k === "lyr") {
+          ctx.setLineDash([2.5 / cam.scale, 5 / cam.scale]);
+        }
+
+        if (isFocus) {
+          const g = ctx.createLinearGradient(a.x, a.py, b.x, b.py);
+          const colA = (spectralMap[a.o] || {}).color || "#ebc26b";
+          const colB = (spectralMap[b.o] || {}).color || "#ebc26b";
+          if (lk.k === "dup") {
+            g.addColorStop(0, colA);
+            g.addColorStop(0.5, "#fff2c6");
+            g.addColorStop(1, colB);
+            ctx.strokeStyle = g;
+            ctx.lineWidth = 2.6 / cam.scale;
+          } else if (lk.k === "mel") {
+            ctx.strokeStyle = "#fb923c";
+            ctx.lineWidth = 2.2 / cam.scale;
+          } else {
+            ctx.strokeStyle = "#38bdf8";
+            ctx.lineWidth = 2.2 / cam.scale;
+          }
+          ctx.shadowColor = lk.k === "dup" ? "rgba(235, 194, 107, 0.7)" : "rgba(56, 189, 248, 0.6)";
+          ctx.shadowBlur = 10;
+        } else {
+          const isLong = lk.span >= 20;
+          const baseAlpha = filterActive
+            ? (isLong ? 0.52 : 0.28)
+            : (isLong ? 0.20 : 0.085);
+          if (lk.k === "dup") {
+            ctx.strokeStyle = isLong
+              ? `rgba(245, 206, 118, ${baseAlpha})`
+              : `rgba(220, 205, 175, ${baseAlpha})`;
+            ctx.lineWidth = (isLong ? 1.35 : 0.9) / cam.scale;
+          } else if (lk.k === "mel") {
+            ctx.strokeStyle = `rgba(251, 146, 60, ${Math.max(baseAlpha, 0.26)})`;
+            ctx.lineWidth = 1.2 / cam.scale;
+          } else {
+            ctx.strokeStyle = `rgba(56, 189, 248, ${Math.max(baseAlpha, 0.26)})`;
+            ctx.lineWidth = 1.2 / cam.scale;
+          }
+        }
+
+        const lift = (a.py < 665 && b.py < 665) ? -1 : 1;
+        drawCurve(a, b, lift);
+        ctx.restore();
+      });
+
+      // 5. Stars (Songs)
+      for (const n of DATA.nodes) {
+        if (!nodeVisible(n)) continue;
+        const spec = spectralMap[n.o] || { color: "#94A3B8" };
+        const isFocus = focusNodes.has(n.i);
+        const isMatched = nodeMatchesFilter(n);
+        const isSel = state.selectedNode === n.i || state.hoverNode === n.i;
+
+        let alpha = 0.92;
+        if (hasFocus) {
+          alpha = isFocus ? 1.0 : 0.14;
+        } else if (filterActive) {
+          alpha = isMatched ? 1.0 : 0.12;
+        }
+
+        const cnt = n.cnt || 1;
+        const span = n.span || 0;
+        const isBright = cnt >= 4 || span >= 20;
+        let baseR = 2.6 + Math.min(3.4, (cnt - 1) * 0.85) + (span >= 25 ? 1.2 : 0);
+        if (isSel) baseR += 2.2;
+        const r = baseR / Math.pow(cam.scale, 0.22);
+
+        ctx.save();
+        ctx.globalAlpha = alpha;
+
+        // Glow for bright / focused stars
+        if (isSel || isFocus || (isBright && alpha > 0.5)) {
+          const glowR = r * (isSel ? 4.4 : 2.8);
+          const gg = ctx.createRadialGradient(n.x, n.py, 0, n.x, n.py, glowR);
+          gg.addColorStop(0, spec.color);
+          gg.addColorStop(1, "rgba(0,0,0,0)");
+          ctx.fillStyle = gg;
+          ctx.beginPath();
+          ctx.arc(n.x, n.py, glowR, 0, Math.PI * 2);
+          ctx.fill();
+        }
+
+        // Star core (diamond for ceremonial, circle for regular)
+        ctx.fillStyle = isSel ? "#ffffff" : spec.color;
+        if (n.cer) {
+          ctx.beginPath();
+          ctx.moveTo(n.x, n.py - r * 1.25);
+          ctx.lineTo(n.x + r * 1.1, n.py);
+          ctx.lineTo(n.x, n.py + r * 1.25);
+          ctx.lineTo(n.x - r * 1.1, n.py);
+          ctx.closePath();
+          ctx.fill();
+        } else {
+          ctx.beginPath();
+          ctx.arc(n.x, n.py, r, 0, Math.PI * 2);
+          ctx.fill();
+        }
+
+        // 4-point diffraction spikes for long-lived stars
+        if ((isBright || isSel) && alpha > 0.5) {
+          const sp = r * (isSel ? 3.2 : 2.2);
+          ctx.strokeStyle = isSel ? "#fff8e1" : spec.color;
+          ctx.lineWidth = 0.9 / Math.pow(cam.scale, 0.3);
+          ctx.beginPath();
+          ctx.moveTo(n.x - sp, n.py);
+          ctx.lineTo(n.x + sp, n.py);
+          ctx.moveTo(n.x, n.py - sp);
+          ctx.lineTo(n.x, n.py + sp);
+          ctx.stroke();
+        }
+
+        // Show song titles when zoomed in or when node is in focus
+        if (isFocus || (cam.scale >= 1.55 && isMatched)) {
+          ctx.fillStyle = isSel ? "#fff6d6" : "rgba(246, 241, 229, 0.92)";
+          const fz = Math.max(9.5, 11.5 / Math.pow(cam.scale, 0.45));
+          ctx.font = `${isSel ? 600 : 400} ${fz}px "Hiragino Mincho ProN", serif`;
+          ctx.textAlign = "left";
+          ctx.fillText(n.t, n.x + r + 5 / cam.scale, n.py + fz * 0.35);
+        }
+
+        ctx.restore();
+      }
+
+      ctx.restore();
+    }
+
+    // Hit testing
+    function hitTest(sx, sy) {
+      if (!DATA) return { node: null, galaxy: null };
+      const [wx, wy] = screenToWorld(sx, sy);
+      const hitDist = 11 / cam.scale;
+      let bestNode = null;
+      let bestD = hitDist;
+      for (const n of DATA.nodes) {
+        if (!nodeVisible(n)) continue;
+        const d = Math.hypot(n.x - wx, n.py - wy);
+        if (d < bestD) {
+          bestD = d;
+          bestNode = n.i;
+        }
+      }
+      if (bestNode !== null) return { node: bestNode, galaxy: null };
+
+      // Check galaxy label / ellipse click
+      for (const g of DATA.galaxies) {
+        const rx = g.r * 1.18 + 18;
+        const ry = g.r * 0.94 + 18;
+        const inLabel = Math.abs(wx - g.cx) < Math.max(95, rx) && wy >= g.cy + ry && wy <= g.cy + ry + 48;
+        if (inLabel) return { node: null, galaxy: g.id };
+      }
+      return { node: null, galaxy: null };
+    }
+
+    // Tooltip
+    const tooltipEl = document.getElementById("tooltip");
+    function updateTooltip(sx, sy) {
+      if (state.hoverNode !== null) {
+        const n = DATA.nodes[state.hoverNode];
+        const g = galaxyMap[n.c];
+        const spec = spectralMap[n.o] || { label: "待考", color: "#94A3B8" };
+        let spanHtml = "";
+        if ((n.cnt || 1) >= 2) {
+          spanHtml = `<div class="tt-span">★ 跨 ${n.cnt} 種書目 · 存活 ${n.span || 0} 年</div>`;
+        }
+        tooltipEl.innerHTML = `
+          <div class="tt-title">${escHtml(n.t)}</div>
+          <div class="tt-meta">${escHtml(g.title)}（${n.y}）· <span style="color:${spec.color}">${escHtml(spec.label)}</span></div>
+          ${n.cr ? `<div class="tt-meta" style="color:var(--muted)">${escHtml(n.cr)}</div>` : ""}
+          ${spanHtml}
+        `;
+        tooltipEl.style.left = Math.min(viewW - 290, sx + 16) + "px";
+        tooltipEl.style.top = Math.min(viewH - 110, sy + 16) + "px";
+        tooltipEl.classList.add("visible");
+      } else if (state.hoverGalaxy) {
+        const g = galaxyMap[state.hoverGalaxy];
+        tooltipEl.innerHTML = `
+          <div class="tt-title">${escHtml(g.fullTitle)}</div>
+          <div class="tt-meta">${g.yearLabel} · 點擊檢視此書目星系與跨書目流向</div>
+        `;
+        tooltipEl.style.left = Math.min(viewW - 290, sx + 16) + "px";
+        tooltipEl.style.top = Math.min(viewH - 90, sy + 16) + "px";
+        tooltipEl.classList.add("visible");
+      } else {
+        tooltipEl.classList.remove("visible");
+      }
+    }
+
+    function escHtml(s) {
+      return String(s || "").replace(/[&<>"']/g, (c) => ({
+        "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+      }[c]));
+    }
+
+    // Inspector rendering
+    const inspEl = document.getElementById("inspector");
+    const inspTitle = document.getElementById("insp-title");
+    const inspBody = document.getElementById("insp-body");
+
+    function openNodeInspector(idx) {
+      const n = DATA.nodes[idx];
+      const g = galaxyMap[n.c];
+      const spec = spectralMap[n.o] || { label: "待考", color: "#94A3B8" };
+
+      inspTitle.textContent = n.t;
+
+      const badges = [
+        `<span class="badge" style="border-color:${spec.color};color:${spec.color}">${escHtml(spec.label)}</span>`,
+        `<span class="badge">${n.y} 年</span>`,
+      ];
+      if ((n.cnt || 1) >= 2) {
+        badges.push(`<span class="badge gold">存活 ${n.span || 0} 年 · 跨 ${n.cnt} 種書目</span>`);
+      }
+      if (n.cer) {
+        badges.push(`<span class="badge">儀式歌</span>`);
+      }
+
+      let html = `
+        <div class="badges">${badges.join("")}</div>
+        <div class="insp-meta">
+          <div><strong>收錄書目：</strong>${escHtml(g.fullTitle)}（${escHtml(n.v)}）</div>
+          ${n.cr ? `<div><strong>詞曲作者：</strong>${escHtml(n.cr)}</div>` : ""}
+        </div>
+        <div class="insp-actions">
+          <button class="btn-primary" id="btn-play-song">▶ 試聽此曲</button>
+          <a class="btn-secondary" href="../${encodeURI(n.id)}/" target="_blank" rel="noopener">開啟完整樂譜頁 ↗</a>
+        </div>
+        <div class="audio-box" id="audio-box">
+          <div class="audio-label" id="audio-label">載入音訊中…</div>
+          <audio id="audio-player" controls></audio>
+        </div>
+      `;
+
+      // Chronological survival timeline
+      if (n.dg && DATA.groups[n.dg]) {
+        const grp = DATA.groups[n.dg];
+        const members = grp.m.filter((m) => nodeVisible(DATA.nodes[m]));
+        html += `<div class="section-h">跨時代存活軌跡（${grp.minY}–${grp.maxY}）</div>`;
+        html += `<ul class="timeline">`;
+        for (const mIdx of members) {
+          const mn = DATA.nodes[mIdx];
+          const mg = galaxyMap[mn.c];
+          const isCur = mIdx === n.i;
+          html += `
+            <li class="tl-item ${isCur ? "current" : ""}" data-node="${mIdx}">
+              <div class="tl-year">${mn.y} 年 · ${mg.region === "japan" ? "日本內地" : "臺灣"}</div>
+              <div class="tl-book">${escHtml(mg.title)} <a class="tl-link" href="../${encodeURI(mn.id)}/" target="_blank" rel="noopener" onclick="event.stopPropagation()">樂譜 ↗</a></div>
+              <div class="tl-sub">${escHtml(mn.t)}（${escHtml(mn.v)}）</div>
+            </li>
+          `;
+        }
+        html += `</ul>`;
+      } else {
+        html += `<div class="section-h">書目收錄狀況</div>
+          <div class="insp-meta" style="color:var(--muted)">此曲目前在本資料庫中僅收錄於《${escHtml(g.title)}》（${n.y}）。</div>`;
+      }
+
+      inspBody.innerHTML = html;
+      inspEl.classList.add("open");
+
+      // Wire play button (fetches the song page HTML to get local or R2 audio src)
+      document.getElementById("btn-play-song").addEventListener("click", () => loadAndPlayAudio(n));
+
+      // Wire timeline item clicks
+      inspBody.querySelectorAll(".tl-item[data-node]").forEach((el) => {
+        el.addEventListener("click", () => {
+          const targetIdx = Number(el.dataset.node);
+          selectNode(targetIdx, true);
+        });
+      });
+    }
+
+    async function loadAndPlayAudio(n) {
+      const box = document.getElementById("audio-box");
+      const lbl = document.getElementById("audio-label");
+      const player = document.getElementById("audio-player");
+      box.classList.add("visible");
+      lbl.textContent = "正在載入音訊…";
+      try {
+        const pageUrl = `../${encodeURI(n.id)}/`;
+        const resp = await fetch(pageUrl);
+        if (!resp.ok) throw new Error("無法讀取曲目頁面");
+        const htmlText = await resp.text();
+        const doc = new DOMParser().parseFromString(htmlText, "text/html");
+        const audios = Array.from(doc.querySelectorAll("audio[src]"));
+        if (!audios.length) {
+          lbl.textContent = "此曲目前無可試聽音訊檔案。";
+          return;
+        }
+        // Prefer NEUTRINO vocal if available, else first piano MP3
+        const chosen = audios.find((a) => a.getAttribute("src").includes("neutrino")) || audios[0];
+        const rawSrc = chosen.getAttribute("src");
+        const resolvedUrl = new URL(rawSrc, new URL(pageUrl, window.location.href)).href;
+        lbl.textContent = rawSrc.includes("neutrino")
+          ? "NEUTRINO 歌聲合成版"
+          : "鋼琴伴奏版";
+        player.src = resolvedUrl;
+        player.play().catch(() => {});
+      } catch (err) {
+        lbl.textContent = "音訊載入失敗（請開啟完整樂譜頁試聽）。";
+      }
+    }
+
+    function openGalaxyInspector(galId) {
+      const g = galaxyMap[galId];
+      inspTitle.textContent = g.fullTitle;
+
+      const galNodes = DATA.nodes.filter((n) => n.c === galId && nodeVisible(n));
+      const byOrigin = {};
+      for (const n of galNodes) byOrigin[n.o] = (byOrigin[n.o] || 0) + 1;
+
+      const compSegs = DATA.spectral
+        .filter((s) => byOrigin[s.id])
+        .map((s) => {
+          const pct = (byOrigin[s.id] / Math.max(galNodes.length, 1)) * 100;
+          return `<div style="width:${pct.toFixed(1)}%;background:${s.color}" title="${s.label}: ${byOrigin[s.id]}首"></div>`;
+        })
+        .join("");
+
+      const compRows = DATA.spectral
+        .filter((s) => byOrigin[s.id])
+        .sort((a, b) => (byOrigin[b.id] || 0) - (byOrigin[a.id] || 0))
+        .map((s) => `<div><span style="color:${s.color}">●</span> ${escHtml(s.label)}</div><div>${byOrigin[s.id]} 首</div>`)
+        .join("");
+
+      // Find cross-textbook songs in this galaxy
+      const linked = galNodes
+        .filter((n) => (n.cnt || 1) >= 2)
+        .sort((a, b) => (b.span || 0) - (a.span || 0) || (b.cnt || 0) - (a.cnt || 0));
+
+      let html = `
+        <div class="badges">
+          <span class="badge">${g.yearLabel}</span>
+          <span class="badge">${g.region === "japan" ? "日本內地書目" : "臺灣在地書目"}</span>
+          <span class="badge gold">${galNodes.length} 首（${linked.length} 首跨書目）</span>
+        </div>
+        <div class="insp-actions">
+          <a class="btn-secondary" href="../${encodeURI(g.id)}/" target="_blank" rel="noopener">瀏覽完整書目目錄 ↗</a>
+        </div>
+        <div class="section-h">曲源光譜組成</div>
+        <div class="comp-bar">${compSegs}</div>
+        <div class="comp-list">${compRows}</div>
+      `;
+
+      if (linked.length) {
+        html += `<div class="section-h">本書目中跨時代存活之曲目（前 25 首）</div>`;
+        html += `<ul class="timeline">`;
+        for (const n of linked.slice(0, 25)) {
+          html += `
+            <li class="tl-item" data-node="${n.i}">
+              <div class="tl-year">存活 ${n.span || 0} 年 · 跨 ${n.cnt} 種書目</div>
+              <div class="tl-book">${escHtml(n.t)}</div>
+              <div class="tl-sub">${escHtml(n.v)}</div>
+            </li>
+          `;
+        }
+        html += `</ul>`;
+      }
+
+      inspBody.innerHTML = html;
+      inspEl.classList.add("open");
+
+      inspBody.querySelectorAll(".tl-item[data-node]").forEach((el) => {
+        el.addEventListener("click", () => selectNode(Number(el.dataset.node), true));
+      });
+    }
+
+    function selectNode(idx, panTo = false) {
+      state.selectedNode = idx;
+      state.selectedGalaxy = null;
+      openNodeInspector(idx);
+      if (panTo) {
+        const n = DATA.nodes[idx];
+        cam.scale = Math.max(cam.scale, 0.85);
+        cam.tx = (viewW - 320) / 2 - n.x * cam.scale;
+        cam.ty = viewH / 2 - n.py * cam.scale;
+      }
+      requestDraw();
+    }
+
+    function selectGalaxy(galId) {
+      state.selectedGalaxy = galId;
+      state.selectedNode = null;
+      openGalaxyInspector(galId);
+      requestDraw();
+    }
+
+    function clearSelection() {
+      state.selectedNode = null;
+      state.selectedGalaxy = null;
+      inspEl.classList.remove("open");
+      const player = document.getElementById("audio-player");
+      if (player) player.pause();
+      requestDraw();
+    }
+
+    // Pointer / Drag / Zoom interactions
+    let isDragging = false;
+    let dragMoved = false;
+    let lastX = 0;
+    let lastY = 0;
+
+    canvas.addEventListener("mousedown", (e) => {
+      isDragging = true;
+      dragMoved = false;
+      lastX = e.clientX;
+      lastY = e.clientY;
+      canvas.classList.add("dragging");
+    });
+
+    window.addEventListener("mousemove", (e) => {
+      if (isDragging) {
+        const dx = e.clientX - lastX;
+        const dy = e.clientY - lastY;
+        if (Math.hypot(dx, dy) > 3) dragMoved = true;
+        cam.tx += dx;
+        cam.ty += dy;
+        lastX = e.clientX;
+        lastY = e.clientY;
+        tooltipEl.classList.remove("visible");
+        requestDraw();
+        return;
+      }
+      if (e.target !== canvas) return;
+      const hit = hitTest(e.clientX, e.clientY);
+      const changed = hit.node !== state.hoverNode || hit.galaxy !== state.hoverGalaxy;
+      state.hoverNode = hit.node;
+      state.hoverGalaxy = hit.galaxy;
+      canvas.classList.toggle("pointer", hit.node !== null || hit.galaxy !== null);
+      updateTooltip(e.clientX, e.clientY);
+      if (changed) requestDraw();
+    });
+
+    window.addEventListener("mouseup", (e) => {
+      if (!isDragging) return;
+      isDragging = false;
+      canvas.classList.remove("dragging");
+      if (!dragMoved && e.target === canvas) {
+        const hit = hitTest(e.clientX, e.clientY);
+        if (hit.node !== null) {
+          selectNode(hit.node, false);
+        } else if (hit.galaxy) {
+          selectGalaxy(hit.galaxy);
+        } else {
+          clearSelection();
+        }
+      }
+    });
+
+    canvas.addEventListener("wheel", (e) => {
+      e.preventDefault();
+      const factor = e.deltaY < 0 ? 1.13 : 1 / 1.13;
+      zoomAt(e.clientX, e.clientY, factor);
+    }, { passive: false });
+
+    function zoomAt(sx, sy, factor) {
+      const nextScale = Math.max(cam.minScale, Math.min(cam.maxScale, cam.scale * factor));
+      const ratio = nextScale / cam.scale;
+      cam.tx = sx - (sx - cam.tx) * ratio;
+      cam.ty = sy - (sy - cam.ty) * ratio;
+      cam.scale = nextScale;
+      requestDraw();
+    }
+
+    // Touch pan support
+    let touchLast = null;
+    canvas.addEventListener("touchstart", (e) => {
+      if (e.touches.length === 1) {
+        touchLast = { x: e.touches[0].clientX, y: e.touches[0].clientY, moved: false };
+      }
+    }, { passive: true });
+    canvas.addEventListener("touchmove", (e) => {
+      if (e.touches.length === 1 && touchLast) {
+        const dx = e.touches[0].clientX - touchLast.x;
+        const dy = e.touches[0].clientY - touchLast.y;
+        if (Math.hypot(dx, dy) > 4) touchLast.moved = true;
+        cam.tx += dx;
+        cam.ty += dy;
+        touchLast.x = e.touches[0].clientX;
+        touchLast.y = e.touches[0].clientY;
+        requestDraw();
+      }
+    }, { passive: true });
+    canvas.addEventListener("touchend", () => {
+      if (touchLast && !touchLast.moved) {
+        const hit = hitTest(touchLast.x, touchLast.y);
+        if (hit.node !== null) selectNode(hit.node, false);
+        else if (hit.galaxy) selectGalaxy(hit.galaxy);
+      }
+      touchLast = null;
+    });
+
+    // HUD controls
+    document.querySelectorAll(".pill[data-filter]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".pill[data-filter]").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        state.filter = btn.dataset.filter;
+        requestDraw();
+      });
+    });
+
+    document.getElementById("toggle-cer").addEventListener("change", (e) => {
+      state.showCer = e.target.checked;
+      updateStatsHeader();
+      requestDraw();
+    });
+    document.getElementById("toggle-mel").addEventListener("change", (e) => {
+      state.showMel = e.target.checked;
+      requestDraw();
+    });
+    document.getElementById("toggle-lyr").addEventListener("change", (e) => {
+      state.showLyr = e.target.checked;
+      requestDraw();
+    });
+
+    document.getElementById("btn-zoom-in").addEventListener("click", () => zoomAt(viewW / 2, viewH / 2, 1.3));
+    document.getElementById("btn-zoom-out").addEventListener("click", () => zoomAt(viewW / 2, viewH / 2, 1 / 1.3));
+    document.getElementById("btn-reset").addEventListener("click", () => {
+      clearSelection();
+      fitCamera();
+    });
+    document.getElementById("insp-close").addEventListener("click", clearSelection);
+
+    // Search
+    const searchInput = document.getElementById("search-input");
+    const searchClear = document.getElementById("search-clear");
+    const searchResults = document.getElementById("search-results");
+
+    function runSearch(q) {
+      state.searchQuery = q.trim().toLowerCase();
+      state.searchMatches.clear();
+      searchClear.classList.toggle("visible", !!state.searchQuery);
+      if (!state.searchQuery || !DATA) {
+        searchResults.classList.remove("open");
+        requestDraw();
+        return;
+      }
+      const hits = [];
+      for (const n of DATA.nodes) {
+        if (!nodeVisible(n)) continue;
+        const hay = `${n.t} ${n.cr || ""} ${galaxyMap[n.c].title}`.toLowerCase();
+        if (hay.includes(state.searchQuery)) {
+          state.searchMatches.add(n.i);
+          hits.push(n);
+        }
+      }
+      hits.sort((a, b) => (b.span || 0) - (a.span || 0) || a.y - b.y);
+      if (hits.length) {
+        searchResults.innerHTML = hits.slice(0, 30).map((n) => {
+          const spec = spectralMap[n.o] || { color: "#94A3B8" };
+          const g = galaxyMap[n.c];
+          return `
+            <div class="search-item" data-node="${n.i}">
+              <span class="search-dot" style="background:${spec.color}"></span>
+              <div>
+                <div class="search-item-title">${escHtml(n.t)}</div>
+                <div class="search-item-meta">${escHtml(g.title)}（${n.y}）${n.cr ? " · " + escHtml(n.cr) : ""}</div>
+              </div>
+            </div>
+          `;
+        }).join("");
+        searchResults.classList.add("open");
+        searchResults.querySelectorAll(".search-item").forEach((el) => {
+          el.addEventListener("click", () => {
+            selectNode(Number(el.dataset.node), true);
+            searchResults.classList.remove("open");
+          });
+        });
+      } else {
+        searchResults.innerHTML = `<div class="search-item"><div class="search-item-meta">找不到符合「${escHtml(q)}」的曲目</div></div>`;
+        searchResults.classList.add("open");
+      }
+      requestDraw();
+    }
+
+    searchInput.addEventListener("input", (e) => runSearch(e.target.value));
+    searchClear.addEventListener("click", () => {
+      searchInput.value = "";
+      runSearch("");
+    });
+    document.addEventListener("click", (e) => {
+      if (!e.target.closest(".search-wrap")) searchResults.classList.remove("open");
+    });
+
+    function buildLegend() {
+      const grid = document.getElementById("legend-grid");
+      const resetBtn = document.getElementById("legend-reset");
+      grid.innerHTML = DATA.spectral.map((s) => `
+        <div class="legend-item" data-origin="${s.id}">
+          <span class="legend-dot" style="background:${s.color};color:${s.color}"></span>
+          <span>${escHtml(s.label)}</span>
+        </div>
+      `).join("");
+
+      const refreshLegend = () => {
+        resetBtn.classList.toggle("visible", !!state.originFilter);
+        grid.querySelectorAll(".legend-item").forEach((el) => {
+          const oid = el.dataset.origin;
+          el.classList.toggle("selected", state.originFilter === oid);
+          el.classList.toggle("dimmed", !!state.originFilter && state.originFilter !== oid);
+        });
+      };
+
+      grid.querySelectorAll(".legend-item").forEach((el) => {
+        el.addEventListener("click", () => {
+          const oid = el.dataset.origin;
+          state.originFilter = state.originFilter === oid ? null : oid;
+          refreshLegend();
+          requestDraw();
+        });
+      });
+
+      resetBtn.addEventListener("click", () => {
+        state.originFilter = null;
+        refreshLegend();
+        requestDraw();
+      });
+    }
+
+    function updateStatsHeader() {
+      const st = DATA.stats;
+      const shown = state.showCer ? st.totalSongs : st.nonCerSongs;
+      const cerNote = state.showCer ? "含儀式歌" : `已隱藏 ${st.cerSongs} 首儀式歌`;
+      document.getElementById("stats-sub").textContent =
+        `${st.galaxyCount} 種書目星系 · ${shown} 首曲目（${cerNote}）· ${st.crossTextbookGroups} 組跨書目存活`;
+    }
+
+    // Boot
+    window.addEventListener("resize", resize);
+    resize();
+    initBgStars();
+
+    fetch("../starmap_data.json")
+      .then((r) => r.json())
+      .then((json) => {
+        DATA = json;
+        for (const s of DATA.spectral) spectralMap[s.id] = s;
+        for (const g of DATA.galaxies) galaxyMap[g.id] = g;
+        buildLegend();
+        updateStatsHeader();
+        fitCamera();
+      })
+      .catch((err) => {
+        document.getElementById("stats-sub").textContent = "星圖資料載入失敗：" + err.message;
+      });
+  })();
+  </script>
+</body>
+</html>

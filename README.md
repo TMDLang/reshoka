@@ -1,117 +1,173 @@
-# Reshōka — 日治時期臺灣唱歌教材數位重建計畫
+# Re:shōka — 日治時期唱歌教材純文字樂譜資料集
 
-**Reshōka** 是一項將日治時期（1910–1940 年代）臺灣校園音樂教材重新數位化與有聲化的計畫。本專案整理了當時學童實際傳唱的《公學校唱歌》、《新定兒童唱歌》、《うたのほん》（唱歌課本）與《楊金土手抄唱歌帖》等教材與抄本，將原本僅存於博物館典藏庫中的靜態掃描圖檔，轉化為**可以在網頁上直接聆聽伴奏、閱讀五線譜、檢索歌詞與瀏覽統計資料**的開放資料庫。
+本儲存庫為 **Re:shōka** 的原始資料集與工具鏈，收錄 1892–1945 年間臺灣與日本唱歌教材、教師手抄本與原住民族歌謠採譜，共計 **21 套叢書、62 冊、1,951 首（次）曲目**（去重後 1,388 首）。
 
-> **專案定位**：Reshōka 是 **TMD 電腦音樂語言的民間子計畫**，由個人／社群維護，並非政府機關、博物館或任何官方計畫。資料主要整理自公開典藏與公版史料，供查閱、教育與欣賞使用。
+全庫以純文字 [TMD（Timebase Mark Down）](https://tmdlang.github.io/) 樂譜檔（`.tmd`）作為**單一事實來源（SSOT）**，可程式化轉換為音訊、MIDI、五線譜與多種音樂學統計資料。
 
----
-
-## 一、專案目的
-
-1. **讓百年前的歌聲重新被聽見**：本計畫目前已整理 **1,951 首（次）**歷史曲目，並為曲目編配雙手鋼琴伴奏與合成音訊，讓所有人都能直接試聽。
-2. **以純文字格式保存樂譜，方便檢索與再利用**：將歷史樂譜數位化為結構化的純文字樂譜檔，避免受限於特定商業製譜軟體的封閉格式，方便長期保存並轉換為各種現代格式。
-3. **從整體數據觀察當時的音樂教材設計與民間傳抄實況**：當這些曲目轉為結構化的數位資料後，就能透過簡單的統計程式，從「調性分布」、「節拍選擇」、「五聲音階與七聲音階的比例變化」、「歌唱音域寬度」以及「跨冊重複與同名曲目對照」等角度，一窺百年前音樂課本由淺入深的編排方式與民間實際傳抄曲目。
+- 🌐 **線上閱讀與試聽網站**：<https://tmdlang.github.io/reshoka/>（一般讀者導覽請見 [`docs/index.md`](docs/index.md) 與 [`docs/sources.md`](docs/sources.md)）
+- 🛠️ **完整工具參數手冊**：[`docs/tooling_and_scripts.md`](docs/tooling_and_scripts.md)
 
 ---
 
-## 二、資料來源
+## 1. 需要安裝的工具
 
-本專案目前已收錄日治時期臺灣與日本唱歌教材、手抄筆記本、原住民族音樂文獻及《共益商社唱歌教科書》，共計 **62 冊、1,951 首（次）曲目**：
+本資料集的樂譜編譯與音訊合成以 **macOS** 環境為主（`tmd` 依賴 macOS 原生 `AVAudioEngine` 與內建 Apple DLS 音源；純資料分析與統計腳本則可跨平台於 Python 3 執行）。
 
-- 🔍 **全站歌曲去重統計**：[`docs/duplicate_songs.md`](docs/duplicate_songs.md)（1,388 首不重複歌曲、313 組重複歌曲）
-- 📊 **《新定兒童唱歌》專題統計（主題分布、調性、節拍、五聲音階與歌唱音域）**：[`docs/shintei_jido_shoka/index.md`](docs/shintei_jido_shoka/index.md)
-- 📄 **《楊金土手抄唱歌帖》史料整理筆記**：[`docs/shokacho/research_notes.md`](docs/shokacho/research_notes.md)
-- 📑 **《蓬萊唱歌集》存見曲目目次重建**：[`docs/shokacho/horai_shokashu.md`](docs/shokacho/horai_shokashu.md)（共 45+3 首完整對照表）
-
-| 教材／抄本叢書                 | 冊別                              | 發行／公認／抄錄資訊與年代                                      | 臺史博典藏號                    | 收錄曲數 | 目錄路徑                                                                                                     |
-| :----------------------------- | :-------------------------------- | :-------------------------------------------------------------- | :------------------------------ | -------: | :----------------------------------------------------------------------------------------------------------- |
-| **《公學校唱歌》**             | 第三學年用                        | 臺灣總督府編（昭和 9 年／1934 年初版）                          | `2020.006.0855`                 |    15 首 | [`docs/kogakko_shoka/grade_3/`](docs/kogakko_shoka/grade_3/)                                                 |
-| **《うたのほん》（唱歌課本）** | 下卷（國民學校初等科第二學年用）  | 臺灣總督府編（昭和 18 年／1943 年初版）                         | `2006.006.0878`                 |    20 首 | [`docs/utanohon/ge_2006.006.0878/`](docs/utanohon/ge_2006.006.0878/)                                         |
-| **《新定兒童唱歌》**           | 尋常科 第一學年用                 | 臺灣教育會公認（昭和 9 年／1934 年）                            | `2020.006.0847.0001`            |    59 首 | [`docs/shintei_jido_shoka/grade_1_2020.006.0847.0001/`](docs/shintei_jido_shoka/grade_1_2020.006.0847.0001/) |
-| **《新定兒童唱歌》**           | 尋常科 第二學年用                 | 臺灣教育會公認（昭和 9 年／1934 年）                            | `2020.006.0847.0002`            |    47 首 | [`docs/shintei_jido_shoka/grade_2_2020.006.0847.0002/`](docs/shintei_jido_shoka/grade_2_2020.006.0847.0002/) |
-| **《新定兒童唱歌》**           | 尋常科 第三學年用                 | 臺灣教育會公認（昭和 9 年／1934 年）                            | `2020.006.0847.0003`            |    53 首 | [`docs/shintei_jido_shoka/grade_3_2020.006.0847.0003/`](docs/shintei_jido_shoka/grade_3_2020.006.0847.0003/) |
-| **《新定兒童唱歌》**           | 尋常科 第四學年用                 | 臺灣教育會公認（昭和 9 年／1934 年）                            | `2020.006.0847.0004`            |    50 首 | [`docs/shintei_jido_shoka/grade_4_2020.006.0847.0004/`](docs/shintei_jido_shoka/grade_4_2020.006.0847.0004/) |
-| **《新定兒童唱歌》**           | 尋常科 第五學年用                 | 臺灣教育會公認（昭和 9 年／1934 年）                            | `2020.006.0847.0005`            |    46 首 | [`docs/shintei_jido_shoka/grade_5_2020.006.0847.0005/`](docs/shintei_jido_shoka/grade_5_2020.006.0847.0005/) |
-| **《新定兒童唱歌》**           | 尋常科 第六學年用                 | 臺灣教育會公認（昭和 9 年／1934 年）                            | `2020.006.0847.0006`            |    45 首 | [`docs/shintei_jido_shoka/grade_6_2020.006.0847.0006/`](docs/shintei_jido_shoka/grade_6_2020.006.0847.0006/) |
-| **《新定兒童唱歌》**           | 高等科 男子一二年用               | 臺灣教育會公認（昭和 9 年／1934 年）                            | `2020.006.0848`                 |    62 首 | [`docs/shintei_jido_shoka/koto_boys_2020.006.0848/`](docs/shintei_jido_shoka/koto_boys_2020.006.0848/)       |
-| **《新定兒童唱歌》**           | 高等科 女子一二年用               | 臺灣教育會公認（昭和 9 年／1934 年）                            | `2020.006.0849`                 |    62 首 | [`docs/shintei_jido_shoka/koto_girls_2020.006.0849/`](docs/shintei_jido_shoka/koto_girls_2020.006.0849/)     |
-| **《楊金土手抄唱歌帖》**       | 原編第 1 冊（選定唱歌筆記帳）     | 臺灣子供世界社印行／楊金土手抄（1924–1928 年）                  | `2020.006.0843` (`P113`–`P187`) |    53 首 | [`docs/shokacho/vol_01/`](docs/shokacho/vol_01/)                                                             |
-| **《楊金土手抄唱歌帖》**       | 原編第 2 冊（II）                 | 楊金土手抄（1923–1925 年，含〈嘆烟花〉）                        | `2020.006.0843` (`P065`–`P112`) |    35 首 | [`docs/shokacho/vol_02/`](docs/shokacho/vol_02/)                                                             |
-| **《楊金土手抄唱歌帖》**       | 原編第 3 冊（I）                  | 楊金土手抄（1923–1928 年，含奉迎歌夾頁）                        | `2020.006.0843` (`P031`–`P064`) |    22 首 | [`docs/shokacho/vol_03/`](docs/shokacho/vol_03/)                                                             |
-| **《楊金土手抄唱歌帖》**       | 原編第 7 冊（VII・蓬萊唱歌集上）  | 楊金土手抄（1927 年，含陳英聲〈牛よ牛よ〉、郭水返〈水グルマ〉） | `2020.006.0843` (`P224`–`P259`) |    32 首 | [`docs/shokacho/vol_07/`](docs/shokacho/vol_07/)                                                             |
-| **《楊金土手抄唱歌帖》**       | 原編第 8 冊（VIII・蓬萊唱歌集下） | 楊金土手抄（1927 年，《蓬萊唱歌集》後半與《一條歌集》）         | `2020.006.0843` (`P001`–`P030`) |    22 首 | [`docs/shokacho/vol_08/`](docs/shokacho/vol_08/)                                                             |
-| **《楊金土手抄唱歌帖》**       | 原編第 9 冊（IX・支那曲）         | 楊金土手抄（1927 年，〈思春〉等四首合調傳統曲牌）               | `2020.006.0844` (`P001`–`P014`) |     4 首 | [`docs/shokacho/vol_09/`](docs/shokacho/vol_09/)                                                             |
-| **《楊金土手抄唱歌帖》**       | 原編第 10 冊（X）                 | 楊金土手抄（1926–1927 年，《小公學校唱歌教材集》等）            | `2020.006.0843` (`P188`–`P223`) |    31 首 | [`docs/shokacho/vol_10/`](docs/shokacho/vol_10/)                                                             |
-
-> **臺灣在地題材與音樂史料特色**：除了日本文部省的共通曲目外，本資料庫收錄了大量描寫臺灣風土與時代背景的歌曲，例如〈だいしゃ（台車）〉、〈牛車〉、〈すゐれん（睡蓮）〉、〈白さぎ（白鷺鷥）〉、〈カーレンサン（花蓮港）〉、〈スヰギウ／水牛〉、〈臺灣行進歌〉、〈常夏の島〉、〈ジャンク（戎克船）〉、〈これぞ臺灣〉、〈いかだかづら（九重葛）〉、〈神木〉、〈新高山（玉山）〉、〈つり橋〉、〈六氏先生〉、〈鄭成功〉、〈鵞鑾鼻（鵝鑾鼻）〉、〈鱶と少年〉、〈南洋の歌〉、〈臺灣の風景〉、〈富士と新高〉、〈臺灣の歌〉、〈殖民の歌〉、〈淡水河〉，以及《楊金土手抄唱歌帖》所保存的標註「陳英声曲」之〈牛よ牛よ（牛啊牛啊）〉、標註「郭水返曲」之〈水グルマ（水車）〉、傳統北管／藝旦小曲五線譜採譜〈嘆烟花〉與〈1. 思春〉等史料。
-
----
-
-## 三、內容產生過程
-
-本專案透過三個步驟，將百年前的課本掃描頁轉化為現代可以直接使用的數位樂譜與音訊：
-
-```mermaid
-flowchart LR
-    A["1. 原書掃描圖檔<br/>簡譜・五線譜・日文歌詞"] --> B["2. AI 辨識與校對<br/>讀取音符・節拍・調號與歌詞"]
-    B --> C["3. 轉為 TMD 純文字樂譜<br/>建立單音主旋律 ＋ 編配雙手鋼琴伴奏"]
-    C --> D["4. 自動轉換為現代格式<br/>輸出 MP3 音訊・五線譜與樂曲分析頁面"]
-```
-
-### 1. AI 辨識原書樂譜與歌詞
-- **樂譜判讀**：原書低中年級多採用「數字簡譜」，高年級與高等科則採用「五線譜」（包含二部輪唱與合唱譜）。我們先透過多模態 AI 讀取掃描圖檔中的調號、拍號、速度、各小節音高與節奏時值，並人工校對小節數與拍數是否吻合。
-- **歌詞轉錄**：同步將原書上的片假名、平假名與漢字歌詞轉為文字（保留當時的歷史假名寫法），並記錄對應的原書頁碼與掃描圖檔，方便讀者直接在網頁上對照原書影像。
-
-### 2. 轉換成 TMD 格式與編配鋼琴伴奏
-- **原曲主旋律檔**：將辨識出的單聲部或合唱旋律寫成標準的 TMD 純文字樂譜檔（`.tmd`），並透過工具自動檢查每個小節的拍數是否正確。
-- **雙手鋼琴伴奏檔**：原書絕大多數曲目僅印有單行歌唱旋律，沒有伴奏譜。為了讓歌曲聽起來更完整，我們根據每首歌的調性與曲風（例如輕快的童謠、進行曲或抒情合唱曲），為每首曲目另外編寫了包含前奏、右手主旋律與左手和聲伴奏的雙手鋼琴版本（`*_piano.tmd`）。
-
-### 3. 自動輸出為現代格式（MP3、五線譜與網頁）
-完成 TMD 樂譜後，由專案內的自動化腳本統一將所有樂譜轉換為一般讀者與音樂軟體可直接使用的現代格式：
-- **MP3 伴奏音訊**：將雙手鋼琴伴奏譜合成為音訊檔，讓每首歌的頁面都有內建播放器可直接試聽。
-- **互動式五線譜**：將樂譜轉為網頁標準的 ABC 記譜格式（`.abc`），並在瀏覽器中透過 `abcjs` 自動繪製成清晰的向量五線譜。
-- **單曲音域與調性報告**：自動分析每首歌的長度、最高音與最低音範圍，以及各個音高的出現比例。
-
----
-
-## 四、《新定兒童唱歌》專題統計
-
-《新定兒童唱歌》的調性、節拍、五聲音階、歌唱音域與歌詞主題統計，已集中整理於[專題統計頁](docs/shintei_jido_shoka/index.md)。
-
-
-## 五、專案腳本與網站維護說明
-
-> **系統環境需求**：編譯本專案的樂譜與音訊**必須在 macOS 環境下進行**，且本地端需先安裝：
-> 1. **`tmd` CLI（[TmdSwift](https://github.com/TMDLang/TmdSwift)）**：`brew tap TMDLang/tmd && brew install tmd`（依賴 macOS 原生 `AVAudioEngine` 與內建 Apple DLS 音源渲染 `.wav`）
-> 2. **`ffmpeg`**：`brew install ffmpeg`
-> 3. **`NEUTRINO`（[STUDIO NEUTRINO](https://studio-neutrino.com/)）**：macOS 版解壓縮至 `/Applications/NEUTRINO`
-
-關於完整的工具安裝來源與所有腳本的詳細參數說明，請參閱：
-
-- 🛠️ **[網站編譯環境與腳本工具說明手冊（`docs/tooling_and_scripts.md`）](docs/tooling_and_scripts.md)**
-
-若需在本地端重新產生網頁、合成 NEUTRINO 歌聲、更新音訊或執行統計腳本，常用指令如下：
+### 核心必備工具
 
 ```bash
-# 批次更新全站單曲頁面、音訊與網站導覽列（預設僅重新處理有修改過的樂譜）
-python3 scripts/generate_song_markdown.py
+# 1. TMD CLI 編譯器（樂譜驗證、格式轉換、WAV 渲染）
+brew tap TMDLang/tmd
+brew install tmd
 
-# 使用 NEUTRINO 合成日文人聲並混入鋼琴伴奏（可傳入單曲目錄或整冊目錄）
+# 2. FFmpeg（將 WAV 轉為 MP3 與混音）
+brew install ffmpeg
+
+# 3. Python 3 虛擬環境與網站／腳本相依套件
+python3 -m venv venv
+source venv/bin/activate
+pip install -r requirements.txt
+```
+
+### 選配工具
+
+| 工具 | 用途 | 安裝方式 |
+| :--- | :--- | :--- |
+| **AWS CLI** | 同步或還原 Cloudflare R2 媒體資產（透過 S3-compatible API） | `brew install awscli` |
+| **STUDIO NEUTRINO** | 由 `*_piano.tmd` 合成日文歌聲並混音 | 下載 macOS 版解壓至 `/Applications/NEUTRINO`（[官網](https://studio-neutrino.com/)） |
+| **LilyPond** | 透過 `tmd --pdf-output` 匯出排版 PDF 樂譜 | `brew install lilypond` |
+
+---
+
+## 2. 媒體資產（Asset）不在 Git 中，存放於 Cloudflare R2
+
+為了保持 Git 儲存庫輕量，**所有二進位媒體檔皆不在 Git 中保存**，而是由 `.gitignore` 排除並統一託管於 **Cloudflare R2**（路徑 `s3://<bucket>/reshoka/`）：
+
+- **Git 儲存庫內保存（純文字 SSOT 與衍生文字檔）**：
+  - `docs/**/*.tmd`：原始主旋律譜（`<song>.tmd`）與雙手鋼琴伴奏譜（`<song>_piano.tmd`）
+  - `docs/**/*.abc`：ABC 記譜法五線譜
+  - `docs/**/*.md`：單曲頁面、各冊總覽與史料考證
+  - `docs/**/*.json`：全站曲庫、去重、同名／同曲／同詞等結構化索引
+- **Cloudflare R2 保存（`.gitignore` 排除之媒體檔）**：
+  - `*.jpg`、`*.jpeg`、`*.png`（原書高解析掃描圖檔）
+  - `*.mp3`、`*.wav`、`*.mid`（伴奏音訊、NEUTRINO 歌聲混音、MIDI）
+  - `*.pdf`（原書掃描 PDF）
+
+因此剛 `git clone` 下來的本機目錄**不會包含掃描圖檔與 MP3**：
+- 若只需音訊檔，可直接依下方第 3 節由 `.tmd` 重新合成。
+- 若具 R2 存取權限，可使用 `scripts/sync_media_to_r2.sh` 上傳或透過 `aws s3 sync` 還原媒體；完整架構與環境變數設定請見 [`ASSET_ARCHITECTURE.md`](ASSET_ARCHITECTURE.md)。
+
+---
+
+## 3. 從 `.tmd` 原始檔產生 MP3 與其他格式
+
+每首曲目目錄下通常包含兩支 `.tmd`：
+- `<song>.tmd`：忠實還原原書之主旋律譜（保留歷史假名遣、舊字體與原書 Metadata 標籤）。
+- `<song>_piano.tmd`：雙手鋼琴伴奏譜（歌詞改寫為現代純發音假名，供 NEUTRINO 人聲合成使用）。
+
+### 單曲轉檔（直接使用 `tmd` CLI）
+
+```bash
+# 直接在 macOS 播放試聽
+tmd --play docs/kogakko_shoka/grade_1/1_hinomaru_no_hata/hinomaru_no_hata_piano.tmd
+
+# 產生 WAV 並以 ffmpeg 轉成 MP3
+tmd -w out.wav docs/kogakko_shoka/grade_1/1_hinomaru_no_hata/hinomaru_no_hata_piano.tmd
+ffmpeg -y -i out.wav -codec:a libmp3lame -qscale:a 2 out.mp3
+
+# 匯出為其他常見音樂交換格式
+tmd -m out.mid  song.tmd          # MIDI
+tmd -a out.abc  song.tmd          # ABC 五線譜
+tmd -x out.xml  song.tmd          # MusicXML（可匯入 MuseScore / Dorico / Finale）
+tmd -l out.ly   song.tmd          # LilyPond
+tmd --pdf-output out.pdf song.tmd # PDF 樂譜（需安裝 LilyPond）
+tmd -u out.ust  song.tmd          # UTAU / OpenUtau 歌聲工程檔
+tmd -b out.brl  song.tmd          # Music Braille 點字樂譜
+```
+
+> 若要指定自訂 SoundFont（`.sf2` / `.dls`），可加上 `--soundfont path/to/soundfont.sf2`。
+
+### 專案批次轉換與建站腳本
+
+```bash
+# 批次從 .tmd 產生 .abc、.mp3、單曲 index.md、各冊總覽與 mkdocs.yml（支援指定單曲或整冊目錄）
+python3 scripts/generate_song_markdown.py docs/taisho_yonen_shoka/gappon_987580
+python3 scripts/generate_song_markdown.py --no-audio --force docs/kogakko_shoka/koto_1
+
+# 批次使用 NEUTRINO 合成日文人聲並與鋼琴伴奏混音輸出 *_neutrino.mp3
 python3 scripts/render_neutrino_mix.py docs/kogakko_shoka/grade_3
 
-# 執行調性、節拍與五聲音階統計報表（可加 --collection shintei_jido_shoka --deduplicate）
-python3 scripts/stats_tonality.py --collection shintei_jido_shoka --deduplicate
-python3 scripts/stats_meter.py --collection shintei_jido_shoka --deduplicate
-python3 scripts/stats_pentatonic.py --collection shintei_jido_shoka --deduplicate
+# 一鍵重建全站頁面、所有跨冊索引並同步媒體至 R2
+./rebuild_all.sh
 
-# 啟動 MkDocs 本地預覽伺服器
+# 啟動本地 MkDocs 網站預覽
 ./run.sh
 ```
 
 ---
 
-## 附註
+## 4. 可用於計算、音樂學分析與驗證的工具
 
-- **關於 TMD 格式**：本計畫使用 [TMD（Timebase Markdown / Textual Music Description）](https://tmdlang.github.io/) 作為底層的樂譜紀錄格式。TMD 是一種概念接近「純文字簡譜＋Markdown」的音樂記述語言，所有音符、節奏與和弦都以純文字檔案（`.tmd`）儲存，不僅容易閱讀與透過 Git 進行版本管理，也能隨時透過工具自動轉出成五線譜、MIDI 或音訊檔。
-- **TMD 檔案授權**：Re:shōka 中的 TMD 檔案，包含原始版本與伴奏版本，均以 [MIT License](https://opensource.org/license/mit/) 授權。
-- **AI 辨識與轉換工具**：本專案之原書掃描影像樂譜辨識、日文歌詞轉錄、TMD 格式轉換以及雙手鋼琴伴奏編曲，係使用 **Google Antigravity / Gemini** 輔助完成。
+### 現成結構化 JSON 資料集（免解析 `.tmd` 即可直接分析）
+
+| 檔案 | 內容說明 |
+| :--- | :--- |
+| [`docs/data/songs.json`](docs/data/songs.json) | 全站非儀式歌清單（1,847 首，含曲名、叢書、冊別與 URL） |
+| [`docs/duplicate_songs.json`](docs/duplicate_songs.json) | 跨冊同曲去重分組（1,388 首不重複曲、313 組重複群組） |
+| [`docs/same_title_songs.json`](docs/same_title_songs.json) | 同一歌名多版本對照（175 組） |
+| [`docs/same_melody_songs.json`](docs/same_melody_songs.json) | 同曲異詞對照（17 組） |
+| [`docs/same_lyrics_songs.json`](docs/same_lyrics_songs.json) | 同詞異曲對照（29 組） |
+
+### 音樂學統計與專題分析腳本
+
+```bash
+# 調性、拍號、五聲音階（四七拔／律音階／都節）統計（支援 --collection 與 --deduplicate）
+python3 scripts/stats_tonality.py --collection shintei_jido_shoka --deduplicate
+python3 scripts/stats_meter.py --collection shintei_jido_shoka --deduplicate
+python3 scripts/stats_pentatonic.py --collection shintei_jido_shoka --deduplicate
+
+# 旋律動機（motif）跨曲檢索
+python3 scripts/find_tmd_motifs.py
+
+# 《公學校唱歌》vs《教育所用 唱歌教材集》多維度對照與 SVG 圖表生成
+python3 scripts/generate_kogakko_vs_kyoyusho.py
+```
+
+### 跨冊關聯索引重建腳本
+
+```bash
+python3 scripts/generate_duplicate_songs.py    # 跨冊重複歌曲去重
+python3 scripts/generate_same_title_songs.py   # 同名多版本
+python3 scripts/generate_same_melody_songs.py  # 同曲異詞
+python3 scripts/generate_same_lyrics_songs.py  # 同詞異曲
+python3 scripts/generate_credits_index.py      # 作詞／作曲／編曲人名索引
+python3 scripts/generate_proofreading.py       # 全站校對進度清單（docs/proofreading.md）
+```
+
+### 樂譜與資料品質驗證工具
+
+```bash
+# 驗證單曲或批次 .tmd 語法、小節拍數與歌詞對齊
+tmd check path/to/song.tmd
+
+# 檢視單曲音域（tessitura）、調性變化與配器密度報告
+tmd inspect path/to/song.tmd
+
+# 檢查全庫 1,951 首主旋律 .tmd 的 Metadata 標籤、作者格式與軌道規範
+python3 scripts/lint_metadata.py
+python3 scripts/lint_metadata.py --json   # 輸出機器可讀 JSON 報告
+
+# 檢查異常大跳、童聲音域界限與字音 1:1 平衡（歷史樂譜防幻覺審查）
+python3 .agents/skills/shoka-score-grounding/scripts/audit_score.py path/to/song.tmd
+
+# 檢查鋼琴伴奏和聲與聲部衝突
+python3 scripts/audit_piano_harmony.py path/to/song_piano.tmd
+```
+
+---
+
+## 專案定位與授權
+
+- **專案定位**：Re:shōka 是 [TMD 電腦音樂語言](https://tmdlang.github.io/) 的民間子計畫，由個人／社群維護，並非政府機關、博物館或任何官方計畫；資料整理自公開典藏與公版歷史教材。
+- **授權條款**：本儲存庫中的 `.tmd` 樂譜檔（含主旋律與伴奏譜）及程式碼均以 [MIT License](https://opensource.org/license/mit/) 釋出。
+- **AI 輔助說明**：原書掃描影像判讀、日文歷史假名轉錄、TMD 編碼與鋼琴伴奏編配係由 **Google Antigravity / Gemini** 輔助並搭配自動化驗證腳本完成。

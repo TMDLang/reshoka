@@ -4,7 +4,7 @@ song_title: "牛よ牛よ（1922 年版）"
 song_id: "shokacho_vol_appendix_01_ushi_yo_ushi_yo_1922"
 collection: "shokacho"
 volume: "vol_appendix"
-description: "〈牛よ牛よ（1922 年版）〉收錄於日治時期臺灣《楊金土手抄唱歌帖》（附錄・相關異版對照譜）（詞：陳英聲、曲：陳英聲），調號拍號：E, 4/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：ギーコロ　ギーコロ　アサハヤク　カラ オモニヲ　ツンダ　クルマヲ　ヒイテ…"
+description: "〈牛よ牛よ（1922 年版）〉收錄於日治時期臺灣《楊金土手抄唱歌帖》（附錄・相關異版對照譜）（詞：陳英聲、曲：陳英聲），調號拍號：E, 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：ギーコロ　ギーコロ　アサハヤク　カラ オモニヲ　ツンダ　クルマヲ　ヒイテ…"
 keywords: "牛よ牛よ（1922 年版）, 楊金土手抄唱歌帖, 附錄（異版對照）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 楊金土, 唱歌帖, 陳英聲"
 schema_type: "MusicComposition"
 is_part_of: "《楊金土手抄唱歌帖》 附錄・相關異版對照譜"
@@ -22,6 +22,9 @@ audio:
   - id: "ushi_yo_ushi_yo_1922"
     label: "鋼琴伴奏版"
     file: "ushi_yo_ushi_yo_1922.mp3"
+  - id: "ushi_yo_ushi_yo_1922_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "ushi_yo_ushi_yo_1922_neutrino.mp3"
 tmd_source:
   - "ushi_yo_ushi_yo_1922.tmd"
   - "ushi_yo_ushi_yo_1922_piano.tmd"
@@ -32,6 +35,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="ushi_yo_ushi_yo_1922.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="ushi_yo_ushi_yo_1922_neutrino.mp3"></audio>
 
 - 詞：陳英聲
 - 曲：陳英聲

@@ -8,6 +8,12 @@ image: shokacho/vol_07/p246_ushi_yo_ushi_yo/P246.jpg
 
 # Re:shō  ka — 日治時期臺灣唱歌教材數位重建計畫
 
+<div class="starmap-banner">
+  <strong>🌌 歌謠星圖（1892–1945）：看見哪些歌活了下來</strong>
+  <a class="starmap-cta" href="starmap/index.html" target="_blank" rel="noopener">進入星圖 →</a>
+  <p>以 21 種書目為星系、8 大曲源為光譜，沿時間軸追蹤跨越數十年的跨書目存活軌跡與試聽。</p>
+</div>
+
 <div class="lucky-song" data-lucky-song>
   <div>
     <strong>隨機聽見一段歷史</strong>
@@ -30,6 +36,7 @@ image: shokacho/vol_07/p246_ushi_yo_ushi_yo/P246.jpg
 
 ## 二、深入閱讀
 
+- 🌌 [歌謠星圖（1892–1945）：跨時代存活歌曲互動視覺化](starmap/index.html){ target="_blank" }
 - 🧭 [資料來源與各冊導覽](sources.md)
 - ⚙️ [內容產生過程](workflow.md)
 - 🧭 [日治時期臺灣公學校唱歌教材的流動與變化](shoka_genealogy.md)

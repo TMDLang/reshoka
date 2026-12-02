@@ -1,0 +1,581 @@
+#!/usr/bin/env python3
+"""Generate precomputed star-map dataset (docs/starmap_data.json) for Re:shoka.
+
+Each textbook collection forms a galaxy positioned along a 1892-1945 timeline
+(North Sky = Japan mainland textbooks; South Sky = Taiwan textbooks & notebooks).
+Individual stars are colored by musical origin (spectral class), and cross-textbook
+duplicate songs are linked chronologically into "life trajectories" showing which
+songs survived across eras.
+"""
+
+from __future__ import annotations
+
+import json
+import math
+import re
+import sys
+from collections import defaultdict
+from pathlib import Path
+
+REPO_ROOT = Path(__file__).resolve().parent.parent
+DOCS_ROOT = REPO_ROOT / "docs"
+sys.path.insert(0, str(REPO_ROOT))
+
+from scripts.song_markdown.catalog import (
+    COLLECTIONS_ORDER,
+    COLLECTION_TITLES,
+    get_volume_nav_title,
+    resolve_col_and_vol,
+)
+from scripts.song_markdown.tmd_parser import parse_metadata
+from scripts.song_markdown.utils import choose_main_tmd
+
+# Spectral color classes (by origin tag)
+SPECTRAL_CLASSES = [
+    {"id": "monbusho", "label": "文部省官定唱歌", "color": "#58B4FF"},
+    {"id": "meiji", "label": "明治唱歌教材", "color": "#6EE7D2"},
+    {"id": "taisho", "label": "大正・昭和內地童謠", "color": "#C084FC"},
+    {"id": "tw_official", "label": "臺灣官定教材編纂", "color": "#F5B952"},
+    {"id": "tw_local", "label": "臺灣民間・懸賞・教員原創", "color": "#FF6B6B"},
+    {"id": "western", "label": "西洋旋律填詞", "color": "#F472B6"},
+    {"id": "east_asian", "label": "東亞傳統曲調・北管民謠", "color": "#4ADE80"},
+    {"id": "unidentified", "label": "待考／未分類", "color": "#94A3B8"},
+]
+
+ORIGIN_MAP = {
+    "monbusho": "monbusho",
+    "monbusho_shoka": "monbusho",
+    "jinjo_shogaku_shoka": "monbusho",
+    "meiji_textbook": "meiji",
+    "shoka_kyokasho": "meiji",
+    "tamura_torazo": "meiji",
+    "kyoka_shoka": "meiji",
+    "taisho_showa_mainland": "taisho",
+    "taisho_yonen_shoka": "taisho",
+    "doyo_shokyoku": "taisho",
+    "shogaku_shin_shoka": "taisho",
+    "shinsaku_shoka": "taisho",
+    "taisho_shonen_shoka": "taisho",
+    "shogaku_shoka_gojukkyokushu": "taisho",
+    "card_shoka": "taisho",
+    "taiwan_official": "tw_official",
+    "taiwan_teacher": "tw_local",
+    "taiwan_contest_1933": "tw_local",
+    "taiwan_contest_1935": "tw_local",
+    "taiwan_local": "tw_local",
+    "original_composition": "tw_local",
+    "western_melody": "western",
+    "western_composition": "western",
+    "foreign_song": "western",
+    "traditional_east_asian": "east_asian",
+    "traditional_tune": "east_asian",
+    "traditional_mode": "east_asian",
+    "unidentified": "unidentified",
+    "unknown": "unidentified",
+}
+
+# Hand-tuned galaxy coordinates (canvas: 3400 x 1800) so eras flow cleanly left->right
+# without overlapping galaxies. North Sky (y < 760) = Japan mainland; South Sky (y > 840) = Taiwan.
+GALAXY_CONFIG: dict[str, dict] = {
+    # --- North Sky: Japan Mainland ---
+    "izawa_shogaku_shoka": {
+        "short": "小學唱歌（伊澤修二）",
+        "year": 1892,
+        "year_label": "1892–1893",
+        "region": "japan",
+        "cx": 270,
+        "cy": 420,
+    },
+    "kyoeki_shoka": {
+        "short": "共益商社唱歌教科書",
+        "year": 1902,
+        "year_label": "1902",
+        "region": "japan",
+        "cx": 690,
+        "cy": 380,
+    },
+    "jinjo_shogaku_shoka": {
+        "short": "尋常小學唱歌",
+        "year": 1911,
+        "year_label": "1911–1914",
+        "region": "japan",
+        "cx": 1150,
+        "cy": 430,
+    },
+    "taisho_yonen_shoka": {
+        "short": "大正幼年唱歌",
+        "year": 1925,
+        "year_label": "1915–1925",
+        "region": "japan",
+        "cx": 1820,
+        "cy": 380,
+    },
+    # --- South Sky: Taiwan ---
+    "taiwan_shuyu_shoka": {
+        "short": "臺灣周遊唱歌",
+        "year": 1910,
+        "year_label": "1910",
+        "region": "taiwan",
+        "cx": 860,
+        "cy": 1030,
+    },
+    "kogakko_shokashu_1915": {
+        "short": "公學校唱歌集",
+        "year": 1915,
+        "year_label": "1915",
+        "region": "taiwan",
+        "cx": 1180,
+        "cy": 1220,
+    },
+    "banjin_no_ongaku": {
+        "short": "蕃人ノ音樂",
+        "year": 1922,
+        "year_label": "1922–1925",
+        "region": "taiwan",
+        "cx": 1460,
+        "cy": 1540,
+    },
+    "shoka_kyozai_shu_1923": {
+        "short": "新編唱歌教材集",
+        "year": 1923,
+        "year_label": "1923",
+        "region": "taiwan",
+        "cx": 1550,
+        "cy": 1030,
+    },
+    "shokacho": {
+        "short": "楊金土手抄唱歌帖",
+        "year": 1925,
+        "year_label": "1923–1927",
+        "region": "taiwan",
+        "cx": 1880,
+        "cy": 1390,
+    },
+    "hyojun_shoka_gakushucho": {
+        "short": "標準唱歌學習帖",
+        "year": 1927,
+        "year_label": "1927",
+        "region": "taiwan",
+        "cx": 1990,
+        "cy": 960,
+    },
+    "taiwan_no_uta": {
+        "short": "臺灣の歌",
+        "year": 1929,
+        "year_label": "1929",
+        "region": "taiwan",
+        "cx": 2200,
+        "cy": 790,
+    },
+    "taiwan_no_uta_1930": {
+        "short": "臺灣の歌 審査員作曲",
+        "year": 1930,
+        "year_label": "1930",
+        "region": "taiwan",
+        "cx": 2360,
+        "cy": 770,
+    },
+    "taiwan_seinen_ka_1930": {
+        "short": "新作臺灣青年歌",
+        "year": 1930,
+        "year_label": "1930",
+        "region": "taiwan",
+        "cx": 2490,
+        "cy": 840,
+    },
+    "shintei_jido_shoka": {
+        "short": "新定兒童唱歌",
+        "year": 1930,
+        "year_label": "1930",
+        "region": "taiwan",
+        "cx": 2340,
+        "cy": 1220,
+    },
+    "kogakko_shoka": {
+        "short": "公學校唱歌",
+        "year": 1934,
+        "year_label": "1934–1942",
+        "region": "taiwan",
+        "cx": 2740,
+        "cy": 1020,
+    },
+    "kyoyusho_shoka_1935": {
+        "short": "教育所用唱歌教材集",
+        "year": 1935,
+        "year_label": "1935",
+        "region": "taiwan",
+        "cx": 2770,
+        "cy": 1450,
+    },
+    "taiwan_banzoku_no_uta_1935": {
+        "short": "台灣蕃族の歌",
+        "year": 1935,
+        "year_label": "1935",
+        "region": "taiwan",
+        "cx": 2440,
+        "cy": 1620,
+    },
+    "kayocho_taiwan_angya": {
+        "short": "歌謠調臺灣行腳",
+        "year": 1938,
+        "year_label": "1938",
+        "region": "taiwan",
+        "cx": 3020,
+        "cy": 810,
+    },
+    "seinen_shokashu_1939": {
+        "short": "青年唱歌集",
+        "year": 1939,
+        "year_label": "1939",
+        "region": "taiwan",
+        "cx": 3130,
+        "cy": 1150,
+    },
+    "taihoku_koko_kashu_1940": {
+        "short": "臺北高等學校歌曲集",
+        "year": 1940,
+        "year_label": "1940",
+        "region": "taiwan",
+        "cx": 3100,
+        "cy": 1520,
+    },
+    "utanohon": {
+        "short": "うたのほん（下卷）",
+        "year": 1943,
+        "year_label": "1943",
+        "region": "taiwan",
+        "cx": 3270,
+        "cy": 910,
+    },
+}
+
+CEREMONIAL_TITLE_RE = re.compile(
+    r"(君が代|キミガヨ|勅語奉答|チヨクゴホウタウ|紀元節|キゲンセツ|天長節|テンチヤウセツ|"
+    r"明治節|メイヂセツ|一月一日|イチグワツ|地久節|始政紀念日|始政記念日|四方拝|四方拜|"
+    r"新嘗祭|神嘗祭|春季皇霊祭|秋季皇霊祭|神武天皇祭|大正天皇祭|教育勅語|"
+    r"青少年學徒ニ賜ハリタル勅語|皇大神宮|元始祭|祈年祭|臺灣神社|台灣神社)"
+)
+
+INDIGENOUS_COLLECTIONS = {"banjin_no_ongaku", "taiwan_banzoku_no_uta_1935"}
+
+
+def is_ceremonial(col_id: str, song_dir_name: str, title: str, raw_header: str) -> bool:
+    if col_id in INDIGENOUS_COLLECTIONS:
+        return False
+    if song_dir_name.startswith("0_") or song_dir_name.startswith("00_"):
+        return True
+    if CEREMONIAL_TITLE_RE.search(title):
+        return True
+    if re.search(r"tag:\s*theme:(ceremony|ceremonial|holiday_ceremony|national_anthem)", raw_header, re.I):
+        return True
+    return False
+
+
+def resolve_origin(raw_header: str) -> str:
+    tags = re.findall(r"tag:\s*origin:([a-z0-9_]+)", raw_header)
+    # Priority: tw_local > tw_official > monbusho > western > east_asian > taisho > meiji > unidentified
+    mapped = [ORIGIN_MAP.get(t, "unidentified") for t in tags]
+    priority = ["tw_local", "tw_official", "monbusho", "western", "east_asian", "taisho", "meiji", "unidentified"]
+    for p in priority:
+        if p in mapped:
+            return p
+    return "unidentified"
+
+
+def extract_volume_year(col_id: str, vol_id: str, default_year: int) -> int:
+    # Per-volume accurate years where known
+    vol_years = {
+        ("izawa_shogaku_shoka", "kan_1_855321"): 1892,
+        ("izawa_shogaku_shoka", "kan_4_3151"): 1893,
+        ("izawa_shogaku_shoka", "kan_5_3152"): 1893,
+        ("izawa_shogaku_shoka", "kan_6_3153"): 1893,
+        ("jinjo_shogaku_shoka", "grade_1_4103"): 1911,
+        ("jinjo_shogaku_shoka", "grade_2_4102"): 1911,
+        ("jinjo_shogaku_shoka", "grade_3_4079"): 1912,
+        ("jinjo_shogaku_shoka", "grade_4_4080"): 1912,
+        ("jinjo_shogaku_shoka", "grade_5_4100"): 1913,
+        ("jinjo_shogaku_shoka", "grade_6_4078"): 1914,
+        ("shokacho", "vol_appendix"): 1922,
+        ("kogakko_shoka", "grade_1"): 1934,
+        ("kogakko_shoka", "grade_2"): 1936,
+        ("kogakko_shoka", "grade_3"): 1936,
+        ("kogakko_shoka", "grade_4"): 1937,
+        ("kogakko_shoka", "grade_5"): 1938,
+        ("kogakko_shoka", "grade_6"): 1939,
+        ("kogakko_shoka", "koto_1"): 1941,
+        ("kogakko_shoka", "koto_2"): 1942,
+    }
+    return vol_years.get((col_id, vol_id), default_year)
+
+
+def deterministic_jitter(seed_str: str) -> tuple[float, float]:
+    h = 2166136261
+    for ch in seed_str:
+        h ^= ord(ch)
+        h = (h * 16777619) & 0xFFFFFFFF
+    a = ((h & 0xFFFF) / 65535.0) - 0.5
+    b = (((h >> 16) & 0xFFFF) / 65535.0) - 0.5
+    return a, b
+
+
+def main() -> None:
+    col_order_index = {cid: idx for idx, (cid, _) in enumerate(COLLECTIONS_ORDER)}
+
+    # 1. Discover all song directories containing a main .tmd file
+    song_dirs: list[Path] = []
+    for col_id, _ in COLLECTIONS_ORDER:
+        col_dir = DOCS_ROOT / col_id
+        if not col_dir.is_dir():
+            continue
+        for md_path in sorted(col_dir.rglob("index.md")):
+            song_dir = md_path.parent
+            tmd_files = [p for p in song_dir.glob("*.tmd") if not p.name.endswith("_piano.tmd")]
+            if not tmd_files:
+                continue
+            song_dirs.append(song_dir)
+
+    by_col: dict[str, list[dict]] = defaultdict(list)
+    for song_dir in song_dirs:
+        rel_dir = song_dir.relative_to(DOCS_ROOT).as_posix()
+        col_id, vol_id = resolve_col_and_vol(song_dir)
+        if col_id not in GALAXY_CONFIG:
+            continue
+        try:
+            tmd_path = choose_main_tmd(song_dir)
+        except Exception:
+            continue
+
+        raw_text = tmd_path.read_text(encoding="utf-8", errors="ignore")
+        header_text = "\n".join(raw_text.splitlines()[:35])
+        parsed_title, parsed_credits, _, _ = parse_metadata(raw_text)
+        title = (parsed_title or song_dir.name).strip()
+        credits_list = [c.strip() for c in parsed_credits if c.strip()]
+        credits_str = " ／ ".join(credits_list[:3])
+
+        cfg = GALAXY_CONFIG[col_id]
+        year = extract_volume_year(col_id, vol_id, cfg["year"])
+        vol_label = get_volume_nav_title(col_id, vol_id)
+        origin = resolve_origin(header_text)
+        cer = is_ceremonial(col_id, song_dir.name, title, header_text)
+
+        by_col[col_id].append(
+            {
+                "id": rel_dir,
+                "t": title,
+                "c": col_id,
+                "v": vol_label,
+                "y": year,
+                "o": origin,
+                "cr": credits_str,
+                "cer": 1 if cer else 0,
+            }
+        )
+
+    # 2. Place stars in each galaxy using golden-angle spiral (slightly elliptical)
+    nodes: list[dict] = []
+    id_to_idx: dict[str, int] = {}
+    galaxies: list[dict] = []
+    golden_angle = math.pi * (3.0 - math.sqrt(5.0))
+
+    for col_id, _ in COLLECTIONS_ORDER:
+        items = by_col.get(col_id, [])
+        if not items:
+            continue
+        cfg = GALAXY_CONFIG[col_id]
+        cx, cy = cfg["cx"], cfg["cy"]
+        n = len(items)
+        # Galaxy visual radius proportional to sqrt(n)
+        max_r = max(36.0, min(175.0, 14.0 + math.sqrt(n) * 9.8))
+
+        # Sort items by volume then id so volumes form coherent spiral bands
+        items.sort(key=lambda s: (s["v"], s["id"]))
+
+        for k, item in enumerate(items):
+            frac = (k + 0.6) / max(n, 1)
+            r = max_r * math.sqrt(frac)
+            theta = k * golden_angle
+            jx, jy = deterministic_jitter(item["id"])
+            # Slightly flatter ellipse (1.12 x 0.88) for galaxy feel
+            px = cx + r * math.cos(theta) * 1.12 + jx * 7.0
+            py = cy + r * math.sin(theta) * 0.88 + jy * 7.0
+
+            idx = len(nodes)
+            node = {
+                "i": idx,
+                "id": item["id"],
+                "t": item["t"],
+                "c": col_id,
+                "v": item["v"],
+                "y": item["y"],
+                "o": item["o"],
+                "x": round(px, 1),
+                "py": round(py, 1),
+            }
+            if item["cr"]:
+                node["cr"] = item["cr"]
+            if item["cer"]:
+                node["cer"] = 1
+            nodes.append(node)
+            id_to_idx[item["id"]] = idx
+
+        galaxies.append(
+            {
+                "id": col_id,
+                "title": cfg["short"],
+                "fullTitle": COLLECTION_TITLES.get(col_id, cfg["short"]),
+                "year": cfg["year"],
+                "yearLabel": cfg["year_label"],
+                "region": cfg["region"],
+                "cx": cx,
+                "cy": cy,
+                "r": round(max_r, 1),
+                "count": n,
+                "cerCount": sum(1 for it in items if it["cer"]),
+            }
+        )
+
+    # 3. Build chronological life-trajectory links from duplicate_songs.json
+    links: list[dict] = []
+    dup_groups_out: dict[str, dict] = {}
+
+    dup_path = DOCS_ROOT / "duplicate_songs.json"
+    if dup_path.is_file():
+        dup_data = json.loads(dup_path.read_text(encoding="utf-8"))
+        for g in dup_data.get("duplicate_groups", []):
+            gid = g["id"]
+            member_idxs = []
+            seen = set()
+            for entry in g.get("entries", []):
+                rd = entry.get("rel_dir", "")
+                if rd in id_to_idx and id_to_idx[rd] not in seen:
+                    seen.add(id_to_idx[rd])
+                    member_idxs.append(id_to_idx[rd])
+            if len(member_idxs) < 2:
+                continue
+
+            # Sort chronologically: year -> japan before taiwan -> collection order
+            member_idxs.sort(
+                key=lambda idx: (
+                    nodes[idx]["y"],
+                    0 if GALAXY_CONFIG[nodes[idx]["c"]]["region"] == "japan" else 1,
+                    col_order_index.get(nodes[idx]["c"], 999),
+                    idx,
+                )
+            )
+            years = [nodes[idx]["y"] for idx in member_idxs]
+            cols = {nodes[idx]["c"] for idx in member_idxs}
+            span = max(years) - min(years)
+            is_cer_group = all(nodes[idx].get("cer") == 1 for idx in member_idxs)
+
+            dup_groups_out[gid] = {
+                "t": g.get("title", nodes[member_idxs[0]]["t"]),
+                "m": member_idxs,
+                "minY": min(years),
+                "maxY": max(years),
+                "span": span,
+                "cols": len(cols),
+                "cer": 1 if is_cer_group else 0,
+            }
+
+            for idx in member_idxs:
+                nodes[idx]["dg"] = gid
+                nodes[idx]["span"] = span
+                nodes[idx]["cnt"] = len(cols)
+
+            # Chain consecutive occurrences chronologically
+            for a, b in zip(member_idxs, member_idxs[1:]):
+                links.append(
+                    {
+                        "s": a,
+                        "t": b,
+                        "k": "dup",
+                        "g": gid,
+                        "span": span,
+                        "cols": len(cols),
+                    }
+                )
+
+    # 4. Add same_melody (換詞續命) and same_lyrics (重新譜曲) links
+    def add_variant_links(json_filename: str, link_kind: str) -> None:
+        p = DOCS_ROOT / json_filename
+        if not p.is_file():
+            return
+        data = json.loads(p.read_text(encoding="utf-8"))
+        for gi, g in enumerate(data.get("groups", [])):
+            reps = []
+            for ver in g.get("versions", []):
+                occ_idxs = [
+                    id_to_idx[o["rel_dir"]]
+                    for o in ver.get("occurrences", [])
+                    if o.get("rel_dir") in id_to_idx
+                ]
+                if not occ_idxs:
+                    continue
+                occ_idxs.sort(key=lambda idx: (nodes[idx]["y"], idx))
+                reps.append(occ_idxs[0])
+            if len(reps) < 2:
+                continue
+            reps.sort(key=lambda idx: (nodes[idx]["y"], idx))
+            years = [nodes[idx]["y"] for idx in reps]
+            span = max(years) - min(years)
+            for a, b in zip(reps, reps[1:]):
+                if a == b:
+                    continue
+                links.append(
+                    {
+                        "s": a,
+                        "t": b,
+                        "k": link_kind,
+                        "g": f"{link_kind}_{gi}",
+                        "span": span,
+                        "cols": len(reps),
+                    }
+                )
+
+    add_variant_links("same_melody_songs.json", "mel")
+    add_variant_links("same_lyrics_songs.json", "lyr")
+
+    # 5. Compute summary stats (excluding ceremonial by default)
+    non_cer_nodes = [n for n in nodes if not n.get("cer")]
+    non_cer_groups = [g for g in dup_groups_out.values() if not g["cer"] and g["cols"] >= 2]
+    long_lived_20 = [g for g in non_cer_groups if g["span"] >= 20]
+    long_lived_40 = [g for g in non_cer_groups if g["span"] >= 40]
+
+    output = {
+        "canvas": {"width": 3400, "height": 1800},
+        "eras": [
+            {"label": "明治期", "years": "1892–1911", "x1": 80, "x2": 1030},
+            {"label": "大正期", "years": "1912–1926", "x1": 1030, "x2": 1950},
+            {"label": "昭和前期", "years": "1927–1936", "x1": 1950, "x2": 2920},
+            {"label": "戰時・國民學校期", "years": "1937–1945", "x1": 2920, "x2": 3340},
+        ],
+        "spectral": SPECTRAL_CLASSES,
+        "stats": {
+            "totalSongs": len(nodes),
+            "nonCerSongs": len(non_cer_nodes),
+            "cerSongs": len(nodes) - len(non_cer_nodes),
+            "galaxyCount": len(galaxies),
+            "crossTextbookGroups": len(non_cer_groups),
+            "span20Groups": len(long_lived_20),
+            "span40Groups": len(long_lived_40),
+        },
+        "galaxies": galaxies,
+        "nodes": nodes,
+        "links": links,
+        "groups": dup_groups_out,
+    }
+
+    out_path = DOCS_ROOT / "starmap_data.json"
+    out_path.write_text(json.dumps(output, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    size_kb = out_path.stat().st_size / 1024
+    print(
+        f"Wrote {out_path} ({size_kb:.1f} KB): "
+        f"{len(nodes)} songs ({len(non_cer_nodes)} non-ceremonial, {len(nodes) - len(non_cer_nodes)} ceremonial), "
+        f"{len(galaxies)} galaxies, {len(links)} links, "
+        f"{len(non_cer_groups)} cross-textbook groups "
+        f"({len(long_lived_20)} >=20y, {len(long_lived_40)} >=40y)."
+    )
+
+
+if __name__ == "__main__":
+    main()
