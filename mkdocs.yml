@@ -950,6 +950,9 @@ nav:
           - "P217 鄭成功 (鄭成功 - 未完成草稿)": shokacho/vol_10/p217_teiseiko/index.md
           - "P220 琵琶湖": shokacho/vol_10/p220_biwako/index.md
           - "P221 螢狩（捕螢）": shokacho/vol_10/p221_hotarugari/index.md
+      - 附錄（異版對照）:
+          - 總覽: shokacho/vol_appendix/index.md
+          - "01 牛よ牛よ（1922 年版）": shokacho/vol_appendix/01_ushi_yo_ushi_yo_1922/index.md
   - 蕃人ノ音樂（大正十一年至十四年／1922–1925）:
       - 第一集：水社化蕃杵の音と歌謠（張福興採譜）:
           - 總覽: banjin_no_ongaku/vol_01_suisha/index.md

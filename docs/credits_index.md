@@ -4,7 +4,7 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 ---
 # 詞曲作者索引
 
-> 本頁由 `scripts/generate_credits_index.py` 產生；目前掃描 1952 首歌曲、整理 1833 筆作者標註，並自動合併同作者異體字／敬稱（如 `氏`、`君`、括號註記）與跨冊重複收錄曲目。
+> 本頁由 `scripts/generate_credits_index.py` 產生；目前掃描 1953 首歌曲、整理 1835 筆作者標註，並自動合併同作者異體字／敬稱（如 `氏`、`君`、括號註記）與跨冊重複收錄曲目。
 
 ## 作詞者
 
@@ -1093,6 +1093,10 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 ### 關東軍（1 首）
 
 - [亞細亞行進曲](seinen_shokashu_1939/59_ajia_koshinkyoku/index.md)
+
+### 陳英聲（1 首）
+
+- [牛よ牛よ（1922 年版）](shokacho/vol_appendix/01_ushi_yo_ushi_yo_1922/index.md)
 
 ### 陸軍省新聞班（1 首）
 
@@ -2480,9 +2484,9 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 
 - [校歌（第一）](taihoku_koko_kashu_1940/01_koko_kashu_koka_1/index.md)
 
-### 陳英聲（1 首）
+### 陳英聲（1 首，跨冊 2 筆）
 
-- [牛よ牛よ（牛呀牛呀）](shokacho/vol_07/p246_ushi_yo_ushi_yo/index.md)
+- **牛よ牛よ（1922 年版）**（2 冊收錄）：[牛よ牛よ（1922 年版）](shokacho/vol_appendix/01_ushi_yo_ushi_yo_1922/index.md) ／ [牛よ牛よ（牛呀牛呀）](shokacho/vol_07/p246_ushi_yo_ushi_yo/index.md)
 
 ### 陳華堤（1 首，跨冊 4 筆）
 

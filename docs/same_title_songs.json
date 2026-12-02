@@ -1,6 +1,6 @@
 {
-  "total_corpus_songs": 1951,
-  "same_title_group_count": 175,
+  "total_corpus_songs": 1952,
+  "same_title_group_count": 176,
   "groups": [
     {
       "title_key": "いかだかずら",
@@ -5044,6 +5044,38 @@
               "book_label": "《公學校唱歌》第四學年用（昭和12年／1937）",
               "raw_title": "燈臺",
               "year": 1937
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title_key": "うしようしよ",
+      "title": "牛よ牛よ",
+      "versions": [
+        {
+          "id": "single:shokacho/vol_07/p246_ushi_yo_ushi_yo",
+          "year": 1923,
+          "occurrences": [
+            {
+              "rel_dir": "shokacho/vol_07/p246_ushi_yo_ushi_yo",
+              "md_file": "shokacho/vol_07/p246_ushi_yo_ushi_yo/index.md",
+              "book_label": "楊金土手抄《唱歌帖》第 7 冊・VII（2020.006.0843）",
+              "raw_title": "牛よ牛よ（牛呀牛呀）",
+              "year": 1923
+            }
+          ]
+        },
+        {
+          "id": "single:shokacho/vol_appendix/01_ushi_yo_ushi_yo_1922",
+          "year": 1923,
+          "occurrences": [
+            {
+              "rel_dir": "shokacho/vol_appendix/01_ushi_yo_ushi_yo_1922",
+              "md_file": "shokacho/vol_appendix/01_ushi_yo_ushi_yo_1922/index.md",
+              "book_label": "《楊金土手抄唱歌帖》 附錄・相關異版對照譜",
+              "raw_title": "牛よ牛よ（1922 年版）",
+              "year": 1923
             }
           ]
         }
