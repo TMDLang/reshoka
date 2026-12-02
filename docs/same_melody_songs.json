@@ -1,6 +1,6 @@
 {
   "total_corpus_songs": 1951,
-  "same_melody_different_lyrics_group_count": 17,
+  "same_melody_different_lyrics_group_count": 14,
   "groups": [
     {
       "versions": [
@@ -509,45 +509,6 @@
     {
       "versions": [
         {
-          "id": "shokacho/vol_02/p072_piano",
-          "lyrics": "たいしょうようねんしょうかちゃんねるぽんぽんぽんぽんぴあのがぽんぽんいさましくなれよおもしろくなれよぽんぽんぽんぽんぴあのがぽんぽん",
-          "titles": [
-            "ピアノ"
-          ],
-          "year": 1923,
-          "occurrences": [
-            {
-              "rel_dir": "shokacho/vol_02/p072_piano",
-              "md_file": "shokacho/vol_02/p072_piano/index.md",
-              "book_label": "楊金土手抄《唱歌帖》第 2 冊・II（2020.006.0843）",
-              "raw_title": "ピアノ",
-              "year": 1923
-            }
-          ]
-        },
-        {
-          "id": "taisho_yonen_shoka/gappon_987580/1_06_piano",
-          "lyrics": "ぽんぽんぽんぽんぽんぽんぴあのがぽんぽんぽんておたたきゅうたへこえたかくうたへいさましくなれよおもしろくなれよぽんぽんぽんぽんぽんぽんぴあのがぽんぽんぽん",
-          "titles": [
-            "ピアノ"
-          ],
-          "year": 1925,
-          "occurrences": [
-            {
-              "rel_dir": "taisho_yonen_shoka/gappon_987580/1_06_piano",
-              "md_file": "taisho_yonen_shoka/gappon_987580/1_06_piano/index.md",
-              "book_label": "《大正幼年唱歌》 合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580）",
-              "raw_title": "ピアノ",
-              "year": 1925
-            }
-          ]
-        }
-      ],
-      "id": "011_p072_piano"
-    },
-    {
-      "versions": [
-        {
           "id": "shokacho/vol_03/p043_yukedomo",
           "lyrics": "ゆけどもゆけどもみずまたみずかぎりもしらなみそらひたせるうみじもわたらばわたりぬべしいざこげふなびといざこげこげ",
           "titles": [
@@ -582,46 +543,7 @@
           ]
         }
       ],
-      "id": "012_p043_yukedomo"
-    },
-    {
-      "versions": [
-        {
-          "id": "shokacho/vol_07/p235_sanba_no_suzume",
-          "lyrics": "たいしょうようねんしょうかちゃんねるごもんのうへにいちにいさんばおこめのことりさんばのすずめおやどりなけばちゅっちゅっなけばやすずめとくぞちゅっなくぞおやどりと",
-          "titles": [
-            "三羽ノ雀"
-          ],
-          "year": 1923,
-          "occurrences": [
-            {
-              "rel_dir": "shokacho/vol_07/p235_sanba_no_suzume",
-              "md_file": "shokacho/vol_07/p235_sanba_no_suzume/index.md",
-              "book_label": "楊金土手抄《唱歌帖》第 7 冊・VII（2020.006.0843）",
-              "raw_title": "三羽ノ雀（三隻麻雀）",
-              "year": 1923
-            }
-          ]
-        },
-        {
-          "id": "taisho_yonen_shoka/gappon_987580/11_02_sanba_no_suzume",
-          "lyrics": "ごもんのうへにいちはにはさんばおやどりことりさんばのすずめ",
-          "titles": [
-            "三羽の雀"
-          ],
-          "year": 1925,
-          "occurrences": [
-            {
-              "rel_dir": "taisho_yonen_shoka/gappon_987580/11_02_sanba_no_suzume",
-              "md_file": "taisho_yonen_shoka/gappon_987580/11_02_sanba_no_suzume/index.md",
-              "book_label": "《大正幼年唱歌》 合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580）",
-              "raw_title": "三羽の雀",
-              "year": 1925
-            }
-          ]
-        }
-      ],
-      "id": "013_p235_sanba_no_suzume"
+      "id": "011_p043_yukedomo"
     },
     {
       "versions": [
@@ -674,7 +596,7 @@
           ]
         }
       ],
-      "id": "014_11_04_kabin_no_hana"
+      "id": "012_11_04_kabin_no_hana"
     },
     {
       "versions": [
@@ -720,46 +642,7 @@
           ]
         }
       ],
-      "id": "015_1_2_05_yamato_damashii"
-    },
-    {
-      "versions": [
-        {
-          "id": "shintei_jido_shoka/grade_5_2020.006.0847.0005/2_07_tasukebune",
-          "lyrics": "はげしきあめかぜてんちくらくやまなすあらなみたけりくるふみよみよかしこにあはれおぶねしょしのさかひとすくひもとむ",
-          "titles": [
-            "助船"
-          ],
-          "year": 1934,
-          "occurrences": [
-            {
-              "rel_dir": "shintei_jido_shoka/grade_5_2020.006.0847.0005/2_07_tasukebune",
-              "md_file": "shintei_jido_shoka/grade_5_2020.006.0847.0005/2_07_tasukebune/index.md",
-              "book_label": "《新定兒童唱歌》尋常科第五學年用（2020.006.0847.0005）",
-              "raw_title": "助船",
-              "year": 1934
-            }
-          ]
-        },
-        {
-          "id": "kogakko_shoka/grade_5/15_tasukebune",
-          "lyrics": "はげしきあめかぜあめつちくらくいましもしずまんおきのこぶねあれあれこぶねはなみのそこにおくれなひとびといだせたすけぶね",
-          "titles": [
-            "助船"
-          ],
-          "year": 1938,
-          "occurrences": [
-            {
-              "rel_dir": "kogakko_shoka/grade_5/15_tasukebune",
-              "md_file": "kogakko_shoka/grade_5/15_tasukebune/index.md",
-              "book_label": "《公學校唱歌》第五學年用（昭和13年／1938）",
-              "raw_title": "助船",
-              "year": 1938
-            }
-          ]
-        }
-      ],
-      "id": "016_2_07_tasukebune"
+      "id": "013_1_2_05_yamato_damashii"
     },
     {
       "versions": [
@@ -798,7 +681,7 @@
           ]
         }
       ],
-      "id": "017_1_3_05_sakuradamon_gai"
+      "id": "014_1_3_05_sakuradamon_gai"
     }
   ]
 }
