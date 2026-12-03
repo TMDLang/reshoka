@@ -40,6 +40,7 @@ image: shokacho/vol_07/p246_ushi_yo_ushi_yo/P246.jpg
 
 ## 二、深入閱讀
 
+- 🔎 [智慧曲目檢索（支援平片假名與新舊字體互換）](search/index.html){ target="_blank" }
 - 🌌 [歌謠星圖（1892–1945）：跨時代存活歌曲互動視覺化](starmap/index.html){ target="_blank" }
 - 🧭 [資料來源與各冊導覽](sources.md)
 - ⚙️ [內容產生過程](workflow.md)

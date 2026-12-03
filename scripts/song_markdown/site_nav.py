@@ -64,6 +64,7 @@ MKDOCS_CONFIG_HEADER: list[str] = [
     "plugins:",
     "  - search:",
     "      lang:",
+    "        - zh",
     "        - ja",
     "        - en",
     "      separator: '[\\s\\-\\.、，。／（）「」『』【】・]+'",

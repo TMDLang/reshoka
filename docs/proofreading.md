@@ -1,6 +1,6 @@
 # 人工校對進度紀錄（Proofreading Checklist）
 
-本頁追蹤全站 **62 冊、1,951 首**歷史曲目之校對進度（目前已校對 **1,851 / 1,951** 首，完成率 **94.9%**；由 `scripts/generate_proofreading.py` 同步 `.tmd` `evidence:scan_verified` 與既有人工紀錄產生）。
+本頁追蹤全站 **63 冊、1,952 首**歷史曲目之校對進度（目前已校對 **1,852 / 1,952** 首，完成率 **94.9%**；由 `scripts/generate_proofreading.py` 同步 `.tmd` `evidence:scan_verified` 與既有人工紀錄產生）。
 
 ## 校對檢核要點
 
@@ -43,6 +43,7 @@
 | 《楊金土手抄唱歌帖》 | [第 8 冊（VIII・蓬萊唱歌集下）](#shokacho_vol_08) | 17 | 22 | 77% |
 | 《楊金土手抄唱歌帖》 | [第 9 冊（IX・支那曲）](#shokacho_vol_09) | 0 | 4 | 0% |
 | 《楊金土手抄唱歌帖》 | [第 10 冊（X）](#shokacho_vol_10) | 31 | 31 | 100% |
+| 《楊金土手抄唱歌帖》 | [附錄（異版對照）](#shokacho_vol_appendix) | 1 | 1 | 100% |
 | 《蕃人ノ音樂》 | [第一集：水社化蕃杵の音と歌謠（張福興採譜）](#banjin_no_ongaku_vol_01_suisha) | 15 | 15 | 100% |
 | 《蕃人ノ音樂》 | [第二集：アミ族蕃謠歌曲](#banjin_no_ongaku_vol_02_ami) | 14 | 14 | 100% |
 | 《蕃人ノ音樂》 | [第三集：パイワン・ブヌン・タイヤル族蕃謠歌曲](#banjin_no_ongaku_vol_03_paiwan_bunun_tayal) | 16 | 16 | 100% |
@@ -78,7 +79,7 @@
 | 《臺中州下青年團用 青年唱歌集》 | [昭和十四年（全一冊）](#seinen_shokashu_1939) | 89 | 89 | 100% |
 | 《臺北高等學校 歌曲集》 | [昭和十五年（全一冊）](#taihoku_koko_kashu_1940) | 27 | 27 | 100% |
 | 《うたのほん》（唱歌課本） | [下卷（初等科第二學年）](#utanohon_ge_2006.006.0878) | 20 | 20 | 100% |
-| **合計** | **全 62 冊** | **1,851** | **1,951** | **94.9%** |
+| **合計** | **全 63 冊** | **1,852** | **1,952** | **94.9%** |
 
 ---
 
@@ -910,6 +911,10 @@
 - [x] **P217 鄭成功 (鄭成功 - 未完成草稿)**（`G` / `2/4`）— [單曲頁](shokacho/vol_10/p217_teiseiko/index.md) · [主譜 TMD](shokacho/vol_10/p217_teiseiko/teiseiko.tmd) · [伴奏 TMD](shokacho/vol_10/p217_teiseiko/teiseiko_piano.tmd) — AI 複核（`983c4f2ac`）
 - [x] **P220 琵琶湖**（`C` / `4/4`）— [單曲頁](shokacho/vol_10/p220_biwako/index.md) · [主譜 TMD](shokacho/vol_10/p220_biwako/biwako.tmd) · [伴奏 TMD](shokacho/vol_10/p220_biwako/biwako_piano.tmd) — 已對照《小公唱歌教材集》與手稿掃描校對
 - [x] **P221 螢狩（捕螢）**（`F` / `2/4`）— [單曲頁](shokacho/vol_10/p221_hotarugari/index.md) · [主譜 TMD](shokacho/vol_10/p221_hotarugari/hotarugari.tmd) · [伴奏 TMD](shokacho/vol_10/p221_hotarugari/hotarugari_piano.tmd) — 已對照《小公唱歌教材集》與手稿掃描校對
+
+### 附錄・相關異版對照譜（1 / 1 首） {#shokacho_vol_appendix}
+
+- [x] **01 牛よ牛よ（1922 年版）**（`E,` / `4/4`）— [單曲頁](shokacho/vol_appendix/01_ushi_yo_ushi_yo_1922/index.md) · [主譜 TMD](shokacho/vol_appendix/01_ushi_yo_ushi_yo_1922/ushi_yo_ushi_yo_1922.tmd) · [伴奏 TMD](shokacho/vol_appendix/01_ushi_yo_ushi_yo_1922/ushi_yo_ushi_yo_1922_piano.tmd) — scan_verified
 
 ## 《蕃人ノ音樂》
 
@@ -2114,95 +2119,95 @@
 
 ### 臺中州教化聯合會發行・昭和十四年版（國臺圖 0728 117）（89 / 89 首） {#seinen_shokashu_1939}
 
-- [x] **01 君が代**（`C` / `4/4`）— [單曲頁](seinen_shokashu_1939/01_kimigayo/index.md) · [主譜 TMD](seinen_shokashu_1939/01_kimigayo/kimigayo.tmd) — scan_verified
-- [x] **02 金剛石**（`C` / `4/4`）— [單曲頁](seinen_shokashu_1939/02_kongoseki/index.md) · [主譜 TMD](seinen_shokashu_1939/02_kongoseki/kongoseki.tmd) — scan_verified
-- [x] **03 令旨奉答の歌**（`G` / `4/4`）— [單曲頁](seinen_shokashu_1939/03_reishi_hoto_no_uta/index.md) · [主譜 TMD](seinen_shokashu_1939/03_reishi_hoto_no_uta/reishi_hoto_no_uta.tmd) — scan_verified
-- [x] **04 臺中州歌**（`C` / `2/4`）— [單曲頁](seinen_shokashu_1939/04_taichu_shuka/index.md) · [主譜 TMD](seinen_shokashu_1939/04_taichu_shuka/taichu_shuka.tmd) — scan_verified
-- [x] **05 臺中州聯合青年團歌**（`C` / `2/4`）— [單曲頁](seinen_shokashu_1939/05_taichu_shu_rengo_seinendanka/index.md) · [主譜 TMD](seinen_shokashu_1939/05_taichu_shu_rengo_seinendanka/taichu_shu_rengo_seinendanka.tmd) — scan_verified
-- [x] **06 島の總動員**（`A,` / `4/4`）— [單曲頁](seinen_shokashu_1939/06_shima_no_sodoin/index.md) · [主譜 TMD](seinen_shokashu_1939/06_shima_no_sodoin/shima_no_sodoin.tmd) — scan_verified
-- [x] **07 皇軍を讚ふる歌**（`C` / `2/4`）— [單曲頁](seinen_shokashu_1939/07_kogun_o_tatauru_uta/index.md) · [主譜 TMD](seinen_shokashu_1939/07_kogun_o_tatauru_uta/kogun_o_tatauru_uta.tmd) — scan_verified
-- [x] **08 進軍**（`B,` / `4/4`）— [單曲頁](seinen_shokashu_1939/08_shingun/index.md) · [主譜 TMD](seinen_shokashu_1939/08_shingun/shingun.tmd) — scan_verified
-- [x] **09 日本陸軍**（`G` / `4/4`）— [單曲頁](seinen_shokashu_1939/09_nihon_rikugun/index.md) · [主譜 TMD](seinen_shokashu_1939/09_nihon_rikugun/nihon_rikugun.tmd) — scan_verified
-- [x] **10 軍艦旗の歌**（`F` / `2/4`）— [單曲頁](seinen_shokashu_1939/10_gunkanki_no_uta/index.md) · [主譜 TMD](seinen_shokashu_1939/10_gunkanki_no_uta/gunkanki_no_uta.tmd) — scan_verified
-- [x] **11 愛馬進軍歌**（`G` / `2/4`）— [單曲頁](seinen_shokashu_1939/11_aiba_shingunka/index.md) · [主譜 TMD](seinen_shokashu_1939/11_aiba_shingunka/aiba_shingunka.tmd) — scan_verified
-- [x] **12 露營の歌**（`E,` / `2/4`）— [單曲頁](seinen_shokashu_1939/12_roei_no_uta/index.md) · [主譜 TMD](seinen_shokashu_1939/12_roei_no_uta/roei_no_uta.tmd) — scan_verified
-- [x] **13 海ゆかば**（`C` / `4/4`）— [單曲頁](seinen_shokashu_1939/13_umi_yukaba/index.md) · [主譜 TMD](seinen_shokashu_1939/13_umi_yukaba/umi_yukaba.tmd) — scan_verified
-- [x] **14 進軍の曲**（`C` / `2/4`）— [單曲頁](seinen_shokashu_1939/14_shingun_no_kyoku/index.md) · [主譜 TMD](seinen_shokashu_1939/14_shingun_no_kyoku/shingun_no_kyoku.tmd) — scan_verified
-- [x] **15 進軍の歌**（`G` / `2/4`）— [單曲頁](seinen_shokashu_1939/15_shingun_no_uta/index.md) · [主譜 TMD](seinen_shokashu_1939/15_shingun_no_uta/shingun_no_uta.tmd) — scan_verified
-- [x] **16 傷痍の勇士**（`C` / `2/4`）— [單曲頁](seinen_shokashu_1939/16_shoi_no_yushi/index.md) · [主譜 TMD](seinen_shokashu_1939/16_shoi_no_yushi/shoi_no_yushi.tmd) — scan_verified
-- [x] **17 皇軍大捷の歌**（`F` / `2/4`）— [單曲頁](seinen_shokashu_1939/17_kogun_taisho_no_uta/index.md) · [主譜 TMD](seinen_shokashu_1939/17_kogun_taisho_no_uta/kogun_taisho_no_uta.tmd) — scan_verified
-- [x] **18 討匪行**（`G` / `4/4`）— [單曲頁](seinen_shokashu_1939/18_tohiko/index.md) · [主譜 TMD](seinen_shokashu_1939/18_tohiko/tohiko.tmd) — scan_verified
-- [x] **19 軍艦**（`G` / `2/4`）— [單曲頁](seinen_shokashu_1939/19_gunkan/index.md) · [主譜 TMD](seinen_shokashu_1939/19_gunkan/gunkan.tmd) — scan_verified
-- [x] **20 橘中佐**（`C` / `2/4`）— [單曲頁](seinen_shokashu_1939/20_tachibana_chusa/index.md) · [主譜 TMD](seinen_shokashu_1939/20_tachibana_chusa/tachibana_chusa.tmd) — scan_verified
-- [x] **21 つはものの歌**（`F` / `2/4`）— [單曲頁](seinen_shokashu_1939/21_tsuwamono_no_uta/index.md) · [主譜 TMD](seinen_shokashu_1939/21_tsuwamono_no_uta/tsuwamono_no_uta.tmd) — scan_verified
-- [x] **22 陸軍記念日を祝ふ歌**（`C` / `4/4`）— [單曲頁](seinen_shokashu_1939/22_rikugun_kinenbi_o_iwau_uta/index.md) · [主譜 TMD](seinen_shokashu_1939/22_rikugun_kinenbi_o_iwau_uta/rikugun_kinenbi_o_iwau_uta.tmd) — scan_verified
-- [x] **23 海軍記念日の歌**（`F` / `2/4`）— [單曲頁](seinen_shokashu_1939/23_kaigun_kinenbi_no_uta/index.md) · [主譜 TMD](seinen_shokashu_1939/23_kaigun_kinenbi_no_uta/kaigun_kinenbi_no_uta.tmd) — scan_verified
-- [x] **24 爆彈三勇士**（`C` / `2/4`）— [單曲頁](seinen_shokashu_1939/24_bakudan_sanyushi/index.md) · [主譜 TMD](seinen_shokashu_1939/24_bakudan_sanyushi/bakudan_sanyushi.tmd) — scan_verified
-- [x] **25 凱旋**（`G` / `4/4`）— [單曲頁](seinen_shokashu_1939/25_gaisen/index.md) · [主譜 TMD](seinen_shokashu_1939/25_gaisen/gaisen.tmd) — scan_verified
-- [x] **26 大日本青年團歌**（`C` / `4/4`）— [單曲頁](seinen_shokashu_1939/26_dainippon_seinendanka/index.md) · [主譜 TMD](seinen_shokashu_1939/26_dainippon_seinendanka/dainippon_seinendanka.tmd) — scan_verified
-- [x] **27 青年團行進歌**（`A` / `4/4`）— [單曲頁](seinen_shokashu_1939/27_seinendan_koshinka/index.md) · [主譜 TMD](seinen_shokashu_1939/27_seinendan_koshinka/seinendan_koshinka.tmd) — scan_verified
-- [x] **28 青年の歌**（`D` / `4/4`）— [單曲頁](seinen_shokashu_1939/28_seinen_no_uta/index.md) · [主譜 TMD](seinen_shokashu_1939/28_seinen_no_uta/seinen_no_uta.tmd) — scan_verified
-- [x] **29 女子青年團歌**（`G` / `4/4`）— [單曲頁](seinen_shokashu_1939/29_joshi_seinendanka/index.md) · [主譜 TMD](seinen_shokashu_1939/29_joshi_seinendanka/joshi_seinendanka.tmd) — scan_verified
-- [x] **30 貴く生きん**（`C` / `4/4`）— [單曲頁](seinen_shokashu_1939/30_totoku_ikin/index.md) · [主譜 TMD](seinen_shokashu_1939/30_totoku_ikin/totoku_ikin.tmd) — scan_verified
-- [x] **31 修養團歌**（`C` / `2/4`）— [單曲頁](seinen_shokashu_1939/31_shuyodanka/index.md) · [主譜 TMD](seinen_shokashu_1939/31_shuyodanka/shuyodanka.tmd) — scan_verified
-- [x] **32 白百合の賦**（`B,` / `4/4`）— [單曲頁](seinen_shokashu_1939/32_shirayuri_no_fu/index.md) · [主譜 TMD](seinen_shokashu_1939/32_shirayuri_no_fu/shirayuri_no_fu.tmd) — scan_verified
-- [x] **33 打ち込め**（`C` / `2/4`）— [單曲頁](seinen_shokashu_1939/33_uchikome/index.md) · [主譜 TMD](seinen_shokashu_1939/33_uchikome/uchikome.tmd) — scan_verified
-- [x] **34 愉快なスカウト**（`G` / `2/4`）— [單曲頁](seinen_shokashu_1939/34_yukai_na_sukauto/index.md) · [主譜 TMD](seinen_shokashu_1939/34_yukai_na_sukauto/yukai_na_sukauto.tmd) — scan_verified
-- [x] **35 山の唄**（`G` / `4/4`）— [單曲頁](seinen_shokashu_1939/35_yama_no_uta/index.md) · [主譜 TMD](seinen_shokashu_1939/35_yama_no_uta/yama_no_uta.tmd) — scan_verified
-- [x] **36 君國**（`E,` / `4/4`）— [單曲頁](seinen_shokashu_1939/36_kunkoku/index.md) · [主譜 TMD](seinen_shokashu_1939/36_kunkoku/kunkoku.tmd) — scan_verified
-- [x] **37 愛國行進曲**（`G` / `2/4`）— [單曲頁](seinen_shokashu_1939/37_aikoku_koshinkyoku/index.md) · [主譜 TMD](seinen_shokashu_1939/37_aikoku_koshinkyoku/aikoku_koshinkyoku.tmd) — scan_verified
-- [x] **38 紀元二千六百年頌歌**（`C` / `4/4`）— [單曲頁](seinen_shokashu_1939/38_kigen_nisen_roppyakunen_shoka/index.md) · [主譜 TMD](seinen_shokashu_1939/38_kigen_nisen_roppyakunen_shoka/kigen_nisen_roppyakunen_shoka.tmd) — scan_verified
-- [x] **39 國民歌**（`C` / `4/4`）— [單曲頁](seinen_shokashu_1939/39_kokuminka/index.md) · [主譜 TMD](seinen_shokashu_1939/39_kokuminka/kokuminka.tmd) — scan_verified
-- [x] **40 日本國民歌**（`D` / `4/4`）— [單曲頁](seinen_shokashu_1939/40_nihon_kokuminka/index.md) · [主譜 TMD](seinen_shokashu_1939/40_nihon_kokuminka/nihon_kokuminka.tmd) — scan_verified
-- [x] **41 櫻花**（`B,` / `2/4`）— [單曲頁](seinen_shokashu_1939/41_oka/index.md) · [主譜 TMD](seinen_shokashu_1939/41_oka/oka.tmd) — scan_verified
-- [x] **42 臺灣防衛の歌**（`G` / `2/4`）— [單曲頁](seinen_shokashu_1939/42_taiwan_boei_no_uta/index.md) · [主譜 TMD](seinen_shokashu_1939/42_taiwan_boei_no_uta/taiwan_boei_no_uta.tmd) — scan_verified
-- [x] **43 守れ臺灣**（`F` / `4/4`）— [單曲頁](seinen_shokashu_1939/43_mamore_taiwan/index.md) · [主譜 TMD](seinen_shokashu_1939/43_mamore_taiwan/mamore_taiwan.tmd) — scan_verified
-- [x] **44 日の丸行進曲**（`C` / `2/4`）— [單曲頁](seinen_shokashu_1939/44_hinomaru_koshinkyoku/index.md) · [主譜 TMD](seinen_shokashu_1939/44_hinomaru_koshinkyoku/hinomaru_koshinkyoku.tmd) — scan_verified
-- [x] **45 我が日本**（`B,` / `4/4`）— [單曲頁](seinen_shokashu_1939/45_waga_nihon/index.md) · [主譜 TMD](seinen_shokashu_1939/45_waga_nihon/waga_nihon.tmd) — scan_verified
-- [x] **46 大陸行進曲**（`B,` / `2/4`）— [單曲頁](seinen_shokashu_1939/46_tairiku_koshinkyoku/index.md) · [主譜 TMD](seinen_shokashu_1939/46_tairiku_koshinkyoku/tairiku_koshinkyoku.tmd) — scan_verified
-- [x] **47 日章旗の下に**（`B,` / `6/8`）— [單曲頁](seinen_shokashu_1939/47_nisshoki_no_moto_ni/index.md) · [主譜 TMD](seinen_shokashu_1939/47_nisshoki_no_moto_ni/nisshoki_no_moto_ni.tmd) — scan_verified
-- [x] **48 一億の合唱**（`E,` / `4/4`）— [單曲頁](seinen_shokashu_1939/48_ichioku_no_gassho/index.md) · [主譜 TMD](seinen_shokashu_1939/48_ichioku_no_gassho/ichioku_no_gassho.tmd) — scan_verified
-- [x] **49 日の丸音頭**（`G` / `2/2`）— [單曲頁](seinen_shokashu_1939/49_hinomaru_ondo/index.md) · [主譜 TMD](seinen_shokashu_1939/49_hinomaru_ondo/hinomaru_ondo.tmd) — scan_verified
-- [x] **50 父よあなたは強かつた**（`A,` / `6/8`）— [單曲頁](seinen_shokashu_1939/50_chichi_yo_anata_wa_tsuyokatta/index.md) · [主譜 TMD](seinen_shokashu_1939/50_chichi_yo_anata_wa_tsuyokatta/chichi_yo_anata_wa_tsuyokatta.tmd) — scan_verified
-- [x] **51 日本よい國**（`E,` / `2/4`）— [單曲頁](seinen_shokashu_1939/51_nihon_yoi_kuni/index.md) · [主譜 TMD](seinen_shokashu_1939/51_nihon_yoi_kuni/nihon_yoi_kuni.tmd) — scan_verified
-- [x] **52 婦人愛國の歌**（`B,` / `2/4`）— [單曲頁](seinen_shokashu_1939/52_fujin_aikoku_no_uta/index.md) · [主譜 TMD](seinen_shokashu_1939/52_fujin_aikoku_no_uta/fujin_aikoku_no_uta.tmd) — scan_verified
-- [x] **53 伸び行く日本**（`E` / `4/4`）— [單曲頁](seinen_shokashu_1939/53_nobiyuku_nihon/index.md) · [主譜 TMD](seinen_shokashu_1939/53_nobiyuku_nihon/nobiyuku_nihon.tmd) — scan_verified
-- [x] **54 我が國兵士**（`B,` / `2/4`）— [單曲頁](seinen_shokashu_1939/54_wagakuni_heishi/index.md) · [主譜 TMD](seinen_shokashu_1939/54_wagakuni_heishi/wagakuni_heishi.tmd) — scan_verified
-- [x] **55 國旗揭揚の歌**（`G` / `4/4`）— [單曲頁](seinen_shokashu_1939/55_kokki_keiyo_no_uta/index.md) · [主譜 TMD](seinen_shokashu_1939/55_kokki_keiyo_no_uta/kokki_keiyo_no_uta.tmd) — scan_verified
-- [x] **56 我等の國旗**（`G` / `2/4`）— [單曲頁](seinen_shokashu_1939/56_warera_no_kokki/index.md) · [主譜 TMD](seinen_shokashu_1939/56_warera_no_kokki/warera_no_kokki.tmd) — scan_verified
-- [x] **57 皇國日本**（`F` / `4/4`）— [單曲頁](seinen_shokashu_1939/57_kokoku_nihon/index.md) · [主譜 TMD](seinen_shokashu_1939/57_kokoku_nihon/kokoku_nihon.tmd) — scan_verified
-- [x] **58 臺灣行進曲**（`C` / `2/4`）— [單曲頁](seinen_shokashu_1939/58_taiwan_koshinkyoku/index.md) · [主譜 TMD](seinen_shokashu_1939/58_taiwan_koshinkyoku/taiwan_koshinkyoku.tmd) — scan_verified
-- [x] **59 亞細亞行進曲**（`A,` / `4/4`）— [單曲頁](seinen_shokashu_1939/59_ajia_koshinkyoku/index.md) · [主譜 TMD](seinen_shokashu_1939/59_ajia_koshinkyoku/ajia_koshinkyoku.tmd) — scan_verified
-- [x] **60 朝日に匂ふ櫻花**（`C` / `2/4`）— [單曲頁](seinen_shokashu_1939/60_asahi_ni_niou_sakurabana/index.md) · [主譜 TMD](seinen_shokashu_1939/60_asahi_ni_niou_sakurabana/asahi_ni_niou_sakurabana.tmd) — scan_verified
-- [x] **61 若い日本だよ**（`B,` / `4/4`）— [單曲頁](seinen_shokashu_1939/61_wakai_nihon_da_yo/index.md) · [主譜 TMD](seinen_shokashu_1939/61_wakai_nihon_da_yo/wakai_nihon_da_yo.tmd) — scan_verified
-- [x] **62 吾等の日本**（`G` / `4/4`）— [單曲頁](seinen_shokashu_1939/62_warera_no_nihon/index.md) · [主譜 TMD](seinen_shokashu_1939/62_warera_no_nihon/warera_no_nihon.tmd) — scan_verified
-- [x] **63 青春の皇國**（`D` / `4/4`）— [單曲頁](seinen_shokashu_1939/63_seishun_no_kokoku/index.md) · [主譜 TMD](seinen_shokashu_1939/63_seishun_no_kokoku/seishun_no_kokoku.tmd) — scan_verified
-- [x] **64 太平洋行進曲**（`G` / `4/4`）— [單曲頁](seinen_shokashu_1939/64_taiheiyo_koshinkyoku/index.md) · [主譜 TMD](seinen_shokashu_1939/64_taiheiyo_koshinkyoku/taiheiyo_koshinkyoku.tmd) — scan_verified
-- [x] **65 部落振興會の歌**（`G` / `2/4`）— [單曲頁](seinen_shokashu_1939/65_buraku_shinkokai_no_uta/index.md) · [主譜 TMD](seinen_shokashu_1939/65_buraku_shinkokai_no_uta/buraku_shinkokai_no_uta.tmd) — scan_verified
-- [x] **66 鉾ををさめて**（`B,` / `4/4`）— [單曲頁](seinen_shokashu_1939/66_hoko_o_osamete/index.md) · [主譜 TMD](seinen_shokashu_1939/66_hoko_o_osamete/hoko_o_osamete.tmd) — scan_verified
-- [x] **67 子守歌**（`G` / `4/4`）— [單曲頁](seinen_shokashu_1939/67_komoriuta/index.md) · [主譜 TMD](seinen_shokashu_1939/67_komoriuta/komoriuta.tmd) — scan_verified
-- [x] **68 雲雀**（`G` / `2/4`）— [單曲頁](seinen_shokashu_1939/68_hibari/index.md) · [主譜 TMD](seinen_shokashu_1939/68_hibari/hibari.tmd) — scan_verified
-- [x] **69 湖上の月**（`E` / `3/4`）— [單曲頁](seinen_shokashu_1939/69_kojo_no_tsuki/index.md) · [主譜 TMD](seinen_shokashu_1939/69_kojo_no_tsuki/kojo_no_tsuki.tmd) — scan_verified
-- [x] **70 湖上の花**（`C` / `4/4`）— [單曲頁](seinen_shokashu_1939/70_kojo_no_hana/index.md) · [主譜 TMD](seinen_shokashu_1939/70_kojo_no_hana/kojo_no_hana.tmd) — scan_verified
-- [x] **71 ベニスの舟唄**（`B,` / `6/8`）— [單曲頁](seinen_shokashu_1939/71_benisu_no_funauta/index.md) · [主譜 TMD](seinen_shokashu_1939/71_benisu_no_funauta/benisu_no_funauta.tmd) — scan_verified
-- [x] **72 村の道ぶしん**（`F` / `2/4`）— [單曲頁](seinen_shokashu_1939/72_mura_no_michibushin/index.md) · [主譜 TMD](seinen_shokashu_1939/72_mura_no_michibushin/mura_no_michibushin.tmd) — scan_verified
-- [x] **73 月下の營火**（`B,` / `4/4`）— [單曲頁](seinen_shokashu_1939/73_gekka_no_eika/index.md) · [主譜 TMD](seinen_shokashu_1939/73_gekka_no_eika/gekka_no_eika.tmd) — scan_verified
-- [x] **74 乙女の唄**（`C` / `2/4`）— [單曲頁](seinen_shokashu_1939/74_otome_no_uta/index.md) · [主譜 TMD](seinen_shokashu_1939/74_otome_no_uta/otome_no_uta.tmd) — scan_verified
-- [x] **75 呼ぶは地平か**（`C` / `2/2`）— [單曲頁](seinen_shokashu_1939/75_yobu_wa_chihei_ka/index.md) · [主譜 TMD](seinen_shokashu_1939/75_yobu_wa_chihei_ka/yobu_wa_chihei_ka.tmd) — scan_verified
-- [x] **76 平和な村**（`C` / `2/4`）— [單曲頁](seinen_shokashu_1939/76_heiwa_na_mura/index.md) · [主譜 TMD](seinen_shokashu_1939/76_heiwa_na_mura/heiwa_na_mura.tmd) — scan_verified
-- [x] **77 キヤンプの唄**（`C` / `2/4`）— [單曲頁](seinen_shokashu_1939/77_kyanpu_no_uta/index.md) · [主譜 TMD](seinen_shokashu_1939/77_kyanpu_no_uta/kyanpu_no_uta.tmd) — scan_verified
-- [x] **78 野の幸**（`C` / `4/4`）— [單曲頁](seinen_shokashu_1939/78_no_no_sachi/index.md) · [主譜 TMD](seinen_shokashu_1939/78_no_no_sachi/no_no_sachi.tmd) — scan_verified
-- [x] **79 夏の海**（`A` / `4/4`）— [單曲頁](seinen_shokashu_1939/79_natsu_no_umi/index.md) · [主譜 TMD](seinen_shokashu_1939/79_natsu_no_umi/natsu_no_umi.tmd) — scan_verified
-- [x] **80 鍛冶屋さんの唄**（`F` / `4/4`）— [單曲頁](seinen_shokashu_1939/80_kajiyasan_no_uta/index.md) · [主譜 TMD](seinen_shokashu_1939/80_kajiyasan_no_uta/kajiyasan_no_uta.tmd) — scan_verified
-- [x] **81 彌生の空に**（`E` / `6/8`）— [單曲頁](seinen_shokashu_1939/81_yayoi_no_sora_ni/index.md) · [主譜 TMD](seinen_shokashu_1939/81_yayoi_no_sora_ni/yayoi_no_sora_ni.tmd) — scan_verified
-- [x] **82 萬綠の島**（`F` / `4/4`）— [單曲頁](seinen_shokashu_1939/82_banryoku_no_shima/index.md) · [主譜 TMD](seinen_shokashu_1939/82_banryoku_no_shima/banryoku_no_shima.tmd) — scan_verified
-- [x] **83 森の小鳥**（`G` / `2/4`）— [單曲頁](seinen_shokashu_1939/83_mori_no_kotori/index.md) · [主譜 TMD](seinen_shokashu_1939/83_mori_no_kotori/mori_no_kotori.tmd) — scan_verified
-- [x] **84 樂しき農夫**（`F` / `4/4`）— [單曲頁](seinen_shokashu_1939/84_tanoshiki_nofu/index.md) · [主譜 TMD](seinen_shokashu_1939/84_tanoshiki_nofu/tanoshiki_nofu.tmd) — scan_verified
-- [x] **85 埴生の宿**（`E,` / `4/4`）— [單曲頁](seinen_shokashu_1939/85_hanyu_no_yado/index.md) · [主譜 TMD](seinen_shokashu_1939/85_hanyu_no_yado/hanyu_no_yado.tmd) — scan_verified
-- [x] **86 箱根八里**（`C` / `4/4`）— [單曲頁](seinen_shokashu_1939/86_hakone_hachiri/index.md) · [主譜 TMD](seinen_shokashu_1939/86_hakone_hachiri/hakone_hachiri.tmd) — scan_verified
-- [x] **87 星の界**（`F` / `4/4`）— [單曲頁](seinen_shokashu_1939/87_hoshi_no_yo/index.md) · [主譜 TMD](seinen_shokashu_1939/87_hoshi_no_yo/hoshi_no_yo.tmd) — scan_verified
-- [x] **88 稼げ朗らに**（`F` / `4/4`）— [單曲頁](seinen_shokashu_1939/88_kasege_hogaraka_ni/index.md) · [主譜 TMD](seinen_shokashu_1939/88_kasege_hogaraka_ni/kasege_hogaraka_ni.tmd) — scan_verified
-- [x] **89 林投節**（`G` / `2/4`）— [單曲頁](seinen_shokashu_1939/89_rinto_bushi/index.md) · [主譜 TMD](seinen_shokashu_1939/89_rinto_bushi/rinto_bushi.tmd) — scan_verified
+- [x] **01 君が代**（`C` / `4/4`）— [單曲頁](seinen_shokashu_1939/01_kimigayo/index.md) · [主譜 TMD](seinen_shokashu_1939/01_kimigayo/kimigayo.tmd) · [伴奏 TMD](seinen_shokashu_1939/01_kimigayo/kimigayo_piano.tmd) — scan_verified
+- [x] **02 金剛石**（`C` / `4/4`）— [單曲頁](seinen_shokashu_1939/02_kongoseki/index.md) · [主譜 TMD](seinen_shokashu_1939/02_kongoseki/kongoseki.tmd) · [伴奏 TMD](seinen_shokashu_1939/02_kongoseki/kongoseki_piano.tmd) — scan_verified
+- [x] **03 令旨奉答の歌**（`G` / `4/4`）— [單曲頁](seinen_shokashu_1939/03_reishi_hoto_no_uta/index.md) · [主譜 TMD](seinen_shokashu_1939/03_reishi_hoto_no_uta/reishi_hoto_no_uta.tmd) · [伴奏 TMD](seinen_shokashu_1939/03_reishi_hoto_no_uta/reishi_hoto_no_uta_piano.tmd) — scan_verified
+- [x] **04 臺中州歌**（`C` / `2/4`）— [單曲頁](seinen_shokashu_1939/04_taichu_shuka/index.md) · [主譜 TMD](seinen_shokashu_1939/04_taichu_shuka/taichu_shuka.tmd) · [伴奏 TMD](seinen_shokashu_1939/04_taichu_shuka/taichu_shuka_piano.tmd) — scan_verified
+- [x] **05 臺中州聯合青年團歌**（`C` / `2/4`）— [單曲頁](seinen_shokashu_1939/05_taichu_shu_rengo_seinendanka/index.md) · [主譜 TMD](seinen_shokashu_1939/05_taichu_shu_rengo_seinendanka/taichu_shu_rengo_seinendanka.tmd) · [伴奏 TMD](seinen_shokashu_1939/05_taichu_shu_rengo_seinendanka/taichu_shu_rengo_seinendanka_piano.tmd) — scan_verified
+- [x] **06 島の總動員**（`A,` / `4/4`）— [單曲頁](seinen_shokashu_1939/06_shima_no_sodoin/index.md) · [主譜 TMD](seinen_shokashu_1939/06_shima_no_sodoin/shima_no_sodoin.tmd) · [伴奏 TMD](seinen_shokashu_1939/06_shima_no_sodoin/shima_no_sodoin_piano.tmd) — scan_verified
+- [x] **07 皇軍を讚ふる歌**（`C` / `2/4`）— [單曲頁](seinen_shokashu_1939/07_kogun_o_tatauru_uta/index.md) · [主譜 TMD](seinen_shokashu_1939/07_kogun_o_tatauru_uta/kogun_o_tatauru_uta.tmd) · [伴奏 TMD](seinen_shokashu_1939/07_kogun_o_tatauru_uta/kogun_o_tatauru_uta_piano.tmd) — scan_verified
+- [x] **08 進軍**（`B,` / `4/4`）— [單曲頁](seinen_shokashu_1939/08_shingun/index.md) · [主譜 TMD](seinen_shokashu_1939/08_shingun/shingun.tmd) · [伴奏 TMD](seinen_shokashu_1939/08_shingun/shingun_piano.tmd) — scan_verified
+- [x] **09 日本陸軍**（`G` / `4/4`）— [單曲頁](seinen_shokashu_1939/09_nihon_rikugun/index.md) · [主譜 TMD](seinen_shokashu_1939/09_nihon_rikugun/nihon_rikugun.tmd) · [伴奏 TMD](seinen_shokashu_1939/09_nihon_rikugun/nihon_rikugun_piano.tmd) — scan_verified
+- [x] **10 軍艦旗の歌**（`F` / `2/4`）— [單曲頁](seinen_shokashu_1939/10_gunkanki_no_uta/index.md) · [主譜 TMD](seinen_shokashu_1939/10_gunkanki_no_uta/gunkanki_no_uta.tmd) · [伴奏 TMD](seinen_shokashu_1939/10_gunkanki_no_uta/gunkanki_no_uta_piano.tmd) — scan_verified
+- [x] **11 愛馬進軍歌**（`G` / `2/4`）— [單曲頁](seinen_shokashu_1939/11_aiba_shingunka/index.md) · [主譜 TMD](seinen_shokashu_1939/11_aiba_shingunka/aiba_shingunka.tmd) · [伴奏 TMD](seinen_shokashu_1939/11_aiba_shingunka/aiba_shingunka_piano.tmd) — scan_verified
+- [x] **12 露營の歌**（`E,` / `2/4`）— [單曲頁](seinen_shokashu_1939/12_roei_no_uta/index.md) · [主譜 TMD](seinen_shokashu_1939/12_roei_no_uta/roei_no_uta.tmd) · [伴奏 TMD](seinen_shokashu_1939/12_roei_no_uta/roei_no_uta_piano.tmd) — scan_verified
+- [x] **13 海ゆかば**（`C` / `4/4`）— [單曲頁](seinen_shokashu_1939/13_umi_yukaba/index.md) · [主譜 TMD](seinen_shokashu_1939/13_umi_yukaba/umi_yukaba.tmd) · [伴奏 TMD](seinen_shokashu_1939/13_umi_yukaba/umi_yukaba_piano.tmd) — scan_verified
+- [x] **14 進軍の曲**（`C` / `2/4`）— [單曲頁](seinen_shokashu_1939/14_shingun_no_kyoku/index.md) · [主譜 TMD](seinen_shokashu_1939/14_shingun_no_kyoku/shingun_no_kyoku.tmd) · [伴奏 TMD](seinen_shokashu_1939/14_shingun_no_kyoku/shingun_no_kyoku_piano.tmd) — scan_verified
+- [x] **15 進軍の歌**（`G` / `2/4`）— [單曲頁](seinen_shokashu_1939/15_shingun_no_uta/index.md) · [主譜 TMD](seinen_shokashu_1939/15_shingun_no_uta/shingun_no_uta.tmd) · [伴奏 TMD](seinen_shokashu_1939/15_shingun_no_uta/shingun_no_uta_piano.tmd) — scan_verified
+- [x] **16 傷痍の勇士**（`C` / `2/4`）— [單曲頁](seinen_shokashu_1939/16_shoi_no_yushi/index.md) · [主譜 TMD](seinen_shokashu_1939/16_shoi_no_yushi/shoi_no_yushi.tmd) · [伴奏 TMD](seinen_shokashu_1939/16_shoi_no_yushi/shoi_no_yushi_piano.tmd) — scan_verified
+- [x] **17 皇軍大捷の歌**（`F` / `2/4`）— [單曲頁](seinen_shokashu_1939/17_kogun_taisho_no_uta/index.md) · [主譜 TMD](seinen_shokashu_1939/17_kogun_taisho_no_uta/kogun_taisho_no_uta.tmd) · [伴奏 TMD](seinen_shokashu_1939/17_kogun_taisho_no_uta/kogun_taisho_no_uta_piano.tmd) — scan_verified
+- [x] **18 討匪行**（`G` / `4/4`）— [單曲頁](seinen_shokashu_1939/18_tohiko/index.md) · [主譜 TMD](seinen_shokashu_1939/18_tohiko/tohiko.tmd) · [伴奏 TMD](seinen_shokashu_1939/18_tohiko/tohiko_piano.tmd) — scan_verified
+- [x] **19 軍艦**（`G` / `2/4`）— [單曲頁](seinen_shokashu_1939/19_gunkan/index.md) · [主譜 TMD](seinen_shokashu_1939/19_gunkan/gunkan.tmd) · [伴奏 TMD](seinen_shokashu_1939/19_gunkan/gunkan_piano.tmd) — scan_verified
+- [x] **20 橘中佐**（`C` / `2/4`）— [單曲頁](seinen_shokashu_1939/20_tachibana_chusa/index.md) · [主譜 TMD](seinen_shokashu_1939/20_tachibana_chusa/tachibana_chusa.tmd) · [伴奏 TMD](seinen_shokashu_1939/20_tachibana_chusa/tachibana_chusa_piano.tmd) — scan_verified
+- [x] **21 つはものの歌**（`F` / `2/4`）— [單曲頁](seinen_shokashu_1939/21_tsuwamono_no_uta/index.md) · [主譜 TMD](seinen_shokashu_1939/21_tsuwamono_no_uta/tsuwamono_no_uta.tmd) · [伴奏 TMD](seinen_shokashu_1939/21_tsuwamono_no_uta/tsuwamono_no_uta_piano.tmd) — scan_verified
+- [x] **22 陸軍記念日を祝ふ歌**（`C` / `4/4`）— [單曲頁](seinen_shokashu_1939/22_rikugun_kinenbi_o_iwau_uta/index.md) · [主譜 TMD](seinen_shokashu_1939/22_rikugun_kinenbi_o_iwau_uta/rikugun_kinenbi_o_iwau_uta.tmd) · [伴奏 TMD](seinen_shokashu_1939/22_rikugun_kinenbi_o_iwau_uta/rikugun_kinenbi_o_iwau_uta_piano.tmd) — scan_verified
+- [x] **23 海軍記念日の歌**（`F` / `2/4`）— [單曲頁](seinen_shokashu_1939/23_kaigun_kinenbi_no_uta/index.md) · [主譜 TMD](seinen_shokashu_1939/23_kaigun_kinenbi_no_uta/kaigun_kinenbi_no_uta.tmd) · [伴奏 TMD](seinen_shokashu_1939/23_kaigun_kinenbi_no_uta/kaigun_kinenbi_no_uta_piano.tmd) — scan_verified
+- [x] **24 爆彈三勇士**（`C` / `2/4`）— [單曲頁](seinen_shokashu_1939/24_bakudan_sanyushi/index.md) · [主譜 TMD](seinen_shokashu_1939/24_bakudan_sanyushi/bakudan_sanyushi.tmd) · [伴奏 TMD](seinen_shokashu_1939/24_bakudan_sanyushi/bakudan_sanyushi_piano.tmd) — scan_verified
+- [x] **25 凱旋**（`G` / `4/4`）— [單曲頁](seinen_shokashu_1939/25_gaisen/index.md) · [主譜 TMD](seinen_shokashu_1939/25_gaisen/gaisen.tmd) · [伴奏 TMD](seinen_shokashu_1939/25_gaisen/gaisen_piano.tmd) — scan_verified
+- [x] **26 大日本青年團歌**（`C` / `4/4`）— [單曲頁](seinen_shokashu_1939/26_dainippon_seinendanka/index.md) · [主譜 TMD](seinen_shokashu_1939/26_dainippon_seinendanka/dainippon_seinendanka.tmd) · [伴奏 TMD](seinen_shokashu_1939/26_dainippon_seinendanka/dainippon_seinendanka_piano.tmd) — scan_verified
+- [x] **27 青年團行進歌**（`A` / `4/4`）— [單曲頁](seinen_shokashu_1939/27_seinendan_koshinka/index.md) · [主譜 TMD](seinen_shokashu_1939/27_seinendan_koshinka/seinendan_koshinka.tmd) · [伴奏 TMD](seinen_shokashu_1939/27_seinendan_koshinka/seinendan_koshinka_piano.tmd) — scan_verified
+- [x] **28 青年の歌**（`D` / `4/4`）— [單曲頁](seinen_shokashu_1939/28_seinen_no_uta/index.md) · [主譜 TMD](seinen_shokashu_1939/28_seinen_no_uta/seinen_no_uta.tmd) · [伴奏 TMD](seinen_shokashu_1939/28_seinen_no_uta/seinen_no_uta_piano.tmd) — scan_verified
+- [x] **29 女子青年團歌**（`G` / `4/4`）— [單曲頁](seinen_shokashu_1939/29_joshi_seinendanka/index.md) · [主譜 TMD](seinen_shokashu_1939/29_joshi_seinendanka/joshi_seinendanka.tmd) · [伴奏 TMD](seinen_shokashu_1939/29_joshi_seinendanka/joshi_seinendanka_piano.tmd) — scan_verified
+- [x] **30 貴く生きん**（`C` / `4/4`）— [單曲頁](seinen_shokashu_1939/30_totoku_ikin/index.md) · [主譜 TMD](seinen_shokashu_1939/30_totoku_ikin/totoku_ikin.tmd) · [伴奏 TMD](seinen_shokashu_1939/30_totoku_ikin/totoku_ikin_piano.tmd) — scan_verified
+- [x] **31 修養團歌**（`C` / `2/4`）— [單曲頁](seinen_shokashu_1939/31_shuyodanka/index.md) · [主譜 TMD](seinen_shokashu_1939/31_shuyodanka/shuyodanka.tmd) · [伴奏 TMD](seinen_shokashu_1939/31_shuyodanka/shuyodanka_piano.tmd) — scan_verified
+- [x] **32 白百合の賦**（`B,` / `4/4`）— [單曲頁](seinen_shokashu_1939/32_shirayuri_no_fu/index.md) · [主譜 TMD](seinen_shokashu_1939/32_shirayuri_no_fu/shirayuri_no_fu.tmd) · [伴奏 TMD](seinen_shokashu_1939/32_shirayuri_no_fu/shirayuri_no_fu_piano.tmd) — scan_verified
+- [x] **33 打ち込め**（`C` / `2/4`）— [單曲頁](seinen_shokashu_1939/33_uchikome/index.md) · [主譜 TMD](seinen_shokashu_1939/33_uchikome/uchikome.tmd) · [伴奏 TMD](seinen_shokashu_1939/33_uchikome/uchikome_piano.tmd) — scan_verified
+- [x] **34 愉快なスカウト**（`G` / `2/4`）— [單曲頁](seinen_shokashu_1939/34_yukai_na_sukauto/index.md) · [主譜 TMD](seinen_shokashu_1939/34_yukai_na_sukauto/yukai_na_sukauto.tmd) · [伴奏 TMD](seinen_shokashu_1939/34_yukai_na_sukauto/yukai_na_sukauto_piano.tmd) — scan_verified
+- [x] **35 山の唄**（`G` / `4/4`）— [單曲頁](seinen_shokashu_1939/35_yama_no_uta/index.md) · [主譜 TMD](seinen_shokashu_1939/35_yama_no_uta/yama_no_uta.tmd) · [伴奏 TMD](seinen_shokashu_1939/35_yama_no_uta/yama_no_uta_piano.tmd) — scan_verified
+- [x] **36 君國**（`E,` / `4/4`）— [單曲頁](seinen_shokashu_1939/36_kunkoku/index.md) · [主譜 TMD](seinen_shokashu_1939/36_kunkoku/kunkoku.tmd) · [伴奏 TMD](seinen_shokashu_1939/36_kunkoku/kunkoku_piano.tmd) — scan_verified
+- [x] **37 愛國行進曲**（`G` / `2/4`）— [單曲頁](seinen_shokashu_1939/37_aikoku_koshinkyoku/index.md) · [主譜 TMD](seinen_shokashu_1939/37_aikoku_koshinkyoku/aikoku_koshinkyoku.tmd) · [伴奏 TMD](seinen_shokashu_1939/37_aikoku_koshinkyoku/aikoku_koshinkyoku_piano.tmd) — scan_verified
+- [x] **38 紀元二千六百年頌歌**（`C` / `4/4`）— [單曲頁](seinen_shokashu_1939/38_kigen_nisen_roppyakunen_shoka/index.md) · [主譜 TMD](seinen_shokashu_1939/38_kigen_nisen_roppyakunen_shoka/kigen_nisen_roppyakunen_shoka.tmd) · [伴奏 TMD](seinen_shokashu_1939/38_kigen_nisen_roppyakunen_shoka/kigen_nisen_roppyakunen_shoka_piano.tmd) — scan_verified
+- [x] **39 國民歌**（`C` / `4/4`）— [單曲頁](seinen_shokashu_1939/39_kokuminka/index.md) · [主譜 TMD](seinen_shokashu_1939/39_kokuminka/kokuminka.tmd) · [伴奏 TMD](seinen_shokashu_1939/39_kokuminka/kokuminka_piano.tmd) — scan_verified
+- [x] **40 日本國民歌**（`D` / `4/4`）— [單曲頁](seinen_shokashu_1939/40_nihon_kokuminka/index.md) · [主譜 TMD](seinen_shokashu_1939/40_nihon_kokuminka/nihon_kokuminka.tmd) · [伴奏 TMD](seinen_shokashu_1939/40_nihon_kokuminka/nihon_kokuminka_piano.tmd) — scan_verified
+- [x] **41 櫻花**（`B,` / `2/4`）— [單曲頁](seinen_shokashu_1939/41_oka/index.md) · [主譜 TMD](seinen_shokashu_1939/41_oka/oka.tmd) · [伴奏 TMD](seinen_shokashu_1939/41_oka/oka_piano.tmd) — scan_verified
+- [x] **42 臺灣防衛の歌**（`G` / `2/4`）— [單曲頁](seinen_shokashu_1939/42_taiwan_boei_no_uta/index.md) · [主譜 TMD](seinen_shokashu_1939/42_taiwan_boei_no_uta/taiwan_boei_no_uta.tmd) · [伴奏 TMD](seinen_shokashu_1939/42_taiwan_boei_no_uta/taiwan_boei_no_uta_piano.tmd) — scan_verified
+- [x] **43 守れ臺灣**（`F` / `4/4`）— [單曲頁](seinen_shokashu_1939/43_mamore_taiwan/index.md) · [主譜 TMD](seinen_shokashu_1939/43_mamore_taiwan/mamore_taiwan.tmd) · [伴奏 TMD](seinen_shokashu_1939/43_mamore_taiwan/mamore_taiwan_piano.tmd) — scan_verified
+- [x] **44 日の丸行進曲**（`C` / `2/4`）— [單曲頁](seinen_shokashu_1939/44_hinomaru_koshinkyoku/index.md) · [主譜 TMD](seinen_shokashu_1939/44_hinomaru_koshinkyoku/hinomaru_koshinkyoku.tmd) · [伴奏 TMD](seinen_shokashu_1939/44_hinomaru_koshinkyoku/hinomaru_koshinkyoku_piano.tmd) — scan_verified
+- [x] **45 我が日本**（`B,` / `4/4`）— [單曲頁](seinen_shokashu_1939/45_waga_nihon/index.md) · [主譜 TMD](seinen_shokashu_1939/45_waga_nihon/waga_nihon.tmd) · [伴奏 TMD](seinen_shokashu_1939/45_waga_nihon/waga_nihon_piano.tmd) — scan_verified
+- [x] **46 大陸行進曲**（`B,` / `2/4`）— [單曲頁](seinen_shokashu_1939/46_tairiku_koshinkyoku/index.md) · [主譜 TMD](seinen_shokashu_1939/46_tairiku_koshinkyoku/tairiku_koshinkyoku.tmd) · [伴奏 TMD](seinen_shokashu_1939/46_tairiku_koshinkyoku/tairiku_koshinkyoku_piano.tmd) — scan_verified
+- [x] **47 日章旗の下に**（`B,` / `6/8`）— [單曲頁](seinen_shokashu_1939/47_nisshoki_no_moto_ni/index.md) · [主譜 TMD](seinen_shokashu_1939/47_nisshoki_no_moto_ni/nisshoki_no_moto_ni.tmd) · [伴奏 TMD](seinen_shokashu_1939/47_nisshoki_no_moto_ni/nisshoki_no_moto_ni_piano.tmd) — scan_verified
+- [x] **48 一億の合唱**（`E,` / `4/4`）— [單曲頁](seinen_shokashu_1939/48_ichioku_no_gassho/index.md) · [主譜 TMD](seinen_shokashu_1939/48_ichioku_no_gassho/ichioku_no_gassho.tmd) · [伴奏 TMD](seinen_shokashu_1939/48_ichioku_no_gassho/ichioku_no_gassho_piano.tmd) — scan_verified
+- [x] **49 日の丸音頭**（`G` / `2/2`）— [單曲頁](seinen_shokashu_1939/49_hinomaru_ondo/index.md) · [主譜 TMD](seinen_shokashu_1939/49_hinomaru_ondo/hinomaru_ondo.tmd) · [伴奏 TMD](seinen_shokashu_1939/49_hinomaru_ondo/hinomaru_ondo_piano.tmd) — scan_verified
+- [x] **50 父よあなたは強かつた**（`A,` / `6/8`）— [單曲頁](seinen_shokashu_1939/50_chichi_yo_anata_wa_tsuyokatta/index.md) · [主譜 TMD](seinen_shokashu_1939/50_chichi_yo_anata_wa_tsuyokatta/chichi_yo_anata_wa_tsuyokatta.tmd) · [伴奏 TMD](seinen_shokashu_1939/50_chichi_yo_anata_wa_tsuyokatta/chichi_yo_anata_wa_tsuyokatta_piano.tmd) — scan_verified
+- [x] **51 日本よい國**（`E,` / `2/4`）— [單曲頁](seinen_shokashu_1939/51_nihon_yoi_kuni/index.md) · [主譜 TMD](seinen_shokashu_1939/51_nihon_yoi_kuni/nihon_yoi_kuni.tmd) · [伴奏 TMD](seinen_shokashu_1939/51_nihon_yoi_kuni/nihon_yoi_kuni_piano.tmd) — scan_verified
+- [x] **52 婦人愛國の歌**（`B,` / `2/4`）— [單曲頁](seinen_shokashu_1939/52_fujin_aikoku_no_uta/index.md) · [主譜 TMD](seinen_shokashu_1939/52_fujin_aikoku_no_uta/fujin_aikoku_no_uta.tmd) · [伴奏 TMD](seinen_shokashu_1939/52_fujin_aikoku_no_uta/fujin_aikoku_no_uta_piano.tmd) — scan_verified
+- [x] **53 伸び行く日本**（`E` / `4/4`）— [單曲頁](seinen_shokashu_1939/53_nobiyuku_nihon/index.md) · [主譜 TMD](seinen_shokashu_1939/53_nobiyuku_nihon/nobiyuku_nihon.tmd) · [伴奏 TMD](seinen_shokashu_1939/53_nobiyuku_nihon/nobiyuku_nihon_piano.tmd) — scan_verified
+- [x] **54 我が國兵士**（`B,` / `2/4`）— [單曲頁](seinen_shokashu_1939/54_wagakuni_heishi/index.md) · [主譜 TMD](seinen_shokashu_1939/54_wagakuni_heishi/wagakuni_heishi.tmd) · [伴奏 TMD](seinen_shokashu_1939/54_wagakuni_heishi/wagakuni_heishi_piano.tmd) — scan_verified
+- [x] **55 國旗揭揚の歌**（`G` / `4/4`）— [單曲頁](seinen_shokashu_1939/55_kokki_keiyo_no_uta/index.md) · [主譜 TMD](seinen_shokashu_1939/55_kokki_keiyo_no_uta/kokki_keiyo_no_uta.tmd) · [伴奏 TMD](seinen_shokashu_1939/55_kokki_keiyo_no_uta/kokki_keiyo_no_uta_piano.tmd) — scan_verified
+- [x] **56 我等の國旗**（`G` / `2/4`）— [單曲頁](seinen_shokashu_1939/56_warera_no_kokki/index.md) · [主譜 TMD](seinen_shokashu_1939/56_warera_no_kokki/warera_no_kokki.tmd) · [伴奏 TMD](seinen_shokashu_1939/56_warera_no_kokki/warera_no_kokki_piano.tmd) — scan_verified
+- [x] **57 皇國日本**（`F` / `4/4`）— [單曲頁](seinen_shokashu_1939/57_kokoku_nihon/index.md) · [主譜 TMD](seinen_shokashu_1939/57_kokoku_nihon/kokoku_nihon.tmd) · [伴奏 TMD](seinen_shokashu_1939/57_kokoku_nihon/kokoku_nihon_piano.tmd) — scan_verified
+- [x] **58 臺灣行進曲**（`C` / `2/4`）— [單曲頁](seinen_shokashu_1939/58_taiwan_koshinkyoku/index.md) · [主譜 TMD](seinen_shokashu_1939/58_taiwan_koshinkyoku/taiwan_koshinkyoku.tmd) · [伴奏 TMD](seinen_shokashu_1939/58_taiwan_koshinkyoku/taiwan_koshinkyoku_piano.tmd) — scan_verified
+- [x] **59 亞細亞行進曲**（`A,` / `4/4`）— [單曲頁](seinen_shokashu_1939/59_ajia_koshinkyoku/index.md) · [主譜 TMD](seinen_shokashu_1939/59_ajia_koshinkyoku/ajia_koshinkyoku.tmd) · [伴奏 TMD](seinen_shokashu_1939/59_ajia_koshinkyoku/ajia_koshinkyoku_piano.tmd) — scan_verified
+- [x] **60 朝日に匂ふ櫻花**（`C` / `2/4`）— [單曲頁](seinen_shokashu_1939/60_asahi_ni_niou_sakurabana/index.md) · [主譜 TMD](seinen_shokashu_1939/60_asahi_ni_niou_sakurabana/asahi_ni_niou_sakurabana.tmd) · [伴奏 TMD](seinen_shokashu_1939/60_asahi_ni_niou_sakurabana/asahi_ni_niou_sakurabana_piano.tmd) — scan_verified
+- [x] **61 若い日本だよ**（`B,` / `4/4`）— [單曲頁](seinen_shokashu_1939/61_wakai_nihon_da_yo/index.md) · [主譜 TMD](seinen_shokashu_1939/61_wakai_nihon_da_yo/wakai_nihon_da_yo.tmd) · [伴奏 TMD](seinen_shokashu_1939/61_wakai_nihon_da_yo/wakai_nihon_da_yo_piano.tmd) — scan_verified
+- [x] **62 吾等の日本**（`G` / `4/4`）— [單曲頁](seinen_shokashu_1939/62_warera_no_nihon/index.md) · [主譜 TMD](seinen_shokashu_1939/62_warera_no_nihon/warera_no_nihon.tmd) · [伴奏 TMD](seinen_shokashu_1939/62_warera_no_nihon/warera_no_nihon_piano.tmd) — scan_verified
+- [x] **63 青春の皇國**（`D` / `4/4`）— [單曲頁](seinen_shokashu_1939/63_seishun_no_kokoku/index.md) · [主譜 TMD](seinen_shokashu_1939/63_seishun_no_kokoku/seishun_no_kokoku.tmd) · [伴奏 TMD](seinen_shokashu_1939/63_seishun_no_kokoku/seishun_no_kokoku_piano.tmd) — scan_verified
+- [x] **64 太平洋行進曲**（`G` / `4/4`）— [單曲頁](seinen_shokashu_1939/64_taiheiyo_koshinkyoku/index.md) · [主譜 TMD](seinen_shokashu_1939/64_taiheiyo_koshinkyoku/taiheiyo_koshinkyoku.tmd) · [伴奏 TMD](seinen_shokashu_1939/64_taiheiyo_koshinkyoku/taiheiyo_koshinkyoku_piano.tmd) — scan_verified
+- [x] **65 部落振興會の歌**（`G` / `2/4`）— [單曲頁](seinen_shokashu_1939/65_buraku_shinkokai_no_uta/index.md) · [主譜 TMD](seinen_shokashu_1939/65_buraku_shinkokai_no_uta/buraku_shinkokai_no_uta.tmd) · [伴奏 TMD](seinen_shokashu_1939/65_buraku_shinkokai_no_uta/buraku_shinkokai_no_uta_piano.tmd) — scan_verified
+- [x] **66 鉾ををさめて**（`B,` / `4/4`）— [單曲頁](seinen_shokashu_1939/66_hoko_o_osamete/index.md) · [主譜 TMD](seinen_shokashu_1939/66_hoko_o_osamete/hoko_o_osamete.tmd) · [伴奏 TMD](seinen_shokashu_1939/66_hoko_o_osamete/hoko_o_osamete_piano.tmd) — scan_verified
+- [x] **67 子守歌**（`G` / `4/4`）— [單曲頁](seinen_shokashu_1939/67_komoriuta/index.md) · [主譜 TMD](seinen_shokashu_1939/67_komoriuta/komoriuta.tmd) · [伴奏 TMD](seinen_shokashu_1939/67_komoriuta/komoriuta_piano.tmd) — scan_verified
+- [x] **68 雲雀**（`G` / `2/4`）— [單曲頁](seinen_shokashu_1939/68_hibari/index.md) · [主譜 TMD](seinen_shokashu_1939/68_hibari/hibari.tmd) · [伴奏 TMD](seinen_shokashu_1939/68_hibari/hibari_piano.tmd) — scan_verified
+- [x] **69 湖上の月**（`E` / `3/4`）— [單曲頁](seinen_shokashu_1939/69_kojo_no_tsuki/index.md) · [主譜 TMD](seinen_shokashu_1939/69_kojo_no_tsuki/kojo_no_tsuki.tmd) · [伴奏 TMD](seinen_shokashu_1939/69_kojo_no_tsuki/kojo_no_tsuki_piano.tmd) — scan_verified
+- [x] **70 湖上の花**（`C` / `4/4`）— [單曲頁](seinen_shokashu_1939/70_kojo_no_hana/index.md) · [主譜 TMD](seinen_shokashu_1939/70_kojo_no_hana/kojo_no_hana.tmd) · [伴奏 TMD](seinen_shokashu_1939/70_kojo_no_hana/kojo_no_hana_piano.tmd) — scan_verified
+- [x] **71 ベニスの舟唄**（`B,` / `6/8`）— [單曲頁](seinen_shokashu_1939/71_benisu_no_funauta/index.md) · [主譜 TMD](seinen_shokashu_1939/71_benisu_no_funauta/benisu_no_funauta.tmd) · [伴奏 TMD](seinen_shokashu_1939/71_benisu_no_funauta/benisu_no_funauta_piano.tmd) — scan_verified
+- [x] **72 村の道ぶしん**（`F` / `2/4`）— [單曲頁](seinen_shokashu_1939/72_mura_no_michibushin/index.md) · [主譜 TMD](seinen_shokashu_1939/72_mura_no_michibushin/mura_no_michibushin.tmd) · [伴奏 TMD](seinen_shokashu_1939/72_mura_no_michibushin/mura_no_michibushin_piano.tmd) — scan_verified
+- [x] **73 月下の營火**（`B,` / `4/4`）— [單曲頁](seinen_shokashu_1939/73_gekka_no_eika/index.md) · [主譜 TMD](seinen_shokashu_1939/73_gekka_no_eika/gekka_no_eika.tmd) · [伴奏 TMD](seinen_shokashu_1939/73_gekka_no_eika/gekka_no_eika_piano.tmd) — scan_verified
+- [x] **74 乙女の唄**（`C` / `2/4`）— [單曲頁](seinen_shokashu_1939/74_otome_no_uta/index.md) · [主譜 TMD](seinen_shokashu_1939/74_otome_no_uta/otome_no_uta.tmd) · [伴奏 TMD](seinen_shokashu_1939/74_otome_no_uta/otome_no_uta_piano.tmd) — scan_verified
+- [x] **75 呼ぶは地平か**（`C` / `2/2`）— [單曲頁](seinen_shokashu_1939/75_yobu_wa_chihei_ka/index.md) · [主譜 TMD](seinen_shokashu_1939/75_yobu_wa_chihei_ka/yobu_wa_chihei_ka.tmd) · [伴奏 TMD](seinen_shokashu_1939/75_yobu_wa_chihei_ka/yobu_wa_chihei_ka_piano.tmd) — scan_verified
+- [x] **76 平和な村**（`C` / `2/4`）— [單曲頁](seinen_shokashu_1939/76_heiwa_na_mura/index.md) · [主譜 TMD](seinen_shokashu_1939/76_heiwa_na_mura/heiwa_na_mura.tmd) · [伴奏 TMD](seinen_shokashu_1939/76_heiwa_na_mura/heiwa_na_mura_piano.tmd) — scan_verified
+- [x] **77 キヤンプの唄**（`C` / `2/4`）— [單曲頁](seinen_shokashu_1939/77_kyanpu_no_uta/index.md) · [主譜 TMD](seinen_shokashu_1939/77_kyanpu_no_uta/kyanpu_no_uta.tmd) · [伴奏 TMD](seinen_shokashu_1939/77_kyanpu_no_uta/kyanpu_no_uta_piano.tmd) — scan_verified
+- [x] **78 野の幸**（`C` / `4/4`）— [單曲頁](seinen_shokashu_1939/78_no_no_sachi/index.md) · [主譜 TMD](seinen_shokashu_1939/78_no_no_sachi/no_no_sachi.tmd) · [伴奏 TMD](seinen_shokashu_1939/78_no_no_sachi/no_no_sachi_piano.tmd) — scan_verified
+- [x] **79 夏の海**（`A` / `4/4`）— [單曲頁](seinen_shokashu_1939/79_natsu_no_umi/index.md) · [主譜 TMD](seinen_shokashu_1939/79_natsu_no_umi/natsu_no_umi.tmd) · [伴奏 TMD](seinen_shokashu_1939/79_natsu_no_umi/natsu_no_umi_piano.tmd) — scan_verified
+- [x] **80 鍛冶屋さんの唄**（`F` / `4/4`）— [單曲頁](seinen_shokashu_1939/80_kajiyasan_no_uta/index.md) · [主譜 TMD](seinen_shokashu_1939/80_kajiyasan_no_uta/kajiyasan_no_uta.tmd) · [伴奏 TMD](seinen_shokashu_1939/80_kajiyasan_no_uta/kajiyasan_no_uta_piano.tmd) — scan_verified
+- [x] **81 彌生の空に**（`E` / `6/8`）— [單曲頁](seinen_shokashu_1939/81_yayoi_no_sora_ni/index.md) · [主譜 TMD](seinen_shokashu_1939/81_yayoi_no_sora_ni/yayoi_no_sora_ni.tmd) · [伴奏 TMD](seinen_shokashu_1939/81_yayoi_no_sora_ni/yayoi_no_sora_ni_piano.tmd) — scan_verified
+- [x] **82 萬綠の島**（`F` / `4/4`）— [單曲頁](seinen_shokashu_1939/82_banryoku_no_shima/index.md) · [主譜 TMD](seinen_shokashu_1939/82_banryoku_no_shima/banryoku_no_shima.tmd) · [伴奏 TMD](seinen_shokashu_1939/82_banryoku_no_shima/banryoku_no_shima_piano.tmd) — scan_verified
+- [x] **83 森の小鳥**（`G` / `2/4`）— [單曲頁](seinen_shokashu_1939/83_mori_no_kotori/index.md) · [主譜 TMD](seinen_shokashu_1939/83_mori_no_kotori/mori_no_kotori.tmd) · [伴奏 TMD](seinen_shokashu_1939/83_mori_no_kotori/mori_no_kotori_piano.tmd) — scan_verified
+- [x] **84 樂しき農夫**（`F` / `4/4`）— [單曲頁](seinen_shokashu_1939/84_tanoshiki_nofu/index.md) · [主譜 TMD](seinen_shokashu_1939/84_tanoshiki_nofu/tanoshiki_nofu.tmd) · [伴奏 TMD](seinen_shokashu_1939/84_tanoshiki_nofu/tanoshiki_nofu_piano.tmd) — scan_verified
+- [x] **85 埴生の宿**（`E,` / `4/4`）— [單曲頁](seinen_shokashu_1939/85_hanyu_no_yado/index.md) · [主譜 TMD](seinen_shokashu_1939/85_hanyu_no_yado/hanyu_no_yado.tmd) · [伴奏 TMD](seinen_shokashu_1939/85_hanyu_no_yado/hanyu_no_yado_piano.tmd) — scan_verified
+- [x] **86 箱根八里**（`C` / `4/4`）— [單曲頁](seinen_shokashu_1939/86_hakone_hachiri/index.md) · [主譜 TMD](seinen_shokashu_1939/86_hakone_hachiri/hakone_hachiri.tmd) · [伴奏 TMD](seinen_shokashu_1939/86_hakone_hachiri/hakone_hachiri_piano.tmd) — scan_verified
+- [x] **87 星の界**（`F` / `4/4`）— [單曲頁](seinen_shokashu_1939/87_hoshi_no_yo/index.md) · [主譜 TMD](seinen_shokashu_1939/87_hoshi_no_yo/hoshi_no_yo.tmd) · [伴奏 TMD](seinen_shokashu_1939/87_hoshi_no_yo/hoshi_no_yo_piano.tmd) — scan_verified
+- [x] **88 稼げ朗らに**（`F` / `4/4`）— [單曲頁](seinen_shokashu_1939/88_kasege_hogaraka_ni/index.md) · [主譜 TMD](seinen_shokashu_1939/88_kasege_hogaraka_ni/kasege_hogaraka_ni.tmd) · [伴奏 TMD](seinen_shokashu_1939/88_kasege_hogaraka_ni/kasege_hogaraka_ni_piano.tmd) — scan_verified
+- [x] **89 林投節**（`G` / `2/4`）— [單曲頁](seinen_shokashu_1939/89_rinto_bushi/index.md) · [主譜 TMD](seinen_shokashu_1939/89_rinto_bushi/rinto_bushi.tmd) · [伴奏 TMD](seinen_shokashu_1939/89_rinto_bushi/rinto_bushi_piano.tmd) — scan_verified
 
 ## 《臺北高等學校 歌曲集》
 

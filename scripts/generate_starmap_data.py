@@ -30,17 +30,82 @@ from scripts.song_markdown.catalog import (
 from scripts.song_markdown.tmd_parser import parse_metadata
 from scripts.song_markdown.utils import choose_main_tmd
 
-# Spectral color classes (by origin tag)
-SPECTRAL_CLASSES = [
-    {"id": "monbusho", "label": "文部省官定唱歌", "color": "#58B4FF"},
-    {"id": "meiji", "label": "明治唱歌教材", "color": "#6EE7D2"},
-    {"id": "taisho", "label": "大正・昭和內地童謠", "color": "#C084FC"},
-    {"id": "tw_official", "label": "臺灣官定教材編纂", "color": "#F5B952"},
-    {"id": "tw_local", "label": "臺灣民間・懸賞・教員原創", "color": "#FF6B6B"},
-    {"id": "western", "label": "西洋旋律填詞", "color": "#F472B6"},
-    {"id": "east_asian", "label": "東亞傳統曲調・北管民謠", "color": "#4ADE80"},
-    {"id": "unidentified", "label": "待考／未分類", "color": "#94A3B8"},
-]
+# Spectral color classes (all 6 switchable lenses)
+SPECTRAL_MODES = {
+    "origin": {
+        "label": "曲源光譜",
+        "field": "o",
+        "classes": [
+            {"id": "monbusho", "label": "文部省官定唱歌", "color": "#58B4FF"},
+            {"id": "meiji", "label": "明治唱歌教材", "color": "#6EE7D2"},
+            {"id": "taisho", "label": "大正・昭和內地童謠", "color": "#C084FC"},
+            {"id": "tw_official", "label": "臺灣官定教材編纂", "color": "#F5B952"},
+            {"id": "tw_local", "label": "臺灣民間・懸賞・教員原創", "color": "#FF6B6B"},
+            {"id": "western", "label": "西洋旋律填詞", "color": "#F472B6"},
+            {"id": "east_asian", "label": "東亞傳統曲調・北管民謠", "color": "#4ADE80"},
+            {"id": "unidentified", "label": "待考／未分類", "color": "#94A3B8"},
+        ],
+    },
+    "theme": {
+        "label": "題材光譜",
+        "field": "th",
+        "classes": [
+            {"id": "military", "label": "軍事・愛國・皇民", "color": "#F87171"},
+            {"id": "taiwan", "label": "臺灣風土・地誌", "color": "#F59E0B"},
+            {"id": "animal", "label": "動物・童話・童趣", "color": "#C084FC"},
+            {"id": "nature", "label": "自然・四季・風景", "color": "#34D399"},
+            {"id": "daily", "label": "日常・校園・勞動", "color": "#38BDF8"},
+            {"id": "moral", "label": "修身・歷史・抒情", "color": "#F472B6"},
+            {"id": "other", "label": "其他題材", "color": "#94A3B8"},
+        ],
+    },
+    "scale": {
+        "label": "音階光譜",
+        "field": "sc",
+        "classes": [
+            {"id": "penta_major", "label": "ヨナ抜き大調五聲", "color": "#F5B952"},
+            {"id": "diatonic_major", "label": "西洋大調七聲音階", "color": "#58B4FF"},
+            {"id": "minor", "label": "小調・ヨナ抜き短音階", "color": "#C084FC"},
+            {"id": "modal", "label": "傳統・陰音階・特殊調式", "color": "#4ADE80"},
+            {"id": "other", "label": "未判定", "color": "#94A3B8"},
+        ],
+    },
+    "meter": {
+        "label": "拍號光譜",
+        "field": "mt",
+        "classes": [
+            {"id": "2/4", "label": "2/4 拍（童謠・進行）", "color": "#38BDF8"},
+            {"id": "4/4", "label": "4/4 拍（莊重・齊步）", "color": "#F5B952"},
+            {"id": "3/4", "label": "3/4 拍（圓舞・抒情）", "color": "#C084FC"},
+            {"id": "6/8", "label": "6/8 拍（搖曳・牧歌）", "color": "#4ADE80"},
+            {"id": "other", "label": "其他拍號・變拍", "color": "#F472B6"},
+        ],
+    },
+    "range": {
+        "label": "音域光譜",
+        "field": "rg",
+        "classes": [
+            {"id": "narrow", "label": "窄音域（≤ 9 半音・入門）", "color": "#6EE7D2"},
+            {"id": "octave", "label": "標準八度（10–12 半音）", "color": "#58B4FF"},
+            {"id": "wide", "label": "寬音域（13–15 半音）", "color": "#F5B952"},
+            {"id": "very_wide", "label": "超寬音域（≥ 16 半音）", "color": "#FF6B6B"},
+            {"id": "other", "label": "未判定", "color": "#94A3B8"},
+        ],
+    },
+    "life": {
+        "label": "壽命熱力",
+        "field": "lf",
+        "classes": [
+            {"id": "immortal", "label": "≥ 30 年長壽傳奇", "color": "#FFF3C4"},
+            {"id": "long", "label": "存活 20–29 年", "color": "#F5B952"},
+            {"id": "mid", "label": "存活 10–19 年", "color": "#34D399"},
+            {"id": "short", "label": "跨書目 < 10 年", "color": "#38BDF8"},
+            {"id": "single", "label": "單書收錄", "color": "#8B7CF6"},
+        ],
+    },
+}
+
+SPECTRAL_CLASSES = SPECTRAL_MODES["origin"]["classes"]
 
 ORIGIN_MAP = {
     "monbusho": "monbusho",
@@ -282,6 +347,93 @@ def resolve_origin(raw_header: str) -> str:
     return "unidentified"
 
 
+THEME_MAP = {
+    "military": "military", "war": "military", "imperial": "military", "patriotic": "military", "heroism": "military",
+    "taiwan": "taiwan", "place": "taiwan", "landscape": "taiwan", "geography": "taiwan", "indigenous": "taiwan", "local": "taiwan",
+    "animal": "animal", "folklore": "animal", "play": "animal", "fairy_tale": "animal", "childhood": "animal", "toy": "animal",
+    "nature": "nature", "seasons": "nature", "plant": "nature", "water": "nature", "weather": "nature", "time_of_day": "nature", "sky": "nature",
+    "school_life": "daily", "daily_life": "daily", "family": "daily", "friendship": "daily", "work": "daily", "sport": "daily",
+    "transport": "daily", "festival": "daily", "community": "daily", "music": "daily", "health": "daily", "food": "daily",
+    "history": "moral", "moral": "moral", "virtue": "moral", "ceremonial": "moral", "emotion": "moral", "farewell": "moral", "religion": "moral",
+}
+
+
+def resolve_theme(raw_header: str) -> str:
+    tags = re.findall(r"tag:\s*theme:([a-z0-9_]+)", raw_header)
+    mapped = [THEME_MAP.get(t, "other") for t in tags]
+    priority = ["military", "taiwan", "animal", "nature", "daily", "moral", "other"]
+    for p in priority:
+        if p in mapped:
+            return p
+    return "other"
+
+
+DEGREE_SEMITONES = {"1": 0, "2": 2, "3": 4, "4": 5, "5": 7, "6": 9, "7": 11}
+NOTE_RE = re.compile(r"(?<![A-Za-z0-9])([#b]?)([1-7])([\^,]*)(?![0-9])")
+
+
+def analyze_music_features(raw_text: str, score_info: dict[str, str]) -> tuple[str, str, str]:
+    """Return (scale_class, meter_class, range_class) from TMD score body."""
+    raw_meter = (score_info.get("meter") or "").strip()
+    meter_cls = raw_meter if raw_meter in ("2/4", "4/4", "3/4", "6/8") else "other"
+
+    # Strip block comments and lyric lines
+    body = re.sub(r"/\*.*?\*/", " ", raw_text, flags=re.S)
+    pitch_semis: list[int] = []
+    degrees: list[str] = []
+    accidental_count = 0
+
+    for line in body.splitlines():
+        s = line.strip()
+        if not s or not s.startswith("|"):
+            continue
+        # Remove brace dynamics like {mf} or {p}
+        s = re.sub(r"\{[^}]*\}", " ", s)
+        for m in NOTE_RE.finditer(s):
+            acc, deg, octs = m.group(1), m.group(2), m.group(3)
+            semi = DEGREE_SEMITONES[deg]
+            if acc == "#":
+                semi += 1
+                accidental_count += 1
+            elif acc == "b":
+                semi -= 1
+                accidental_count += 1
+            semi += octs.count("^") * 12 - octs.count(",") * 12
+            pitch_semis.append(semi)
+            degrees.append(deg)
+
+    if not pitch_semis:
+        return "other", meter_cls, "other"
+
+    span = max(pitch_semis) - min(pitch_semis)
+    if span <= 9:
+        range_cls = "narrow"
+    elif span <= 12:
+        range_cls = "octave"
+    elif span <= 15:
+        range_cls = "wide"
+    else:
+        range_cls = "very_wide"
+
+    deg_set = set(degrees)
+    last_deg = degrees[-1]
+    key_str = (score_info.get("key") or "").lower()
+    is_minor_key = "m" in key_str and "maj" not in key_str
+
+    if is_minor_key or last_deg == "6":
+        scale_cls = "minor"
+    elif last_deg in ("2", "3", "4", "7") and ("4" in deg_set or accidental_count >= 2):
+        scale_cls = "modal"
+    elif deg_set.issubset({"1", "2", "3", "5", "6"}) and accidental_count <= 1:
+        scale_cls = "penta_major"
+    elif last_deg in ("1", "3", "5"):
+        scale_cls = "diatonic_major"
+    else:
+        scale_cls = "modal"
+
+    return scale_cls, meter_cls, range_cls
+
+
 def extract_volume_year(col_id: str, vol_id: str, default_year: int) -> int:
     # Per-volume accurate years where known
     vol_years = {
@@ -347,7 +499,7 @@ def main() -> None:
 
         raw_text = tmd_path.read_text(encoding="utf-8", errors="ignore")
         header_text = "\n".join(raw_text.splitlines()[:35])
-        parsed_title, parsed_credits, _, _ = parse_metadata(raw_text)
+        parsed_title, parsed_credits, _, score_info = parse_metadata(raw_text)
         title = (parsed_title or song_dir.name).strip()
         credits_list = [c.strip() for c in parsed_credits if c.strip()]
         credits_str = " ／ ".join(credits_list[:3])
@@ -356,6 +508,8 @@ def main() -> None:
         year = extract_volume_year(col_id, vol_id, cfg["year"])
         vol_label = get_volume_nav_title(col_id, vol_id)
         origin = resolve_origin(header_text)
+        theme = resolve_theme(header_text)
+        scale_cls, meter_cls, range_cls = analyze_music_features(raw_text, score_info)
         cer = is_ceremonial(col_id, song_dir.name, title, header_text)
 
         by_col[col_id].append(
@@ -366,6 +520,10 @@ def main() -> None:
                 "v": vol_label,
                 "y": year,
                 "o": origin,
+                "th": theme,
+                "sc": scale_cls,
+                "mt": meter_cls,
+                "rg": range_cls,
                 "cr": credits_str,
                 "cer": 1 if cer else 0,
             }
@@ -408,6 +566,10 @@ def main() -> None:
                 "v": item["v"],
                 "y": item["y"],
                 "o": item["o"],
+                "th": item["th"],
+                "sc": item["sc"],
+                "mt": item["mt"],
+                "rg": item["rg"],
                 "x": round(px, 1),
                 "py": round(py, 1),
             }
@@ -535,7 +697,21 @@ def main() -> None:
     add_variant_links("same_melody_songs.json", "mel")
     add_variant_links("same_lyrics_songs.json", "lyr")
 
-    # 5. Compute summary stats (excluding ceremonial by default)
+    # 5. Compute lifespan class per node & summary stats
+    for n in nodes:
+        cnt = n.get("cnt", 1)
+        span = n.get("span", 0)
+        if cnt < 2:
+            n["lf"] = "single"
+        elif span >= 30:
+            n["lf"] = "immortal"
+        elif span >= 20:
+            n["lf"] = "long"
+        elif span >= 10:
+            n["lf"] = "mid"
+        else:
+            n["lf"] = "short"
+
     non_cer_nodes = [n for n in nodes if not n.get("cer")]
     non_cer_groups = [g for g in dup_groups_out.values() if not g["cer"] and g["cols"] >= 2]
     long_lived_20 = [g for g in non_cer_groups if g["span"] >= 20]
@@ -550,6 +726,7 @@ def main() -> None:
             {"label": "戰時・國民學校期", "years": "1937–1945", "x1": 2920, "x2": 3340},
         ],
         "spectral": SPECTRAL_CLASSES,
+        "spectralModes": SPECTRAL_MODES,
         "stats": {
             "totalSongs": len(nodes),
             "nonCerSongs": len(non_cer_nodes),

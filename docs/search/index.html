@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>智慧曲目檢索 — Re:shōka 日治時期臺灣唱歌教材數位重建計畫</title>
+  <meta name="description" content="Re:shōka 歷史曲目智慧檢索：支援平片假名互換、繁體與日文新舊字體自動正規化，可依曲名、作者、歌詞、書目、曲源與拍號即時篩選 1,952 首日治時期歷史唱歌。" />
+  <meta name="keywords" content="Re:shoka, 歷史曲目檢索, 日治時期, 臺灣音樂史, 公學校唱歌, 新定兒童唱歌, 楊金土手抄唱歌帖, 歌詞搜尋, 五線譜, TMD" />
+  <meta name="author" content="Weizhong Yang (zonble)" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <link rel="canonical" href="https://tmdlang.github.io/reshoka/search/" />
+
+  <!-- Open Graph / Facebook / LINE -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Re:shoka — 日治時期唱歌教材數位重建計畫" />
+  <meta property="og:locale" content="zh_TW" />
+  <meta property="og:locale:alternate" content="ja_JP" />
+  <meta property="og:title" content="智慧曲目檢索（1,952 首） | Re:shōka" />
+  <meta property="og:description" content="自動相容平片假名與臺灣／日文新舊字體，依曲名、詞曲作者、歌詞、書目、曲源與拍號即時檢索並線上試聽。" />
+  <meta property="og:url" content="https://tmdlang.github.io/reshoka/search/" />
+  <meta property="og:image" content="https://tmdlang.github.io/reshoka/img/index.png" />
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="智慧曲目檢索（1,952 首） | Re:shōka" />
+  <meta name="twitter:description" content="自動相容平片假名與臺灣／日文新舊字體，即時檢索 1,952 首日治時期臺灣與日本唱歌。" />
+  <meta name="twitter:image" content="https://tmdlang.github.io/reshoka/img/index.png" />
+  <!-- Google tag (gtag.js) -->
+  <script>
+    (function() {
+      var hostname = window.location.hostname;
+      var isLocalhost = hostname === "localhost" ||
+                        hostname === "127.0.0.1" ||
+                        hostname === "[::1]" ||
+                        hostname.endsWith(".localhost") ||
+                        window.location.protocol === "file:";
+      if (isLocalhost) {
+        window["ga-disable-G-7XECRF6SXK"] = true;
+        window.gtag = function() {};
+        return;
+      }
+      var script = document.createElement("script");
+      script.async = true;
+      script.src = "https://www.googletagmanager.com/gtag/js?id=G-7XECRF6SXK";
+      document.head.appendChild(script);
+      window.dataLayer = window.dataLayer || [];
+      function gtag() { dataLayer.push(arguments); }
+      window.gtag = gtag;
+      gtag("js", new Date());
+      gtag("config", "G-7XECRF6SXK");
+    })();
+  </script>
+  <style>
+    :root {
+      --bg: #f8f9fc;
+      --surface: #ffffff;
+      --surface-soft: #f1f3f9;
+      --border: rgba(63, 81, 181, 0.16);
+      --text: #1c2230;
+      --text-soft: #58627a;
+      --accent: #3f51b5;
+      --accent-soft: rgba(63, 81, 181, 0.1);
+      --gold: #b5801e;
+      --serif: "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif TC", Georgia, serif;
+      --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC", "Noto Sans TC", sans-serif;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1422;
+        --surface: #171e31;
+        --surface-soft: #1e2740;
+        --border: rgba(165, 180, 252, 0.18);
+        --text: #eef1f8;
+        --text-soft: #9aa6c2;
+        --accent: #8fa3ff;
+        --accent-soft: rgba(143, 163, 255, 0.14);
+        --gold: #ebc26b;
+      }
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--sans);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .wrap {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 20px 18px 60px;
+    }
+
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 18px;
+      flex-wrap: wrap;
+    }
+    .nav-links {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+    }
+    .nav-link {
+      text-decoration: none;
+      font-size: 13px;
+      color: var(--accent);
+      padding: 5px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+    }
+    .nav-link:hover { background: var(--accent-soft); }
+
+    h1 {
+      font-family: var(--serif);
+      font-size: 26px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      margin-bottom: 6px;
+    }
+    .subtitle {
+      font-size: 13.5px;
+      color: var(--text-soft);
+      margin-bottom: 18px;
+    }
+
+    .search-panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+      margin-bottom: 16px;
+      position: sticky;
+      top: 10px;
+      z-index: 10;
+    }
+    .search-input-row {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    .search-input {
+      flex: 1;
+      font-size: 16px;
+      padding: 10px 14px;
+      border-radius: 10px;
+      border: 1.5px solid var(--border);
+      background: var(--surface-soft);
+      color: var(--text);
+      outline: none;
+    }
+    .search-input:focus {
+      border-color: var(--accent);
+      background: var(--surface);
+    }
+    .btn-clear {
+      padding: 0 14px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface-soft);
+      color: var(--text-soft);
+      cursor: pointer;
+      font-size: 13px;
+    }
+    .btn-clear:hover { color: var(--text); border-color: var(--accent); }
+
+    .filters-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 10px;
+      align-items: center;
+    }
+    .filters-row select {
+      font-size: 13px;
+      padding: 6px 10px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface-soft);
+      color: var(--text);
+      max-width: 240px;
+    }
+    .chk-lbl {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 12.5px;
+      color: var(--text-soft);
+      cursor: pointer;
+      user-select: none;
+    }
+    .chk-lbl input { accent-color: var(--accent); }
+
+    .quick-chips {
+      margin-top: 10px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+      font-size: 12px;
+      color: var(--text-soft);
+    }
+    .chip {
+      border: 1px solid var(--border);
+      background: var(--surface-soft);
+      color: var(--text);
+      border-radius: 999px;
+      padding: 2px 9px;
+      font-size: 12px;
+      cursor: pointer;
+    }
+    .chip:hover { border-color: var(--accent); color: var(--accent); }
+
+    .status-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 13px;
+      color: var(--text-soft);
+      margin: 10px 4px 12px;
+    }
+
+    .results-list {
+      display: grid;
+      gap: 10px;
+    }
+    .song-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 13px 16px;
+      transition: border-color 0.15s;
+    }
+    .song-card:hover { border-color: var(--accent); }
+
+    .card-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .card-title {
+      font-family: var(--serif);
+      font-size: 18px;
+      font-weight: 600;
+      color: var(--text);
+      text-decoration: none;
+    }
+    .card-title:hover { color: var(--accent); text-decoration: underline; }
+    .card-actions {
+      display: flex;
+      gap: 6px;
+      align-items: center;
+    }
+    .btn-sm {
+      font-size: 12px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface-soft);
+      color: var(--text);
+      text-decoration: none;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .btn-sm:hover { border-color: var(--accent); color: var(--accent); }
+    .btn-sm.play {
+      border-color: var(--accent);
+      color: var(--accent);
+      background: var(--accent-soft);
+      font-weight: 600;
+    }
+
+    .card-meta {
+      margin-top: 5px;
+      font-size: 12.5px;
+      color: var(--text-soft);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 12px;
+      align-items: center;
+    }
+    .origin-dot {
+      display: inline-block;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      margin-right: 4px;
+      vertical-align: middle;
+    }
+    .tag-pill {
+      font-size: 11px;
+      padding: 1px 7px;
+      border-radius: 999px;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      color: var(--text-soft);
+    }
+    .tag-pill.neu { color: var(--gold); border-color: rgba(235, 194, 107, 0.45); }
+
+    .card-lyric {
+      margin-top: 7px;
+      font-size: 12.5px;
+      color: var(--text-soft);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .inline-audio {
+      margin-top: 9px;
+      padding-top: 8px;
+      border-top: 1px solid var(--border);
+      display: none;
+    }
+    .inline-audio.open { display: block; }
+    .inline-audio audio { width: 100%; height: 34px; margin-top: 4px; }
+    .inline-audio-lbl { font-size: 11.5px; color: var(--text-soft); }
+
+    .load-more {
+      display: block;
+      margin: 18px auto 0;
+      padding: 8px 22px;
+      border-radius: 999px;
+      border: 1px solid var(--accent);
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 13.5px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .load-more:hover { opacity: 0.85; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <div class="nav-links">
+        <a class="nav-link" href="../">← 返回首頁</a>
+        <a class="nav-link" href="../starmap/">🌌 歌謠星圖</a>
+      </div>
+    </div>
+
+    <h1>智慧曲目檢索</h1>
+    <p class="subtitle">自動相容<strong>平假名／片假名</strong>（うし ⇄ ウシ）與<strong>臺灣／日文新舊字體</strong>（臺灣 ⇄ 台灣、櫻 ⇄ 桜、國 ⇄ 国），支援曲名、詞曲作者、歌詞與書目即時搜尋。</p>
+
+    <div class="search-panel">
+      <div class="search-input-row">
+        <input id="q" class="search-input" type="search" placeholder="輸入曲名、詞曲作者或歌詞片段（例如：牛、梁田貞、陳英聲、台灣、ぎーころ）" autofocus />
+        <button id="btn-clear" class="btn-clear" type="button">清除</button>
+      </div>
+      <div class="filters-row">
+        <select id="f-col" aria-label="篩選書目">
+          <option value="">全部書目（21 種）</option>
+        </select>
+        <select id="f-origin" aria-label="篩選曲源">
+          <option value="">全部曲源</option>
+        </select>
+        <select id="f-meter" aria-label="篩選拍號">
+          <option value="">全部拍號</option>
+          <option value="2/4">2/4 拍</option>
+          <option value="3/4">3/4 拍</option>
+          <option value="4/4">4/4 拍</option>
+          <option value="6/8">6/8 拍</option>
+          <option value="3/8">3/8 拍</option>
+        </select>
+        <label class="chk-lbl"><input type="checkbox" id="f-neu" /> 僅顯示 NEUTRINO 歌聲版</label>
+        <label class="chk-lbl"><input type="checkbox" id="f-nocer" checked /> 排除儀式歌</label>
+      </div>
+      <div class="quick-chips">
+        <span>試試搜尋：</span>
+        <button class="chip" data-q="陳英聲">陳英聲</button>
+        <button class="chip" data-q="梁田貞">梁田貞</button>
+        <button class="chip" data-q="台灣">台灣</button>
+        <button class="chip" data-q="うし">うし / 牛</button>
+        <button class="chip" data-q="桜">桜 / 櫻</button>
+        <button class="chip" data-q="桃太郎">桃太郎</button>
+      </div>
+    </div>
+
+    <div class="status-bar">
+      <span id="status-text">載入曲目索引中…</span>
+      <span id="sort-hint">依關聯度與年份排序</span>
+    </div>
+
+    <div id="results" class="results-list"></div>
+    <button id="btn-more" class="load-more" style="display:none">載入更多結果</button>
+  </div>
+
+  <script>
+  (() => {
+    const VARIANT_MAP = {
+      "臺":"台","櫻":"桜","國":"国","學":"学","廣":"広","澤":"沢","龜":"亀",
+      "樂":"楽","鐵":"鉄","繪":"絵","邊":"辺","兒":"児","實":"実","萬":"万",
+      "寶":"宝","聲":"声","歲":"歳","會":"会","體":"体","舊":"旧","歸":"帰",
+      "讀":"読","賣":"売","寫":"写","圖":"図","壽":"寿","靜":"静","龍":"竜",
+      "濱":"浜","淺":"浅","滿":"満","總":"総","繼":"継","續":"続","經":"経",
+      "綠":"緑","絲":"糸","縣":"県","榮":"栄","藥":"薬","藏":"蔵","蟲":"虫",
+      "螢":"蛍","蟬":"蝉","點":"点","黑":"黒","齊":"斉","齋":"斎","辨":"弁",
+      "辭":"辞","豐":"豊","雙":"双","雜":"雑","靈":"霊","靑":"青","圓":"円",
+      "當":"当","戰":"戦","數":"数","斷":"断","晝":"昼","曉":"暁","條":"条",
+      "樣":"様","氣":"気","溫":"温","燈":"灯","燒":"焼","營":"営","獨":"独",
+      "獸":"獣","獻":"献","發":"発","眞":"真","碎":"砕","禮":"礼","稻":"稲",
+      "穗":"穂","穩":"穏","窗":"窓","粹":"粋","聽":"聴","肅":"粛","腦":"脳",
+      "與":"与","藝":"芸","號":"号","觀":"観","覺":"覚","覽":"覧","譯":"訳",
+      "變":"変","讚":"賛","貳":"弐","轉":"転","輕":"軽","遞":"逓","遲":"遅",
+      "鄉":"郷","醉":"酔","釋":"釈","鑛":"鉱","錢":"銭","錄":"録","鎭":"鎮",
+      "關":"関","險":"険","隱":"隠","顏":"顔","餘":"余","驛":"駅","驅":"駆",
+      "驗":"験","髮":"髪","麥":"麦","黃":"黄","默":"黙","齒":"歯","來":"来",
+      "傳":"伝","價":"価","兩":"両","劍":"剣","勸":"勧","勞":"労","勵":"励",
+      "區":"区","醫":"医","卷":"巻","參":"参","敘":"叙","嚴":"厳","圍":"囲",
+      "壓":"圧","鹽":"塩","壯":"壮","壹":"壱","奧":"奥","獎":"奨","孃":"嬢",
+      "對":"対","專":"専","將":"将","屆":"届","屬":"属","峽":"峡","峯":"峰",
+      "嶽":"岳","巖":"岩","帶":"帯","廳":"庁","廢":"廃","彈":"弾","徑":"径",
+      "從":"従","德":"徳","應":"応","懷":"懐","戀":"恋","戲":"戯","拂":"払",
+      "拔":"抜","拜":"拝","據":"拠","擴":"拡","攝":"摂","收":"収","殘":"残",
+      "殼":"殻","每":"毎","濟":"済","瀧":"滝","灣":"湾","爲":"為","疊":"畳",
+      "畫":"画","盡":"尽","稱":"称","繩":"縄","纖":"繊","罐":"缶","處":"処",
+      "衞":"衛","裝":"装","觸":"触","譽":"誉","讓":"譲","豫":"予","贊":"賛",
+      "踐":"践","遙":"遥","鄰":"隣","鑄":"鋳","顯":"顕","類":"類","鷄":"鶏",
+      "ゑ":"え","ゐ":"い","を":"お"
+    };
+
+    function normalize(str) {
+      if (!str) return "";
+      let s = str.normalize("NFKC").toLowerCase();
+      let out = "";
+      for (let i = 0; i < s.length; i++) {
+        let code = s.charCodeAt(i);
+        let ch = (code >= 0x30A1 && code <= 0x30F6) ? String.fromCharCode(code - 0x60) : s[i];
+        out += VARIANT_MAP[ch] || ch;
+      }
+      return out.replace(/ー/g, "").replace(/[\s\-_/／・、，。,.()（）「」『』【】〜～!！?？:：;；]+/g, " ").trim();
+    }
+
+    function esc(s) {
+      return String(s || "").replace(/[&<>"']/g, (c) => ({
+        "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"
+      }[c]));
+    }
+
+    let DATA = null;
+    let colMap = {};
+    let specMap = {};
+    let currentMatches = [];
+    let renderedCount = 0;
+    const PAGE_SIZE = 50;
+
+    const qEl = document.getElementById("q");
+    const colEl = document.getElementById("f-col");
+    const originEl = document.getElementById("f-origin");
+    const meterEl = document.getElementById("f-meter");
+    const neuEl = document.getElementById("f-neu");
+    const nocerEl = document.getElementById("f-nocer");
+    const resultsEl = document.getElementById("results");
+    const statusEl = document.getElementById("status-text");
+    const moreBtn = document.getElementById("btn-more");
+
+    function runSearch() {
+      if (!DATA) return;
+      const rawQ = qEl.value.trim();
+      const normQ = normalize(rawQ);
+      const tokens = normQ ? normQ.split(" ").filter(Boolean) : [];
+      const fCol = colEl.value;
+      const fOrigin = originEl.value;
+      const fMeter = meterEl.value;
+      const fNeu = neuEl.checked;
+      const fNoCer = nocerEl.checked;
+
+      // Sync URL query param
+      const url = new URL(window.location.href);
+      if (rawQ) url.searchParams.set("q", rawQ);
+      else url.searchParams.delete("q");
+      window.history.replaceState(null, "", url.toString());
+
+      const scored = [];
+      for (const s of DATA.songs) {
+        if (fNoCer && s.cer) continue;
+        if (fCol && s.c !== fCol) continue;
+        if (fOrigin && s.o !== fOrigin) continue;
+        if (fMeter && s.m !== fMeter) continue;
+        if (fNeu && !s.neu) continue;
+
+        let score = 0;
+        if (tokens.length) {
+          let allHit = true;
+          for (const tk of tokens) {
+            if (!s.q.includes(tk)) { allHit = false; break; }
+          }
+          if (!allHit) continue;
+
+          // Relevance scoring: title exact/prefix > title contains > credits > lyric
+          const nt = normalize(s.t);
+          const ncr = s.cr ? normalize(s.cr) : "";
+          if (nt === normQ) score += 100;
+          else if (nt.startsWith(normQ)) score += 60;
+          else if (tokens.every((tk) => nt.includes(tk))) score += 40;
+          else if (tokens.some((tk) => nt.includes(tk))) score += 20;
+          if (ncr && tokens.some((tk) => ncr.includes(tk))) score += 18;
+        }
+        scored.push({ s, score });
+      }
+
+      scored.sort((a, b) => b.score - a.score || a.s.y - b.s.y || a.s.t.localeCompare(b.s.t, "ja"));
+      currentMatches = scored.map((x) => x.s);
+      renderedCount = 0;
+      resultsEl.innerHTML = "";
+      statusEl.textContent = `找到 ${currentMatches.length} 首曲目（全庫共 ${DATA.total} 首）`;
+      renderMore();
+    }
+
+    function renderMore() {
+      const slice = currentMatches.slice(renderedCount, renderedCount + PAGE_SIZE);
+      const frag = document.createDocumentFragment();
+      for (const s of slice) {
+        const col = colMap[s.c] || { title: s.c };
+        const sp = specMap[s.o] || { label: "待考", color: "#94A3B8" };
+        const div = document.createElement("div");
+        div.className = "song-card";
+        div.innerHTML = `
+          <div class="card-top">
+            <a class="card-title" href="../${encodeURI(s.id)}/">${esc(s.t)}</a>
+            <div class="card-actions">
+              <button type="button" class="btn-sm play" data-play="${esc(s.id)}">▶ 試聽</button>
+              <a class="btn-sm" href="../${encodeURI(s.id)}/">樂譜頁 ↗</a>
+            </div>
+          </div>
+          <div class="card-meta">
+            <span>${esc(col.title)}（${s.y}）· ${esc(s.v)}</span>
+            <span><span class="origin-dot" style="background:${sp.color}"></span>${esc(sp.label)}</span>
+            ${s.cr ? `<span>${esc(s.cr)}</span>` : ""}
+            ${s.k ? `<span class="tag-pill">調號 ${esc(s.k)}</span>` : ""}
+            ${s.m ? `<span class="tag-pill">${esc(s.m)}</span>` : ""}
+            ${s.neu ? `<span class="tag-pill neu">NEUTRINO</span>` : ""}
+            ${s.cer ? `<span class="tag-pill">儀式歌</span>` : ""}
+          </div>
+          ${s.ly ? `<div class="card-lyric">歌詞：${esc(s.ly)}…</div>` : ""}
+          <div class="inline-audio">
+            <div class="inline-audio-lbl">載入音訊中…</div>
+            <audio controls></audio>
+          </div>
+        `;
+        div.querySelector("[data-play]").addEventListener("click", () => playInline(div, s.id));
+        frag.appendChild(div);
+      }
+      resultsEl.appendChild(frag);
+      renderedCount += slice.length;
+      moreBtn.style.display = renderedCount < currentMatches.length ? "block" : "none";
+      moreBtn.textContent = `載入更多結果（已顯示 ${renderedCount} / ${currentMatches.length}）`;
+    }
+
+    async function playInline(cardEl, relDir) {
+      const box = cardEl.querySelector(".inline-audio");
+      const lbl = cardEl.querySelector(".inline-audio-lbl");
+      const audio = cardEl.querySelector("audio");
+      box.classList.add("open");
+      if (audio.src) {
+        audio.play().catch(() => {});
+        return;
+      }
+      lbl.textContent = "載入音訊中…";
+      try {
+        const pageUrl = `../${encodeURI(relDir)}/`;
+        const resp = await fetch(pageUrl);
+        if (!resp.ok) throw new Error("無法讀取");
+        const doc = new DOMParser().parseFromString(await resp.text(), "text/html");
+        const audios = Array.from(doc.querySelectorAll("audio[src]"));
+        if (!audios.length) {
+          lbl.textContent = "此曲目前無可試聽音訊。";
+          return;
+        }
+        const chosen = audios.find((a) => a.getAttribute("src").includes("neutrino")) || audios[0];
+        const rawSrc = chosen.getAttribute("src");
+        audio.src = new URL(rawSrc, new URL(pageUrl, window.location.href)).href;
+        lbl.textContent = rawSrc.includes("neutrino") ? "NEUTRINO 歌聲合成版" : "鋼琴伴奏版";
+        audio.play().catch(() => {});
+      } catch (e) {
+        lbl.textContent = "音訊載入失敗，請直接點選樂譜頁聆聽。";
+      }
+    }
+
+    qEl.addEventListener("input", runSearch);
+    colEl.addEventListener("change", runSearch);
+    originEl.addEventListener("change", runSearch);
+    meterEl.addEventListener("change", runSearch);
+    neuEl.addEventListener("change", runSearch);
+    nocerEl.addEventListener("change", runSearch);
+    moreBtn.addEventListener("click", renderMore);
+    document.getElementById("btn-clear").addEventListener("click", () => {
+      qEl.value = "";
+      colEl.value = "";
+      originEl.value = "";
+      meterEl.value = "";
+      neuEl.checked = false;
+      runSearch();
+      qEl.focus();
+    });
+    document.querySelectorAll(".chip[data-q]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        qEl.value = btn.dataset.q;
+        runSearch();
+      });
+    });
+
+    fetch("../data/song_search.json")
+      .then((r) => r.json())
+      .then((json) => {
+        DATA = json;
+        for (const c of DATA.collections) {
+          colMap[c.id] = c;
+          const opt = document.createElement("option");
+          opt.value = c.id;
+          opt.textContent = `${c.title}（${c.yearLabel}・${c.count}首）`;
+          colEl.appendChild(opt);
+        }
+        for (const sp of DATA.spectral) {
+          specMap[sp.id] = sp;
+          const opt = document.createElement("option");
+          opt.value = sp.id;
+          opt.textContent = sp.label;
+          originEl.appendChild(opt);
+        }
+        const initQ = new URLSearchParams(window.location.search).get("q");
+        if (initQ) qEl.value = initQ;
+        runSearch();
+      })
+      .catch((err) => {
+        statusEl.textContent = "曲目索引載入失敗：" + err.message;
+      });
+  })();
+  </script>
+</body>
+</html>

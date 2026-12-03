@@ -3,8 +3,56 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>歌謠星圖（1892–1945）— Re:shōka</title>
-  <meta name="description" content="Re:shōka 日治時期臺灣與日本唱歌書目互動星圖：依時代展開 21 種書目星系、以光譜色呈現 8 大曲源，並以生命軌跡連線看見哪些歌跨越數十年活了下來。" />
+  <title>歌謠星圖（1892–1945）— Re:shōka 日治時期臺灣唱歌教材數位重建計畫</title>
+  <meta name="description" content="Re:shōka 日治時期臺灣與日本唱歌書目 2D／3D 互動歌謠星圖：依時代展開 21 種書目星系、1,952 首曲目、8 大曲源光譜，並以跨書目生命軌跡連線看見哪些歌跨越數十年活了下來。" />
+  <meta name="keywords" content="歌謠星圖, Re:shoka, 日治時期, 臺灣音樂史, 唱歌教材, 公學校唱歌, 新定兒童唱歌, 尋常小學唱歌, 大正幼年唱歌, 楊金土手抄唱歌帖, 教育所用唱歌教材集, 梁田貞, 陳英聲, 資料視覺化, 3D 星圖" />
+  <meta name="author" content="Weizhong Yang (zonble)" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <meta name="theme-color" content="#080c16" />
+  <link rel="canonical" href="https://tmdlang.github.io/reshoka/starmap/" />
+
+  <!-- Open Graph / Facebook / LINE -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Re:shoka — 日治時期唱歌教材數位重建計畫" />
+  <meta property="og:locale" content="zh_TW" />
+  <meta property="og:locale:alternate" content="ja_JP" />
+  <meta property="og:title" content="歌謠星圖（1892–1945）— 看見哪些歌活了下來 | Re:shōka" />
+  <meta property="og:description" content="2D／3D 互動星圖：以 21 種書目為星系、8 大曲源為光譜，沿時間軸追蹤 1,952 首日治時期臺灣與日本唱歌跨越數十年的存活軌跡與線上試聽。" />
+  <meta property="og:url" content="https://tmdlang.github.io/reshoka/starmap/" />
+  <meta property="og:image" content="https://tmdlang.github.io/reshoka/img/index.png" />
+  <meta property="og:image:alt" content="Re:shōka 歌謠星圖（1892–1945）— 日治時期臺灣與日本唱歌跨書目互動視覺化" />
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="歌謠星圖（1892–1945）— 看見哪些歌活了下來 | Re:shōka" />
+  <meta name="twitter:description" content="以 21 種書目為星系、8 大曲源為光譜，支援 2D／3D 探索 1,952 首日治時期臺灣與日本唱歌的跨時代存活軌跡。" />
+  <meta name="twitter:image" content="https://tmdlang.github.io/reshoka/img/index.png" />
+
+  <!-- Schema.org JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Re:shōka 歌謠星圖（1892–1945）",
+    "description": "日治時期臺灣與日本唱歌書目 2D／3D 互動星圖：以 21 種書目為星系、8 大曲源為光譜，追蹤 1,952 首歷史曲目的跨時代存活軌跡與線上試聽。",
+    "url": "https://tmdlang.github.io/reshoka/starmap/",
+    "applicationCategory": "EducationalApplication",
+    "operatingSystem": "Web",
+    "inLanguage": ["zh-Hant", "ja"],
+    "isAccessibleForFree": true,
+    "image": "https://tmdlang.github.io/reshoka/img/index.png",
+    "author": {
+      "@type": "Person",
+      "name": "Weizhong Yang",
+      "alternateName": "zonble"
+    },
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "Re:shoka — 日治時期唱歌教材數位重建計畫",
+      "url": "https://tmdlang.github.io/reshoka/"
+    }
+  }
+  </script>
   <!-- Google tag (gtag.js) -->
   <script>
     (function() {
@@ -66,6 +114,7 @@
       height: 100%;
       display: block;
       cursor: grab;
+      touch-action: none;
     }
     #sky.dragging { cursor: grabbing; }
     #sky.pointer { cursor: pointer; }
@@ -267,8 +316,31 @@
       left: 16px;
       bottom: 16px;
       z-index: 20;
-      max-width: 390px;
+      max-width: 420px;
       padding: 10px 13px;
+    }
+    .spectral-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px;
+      margin-bottom: 8px;
+    }
+    .spec-tab {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.13);
+      color: var(--cream);
+      font-size: 11px;
+      padding: 3px 8px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .spec-tab:hover { border-color: rgba(235, 194, 107, 0.5); color: var(--ivory); }
+    .spec-tab.active {
+      background: rgba(235, 194, 107, 0.22);
+      border-color: var(--gold);
+      color: var(--gold);
+      font-weight: 600;
     }
     .legend-header {
       display: flex;
@@ -614,14 +686,25 @@
   </div>
 
   <div class="hud-card legend-box" id="legend-box">
+    <div class="spectral-tabs" id="spectral-tabs">
+      <button class="spec-tab active" data-mode="origin">曲源</button>
+      <button class="spec-tab" data-mode="theme">題材</button>
+      <button class="spec-tab" data-mode="scale">音階</button>
+      <button class="spec-tab" data-mode="meter">拍號</button>
+      <button class="spec-tab" data-mode="range">音域</button>
+      <button class="spec-tab" data-mode="life">壽命</button>
+    </div>
     <div class="legend-header">
-      <span class="legend-title">曲源光譜（點擊篩選）</span>
-      <button class="legend-reset" id="legend-reset">顯示全部曲源</button>
+      <span class="legend-title" id="legend-title">曲源光譜（點擊篩選）</span>
+      <button class="legend-reset" id="legend-reset">顯示全部</button>
     </div>
     <div class="legend-grid" id="legend-grid"></div>
-    <div class="legend-hint" id="legend-hint">
+    <div class="legend-hint" style="margin-top:6px;padding-top:5px;">
+      <span>● 一般曲目　✦ 長壽經典（≥4書或≥20年）　◆ 儀式歌</span>
+    </div>
+    <div class="legend-hint" id="legend-hint" style="margin-top:4px;padding-top:4px;border-top:none;">
       <span>北天：日本內地 ／ 南天：臺灣在地</span>
-      <span>星芒＝長壽經典</span>
+      <span>點選星體或書目看詳情</span>
     </div>
   </div>
 
@@ -648,8 +731,18 @@
 
     let DATA = null;
     let spectralMap = {};
+    let activeSpectralCfg = null;
     let galaxyMap = {};
     let bgStars = [];
+
+    function getNodeSpecVal(n) {
+      const f = activeSpectralCfg ? activeSpectralCfg.field : "o";
+      return n[f] || "other";
+    }
+    function getNodeSpec(n) {
+      const val = getNodeSpecVal(n);
+      return spectralMap[val] || { id: val, label: "其他", color: "#94A3B8" };
+    }
 
     // Camera state (2D)
     const cam = { tx: 0, ty: 0, scale: 0.45, minScale: 0.2, maxScale: 3.6 };
@@ -678,10 +771,11 @@
     // Interaction & filter state
     const state = {
       filter: "all",        // all | cross | span15 | span25
+      spectralMode: "origin", // origin | theme | scale | meter | range | life
       showCer: false,       // default OFF
       showMel: false,
       showLyr: false,
-      originFilter: null,   // null or spectral id
+      originFilter: null,   // null or active spectral class id
       searchQuery: "",
       searchMatches: new Set(),
       hoverNode: null,
@@ -818,7 +912,7 @@
 
     function nodeMatchesFilter(n) {
       if (!nodeVisible(n)) return false;
-      if (state.originFilter && n.o !== state.originFilter) return false;
+      if (state.originFilter && getNodeSpecVal(n) !== state.originFilter) return false;
       if (state.searchQuery && !state.searchMatches.has(n.i)) return false;
       if (state.filter === "cross") return (n.cnt || 1) >= 2;
       if (state.filter === "span15") return (n.span || 0) >= 15 && (n.cnt || 1) >= 2;
@@ -977,7 +1071,7 @@
       if (hint) {
         hint.innerHTML = mode === "3d"
           ? `<span>左鍵旋轉 · ✥平移/空白鍵拖曳/WASD移動</span><span>滾輪飛入星系</span>`
-          : `<span>北天：日本內地 ／ 南天：臺灣在地</span><span>星芒＝長壽經典</span>`;
+          : `<span>北天：日本內地 ／ 南天：臺灣在地</span><span>點選星體或書目看詳情</span>`;
       }
       ensureAnimLoop();
     }
@@ -1188,8 +1282,8 @@
 
         if (isFocus) {
           const g = ctx.createLinearGradient(pa.sx, pa.sy, pb.sx, pb.sy);
-          const colA = (spectralMap[a.o] || {}).color || "#ebc26b";
-          const colB = (spectralMap[b.o] || {}).color || "#ebc26b";
+          const colA = getNodeSpec(a).color;
+          const colB = getNodeSpec(b).color;
           if (lk.k === "dup") {
             g.addColorStop(0, colA);
             g.addColorStop(0.5, "#fff2c6");
@@ -1236,7 +1330,7 @@
 
       for (const { n, pr } of projNodes) {
         if (pr.sx < -40 || pr.sx > viewW + 40 || pr.sy < -40 || pr.sy > viewH + 40) continue;
-        const spec = spectralMap[n.o] || { color: "#94A3B8" };
+        const spec = getNodeSpec(n);
         const isFocus = focusNodes.has(n.i);
         const isMatched = nodeMatchesFilter(n);
         const isSel = state.selectedNode === n.i || state.hoverNode === n.i;
@@ -1447,8 +1541,8 @@
 
         if (isFocus) {
           const g = ctx.createLinearGradient(a.x, a.py, b.x, b.py);
-          const colA = (spectralMap[a.o] || {}).color || "#ebc26b";
-          const colB = (spectralMap[b.o] || {}).color || "#ebc26b";
+          const colA = getNodeSpec(a).color;
+          const colB = getNodeSpec(b).color;
           if (lk.k === "dup") {
             g.addColorStop(0, colA);
             g.addColorStop(0.5, "#fff2c6");
@@ -1491,7 +1585,7 @@
       // 5. Stars (Songs)
       for (const n of DATA.nodes) {
         if (!nodeVisible(n)) continue;
-        const spec = spectralMap[n.o] || { color: "#94A3B8" };
+        const spec = getNodeSpec(n);
         const isFocus = focusNodes.has(n.i);
         const isMatched = nodeMatchesFilter(n);
         const isSel = state.selectedNode === n.i || state.hoverNode === n.i;
@@ -1623,7 +1717,7 @@
       if (state.hoverNode !== null) {
         const n = DATA.nodes[state.hoverNode];
         const g = galaxyMap[n.c];
-        const spec = spectralMap[n.o] || { label: "待考", color: "#94A3B8" };
+        const spec = getNodeSpec(n);
         let spanHtml = "";
         if ((n.cnt || 1) >= 2) {
           spanHtml = `<div class="tt-span">★ 跨 ${n.cnt} 種書目 · 存活 ${n.span || 0} 年</div>`;
@@ -1665,7 +1759,7 @@
     function openNodeInspector(idx) {
       const n = DATA.nodes[idx];
       const g = galaxyMap[n.c];
-      const spec = spectralMap[n.o] || { label: "待考", color: "#94A3B8" };
+      const spec = getNodeSpec(n);
 
       inspTitle.textContent = n.t;
 
@@ -1771,21 +1865,26 @@
       inspTitle.textContent = g.fullTitle;
 
       const galNodes = DATA.nodes.filter((n) => n.c === galId && nodeVisible(n));
-      const byOrigin = {};
-      for (const n of galNodes) byOrigin[n.o] = (byOrigin[n.o] || 0) + 1;
+      const bySpec = {};
+      for (const n of galNodes) {
+        const sv = getNodeSpecVal(n);
+        bySpec[sv] = (bySpec[sv] || 0) + 1;
+      }
+      const activeClasses = activeSpectralCfg ? activeSpectralCfg.classes : DATA.spectral;
+      const specLabel = activeSpectralCfg ? activeSpectralCfg.label : "曲源光譜";
 
-      const compSegs = DATA.spectral
-        .filter((s) => byOrigin[s.id])
+      const compSegs = activeClasses
+        .filter((s) => bySpec[s.id])
         .map((s) => {
-          const pct = (byOrigin[s.id] / Math.max(galNodes.length, 1)) * 100;
-          return `<div style="width:${pct.toFixed(1)}%;background:${s.color}" title="${s.label}: ${byOrigin[s.id]}首"></div>`;
+          const pct = (bySpec[s.id] / Math.max(galNodes.length, 1)) * 100;
+          return `<div style="width:${pct.toFixed(1)}%;background:${s.color}" title="${s.label}: ${bySpec[s.id]}首"></div>`;
         })
         .join("");
 
-      const compRows = DATA.spectral
-        .filter((s) => byOrigin[s.id])
-        .sort((a, b) => (byOrigin[b.id] || 0) - (byOrigin[a.id] || 0))
-        .map((s) => `<div><span style="color:${s.color}">●</span> ${escHtml(s.label)}</div><div>${byOrigin[s.id]} 首</div>`)
+      const compRows = activeClasses
+        .filter((s) => bySpec[s.id])
+        .sort((a, b) => (bySpec[b.id] || 0) - (bySpec[a.id] || 0))
+        .map((s) => `<div><span style="color:${s.color}">●</span> ${escHtml(s.label)}</div><div>${bySpec[s.id]} 首</div>`)
         .join("");
 
       // Find cross-textbook songs in this galaxy
@@ -1802,7 +1901,7 @@
         <div class="insp-actions">
           <a class="btn-secondary" href="../${encodeURI(g.id)}/" target="_blank" rel="noopener">瀏覽完整書目目錄 ↗</a>
         </div>
-        <div class="section-h">曲源光譜組成</div>
+        <div class="section-h">${escHtml(specLabel)}組成</div>
         <div class="comp-bar">${compSegs}</div>
         <div class="comp-list">${compRows}</div>
       `;
@@ -1972,21 +2071,62 @@
       requestDraw();
     }
 
-    // Touch pan / orbit support
+    // Touch pan / orbit / 2-finger pinch-to-zoom & double-tap support
     let touchLast = null;
+    let pinchLast = null;
+    let lastTapTime = 0;
+
+    function getTouchPair(touches) {
+      const a = touches[0], b = touches[1];
+      return {
+        dist: Math.hypot(b.clientX - a.clientX, b.clientY - a.clientY) || 1,
+        mx: (a.clientX + b.clientX) / 2,
+        my: (a.clientY + b.clientY) / 2,
+      };
+    }
+
     canvas.addEventListener("touchstart", (e) => {
+      flyTarget = null;
       if (e.touches.length === 1) {
+        pinchLast = null;
         touchLast = { x: e.touches[0].clientX, y: e.touches[0].clientY, moved: false };
+      } else if (e.touches.length === 2) {
+        touchLast = null;
+        pinchLast = getTouchPair(e.touches);
       }
-    }, { passive: true });
+    }, { passive: false });
+
     canvas.addEventListener("touchmove", (e) => {
+      e.preventDefault();
+      if (e.touches.length === 2 && pinchLast) {
+        const cur = getTouchPair(e.touches);
+        const factor = cur.dist / pinchLast.dist;
+        const mdx = cur.mx - pinchLast.mx;
+        const mdy = cur.my - pinchLast.my;
+        if (mode === "3d") {
+          cam3.dist = Math.max(cam3.minDist, Math.min(cam3.maxDist, cam3.dist / factor));
+          panCamera3D(mdx, mdy);
+        } else {
+          zoomAt(cur.mx, cur.my, factor);
+          cam.tx += mdx;
+          cam.ty += mdy;
+        }
+        pinchLast = cur;
+        tooltipEl.classList.remove("visible");
+        requestDraw();
+        return;
+      }
       if (e.touches.length === 1 && touchLast) {
         const dx = e.touches[0].clientX - touchLast.x;
         const dy = e.touches[0].clientY - touchLast.y;
         if (Math.hypot(dx, dy) > 4) touchLast.moved = true;
         if (mode === "3d") {
-          cam3.yaw += dx * 0.006;
-          cam3.pitch = Math.max(-1.25, Math.min(1.25, cam3.pitch + dy * 0.006));
+          if (cam3.panMode) {
+            panCamera3D(dx, dy);
+          } else {
+            cam3.yaw += dx * 0.006;
+            cam3.pitch = Math.max(-1.25, Math.min(1.25, cam3.pitch + dy * 0.006));
+          }
         } else {
           cam.tx += dx;
           cam.ty += dy;
@@ -1995,14 +2135,31 @@
         touchLast.y = e.touches[0].clientY;
         requestDraw();
       }
-    }, { passive: true });
-    canvas.addEventListener("touchend", () => {
-      if (touchLast && !touchLast.moved) {
-        const hit = hitTest(touchLast.x, touchLast.y);
-        if (hit.node !== null) selectNode(hit.node, false);
-        else if (hit.galaxy) selectGalaxy(hit.galaxy);
+    }, { passive: false });
+
+    canvas.addEventListener("touchend", (e) => {
+      if (e.touches.length === 1) {
+        pinchLast = null;
+        touchLast = { x: e.touches[0].clientX, y: e.touches[0].clientY, moved: true };
+        return;
       }
-      touchLast = null;
+      if (e.touches.length === 0) {
+        if (touchLast && !touchLast.moved) {
+          const now = Date.now();
+          if (now - lastTapTime < 280) {
+            // Double-tap to zoom in
+            zoomAt(touchLast.x, touchLast.y, 1.55);
+            lastTapTime = 0;
+          } else {
+            lastTapTime = now;
+            const hit = hitTest(touchLast.x, touchLast.y);
+            if (hit.node !== null) selectNode(hit.node, false);
+            else if (hit.galaxy) selectGalaxy(hit.galaxy);
+          }
+        }
+        touchLast = null;
+        pinchLast = null;
+      }
     });
 
     // Mode 2D / 3D, pan mode & auto-orbit controls
@@ -2109,7 +2266,7 @@
       hits.sort((a, b) => (b.span || 0) - (a.span || 0) || a.y - b.y);
       if (hits.length) {
         searchResults.innerHTML = hits.slice(0, 30).map((n) => {
-          const spec = spectralMap[n.o] || { color: "#94A3B8" };
+          const spec = getNodeSpec(n);
           const g = galaxyMap[n.c];
           return `
             <div class="search-item" data-node="${n.i}">
@@ -2144,10 +2301,28 @@
       if (!e.target.closest(".search-wrap")) searchResults.classList.remove("open");
     });
 
+    function setSpectralMode(modeKey) {
+      if (!DATA || !DATA.spectralModes || !DATA.spectralModes[modeKey]) return;
+      state.spectralMode = modeKey;
+      state.originFilter = null;
+      activeSpectralCfg = DATA.spectralModes[modeKey];
+      spectralMap = {};
+      for (const s of activeSpectralCfg.classes) spectralMap[s.id] = s;
+      document.querySelectorAll(".spec-tab").forEach((b) => {
+        b.classList.toggle("active", b.dataset.mode === modeKey);
+      });
+      document.getElementById("legend-title").textContent = `${activeSpectralCfg.label}（點擊篩選）`;
+      buildLegend();
+      if (state.selectedGalaxy) openGalaxyInspector(state.selectedGalaxy);
+      if (state.selectedNode !== null) openNodeInspector(state.selectedNode);
+      requestDraw();
+    }
+
     function buildLegend() {
       const grid = document.getElementById("legend-grid");
       const resetBtn = document.getElementById("legend-reset");
-      grid.innerHTML = DATA.spectral.map((s) => `
+      const classes = activeSpectralCfg ? activeSpectralCfg.classes : DATA.spectral;
+      grid.innerHTML = classes.map((s) => `
         <div class="legend-item" data-origin="${s.id}">
           <span class="legend-dot" style="background:${s.color};color:${s.color}"></span>
           <span>${escHtml(s.label)}</span>
@@ -2172,12 +2347,17 @@
         });
       });
 
-      resetBtn.addEventListener("click", () => {
+      resetBtn.onclick = () => {
         state.originFilter = null;
         refreshLegend();
         requestDraw();
-      });
+      };
+      refreshLegend();
     }
+
+    document.querySelectorAll(".spec-tab").forEach((btn) => {
+      btn.addEventListener("click", () => setSpectralMode(btn.dataset.mode));
+    });
 
     function updateStatsHeader() {
       const st = DATA.stats;
@@ -2196,10 +2376,9 @@
       .then((r) => r.json())
       .then((json) => {
         DATA = json;
-        for (const s of DATA.spectral) spectralMap[s.id] = s;
         for (const g of DATA.galaxies) galaxyMap[g.id] = g;
         assign3DDepths();
-        buildLegend();
+        setSpectralMode("origin");
         updateStatsHeader();
         fitCamera();
       })
