@@ -1,8 +1,8 @@
 {
-  "total_corpus_songs": 1952,
-  "unique_song_count": 1389,
-  "duplicate_group_count": 313,
-  "duplicate_occurrence_count": 876,
+  "total_corpus_songs": 1981,
+  "unique_song_count": 1416,
+  "duplicate_group_count": 315,
+  "duplicate_occurrence_count": 880,
   "theme_categories": [
     {
       "id": "ritual_and_commemoration",
@@ -52,7 +52,7 @@
     {
       "id": "other",
       "label": "其他",
-      "duplicate_group_count": 172
+      "duplicate_group_count": 174
     }
   ],
   "duplicate_groups": [
@@ -5295,6 +5295,26 @@
       ]
     },
     {
+      "id": "uminoasa",
+      "title": "海の朝",
+      "theme_category": "other",
+      "theme_category_label": "其他",
+      "entries": [
+        {
+          "rel_dir": "kogakko_shoka/koto_2/21_umi_no_asa",
+          "md_file": "kogakko_shoka/koto_2/21_umi_no_asa/index.md",
+          "book_label": "《公學校高等科唱歌》第二學年用（昭和11年／1936，國臺圖 0729 74）",
+          "raw_title": "海の朝"
+        },
+        {
+          "rel_dir": "koto_shogaku_shoka/koto_4109/07_umi_no_asa",
+          "md_file": "koto_shogaku_shoka/koto_4109/07_umi_no_asa/index.md",
+          "book_label": "《高等小學唱歌》 全一冊（廣島大學圖書館 ID 4109，昭和5年／1930）",
+          "raw_title": "海の朝"
+        }
+      ]
+    },
+    {
       "id": "unabara",
       "title": "海原",
       "theme_category": "daily_life_and_play",
@@ -6573,6 +6593,26 @@
           "md_file": "shintei_jido_shoka/grade_4_2020.006.0847.0004/1_02_kanko/index.md",
           "book_label": "《新定兒童唱歌》尋常科第四學年用（2020.006.0847.0004）",
           "raw_title": "菅公"
+        }
+      ]
+    },
+    {
+      "id": "rakujitsu",
+      "title": "落日",
+      "theme_category": "other",
+      "theme_category_label": "其他",
+      "entries": [
+        {
+          "rel_dir": "kogakko_shoka/koto_2/5_rakujitsu",
+          "md_file": "kogakko_shoka/koto_2/5_rakujitsu/index.md",
+          "book_label": "《公學校高等科唱歌》第二學年用（昭和11年／1936，國臺圖 0729 74）",
+          "raw_title": "落日"
+        },
+        {
+          "rel_dir": "koto_shogaku_shoka/koto_4109/26_rakujitsu",
+          "md_file": "koto_shogaku_shoka/koto_4109/26_rakujitsu/index.md",
+          "book_label": "《高等小學唱歌》 全一冊（廣島大學圖書館 ID 4109，昭和5年／1930）",
+          "raw_title": "落日"
         }
       ]
     },

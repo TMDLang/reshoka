@@ -46,7 +46,7 @@ description: "日治時期臺灣《新編 小學校・公學校 唱歌教材集�
 | (35) | [**送別の歌（卒業式の歌）**](35_sobetsu_no_uta/index.md) | — | `?=F` `<4/4>` `!=112` | P198.jpg, P199.jpg |
 | (36) | [**雲雀**](36_hibari/index.md) | 詞：桑田春風 / 曲：德國曲（Alle Vögel sind schon da 變體） | `?=C` `<3/4>` `!=108` | P200.jpg, P201.jpg |
 | (37) | [**螢狩**](37_hotarugari/index.md) | — | `?=F` `<2/4>` `!=112` | P202.jpg, P203.jpg |
-| (38) | [**木舟泥舟**](38_kibune_dorobune/index.md) | — | `?=F` `<2/4>` `!=84` | P204.jpg, P205.jpg |
+| (38) | [**木舟泥舟**](38_kibune_dorobune/index.md) | 曲：小松耕輔 | `?=F` `<2/4>` `!=84` | P204.jpg, P205.jpg |
 | (39) | [**蟬**](39_semi/index.md) | — | `?=C` `<4/4>` `!=104` | P206.jpg, P207.jpg |
 | (40) | [**綱引き**](40_tsunahiki/index.md) | — | `?=C` `<2/4>` `!=112` | P208.jpg, P209.jpg |
 | (41) | [**飛行機の夢**](41_hikoki_no_yume/index.md) | — | `?=G` `<2/4>` `!=108` | P210.jpg, P211.jpg |

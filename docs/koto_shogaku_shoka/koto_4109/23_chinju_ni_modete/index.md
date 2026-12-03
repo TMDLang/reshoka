@@ -1,0 +1,154 @@
+---
+title: "鎮守に詣でて — 《高等小學唱歌》 昭和五年（全一冊・29首）"
+song_title: "鎮守に詣でて"
+song_id: "koto_shogaku_shoka_koto_4109_23_chinju_ni_modete"
+collection: "koto_shogaku_shoka"
+volume: "koto_4109"
+description: "〈鎮守に詣でて〉收錄於日治時期臺灣《高等小學唱歌》（全一冊（廣島大學圖書館 ID 4109，昭和5年／1930）），調號拍號：D 4/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：荒野拓きて村を起しし 祖先の遺業多かる中に、…"
+keywords: "鎮守に詣でて, 高等小學唱歌, 昭和五年（全一冊・29首）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD"
+schema_type: "MusicComposition"
+is_part_of: "《高等小學唱歌》 全一冊（廣島大學圖書館 ID 4109，昭和5年／1930）"
+sources:
+  - "文部省《高等小學唱歌》（昭和五年／1930，廣島大學圖書館 ID 4109）"
+musical_key: "D"
+meter: "4/4"
+tempo: "72"
+image:
+  - file: "p037.jpg"
+  - file: "p038.jpg"
+audio:
+  - id: "chinju_ni_modete"
+    label: "鋼琴伴奏版"
+    file: "chinju_ni_modete.mp3"
+tmd_source:
+  - "chinju_ni_modete.tmd"
+  - "chinju_ni_modete_piano.tmd"
+---
+
+# 鎮守に詣でて
+
+> Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
+
+- **鋼琴伴奏版**：<br><audio controls src="chinju_ni_modete.mp3"></audio>
+
+- 文部省《高等小學唱歌》（昭和五年／1930，廣島大學圖書館 ID 4109）
+
+## 說明
+
+
+
+- 出處：文部省《高等小學唱歌》（昭和五年／1930，廣島大學圖書館 ID 4109），
+第 23 首〈鎮守に詣でて〉，掃描頁 p037.jpg–p038.jpg（原書第 68–71 頁）。
+- 調性與拍號：ニ長調（D 大調，二升記號），4/4 拍（首樂句為 1 拍弱起，
+本檔於首小節前補 3 拍休止、末小節後補 1 拍休止以滿足小節平衡），
+速度 ♩=72，二部合唱（Soprano / Alto）。
+- 轉錄說明：忠實轉錄原書單行五線譜雙聲部二部合唱，含四段歌詞，
+保留歷史假名遣（「鳥居くゞりて」「遺業（ゐげふ）」「宮居（みやゐ）」「植ゑけん」「恥ぢぬ」）、
+大字拗音（「シヤ」「ジユ」）及舊字體。
+
+
+## 歌詞
+
+```text
+一、
+荒野拓きて村を起しし
+祖先の遺業多かる中に、
+先づこそ仰げ、村の鎮めと
+いづきまつれる鎮守の宮居。
+
+二、
+鳥居くゞりて登る石段、
+一足毎に心さわやぎ、
+鈴を鳴らしてかしはでうてば、
+神々しくもこだまに響く。
+
+三、
+神の御鉾と社頭に高き
+杉の大木を仰ぎて立てば、
+此の木植ゑけん昔の人の
+心さながら心に通ふ。
+
+四、
+代々を重ねて榮行く村の
+鎮めといます神の御前に、
+いでや、誠の心捧げて、
+祖先に恥ぢぬ勳たててん。
+```
+
+## ABC
+
+<div class="abc-score" data-abc-src="chinju_ni_modete.abc" aria-label="五線譜載入中"></div>
+
+[下載 ABC 原始檔](chinju_ni_modete.abc)
+
+## TMD 檔案連結
+
+- [主旋律 TMD 檔案](chinju_ni_modete.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7PKzi_Jjy_OyE9PzC4F0dmJSnBlZfk5pbmpECUmhgaWCJni_NKi5NT4gsT0VKsCA2NzXSBhgS5tlZufl1QKNDMe05J4Q0tjA4SGgqL8stS8xDygpoKizLyS1JT4ktSKEoSC1LLMlFSQdHFyYl58WWpRZlpmagqSU1OLikHegTqspCgxrzi5KLMA5EeEqpKMVKB_ilJzMtOxiCfn5-aW5mWWVCIk8ouAKvPgHkGWKAF6pyixIKPSKiOzuASoMDkxJz47MQ8YflpaCi_71j1d1_G4cfWLlYsfNy5_3LhMQUuLS9FWwdyIy95WwYXLxkTfxA5k3LNp7S-bVzyf0_i4oevl6hnP13Y-3dD_dO2Op1M2Plvb87ih-_2ejmcz1j6d1PNk15SnO7e839MPCrv3e3qe7l78dPO2p0uWg1TPmfZs9o6XS1YoeLoogOLq_Z5OJS4ufS0FW2oBLgUFhccNE57N3vR89roXq1Y9m9H3uGEiWLR599P2XS9mTn2_ZxbtvANUArJMQeH5mjUKRsYKL5dNe9zQgRnQjxtASp_1NT_r73-5oFEBlD71sgrSHzVMBqVSEBPohqd984E2gIwyswDKmBsqANUCbXnc0AT10otV-581LH_R0f6su_fFzPlAvz1u7n45dTtQHKjfRQHoUjAT6JGep73tL1bMAKsCWQ6MWwWgLqAyoCOfrWh62r_0edMuBUOQ4NM9G19s3Q73zLM5a56tmvJs2h6gSmBIPV_f8LSz98XiOQrGIMVP9kx8tnbR44bGZ3NWQ2X39YBkwUZBZJ_sXvps9_4X2zZDFezc_GLhQuTwetkw_-muZQqPZq60NTeCuBcYRU8ndADjBOjE4PwCYG7JV9BXcMwpyUcNgr2dL3taIHEN9P_T_Querl8GEYSE39Np614sBMXk8-2zXqyd83L2zBeNm4CGo1rR83TC6qezZz9btxWYBF6snAd32ZP9c59Pnfls7fan_ZueNrY_ndD7snEx0EmPG3pebl76dGPr48b-x03zHjd1geO1FyTeuOvZ0rUgNU0THjdOety4FexikNTTdeuAWkBSjfsfN7UAFcClni3pfdw08XHjxMdNk6EijUsfNy563LgGyAUra4Q4CZz-pj_rnv5y_maISx43bX_cvASi63HTjsfNIJcAtTzt73rR0QVU_HL1FFCQQfMHJGAgHn3augKYH4C5BGgSIu11gpU-2dEAtfRF76SX7X3Puic_buwF-vPZXKArJwHTyOPG6UAEUvF86bSnrUBvrYP4_umSWY8bux83dT_ZsRaY8qHGgFUAPQU0Zu6T3RtAgQNMN0DDgNr61j1uanzcuALsxsYWsDqgXfseNy553AT0VTcsGwFJUCDC_AOMR6jpmPHxfOZuoMbn8zcD4xWqCOgnYDp8tr4P6Kqn-5sfN0593ATUALQPWFRAjOnYAvTcy81AshPsv2Ugn4AY68G5tw0ssgGq-vnSeY8bgJYCpYHGNIH9tgDs7NUv5-8HCcLcuQMWgyAtQF_sW_iyE6hsxfMl-14uAAUSsCwCehmk4tlcoM3rgPH8bM4KoFvAQQV08LLnq4EOQbL82dolQHVARciJ59mMKUDBJ7t2AUlwoEN82bjqcSMwGDvB3NUvG4DxAwwTiNuAKR8WPLsXg7wD9H87MPCBrlr2bBko_wA9AokncAjB4gocT0A_zIR7CVgyIKIbLL0cFLgNjS9WAUNlHdDyZ73AMARmCmAShYYGJOGshif3p92bHzfOB3t0GTgzgPM65bUDFCho6XNxOWdk5mWV-mX65qeklqRaQQsYhxqDmmpwJrOx0LIDM7BVT6DiHZSOFvYoaEDKSgVtBRMFSOGmAy_NFZ5uXwYssUEFuKECULEmFpOAbgHZUqNgoKALx9UFtcCyVRcoCiJBEERDREzBfBMwzwgsAiJBbJCICYaa6tw0kGEmCjVgi3wMaxTigcIw_LhpEVjL4-aVUKseN_eByUko4o-b1gLZbWCZBagyzXuAeBNYzSqITNNmqJ7tYAxi7QWrg7rBCM0NjSug-rpgbmiaABbvh4g3gngg0S4gexlYZh1UZg_CDU3dYJkWqMx0iEzjAqDMZDBrE7IbjNHDYTXUV_PRwgHEB4nPhrphM5DdAfEdsMyFSoIEQELLgGywM5r2Q70EMhbmwLVgmZ3IzjBBdwbIJJA-iIkgEVBEAEsgqLemQr0FjA5oUIBEQDIgFTCbwBEFC76mBqhJndCAAwUOxA34k_iuHnASx5uyjQimbEhqNAXTIFyjYBgHFgJSZkAKkmZBJCiNg1SYKZgDRUByIDZIBJQjwHrhifhx026of0ERAomqDVD_ghIjiD8V7EukhAmPxNVANihmHjcDkxQoJFBjChKHzfMQNgKTLCSZgkKvCZq8HjdOgYY9VAaktxFsbiMoyYFkQDQsVnqh8QWzERQ_INe0AEXBPmicibARmEAfN4FiC-YmsAoMn4CyJSTzwTIyNIUA9UIzLDAtQm0E82HmgbMYOKsi0iKw1oXqboT6CpGh9iH5EeRORJoEpXWYDCR9wW2E6WrcAQ8ZsHkEUt6OTpwpr38z0WUqcjkISWWQ8tQYXGaCS0ZQsQlLfJAkCkp2iMQHkqkGl6Aoia-5FRpMwMQHLNuwBD84wsERAywvYcGPXGJCohNUOiKZ17wQXrqAixakxDcLyVxIkQArbTuhQQzM1NAioRse_LBScD0QLwezQEkAJANSCYs0UMaBRici8YFdiFp0gfSAbIQm96aN4OyH4kdYNgKV_Wg1CbSQRPI9euIDuRBmIyiZQJIPUjYCJklYEpsM9yO2LIZaWE6Ch8xcsI14Ex-wMUQ48REu9iApCFbsmQFFzMEi5mAZcOIzAVXL0PobVEWbglMmsHwEiyDaA8gJDxQsKJECLKVgyQsmtwZeugFzMTCCQNEC7BRAszYw7EG1GiQelsA1g9IACMKqIuS0By02GnugbHgFAq1kYA5qgsUMsNZFzvzA4hZa-z5uBBXXyDoxbAQXfNAWBNiNkLS3Fe5SSCvhcRPIm6AcBcmFYG-C1YL0AXMAuJAH6QemGWCuBMlCWgsYNoLTHqxABbkeUlAB8wzUpaC8Dcsra8ByoCIbbCY4L8JyHzRUgWkNlhsgaRPZxlqMxieoTzuIWp6g1IdIgyAaIgIpO43APETL0zweKGAK8hpEDFkVOJEbgpI0TdqekNgF4YFsfcJdMdDtT4gjQElvIFugiOAYTG1QWL2P2RIA8ZD7UYagFA2iQAUxrGsFFgLlDTBjtBE62gglvhEKTjLQchKW1CCFKzSpgUtJsDSiLYDZuwe3WMHF6WhDdLQhSkpDFNazhowhgVqcsB45uHMD6QXBSjtgOjSLh9TnQBrIo2lrFBYFkFqOHq1RWOkIqo1BsrRvjcLKckiCpEdrFCIDaY-CZJfBswTW1qiunQJqgzTaxzBWAYuoEVZRY6yiJmBRZS4A)]
+- [鋼琴伴奏 TMD 檔案](chinju_ni_modete_piano.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7PKzi_Jjy_OyE9PzC4F0dmJSnBlZfk5pbmpECUmhgaWCJni_NKi5NT4gsT0VKsCA2NzXSBhgS5tlZufl1QKNDMe05J4Q0tjA4SGgqL8stS8xDygpoKizLyS1JT4ktSKEoSC1LLMlFSQdGJycn5uQWJeZm5qHpJ8WWpRMcg7UIeVFCXmFScXZRaA_IhQVZKRCvRPUWpOZjoWcaDBuaV5mSWVCIn8IqDKPLhHkCVKgN4pSizIqLTKyCwuASpMTsyJz07MA4aflpbCy751T9d1PG5c_WLl4seNyx83Lnu_p-Nl957nE7Y82bPl6dL-550d7_d0KmhpcSnaKpgbcdnbKrhw2Zjom9iB7Hg2rf1l84rncxofN3S9XD3j-drOpxv6n67d8XTKxmdrex43dANNezZj7dNJPU92TXm6c8v7Pf2gAH2_p-fp7sVPN297umQ5SPWcac9m73i5ZIWCp4sCKAKBNipxcelrKdhSC3ApKCg8bpjwbPam57PXvVi16tmMvscNE8Gizbuftu96MXPq-z2zaOcdoBKQZQoKz9esUTAyVni5bNrjhg7M0H_cAFL6rK_5WX__ywWNCqBEq5dVkP6oYTIo6YKYQDc87ZsPtAFklJkFUMbcUAGoFmjL44YmqJderNr_rGH5i472Z929L2bOB_rtcXP3y6nbgeJA_S4KQJeCmUCP9DztbX-xYgZYFchyYNwqAHWB0sGyac9WND3tX_q8aZeCIUjw6Z6NL7Zuh3vm2Zw1z1ZNeTZtD1AlMKSer2942tn7YvEcBWOQ4id7Jj5bu-hxQ-OzOauhsvt6QLJgoyCyT3YvfbZ7_4ttm6EKdm5-sXAhcni9bJj_dNcyhUczV9qaG0HcC4yipxM6gHECdGJwfgEwC-Ur6Cs45pTkowbB3s6XPS2QuAb6_-n-BU_XL4MIQsLv6bR1LxaCYvL59lkv1s55OXvmi8ZNQMNRreh5OmH109mzn63bCkwCL1bOg7vsyf65z6fOfLZ2-9P-TU8b259O6H3ZuBjopMcNPS83L326sfVxY__jpnmPm7rA8doLEm_c9WzpWpCapgmPGyc9btwKdjFI6um6dUAtIKnG_Y-bWoAK4FLPlvQ-bpr4uHHi46bJUJHGpY8bFz1uXAPkgpU1QpwETn_Tn3VPfzl_M8Qlj5u2P25eAtH1uGnH42aQS4BanvZ3vejoAip-uXoKKMig-QMSMBCPPm1dAcwPwFwCNAmR9jrBSp_saIBa-qJ30sv2vmfdkx839gL9-Wwu0JWTgGnkceN0IAKpeL502tNWoLfWQXz_dMmsx43dj5u6n-xYC0z5UGPAKoCeAhoz98nuDaDAAaYboGFAbX3rHjc1Pm5cAXZjYwtYHdCufY8blzxuAvqqG5aNgCQoEGH-AcYj1HTM-Hg-czdQ4_P5m4HxClUE9BMwHT5b3wd01dP9zY8bpz5uAmoA2gcsKiDGdGwBeu7lZiDZCfbfMpBPQIz14NzbBhbZAFX9fOm8xw1AS4HSQGOawH5bAHb26pfz94MEYe7cAYtBkBagL_YtfNkJVLbi-ZJ9LxeAAglYFgG9DFLxbC7Q5nXAeH42ZwXQLeCgAjp42fPVQIcgWf5s7RKgOqAi5MTzbMYUoOCTXbuAJDjQIb5sXPW4ERiMnWDu6pcNwPgBhgnEbcCUDwue3YtB3gH6vx0Y-EBXLXu2DJR_gB6BxBM4hGBxBY4noB9mwr0ELBkQ0Q2WXg4K3IbGF6uAobIOaPmzXmAYAjMFMIlCQwOScFbDk_vT7s2PG-eDPboMnBnAeZ3y2gEKFLT0ubicMzLzskr9Mn3zU1JLUq0CMoHFS5CHQ41BTTU4k9lYaNmBGdiqJ1DxDkpHC3sUNCBlpYK2gokCpHDTgZfmCk-3LwOW2KAC3FABqFgTi0lAt4BsqVEwUNCF4-qCWmDZqgsUBZEgCKIhIqZgvgmYZwQWAZEgNkjEBENNdW4ayDAThRqwRT6GNQrxQGEYfty0CKzlcfNKqFWPm_vA5CQU8cdNa4HsNrDMAlSZ5j1AvAmsZhVEpmkzVM92MAax9oLVQd1ghOaGxhVQfV0wNzRNAIv3Q8QbQTyQaBeQvQwssw4qswfhhqZusEwLVGY6RKZxAVBmMpi1CdkNxujhsBrqq_lo4QDig8RnQ92wGcjugPgOWOZCJUECIKFlQDbYGU37oV4CGQtz4FqwzE5kZ5igOwNkEkgfxESQCCgigCUQ1FtTod4CRgc0KEAiIBmQCphN4IiCBV9TA9SkTmjAgQIH4gb8SXxXDziJ403ZRgRTNiQ1moJpEK5RMIwDCwEpMyAFSbMgEpTGQSrMFMyBIiA5EBskAsoRYL3wRPy4aTfUv6AIgUTVBqh_QYkRxJ8K9iVSwoRH4mogGxQzj5uBSQoUEqgxBYnD5nkIG4FJFpJMQaHXBE1ejxunQMMeKgPS2wg2txGU5EAyIBoWK73Q-ILZCIofkGtagKJgHzTORNgITKCPm0CxBXMTWAWGT0DZEpL5YBkZmkKAeqEZFpgWoTaC-TDzwFkMnFURaRFY60J1N0J9hchQ-5D8CHInIk2C0jpMBpK-4DbCdDXugIcM2DwCKW9HJ86U17-Z6DIVuRyEpDJIeWoMLjPBJSOo2IQlPkgSBSU7ROIDyVSDS1CUxNfcCg0mYOIDlm1Ygh8c4eCIAZaXsOBHLjEh0QkqHZHMa14IL13ARQtS4puFZC6kSICVtp3QIAZmamiR0A0PflgpuB6Il4NZoCQAkgGphEUaKONAoxOR-MAuRC26QHpANkKTe9NGcPZD8SMsG4HKfrSaBFpIIvkePfGBXAizEZRMIMkHKRsBkyQsiU2G-xFbFkMtLCfBQ2Yu2Ea8iQ_YGCKc-AgXe5AUBCv2zIAi5mARc7AMOPGZgKplaP0NqqJNwSkTWD6CRRDtAeSEBwoWlEgBllKw5AWTWwMv3YC5GBhBoGgBdgqgWRsY9qBaDRIPS-CaQWkABGFVEXLagxYbjT1QNrwCgVYyMAc1wWIGWOsiZ35gcQutfR83goprZJ0YNoILPmgLAuxGSNrbCncppJXwuAnkTVCOguRCsDfBakH6gDkAXMiD9APTDDBXgmQhrQUMG8FpD1agglwPKaiAeQbqUlDehuWVNWA5UJENNhOcF2G5DxqqwLQGyw2QtIlsYy32xqcPcuPTBNr4BBZh8fEK0abxsQqGQNowFpSuQCJmuUgicDVwBjBRAVlGQEUIIXQDkRRDTcIUMQGJmOCwA2ogTA2SbuLswNQIyzkYPsTUjM0KjLCCmgflAikDSPjr2imgRkG0D1Aei6gRVlFjrKJAnwBFlbkA)]
+
+## 分析
+
+```text
+================================================================================
+📊 TMD Song Profile: [ 鎮守に詣でて ]
+================================================================================
+⏱  Duration:       3:46 (226.7s), 68 measures total
+🎼 Key & Tempo:    首調基準 D, != 72.0 BPM, <4/4>
+   - 分析範圍：      由實際發聲的音符與和弦推測調性；播放脈絡另行呈現
+🎤 人聲音域:    A3 (MIDI 57) – A4 (MIDI 69) [跨度: 12 個半音 / 1.0 個八度, 難度: easy]
+   - 最低音:  A3 in [ChinjuNiModete[L1] #1 @ m.4, 0:11]
+   - 最高音: A4 in [ChinjuNiModete[L1] #1 @ m.15, 0:46]
+   - 適合: soprano, mezzo-soprano, contralto, tenor, baritone, bass
+🏛  結構:      ChinjuNiModete[L1] (56.7s) -> ChinjuNiModete[L2] (56.7s) -> ChinjuNiModete[L3] (56.7s) -> ChinjuNiModete[L4] (56.7s)
+⚡ 編曲密度:        Peak 2 軌道同時演奏
+🗝  調性診斷：       D 大調（純淨自然大調，未偵測到可信轉調）
+   - 風格氣質:    純淨自然大調（陽光明朗、易唱易記，無明顯調外色彩）
+   - 轉調歷程:    全曲維持單一推測調性（未偵測到可信轉調）
+   - 核心骨幹音:  F#, E, D, A, G
+   - 調性數值:    D 大調 [相關度: 0.78, 穩定度: Moderate, 自然音純度: 100.0%]
+   - 候選調性 (K-S): D 大調 (0.78), A 大調 (0.70), F# 小調 (0.66)
+   - 五度圈歷程:   +2 -> +2 -> +2 -> +2
+   - 各段落調性細節:
+     • [ChinjuNiModete[L1] #1]: D 大調 (r: 0.78, 自然音純度: 100.0%)
+     • [ChinjuNiModete[L2] #1]: D 大調 (r: 0.78, 自然音純度: 100.0%)
+     • [ChinjuNiModete[L3] #1]: D 大調 (r: 0.78, 自然音純度: 100.0%)
+     • [ChinjuNiModete[L4] #1]: D 大調 (r: 0.78, 自然音純度: 100.0%)
+
+  [ 五度圈游移軌跡 ]
+               C  
+         F            G  
+      Bb              [D ]*
+      Eb               A  
+         Ab           E  
+            Db       B  
+               F# 
+     (* = active key center)
+
+  [ 十二半音累積音高分佈 ]
+     C  :                            0.0%
+     C# : ██████████                 8.3%
+     D  : ██████████████████        15.5%
+     D# :                            0.0%
+     E  : ███████████████████████   19.4%
+     F  :                            0.0%
+     F# : ████████████████████████  20.6%
+     G  : ██████████████            12.3%
+     G# :                            0.0%
+     A  : ██████████████████        15.5%
+     A# :                            0.0%
+     B  : ██████████                 8.3%
+--------------------------------------------------------------------------------
+Assignment 軌道音域：
+  - Alto          : A3 – A4 (12 個半音 / 1.0 個八度, 276 個音符)
+  - Soprano       : D4 – D5 (12 個半音 / 1.0 個八度, 272 個音符)
+================================================================================
+```
+
+
+## 原書掃描頁
+
+![鎮守に詣でて — 《高等小學唱歌》 昭和五年（全一冊・29首） 原書掃描頁 p037.jpg](p037.jpg)
+
+![鎮守に詣でて — 《高等小學唱歌》 昭和五年（全一冊・29首） 原書掃描頁 p038.jpg](p038.jpg)
+
+

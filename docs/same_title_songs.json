@@ -1,6 +1,6 @@
 {
-  "total_corpus_songs": 1952,
-  "same_title_group_count": 176,
+  "total_corpus_songs": 1981,
+  "same_title_group_count": 180,
   "groups": [
     {
       "title_key": "いかだかずら",
@@ -1824,6 +1824,19 @@
       "title": "凱旋",
       "versions": [
         {
+          "id": "single:koto_shogaku_shoka/koto_4109/16_gaisen",
+          "year": 1930,
+          "occurrences": [
+            {
+              "rel_dir": "koto_shogaku_shoka/koto_4109/16_gaisen",
+              "md_file": "koto_shogaku_shoka/koto_4109/16_gaisen/index.md",
+              "book_label": "《高等小學唱歌》 全一冊（廣島大學圖書館 ID 4109，昭和5年／1930）",
+              "raw_title": "凱旋",
+              "year": 1930
+            }
+          ]
+        },
+        {
           "id": "single:shintei_jido_shoka/koto_boys_2020.006.0848/1_1_09_gaisen",
           "year": 1934,
           "occurrences": [
@@ -2099,6 +2112,19 @@
               "book_label": "《新編小公學校唱歌教材集》高等一、二學年（大正12年／1923，國臺圖 0725-41）",
               "raw_title": "同窓會（二部）",
               "year": 1923
+            }
+          ]
+        },
+        {
+          "id": "single:koto_shogaku_shoka/koto_4109/28_dosokai",
+          "year": 1930,
+          "occurrences": [
+            {
+              "rel_dir": "koto_shogaku_shoka/koto_4109/28_dosokai",
+              "md_file": "koto_shogaku_shoka/koto_4109/28_dosokai/index.md",
+              "book_label": "《高等小學唱歌》 全一冊（廣島大學圖書館 ID 4109，昭和5年／1930）",
+              "raw_title": "同窓會",
+              "year": 1930
             }
           ]
         },
@@ -4484,6 +4510,38 @@
       ]
     },
     {
+      "title_key": "すいえい",
+      "title": "水泳",
+      "versions": [
+        {
+          "id": "single:koto_shogaku_shoka/koto_4109/12_suiei",
+          "year": 1930,
+          "occurrences": [
+            {
+              "rel_dir": "koto_shogaku_shoka/koto_4109/12_suiei",
+              "md_file": "koto_shogaku_shoka/koto_4109/12_suiei/index.md",
+              "book_label": "《高等小學唱歌》 全一冊（廣島大學圖書館 ID 4109，昭和5年／1930）",
+              "raw_title": "水泳",
+              "year": 1930
+            }
+          ]
+        },
+        {
+          "id": "single:kogakko_shoka/koto_1/7_suiei",
+          "year": 1936,
+          "occurrences": [
+            {
+              "rel_dir": "kogakko_shoka/koto_1/7_suiei",
+              "md_file": "kogakko_shoka/koto_1/7_suiei/index.md",
+              "book_label": "《公學校高等科唱歌》第一學年用（昭和11年／1936，國臺圖 0729 74）",
+              "raw_title": "水泳",
+              "year": 1936
+            }
+          ]
+        }
+      ]
+    },
+    {
       "title_key": "すいえいぶうた",
       "title": "水泳部々歌",
       "versions": [
@@ -5232,6 +5290,38 @@
               "book_label": "《新定兒童唱歌》高等科男子用（2020.006.0848）",
               "raw_title": "田舍の夕暮",
               "year": 1934
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title_key": "とざん",
+      "title": "登山",
+      "versions": [
+        {
+          "id": "single:hyojun_shoka_gakushucho/grade_5/02_tozan",
+          "year": 1927,
+          "occurrences": [
+            {
+              "rel_dir": "hyojun_shoka_gakushucho/grade_5/02_tozan",
+              "md_file": "hyojun_shoka_gakushucho/grade_5/02_tozan/index.md",
+              "book_label": "《標準唱歌學習帖》第五學年 兒童用（昭和2年／1927，國臺圖 0729 47）",
+              "raw_title": "登山",
+              "year": 1927
+            }
+          ]
+        },
+        {
+          "id": "single:koto_shogaku_shoka/koto_4109/14_tozan",
+          "year": 1930,
+          "occurrences": [
+            {
+              "rel_dir": "koto_shogaku_shoka/koto_4109/14_tozan",
+              "md_file": "koto_shogaku_shoka/koto_4109/14_tozan/index.md",
+              "book_label": "《高等小學唱歌》 全一冊（廣島大學圖書館 ID 4109，昭和5年／1930）",
+              "raw_title": "登山",
+              "year": 1930
             }
           ]
         }
@@ -7249,6 +7339,45 @@
       ]
     },
     {
+      "title_key": "あしがらやま",
+      "title": "足柄山",
+      "versions": [
+        {
+          "id": "single:koto_shogaku_shoka/koto_4109/22_ashigarayama",
+          "year": 1930,
+          "occurrences": [
+            {
+              "rel_dir": "koto_shogaku_shoka/koto_4109/22_ashigarayama",
+              "md_file": "koto_shogaku_shoka/koto_4109/22_ashigarayama/index.md",
+              "book_label": "《高等小學唱歌》 全一冊（廣島大學圖書館 ID 4109，昭和5年／1930）",
+              "raw_title": "足柄山",
+              "year": 1930
+            }
+          ]
+        },
+        {
+          "id": "same-song:ashigarayama:shintei_jido_shoka/koto_boys_2020.006.0848/1_2_03_ashigarayama",
+          "year": 1934,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jido_shoka/koto_girls_2020.006.0849/1_2_03_ashigarayama",
+              "md_file": "shintei_jido_shoka/koto_girls_2020.006.0849/1_2_03_ashigarayama/index.md",
+              "book_label": "《新定兒童唱歌》高等科女子用（2020.006.0849）",
+              "raw_title": "足柄山",
+              "year": 1934
+            },
+            {
+              "rel_dir": "shintei_jido_shoka/koto_boys_2020.006.0848/1_2_03_ashigarayama",
+              "md_file": "shintei_jido_shoka/koto_boys_2020.006.0848/1_2_03_ashigarayama/index.md",
+              "book_label": "《新定兒童唱歌》高等科男子用（2020.006.0848）",
+              "raw_title": "足柄山",
+              "year": 1934
+            }
+          ]
+        }
+      ]
+    },
+    {
       "title_key": "ぐんかん",
       "title": "軍艦／ぐんかん",
       "versions": [
@@ -7626,6 +7755,38 @@
               "book_label": "《臺中州下青年團用 青年唱歌集》",
               "raw_title": "鉾ををさめて",
               "year": 9999
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title_key": "かがみ",
+      "title": "鏡",
+      "versions": [
+        {
+          "id": "single:kyoeki_shoka/kan_3_854864/16_kagami",
+          "year": 1900,
+          "occurrences": [
+            {
+              "rel_dir": "kyoeki_shoka/kan_3_854864/16_kagami",
+              "md_file": "kyoeki_shoka/kan_3_854864/16_kagami/index.md",
+              "book_label": "《共益商社唱歌教科書》卷三・教師用（明治33年／1900）",
+              "raw_title": "鏡",
+              "year": 1900
+            }
+          ]
+        },
+        {
+          "id": "single:koto_shogaku_shoka/koto_4109/06_kagami",
+          "year": 1930,
+          "occurrences": [
+            {
+              "rel_dir": "koto_shogaku_shoka/koto_4109/06_kagami",
+              "md_file": "koto_shogaku_shoka/koto_4109/06_kagami/index.md",
+              "book_label": "《高等小學唱歌》 全一冊（廣島大學圖書館 ID 4109，昭和5年／1930）",
+              "raw_title": "鏡",
+              "year": 1930
             }
           ]
         }

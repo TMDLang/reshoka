@@ -4,7 +4,7 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 ---
 # 詞曲作者索引
 
-> 本頁由 `scripts/generate_credits_index.py` 產生；目前掃描 1953 首歌曲、整理 1835 筆作者標註，並自動合併同作者異體字／敬稱（如 `氏`、`君`、括號註記）與跨冊重複收錄曲目。
+> 本頁由 `scripts/generate_credits_index.py` 產生；目前掃描 1982 首歌曲、整理 1836 筆作者標註，並自動合併同作者異體字／敬稱（如 `氏`、`君`、括號註記）與跨冊重複收錄曲目。
 
 ## 作詞者
 
@@ -1725,7 +1725,7 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 - [進軍（進軍）](shokacho/vol_10/p195b_shingun/index.md)
 - [馬上の少年](shintei_jido_shoka/koto_boys_2020.006.0848/1_1_05_bajo_no_shonen/index.md)
 
-### 小松耕輔（62 首，跨冊 77 筆）
+### 小松耕輔（62 首，跨冊 78 筆）
 
 - [お山](taisho_yonen_shoka/gappon_987580/5_04_oyama/index.md)
 - **お庭の草花**（2 冊收錄）：[《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/4_05_oniwa_no_kusabana/index.md) ／ [《大正幼年唱歌》 合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580）](taisho_yonen_shoka/gappon_987580/1_07_oniwa_no_kusabana/index.md)
@@ -1758,7 +1758,7 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 - [天長節](taisho_yonen_shoka/gappon_987580/3_04_tenchosetsu/index.md)
 - [幼稚園](taisho_yonen_shoka/gappon_987580/1_01_yochien/index.md)
 - [文福茶釜](taisho_yonen_shoka/gappon_987580/10_01_bunbuku_chagama/index.md)
-- [木舟泥舟](taisho_yonen_shoka/gappon_987580/3_10_kibune_dorobune/index.md)
+- **木舟泥舟**（2 冊收錄）：[《新編小公學校唱歌教材集》第三、四學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_3_4/38_kibune_dorobune/index.md) ／ [《大正幼年唱歌》 合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580）](taisho_yonen_shoka/gappon_987580/3_10_kibune_dorobune/index.md)
 - **梅に鶯**（2 冊收錄）：[《新定兒童唱歌》尋常科第三學年用（2020.006.0847.0003）](shintei_jido_shoka/grade_3_2020.006.0847.0003/4_16_ume_ni_uguisu/index.md) ／ [《大正幼年唱歌》 合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580）](taisho_yonen_shoka/gappon_987580/4_03_ume_ni_uguisu/index.md)
 - [汽車](taisho_yonen_shoka/gappon_987580/2_04_kisha/index.md)
 - **活動寫眞**（2 冊收錄）：[《新定兒童唱歌》尋常科第三學年用（2020.006.0847.0003）](shintei_jido_shoka/grade_3_2020.006.0847.0003/4_14_katsudo_shashin/index.md) ／ [《大正幼年唱歌》 合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580）](taisho_yonen_shoka/gappon_987580/4_08_katsudo_shashin/index.md)

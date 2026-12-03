@@ -1,6 +1,6 @@
 # 人工校對進度紀錄（Proofreading Checklist）
 
-本頁追蹤全站 **63 冊、1,952 首**歷史曲目之校對進度（目前已校對 **1,852 / 1,952** 首，完成率 **94.9%**；由 `scripts/generate_proofreading.py` 同步 `.tmd` `evidence:scan_verified` 與既有人工紀錄產生）。
+本頁追蹤全站 **64 冊、1,981 首**歷史曲目之校對進度（目前已校對 **1,881 / 1,981** 首，完成率 **95.0%**；由 `scripts/generate_proofreading.py` 同步 `.tmd` `evidence:scan_verified` 與既有人工紀錄產生）。
 
 ## 校對檢核要點
 
@@ -57,6 +57,7 @@
 | 《臺灣の歌》 | [昭和四年（全一冊）](#taiwan_no_uta) | 12 | 12 | 100% |
 | 《臺灣教育》〈臺灣の歌 審査員の作曲發表〉 | [昭和五年（第337號）](#taiwan_no_uta_1930) | 3 | 3 | 100% |
 | 《社會教育》〈新作臺灣青年歌〉 | [taiwan_seinen_ka_1930](#taiwan_seinen_ka_1930) | 1 | 1 | 100% |
+| 《高等小學唱歌》 | [昭和五年（全一冊・29首）](#koto_shogaku_shoka_koto_4109) | 29 | 29 | 100% |
 | 《新定兒童唱歌》 | [尋常科 第一學年](#shintei_jido_shoka_grade_1_2020.006.0847.0001) | 59 | 59 | 100% |
 | 《新定兒童唱歌》 | [尋常科 第二學年](#shintei_jido_shoka_grade_2_2020.006.0847.0002) | 47 | 47 | 100% |
 | 《新定兒童唱歌》 | [尋常科 第三學年](#shintei_jido_shoka_grade_3_2020.006.0847.0003) | 53 | 53 | 100% |
@@ -79,7 +80,7 @@
 | 《臺中州下青年團用 青年唱歌集》 | [昭和十四年（全一冊）](#seinen_shokashu_1939) | 89 | 89 | 100% |
 | 《臺北高等學校 歌曲集》 | [昭和十五年（全一冊）](#taihoku_koko_kashu_1940) | 27 | 27 | 100% |
 | 《うたのほん》（唱歌課本） | [下卷（初等科第二學年）](#utanohon_ge_2006.006.0878) | 20 | 20 | 100% |
-| **合計** | **全 63 冊** | **1,852** | **1,952** | **94.9%** |
+| **合計** | **全 64 冊** | **1,881** | **1,981** | **95.0%** |
 
 ---
 
@@ -1240,6 +1241,40 @@
 ### 《社會教育》第7號・昭和五年版（國臺圖 0705_93）（1 / 1 首） {#taiwan_seinen_ka_1930}
 
 - [x] **01 臺灣青年歌**（`D` / `2/4`）— [單曲頁](taiwan_seinen_ka_1930/01_taiwan_seinen_ka/index.md) · [主譜 TMD](taiwan_seinen_ka_1930/01_taiwan_seinen_ka/taiwan_seinen_ka.tmd) · [伴奏 TMD](taiwan_seinen_ka_1930/01_taiwan_seinen_ka/taiwan_seinen_ka_piano.tmd) — scan_verified
+
+## 《高等小學唱歌》
+
+### 全一冊（廣島大學圖書館 ID 4109，昭和5年／1930）（29 / 29 首） {#koto_shogaku_shoka_koto_4109}
+
+- [x] **01 日本帝國**（`E` / `4/4`）— [單曲頁](koto_shogaku_shoka/koto_4109/01_nippon_teikoku/index.md) · [主譜 TMD](koto_shogaku_shoka/koto_4109/01_nippon_teikoku/nippon_teikoku.tmd) · [伴奏 TMD](koto_shogaku_shoka/koto_4109/01_nippon_teikoku/nippon_teikoku_piano.tmd) — scan_verified
+- [x] **02 進取**（`F` / `4/4`）— [單曲頁](koto_shogaku_shoka/koto_4109/02_shinshu/index.md) · [主譜 TMD](koto_shogaku_shoka/koto_4109/02_shinshu/shinshu.tmd) · [伴奏 TMD](koto_shogaku_shoka/koto_4109/02_shinshu/shinshu_piano.tmd) — scan_verified
+- [x] **03 力**（`G` / `4/4`）— [單曲頁](koto_shogaku_shoka/koto_4109/03_chikara/index.md) · [主譜 TMD](koto_shogaku_shoka/koto_4109/03_chikara/chikara.tmd) · [伴奏 TMD](koto_shogaku_shoka/koto_4109/03_chikara/chikara_piano.tmd) — scan_verified
+- [x] **04 ボートの歌**（`G` / `4/4`）— [單曲頁](koto_shogaku_shoka/koto_4109/04_boto_no_uta/index.md) · [主譜 TMD](koto_shogaku_shoka/koto_4109/04_boto_no_uta/boto_no_uta.tmd) · [伴奏 TMD](koto_shogaku_shoka/koto_4109/04_boto_no_uta/boto_no_uta_piano.tmd) — scan_verified
+- [x] **05 弟橘姫**（`D` / `4/4`）— [單曲頁](koto_shogaku_shoka/koto_4109/05_ototachibanahime/index.md) · [主譜 TMD](koto_shogaku_shoka/koto_4109/05_ototachibanahime/ototachibanahime.tmd) · [伴奏 TMD](koto_shogaku_shoka/koto_4109/05_ototachibanahime/ototachibanahime_piano.tmd) — scan_verified
+- [x] **06 鏡**（`B,` / `4/4`）— [單曲頁](koto_shogaku_shoka/koto_4109/06_kagami/index.md) · [主譜 TMD](koto_shogaku_shoka/koto_4109/06_kagami/kagami.tmd) · [伴奏 TMD](koto_shogaku_shoka/koto_4109/06_kagami/kagami_piano.tmd) — scan_verified
+- [x] **07 海の朝**（`A` / `4/4`）— [單曲頁](koto_shogaku_shoka/koto_4109/07_umi_no_asa/index.md) · [主譜 TMD](koto_shogaku_shoka/koto_4109/07_umi_no_asa/umi_no_asa.tmd) · [伴奏 TMD](koto_shogaku_shoka/koto_4109/07_umi_no_asa/umi_no_asa_piano.tmd) — scan_verified
+- [x] **08 漁歌**（`G` / `4/8`）— [單曲頁](koto_shogaku_shoka/koto_4109/08_gyoka/index.md) · [主譜 TMD](koto_shogaku_shoka/koto_4109/08_gyoka/gyoka.tmd) · [伴奏 TMD](koto_shogaku_shoka/koto_4109/08_gyoka/gyoka_piano.tmd) — scan_verified
+- [x] **09 初夏の公園**（`E` / `6/8`）— [單曲頁](koto_shogaku_shoka/koto_4109/09_shoka_no_koen/index.md) · [主譜 TMD](koto_shogaku_shoka/koto_4109/09_shoka_no_koen/shoka_no_koen.tmd) · [伴奏 TMD](koto_shogaku_shoka/koto_4109/09_shoka_no_koen/shoka_no_koen_piano.tmd) — scan_verified
+- [x] **10 新綠**（`A` / `4/4`）— [單曲頁](koto_shogaku_shoka/koto_4109/10_shinryoku/index.md) · [主譜 TMD](koto_shogaku_shoka/koto_4109/10_shinryoku/shinryoku.tmd) · [伴奏 TMD](koto_shogaku_shoka/koto_4109/10_shinryoku/shinryoku_piano.tmd) — scan_verified
+- [x] **11 航空機**（`G` / `2/4`）— [單曲頁](koto_shogaku_shoka/koto_4109/11_kokuki/index.md) · [主譜 TMD](koto_shogaku_shoka/koto_4109/11_kokuki/kokuki.tmd) · [伴奏 TMD](koto_shogaku_shoka/koto_4109/11_kokuki/kokuki_piano.tmd) — scan_verified
+- [x] **12 水泳**（`A` / `6/8`）— [單曲頁](koto_shogaku_shoka/koto_4109/12_suiei/index.md) · [主譜 TMD](koto_shogaku_shoka/koto_4109/12_suiei/suiei.tmd) · [伴奏 TMD](koto_shogaku_shoka/koto_4109/12_suiei/suiei_piano.tmd) — scan_verified
+- [x] **13 峻嶺**（`G` / `4/4`）— [單曲頁](koto_shogaku_shoka/koto_4109/13_shunrei/index.md) · [主譜 TMD](koto_shogaku_shoka/koto_4109/13_shunrei/shunrei.tmd) · [伴奏 TMD](koto_shogaku_shoka/koto_4109/13_shunrei/shunrei_piano.tmd) — scan_verified
+- [x] **14 登山**（`G` / `4/4`）— [單曲頁](koto_shogaku_shoka/koto_4109/14_tozan/index.md) · [主譜 TMD](koto_shogaku_shoka/koto_4109/14_tozan/tozan.tmd) · [伴奏 TMD](koto_shogaku_shoka/koto_4109/14_tozan/tozan_piano.tmd) — scan_verified
+- [x] **15 元寇の歌**（`G` / `4/4`）— [單曲頁](koto_shogaku_shoka/koto_4109/15_genko_no_uta/index.md) · [主譜 TMD](koto_shogaku_shoka/koto_4109/15_genko_no_uta/genko_no_uta.tmd) · [伴奏 TMD](koto_shogaku_shoka/koto_4109/15_genko_no_uta/genko_no_uta_piano.tmd) — scan_verified
+- [x] **16 凱旋**（`E` / `2/4`）— [單曲頁](koto_shogaku_shoka/koto_4109/16_gaisen/index.md) · [主譜 TMD](koto_shogaku_shoka/koto_4109/16_gaisen/gaisen.tmd) · [伴奏 TMD](koto_shogaku_shoka/koto_4109/16_gaisen/gaisen_piano.tmd) — scan_verified
+- [x] **17 舟行**（`E,` / `4/4`）— [單曲頁](koto_shogaku_shoka/koto_4109/17_shuko/index.md) · [主譜 TMD](koto_shogaku_shoka/koto_4109/17_shuko/shuko.tmd) · [伴奏 TMD](koto_shogaku_shoka/koto_4109/17_shuko/shuko_piano.tmd) — scan_verified
+- [x] **18 薄原**（`E,` / `4/4`）— [單曲頁](koto_shogaku_shoka/koto_4109/18_susukihara/index.md) · [主譜 TMD](koto_shogaku_shoka/koto_4109/18_susukihara/susukihara.tmd) · [伴奏 TMD](koto_shogaku_shoka/koto_4109/18_susukihara/susukihara_piano.tmd) — scan_verified
+- [x] **19 旅**（`C` / `4/4`）— [單曲頁](koto_shogaku_shoka/koto_4109/19_tabi/index.md) · [主譜 TMD](koto_shogaku_shoka/koto_4109/19_tabi/tabi.tmd) · [伴奏 TMD](koto_shogaku_shoka/koto_4109/19_tabi/tabi_piano.tmd) — scan_verified
+- [x] **20 明治天皇**（`E,` / `4/4`）— [單曲頁](koto_shogaku_shoka/koto_4109/20_meiji_tenno/index.md) · [主譜 TMD](koto_shogaku_shoka/koto_4109/20_meiji_tenno/meiji_tenno.tmd) · [伴奏 TMD](koto_shogaku_shoka/koto_4109/20_meiji_tenno/meiji_tenno_piano.tmd) — scan_verified
+- [x] **21 昭憲皇太后**（`E,` / `4/4`）— [單曲頁](koto_shogaku_shoka/koto_4109/21_shoken_kotaigo/index.md) · [主譜 TMD](koto_shogaku_shoka/koto_4109/21_shoken_kotaigo/shoken_kotaigo.tmd) · [伴奏 TMD](koto_shogaku_shoka/koto_4109/21_shoken_kotaigo/shoken_kotaigo_piano.tmd) — scan_verified
+- [x] **22 足柄山**（`E,` / `4/4`）— [單曲頁](koto_shogaku_shoka/koto_4109/22_ashigarayama/index.md) · [主譜 TMD](koto_shogaku_shoka/koto_4109/22_ashigarayama/ashigarayama.tmd) · [伴奏 TMD](koto_shogaku_shoka/koto_4109/22_ashigarayama/ashigarayama_piano.tmd) — scan_verified
+- [x] **23 鎮守に詣でて**（`D` / `4/4`）— [單曲頁](koto_shogaku_shoka/koto_4109/23_chinju_ni_modete/index.md) · [主譜 TMD](koto_shogaku_shoka/koto_4109/23_chinju_ni_modete/chinju_ni_modete.tmd) · [伴奏 TMD](koto_shogaku_shoka/koto_4109/23_chinju_ni_modete/chinju_ni_modete_piano.tmd) — scan_verified
+- [x] **24 農民の歌**（`C` / `4/4`）— [單曲頁](koto_shogaku_shoka/koto_4109/24_nomin_no_uta/index.md) · [主譜 TMD](koto_shogaku_shoka/koto_4109/24_nomin_no_uta/nomin_no_uta.tmd) · [伴奏 TMD](koto_shogaku_shoka/koto_4109/24_nomin_no_uta/nomin_no_uta_piano.tmd) — scan_verified
+- [x] **25 平家の沒落**（`E,` / `4/4`）— [單曲頁](koto_shogaku_shoka/koto_4109/25_heike_no_botsuraku/index.md) · [主譜 TMD](koto_shogaku_shoka/koto_4109/25_heike_no_botsuraku/heike_no_botsuraku.tmd) · [伴奏 TMD](koto_shogaku_shoka/koto_4109/25_heike_no_botsuraku/heike_no_botsuraku_piano.tmd) — scan_verified
+- [x] **26 落日**（`G` / `4/4`）— [單曲頁](koto_shogaku_shoka/koto_4109/26_rakujitsu/index.md) · [主譜 TMD](koto_shogaku_shoka/koto_4109/26_rakujitsu/rakujitsu.tmd) · [伴奏 TMD](koto_shogaku_shoka/koto_4109/26_rakujitsu/rakujitsu_piano.tmd) — scan_verified
+- [x] **27 働け**（`G` / `2/4`）— [單曲頁](koto_shogaku_shoka/koto_4109/27_hatarake/index.md) · [主譜 TMD](koto_shogaku_shoka/koto_4109/27_hatarake/hatarake.tmd) · [伴奏 TMD](koto_shogaku_shoka/koto_4109/27_hatarake/hatarake_piano.tmd) — scan_verified
+- [x] **28 同窓會**（`A` / `3/4`）— [單曲頁](koto_shogaku_shoka/koto_4109/28_dosokai/index.md) · [主譜 TMD](koto_shogaku_shoka/koto_4109/28_dosokai/dosokai.tmd) · [伴奏 TMD](koto_shogaku_shoka/koto_4109/28_dosokai/dosokai_piano.tmd) — scan_verified
+- [x] **29 國民の歌**（`G` / `4/4`）— [單曲頁](koto_shogaku_shoka/koto_4109/29_kokumin_no_uta/index.md) · [主譜 TMD](koto_shogaku_shoka/koto_4109/29_kokumin_no_uta/kokumin_no_uta.tmd) · [伴奏 TMD](koto_shogaku_shoka/koto_4109/29_kokumin_no_uta/kokumin_no_uta_piano.tmd) — scan_verified
 
 ## 《新定兒童唱歌》
 

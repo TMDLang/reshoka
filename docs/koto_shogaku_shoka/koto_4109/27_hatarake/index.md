@@ -1,0 +1,143 @@
+---
+title: "働け — 《高等小學唱歌》 昭和五年（全一冊・29首）"
+song_title: "働け"
+song_id: "koto_shogaku_shoka_koto_4109_27_hatarake"
+collection: "koto_shogaku_shoka"
+volume: "koto_4109"
+description: "〈働け〉收錄於日治時期臺灣《高等小學唱歌》（全一冊（廣島大學圖書館 ID 4109，昭和5年／1930）），調號拍號：G 2/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：手をふところに利を思ひ、 ひぢをまくらに福を待つ…"
+keywords: "働け, 高等小學唱歌, 昭和五年（全一冊・29首）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD"
+schema_type: "MusicComposition"
+is_part_of: "《高等小學唱歌》 全一冊（廣島大學圖書館 ID 4109，昭和5年／1930）"
+sources:
+  - "文部省《高等小學唱歌》（昭和五年／1930，廣島大學圖書館 ID 4109）"
+musical_key: "G"
+meter: "2/4"
+tempo: "80"
+image:
+  - file: "p042.jpg"
+  - file: "p043.jpg"
+audio:
+  - id: "hatarake"
+    label: "鋼琴伴奏版"
+    file: "hatarake.mp3"
+tmd_source:
+  - "hatarake.tmd"
+  - "hatarake_piano.tmd"
+---
+
+# 働け
+
+> Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
+
+- **鋼琴伴奏版**：<br><audio controls src="hatarake.mp3"></audio>
+
+- 文部省《高等小學唱歌》（昭和五年／1930，廣島大學圖書館 ID 4109）
+
+## 說明
+
+
+
+- 出處：文部省《高等小學唱歌》（昭和五年／1930，廣島大學圖書館 ID 4109），
+第 27 首〈働け〉，掃描頁 p042.jpg–p043.jpg（原書第 78–81 頁）。
+- 調性與拍號：ト長調（G 大調，一升記號），2/4 拍，速度 ♩=80。
+- 轉錄說明：單聲部旋律忠實轉錄自原書五線譜，含二段歌詞，
+保留歷史假名遣（「思ひ」「ひぢ」「居ながら（ゐながら）」「なりはひ」「今日（けふ）」「おのづから」）
+及舊字體。
+
+
+## 歌詞
+
+```text
+一、
+手をふところに利を思ひ、
+ひぢをまくらに福を待つ
+おろかものよ、働け。
+まかぬ種のいつかは生えん。
+うたぬ網になにか入らん。
+山の富、海の寶、
+居ながらに誰か得ん。
+
+二、
+世のなりはひのつらしとて、
+つとめをよそに身をかこつ
+おろかものよ、働け。
+汗をながす仕事のうちに、
+骨身くだく業ののちに、
+今日の幸、明日ののぞみ、
+おのづから汝は得ん。
+```
+
+## ABC
+
+<div class="abc-score" data-abc-src="hatarake.abc" aria-label="五線譜載入中"></div>
+
+[下載 ABC 原始檔](hatarake.abc)
+
+## TMD 檔案連結
+
+- [主旋律 TMD 檔案](hatarake.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7PKzi_Jjy_OyE9PzC4F0dmJSnBlZfk5pbmpECUmhgaWCJni_NKi5NT4gsT0VKsCAxMjXSBhjC5tlZufl1QKNDMe05J4Q0tjA4SGgqL8stS8xDygpoKizLyS1JT4ktSKEoSC1LLMlFSQdHFyYl58WWpRZlpmagqSU1OLikHegTqspCgxrzi5KLMA5EeEqpKMVKB_yvOLshFi-UWZ6Zl5cLciS5QAXVyUWJBRaZWRWVwCVJicmBOfnZgHDCItLYWnzb2PGycqaGlxKdoqWBhw2dsquHPZGOmb2IGMeDat_WXziudzGh83dL1cPeP52s6nG_qfrt3xdMrGZ2t7Hjd0v9_T8WzG2qeTep7smvJ055b3e_pBQfJ-T8_T3Yufbt72dMlykOo5057N3vFyyQoFTxcFUBS839OpxMWlr6VgSy3ApaCg8LhhwrPZm57PXvdi1apnM_oeN0wEizbvftq-68XMqe_3zKKdd4BKQJYpKDxfs0bByFzh5bJpjxs6IIH7uAEk_ayv-Vl__8sFjQqgpKaXVZD-qGEyKMGBmEB7n_bNB5oK0m5uAZSxMFQAqgWa_LihCeqNF6v2P2tY_qKj_Vl374uZ84H-edzc8XLqdqA4UL-7AtB1YGbPkx0NT3vbX6yYAVYFshwYnwpAXUDWy4b5T3ctU3g0c6WthQGS2Xs7X_a0QAIOaPDTaeteNG4ChtWz6d1P93U_3b_g6fplUDXtqyBOBQbR8-2zXqydAwqeCauf7Op5tm4rMBhfrJwHD40n--c-nzrz2drtT_s3PW1sfzqh92XjYqBjHzf0PGuY-7hx0-OGXiAbxGhcBGE_3dj6uHHV48aex01Al3c8bpqAxAWGBkT9qsdNXY8b18NNeLK769n0pSD1wPBu3IqkEqhs3ePGpY8bu4EmAAWBUhC3Pe3vetHR9XTt9Jerp4ACApqEIJ6D-ONp6wpgkgEmJKDBiKjqBCsFBvLjhkYQ61kn0OhJQFsfN6543Dj5cRMw0lc_7VgJFIR5EqwO6kuQ0n2PG_tBzmlc_XwZkDHp6T6gp5dAXNAAcjPIDKCpTSDHNwGDqxGWlCARBjKg-3HjmucrgH4DohagbrDI-udT5j9uBIbaZLjStseNQKE1z7cBbV8NDksg2f20dSnIAQh1DQ1PN24EGvZ0PTAjND7buh3M3gZzO0gaETFAM16s2gAyZt90qBngMNkF0gsJnWlghyHFE4i7BKx3OjiglsGDBej0FY-bGkEhA_RrIzDIVr_YtRocUEAvTSYlZJ5tBLoHqA_szsaZT3ZPfbILaAbQamAwLAR5HWLpy1UrQFYAY6FxAZB8tnQtWBEQISkC2ghJV6Cg2LkDFCwz-iBcMJr3uHE_QilaUnu2EeiP9YjwASqivJiDAgUtfS4uj8SSxKLE7FSrgMzEvHyHGoOaanDCtjE007IDs7AVsKACCph0XyzsUdAwUQAWf8_XN-jAiySFp9uXAYsdUClkqABUo4nFAKDdIMNrFKoLaoGqdIHQEEwbA3GNgilYxAxMQ0RAckZQnglYBMSDQQOQCNhEH8MaYFHUBhZ93LwJiKeCWR1gPY-bNkNl9gDxWjCrGyLTvAqqA0g2QdiLoDKTkGyKR9hkBDIPZC5QbeM6IAbrauqC6Gpcj7CpEWwqUA1EZglYXSdYbDqYXAGVWYZhE_442NVDOA6MCMdBblotOGBBwQsKcjOkSDABB7Q52DXw0IeEvTE0XmAxYIoUOOBogAQcJLCb4MELkpkHkWlaD2SvRIkGcHQBxWGqQfQ8sEwLUsBAoggpIsCBCglKYCkAVgGyHSmKwBExF6xmNTS498PVAbMbVP9keBTB7WoERymBqNjRSTgqjAlHBTAmQEEKS-4gDAl2GATJIERAkQGCsNjCnh3ACb0J5GtIon7c3AcNbVDCg8HHzf3QEAOFC0QEFDcQ8x83bURSi54NeuFhCCxVwWxoYoeGPtQ8cKYAhe98mAg4G0BtADYhSUr-T2fPJhzmJsQlf1CSB0FIMIJSNihoEWkdVgaBMwIk0RtBhWDFFlgRUqhD0jgs5EGh2QMP3cfN4BADxwMsfMHFAjiVI3T0g2MJFC-Pm0Bx9bgZUoChpn1QiEPCdzbUxkng8AQXSI09YHImUjhDCp0pYBKSAkDxBZIBFZzA6gtMQtxARCE0BWcs9G8mviIgIRIgoQ9TA8sn4OIHLRKaYCUqLFHDIgGSDUDJEFL0QIOmGZTVIeqgBQIwKhCRAymqsEXBbngUrIXS-8EBCo66xgVgEsSGRTaM_bhxGkoEgLINiRHwtHUt4QggshaApWxQegbFAiQGYBBcrkDTuhFSdQ3TBc4c6IUPtGAGZgdIcofXxeDQh0FI_QKLL5AcVDU43kAysCwBqkxA8YBWBEELD2ALGh6KoKoEJAMKTTR7oFkGlC1gqmG1M7RqAlcXILuJqYd3NBOOAeILf3IjAEkNUvhvgPqnCxiGa8AsUOiBZGDpHjn8YblkDazCABc7INWwVA9XjRT2kFwDaQUtBbOg1Tm8eEcOe1CxBDK5B1ohAPsaUNWTMeyo5eLStVOANVOjfQxjFVD4RmC-MhcA)]
+- [鋼琴伴奏 TMD 檔案](hatarake_piano.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7PKzi_Jjy_OyE9PzC4F0dmJSnBlZfk5pbmpECUmhgaWCJni_NKi5NT4gsT0VKsCAxMjXSBhjC5tlZufl1QKNDMe05J4Q0tjA4SGgqL8stS8xDygpoKizLyS1JT4ktSKEoSC1LLMlFSQdGJycn5uQWJeZm5qHpJ8WWpRMcg7UIeVFCXmFScXZRaA_IhQVZKRCvRPeX5RNkIsvygzPTMP7lZkiRKgi4sSCzIqrTIyi0uACpMTc-KzE_OAQaSlpfC0ufdx48T3ezpedu95PmHLkz1bni7tf97Z8X5Pp4KWFpeirYKFAZe9rYI7l42RvokdyNxn09pfNq94PqfxcUPXy9Uznq_tfLqh_-naHU-nbHy2tudxQzfQtGcz1j6d1PNk15SnO7e839MPCqf3e3qe7l78dPO2p0uWg1TPmfZs9o6XS1YoeLoogOIFaKMSF5e-loIttQCXgoLC44YJz2Zvej573YtVq57N6HvcMBEs2rz7afuuFzOnvt8zi3beASoBWaag8HzNGgUjc4WXy6Y9buiAhPjjBpD0s77mZ_39Lxc0KoDSn15WQfqjhsmgVAhiAu192jcfaCpIu7kFUMbCUAGoFmjy44YmqDderNr_rGH5i472Z929L2bOB_rncXPHy6nbgeJA_e4KQNeBmT1PdjQ87W1_sWIGWBXIcmB8KgB1AVkvG-Y_3bVM4dHMlbYWBkhm7-182dMCCTigwU-nrXvRuAkYVs-mdz_d1_10_4Kn65dB1bSvgjgVGETPt896sXYOKHgmrH6yq-fZuq3AYHyxch48NJ7sn_t86sxna7c_7d_0tLH96YTel42LgY593NDzrGHu48ZNjxt6gWwQo3ERhP10Y-vjxlWPG3seNwFd3vG4aQISFxgaEPWrHjd1PW5cDzfhye6uZ9OXgtQDw7txK5JKoLJ1jxuXPm7sBpoAFARKQdz2tL_rRUfX07XTX66eAgoIaBKCeA7ij6etK4BJBpiQgAYjoqoTrBQYyI8bGkGsZ51AoycBbX3cuOJx4-THTcBIX_20YyVQEOZJsDqoL0FK9z1u7Ac5p3H182VAxqSn-4CeXgJxQQPIzSAzgKY2gRzfBAyuRlhSgkQYyIDux41rnq8A-g2IWoC6wSLrn0-Z_7gRGGqT4UrbHjcChdY83wa0fTU4LIFk99PWpSAHINQ1NDzduBFo2NP1wIzQ-GzrdjB7G8ztIGlExADNeLFqA8iYfdOhZoDDZBdILyR0poEdhhRPIO4SsN7p4IBaBg8WoNNXPG5qBIUM0K-NwCBb_WLXanBAAb00mZSQebYR6B6gPrA7G2c-2T31yS6gGUCrgcGwEOR1iKUvV60AWQGMhcYFQPLZ0rVgRUCEpAhoIyRdgYJi5w5QsMzog3DBaN7jxv0IpWhJ7dlGoD_WI8IHqIjyYg4KFLT0ubg8EksSixKzU60CMhPz8oM8HGoMaqrBSdvG0EzLDszCVsSCiihg4n2xsEdBw0QBWAA-X9-gAy-UFJ5uXwYseEDlkKECUI0mFgOAtoMMr1GoLqgFqtIFQkMwbQzENQqmYBEzMA0RAckZQXkmYBEQDwYNQCJgE30Ma4CFURtY9HHzJiCeCmZ1gPU8btoMldkDxGvBrG6ITPMqqA4g2QRhL4LKTEKyKR5hkxHIPJC5QLWN64AYrKupC6KrcT3CpkawqUA1EJklYHWdYLHpYHIFVGYZhk3442BXD-E4MCIcB7lpteCABQUvKMjNkCLBBBzQ5mDXwEMfEvbG0HiBxYApUuCAowEScJDAboIHL0hmHkSmaT2QvRIlGsDRBRSHqQbR88AyLUgBA4kipIgAByokKIHlAFgFyHakKAJHxFywmtXQ4N4PVwfMcFD9k-FRBLerERylBKJiRyfhqDAmHBXAmAAFKSy5gzAk2GEQJIMQAUUGCMJiC3t2ACf0JpCvIYn6cXMfNLRBCQ8GHzf3Q0MMFC4QEVDcQMx_3LQRSS16NuiFhyGwXAWzoYkdGvpQ88CZAhS-82Ei4GwAtaFxIoYNeMP86ezZhMPchLjkD0ryIAgJRlDKBgUtIq3DyiBwRoAkeiOoEKzYAitCCnVIGoeFPCg0e-Ch-7gZHGLgeICFL7hYAKdyhI5-cCyB4uVxEyiuHjdDCjDUtA8KcUj4zobaOAkcnuACqbEHTM5ECmdIoTMFTEJSACi-QDKgghNYgYFJiBuIKISm4IyF_s3EVwQkRAIk9GFqYPkEXPygRUITrESFJWpYJECyASgZQooeaNA0g7I6RB20QABGBSJyIEUVtijYDY-CtVB6PzhAwVHXuABMgtiwyIaxHzdOQ4kAULYhMQKetq4lHAFE1gKwlA1Kz6BYgMQADILLFWhaN0KqrmG6wJkDvfCBFszA7ABJ7vC6GBz6MAipX2DxBZKDqgbHG0gGliVAlQkoHtCKIGjhAWxDw0MRVJWAZEChiWYPNMuAsgVMNax2hlZN4OoCZDcx9fCOZsIxQHzhT24EIKlBCv8NUP90AcNwDZgFCj2QDCzdI4c_LJesgVUY4GIHpBqW6uGqkcIekmsgraClYBa0OocX78hhDyqWQCb3QCsEYG8Dqnoyhh216K1UH-RWqgm0kQoMgXiFaMNYZIZpPJBlGo_KRFeNVRFcGqoai4yCEZBhlIvfcIQaE5AaEyxG4zUPj9GYBhKlGKQGKIzkDGD46topwII42gcoiMI3AvOVuQA)]
+
+## 分析
+
+```text
+================================================================================
+📊 TMD Song Profile: [ 働け ]
+================================================================================
+⏱  Duration:       1:24 (84.0s), 56 measures total
+🎼 Key & Tempo:    首調基準 G, != 80.0 BPM, <2/4>
+   - 分析範圍：      由實際發聲的音符與和弦推測調性；播放脈絡另行呈現
+🎤 人聲音域:    D4 (MIDI 62) – E5 (MIDI 76) [跨度: 14 個半音 / 1.2 個八度, 難度: moderate]
+   - 最低音:  D4 in [Hatarake[L1] #1 @ m.8, 0:11]
+   - 最高音: E5 in [Hatarake[L1] #1 @ m.2, 0:02]
+   - 適合: soprano, mezzo-soprano, contralto, tenor, baritone, bass
+🏛  結構:      Hatarake[L1] (42.0s) -> Hatarake[L2] (42.0s)
+⚡ 編曲密度:        Peak 1 軌道同時演奏
+🗝  調性診斷：       G 大調（純淨自然大調，未偵測到可信轉調）
+   - 風格氣質:    純淨自然大調（陽光明朗、易唱易記，無明顯調外色彩）
+   - 轉調歷程:    全曲維持單一推測調性（未偵測到可信轉調）
+   - 核心骨幹音:  G, B, A, D, C
+   - 調性數值:    G 大調 [相關度: 0.89, 穩定度: High, 自然音純度: 100.0%]
+   - 候選調性 (K-S): G 大調 (0.89), D 大調 (0.58), E 小調 (0.56)
+   - 五度圈歷程:   +1 -> +1
+   - 各段落調性細節:
+     • [Hatarake[L1] #1]: G 大調 (r: 0.89, 自然音純度: 100.0%)
+     • [Hatarake[L2] #1]: G 大調 (r: 0.89, 自然音純度: 100.0%)
+
+  [ 五度圈游移軌跡 ]
+               C  
+         F           [G ]*
+      Bb               D  
+      Eb               A  
+         Ab           E  
+            Db       B  
+               F# 
+     (* = active key center)
+
+  [ 十二半音累積音高分佈 ]
+     C  : ██████████████            13.8%
+     C# :                            0.0%
+     D  : ███████████████           15.2%
+     D# :                            0.0%
+     E  : █████                      5.2%
+     F  :                            0.0%
+     F# : ███                        2.9%
+     G  : ████████████████████████  23.8%
+     G# :                            0.0%
+     A  : ██████████████████        18.1%
+     A# :                            0.0%
+     B  : █████████████████████     21.0%
+--------------------------------------------------------------------------------
+Assignment 軌道音域：
+  - Piano         : D4 – E5 (14 個半音 / 1.2 個八度, 166 個音符)
+================================================================================
+```
+
+
+## 原書掃描頁
+
+![働け — 《高等小學唱歌》 昭和五年（全一冊・29首） 原書掃描頁 p042.jpg](p042.jpg)
+
+![働け — 《高等小學唱歌》 昭和五年（全一冊・29首） 原書掃描頁 p043.jpg](p043.jpg)
+
+

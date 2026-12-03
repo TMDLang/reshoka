@@ -25,6 +25,7 @@ COLLECTIONS_ORDER: list[tuple[str, str]] = [
     ("taiwan_no_uta", "臺灣の歌（昭和四年／1929）"),
     ("taiwan_no_uta_1930", "臺灣の歌 審査員の作曲發表（《臺灣教育》昭和五年／1930）"),
     ("taiwan_seinen_ka_1930", "新作臺灣青年歌（《社會教育》昭和五年／1930）"),
+    ("koto_shogaku_shoka", "高等小學唱歌（文部省／昭和五年／1930）"),
     ("shintei_jido_shoka", "新定兒童唱歌（昭和五年／1930）"),
     ("kogakko_shoka", "公學校唱歌（昭和九年至昭和十七年／1934–1942）"),
     ("kyoyusho_shoka_1935", "教育所用唱歌教材集（昭和十年／1935）"),
@@ -56,6 +57,7 @@ COLLECTION_TITLES: dict[str, str] = {
     "shokacho": "《楊金土手抄唱歌帖》",
     "banjin_no_ongaku": "《蕃人ノ音樂》",
     "taisho_yonen_shoka": "《大正幼年唱歌》",
+    "koto_shogaku_shoka": "《高等小學唱歌》",
     "hyojun_shoka_gakushucho": "《標準唱歌學習帖》",
 }
 
@@ -114,6 +116,7 @@ VOLUME_TITLES: dict[str, str] = {
     "vol_10": "原編第 10 冊・X（2020.006.0843，P188–P223）",
     "vol_appendix": "附錄・相關異版對照譜",
     "gappon_987580": "合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580）",
+    "koto_4109": "全一冊（廣島大學圖書館 ID 4109，昭和5年／1930）",
 }
 
 VOLUME_NAV_TITLES: dict[str, str] = {
@@ -170,6 +173,7 @@ VOLUME_NAV_TITLES: dict[str, str] = {
     "vol_10": "第 10 冊（X）",
     "vol_appendix": "附錄（異版對照）",
     "gappon_987580": "合本（第一～十二集）",
+    "koto_4109": "昭和五年（全一冊・29首）",
 }
 
 COLLECTION_VOLUME_TITLES: dict[tuple[str, str], str] = {

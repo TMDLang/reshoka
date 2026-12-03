@@ -288,6 +288,14 @@ GALAXY_CONFIG: dict[str, dict] = {
         "cx": 1520,
         "cy": 380,
     },
+    "koto_shogaku_shoka": {
+        "short": "高等小學唱歌",
+        "year": 1930,
+        "year_label": "1930",
+        "region": "japan",
+        "cx": 2450,
+        "cy": 380,
+    },
     # --- South Sky: Taiwan ---
     "taiwan_shuyu_shoka": {
         "short": "臺灣周遊唱歌",

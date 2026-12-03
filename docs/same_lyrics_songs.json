@@ -1,6 +1,6 @@
 {
-  "total_corpus_songs": 1952,
-  "same_lyrics_different_melody_group_count": 29,
+  "total_corpus_songs": 1981,
+  "same_lyrics_different_melody_group_count": 30,
   "groups": [
     {
       "lyrics": "あさかぜさつとふいてきておおはたひらひらこはたひらひろうんどうかいがいまはじまつたあかほうしろぼうみどりのぼうしならぶせいとはけんきにみちてかけだすあしなみいさ",
@@ -53,6 +53,47 @@
               "book_label": "《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）",
               "raw_title": "運動會",
               "year": 1935
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lyrics": "あしがらやまのよはのつきそらすみわたるしようのねにくさきもみみおそばだててたにのましみずひびきあふ",
+      "titles": [
+        "足柄山"
+      ],
+      "versions": [
+        {
+          "id": "koto_shogaku_shoka/koto_4109/22_ashigarayama",
+          "year": 1930,
+          "occurrences": [
+            {
+              "rel_dir": "koto_shogaku_shoka/koto_4109/22_ashigarayama",
+              "md_file": "koto_shogaku_shoka/koto_4109/22_ashigarayama/index.md",
+              "book_label": "《高等小學唱歌》 全一冊（廣島大學圖書館 ID 4109，昭和5年／1930）",
+              "raw_title": "足柄山",
+              "year": 1930
+            }
+          ]
+        },
+        {
+          "id": "shintei_jido_shoka/koto_boys_2020.006.0848/1_2_03_ashigarayama",
+          "year": 1934,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jido_shoka/koto_girls_2020.006.0849/1_2_03_ashigarayama",
+              "md_file": "shintei_jido_shoka/koto_girls_2020.006.0849/1_2_03_ashigarayama/index.md",
+              "book_label": "《新定兒童唱歌》高等科女子用（2020.006.0849）",
+              "raw_title": "足柄山",
+              "year": 1934
+            },
+            {
+              "rel_dir": "shintei_jido_shoka/koto_boys_2020.006.0848/1_2_03_ashigarayama",
+              "md_file": "shintei_jido_shoka/koto_boys_2020.006.0848/1_2_03_ashigarayama/index.md",
+              "book_label": "《新定兒童唱歌》高等科男子用（2020.006.0848）",
+              "raw_title": "足柄山",
+              "year": 1934
             }
           ]
         }
