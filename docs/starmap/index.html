@@ -685,6 +685,9 @@
       <label class="toggle-lbl" title="未掃描但已考證為館藏源頭的歷史刊物（暗星）">
         <input type="checkbox" id="toggle-ghost" /> 未收錄源頭
       </label>
+      <label class="toggle-lbl" title="在各星系內依目前光譜類別分區排列星體（關閉則依原書冊序）">
+        <input type="checkbox" id="toggle-spec-sort" checked /> 星系光譜排序
+      </label>
     </div>
   </div>
 
@@ -772,6 +775,87 @@
     let morphTarget = 0;
     let flyTarget = null;   // { px, py, pz, dist }
     let animRunning = false;
+    let layoutAnimating = false;
+
+    function layoutGalaxies(animate = true) {
+      if (!DATA) return;
+      const classes = activeSpectralCfg ? activeSpectralCfg.classes : DATA.spectral;
+      const classOrder = {};
+      classes.forEach((c, idx) => { classOrder[c.id] = idx; });
+
+      if (!state.sortBySpectrum) {
+        for (const n of DATA.nodes) {
+          n.tx = n.ox;
+          n.tpy = n.opy;
+          if (!animate) { n.x = n.tx; n.py = n.tpy; }
+        }
+        layoutAnimating = animate;
+        if (animate) ensureAnimLoop();
+        else requestDraw();
+        return;
+      }
+
+      // Group nodes by galaxy
+      const byGal = new Map();
+      for (const n of DATA.nodes) {
+        if (!byGal.has(n.c)) byGal.set(n.c, []);
+        byGal.get(n.c).push(n);
+      }
+
+      const golden = Math.PI * (3 - Math.sqrt(5));
+      for (const g of DATA.galaxies) {
+        const list = byGal.get(g.id);
+        if (!list || !list.length) continue;
+
+        // Bucket by spectral class in legend order
+        const buckets = new Map();
+        for (const n of list) {
+          const sv = getNodeSpecVal(n);
+          const ci = sv in classOrder ? classOrder[sv] : classes.length;
+          if (!buckets.has(ci)) buckets.set(ci, []);
+          buckets.get(ci).push(n);
+        }
+
+        const total = list.length;
+        const maxR = g.r;
+        const sortedKeys = Array.from(buckets.keys()).sort((a, b) => a - b);
+        let angleCursor = -Math.PI / 2;
+
+        for (const ci of sortedKeys) {
+          const group = buckets.get(ci);
+          // Longer-lived / cross-textbook classics sit slightly closer to outer-mid ring for readability
+          group.sort((a, b) => (b.cnt || 1) - (a.cnt || 1) || (b.span || 0) - (a.span || 0) || a.i - b.i);
+          const m = group.length;
+          const sweep = (m / total) * Math.PI * 2;
+          const pad = sortedKeys.length > 1 ? Math.min(0.06, sweep * 0.12) : 0;
+          const aStart = angleCursor + pad * 0.5;
+          const aSpan = Math.max(0.02, sweep - pad);
+
+          for (let j = 0; j < m; j++) {
+            const n = group[j];
+            // Area-uniform radial distribution within the wedge
+            const fracR = (j + 0.55) / m;
+            const r = maxR * (0.18 + 0.82 * Math.sqrt(fracR));
+            // Quasi-random golden ratio fill across the wedge's angular span
+            const u = ((j * 0.61803398875) % 1);
+            const theta = aStart + (m === 1 ? aSpan * 0.5 : u * aSpan);
+            const jx = Math.cos(j * golden) * 2.5;
+            const jy = Math.sin(j * golden) * 2.5;
+            n.tx = g.cx + r * Math.cos(theta) * 1.12 + jx;
+            n.tpy = g.cy + r * Math.sin(theta) * 0.88 + jy;
+            if (!animate) {
+              n.x = n.tx;
+              n.py = n.tpy;
+            }
+          }
+          angleCursor += sweep;
+        }
+      }
+
+      layoutAnimating = animate;
+      if (animate) ensureAnimLoop();
+      else requestDraw();
+    }
 
     // Interaction & filter state
     const state = {
@@ -781,6 +865,7 @@
       showMel: false,
       showLyr: false,
       showGhost: false,     // un-scanned source publications (暗星)
+      sortBySpectrum: true, // group stars by active spectral class inside each galaxy
       originFilter: null,   // null or active spectral class id
       searchQuery: "",
       searchMatches: new Set(),
@@ -1050,6 +1135,26 @@
           } else {
             needMore = true;
           }
+        }
+
+        if (layoutAnimating && DATA) {
+          let maxDelta = 0;
+          for (const n of DATA.nodes) {
+            if (n.tx === undefined) continue;
+            const dx = n.tx - n.x;
+            const dy = n.tpy - n.py;
+            const d = Math.abs(dx) + Math.abs(dy);
+            if (d > maxDelta) maxDelta = d;
+            if (d > 0.3) {
+              n.x += dx * 0.16;
+              n.py += dy * 0.16;
+            } else {
+              n.x = n.tx;
+              n.py = n.tpy;
+            }
+          }
+          if (maxDelta > 0.3) needMore = true;
+          else layoutAnimating = false;
         }
 
         if (cam3.autoOrbit && mode === "3d") {
@@ -2542,6 +2647,10 @@
       if (state.selectedGalaxy) openGalaxyInspector(state.selectedGalaxy);
       requestDraw();
     });
+    document.getElementById("toggle-spec-sort").addEventListener("change", (e) => {
+      state.sortBySpectrum = e.target.checked;
+      layoutGalaxies(true);
+    });
 
     document.getElementById("btn-zoom-in").addEventListener("click", () => zoomAt(viewW / 2, viewH / 2, 1.3));
     document.getElementById("btn-zoom-out").addEventListener("click", () => zoomAt(viewW / 2, viewH / 2, 1 / 1.3));
@@ -2624,6 +2733,7 @@
       });
       document.getElementById("legend-title").textContent = `${activeSpectralCfg.label}（點擊篩選）`;
       buildLegend();
+      layoutGalaxies(true);
       if (state.selectedGalaxy) openGalaxyInspector(state.selectedGalaxy);
       if (state.selectedNode !== null) openNodeInspector(state.selectedNode);
       requestDraw();
@@ -2689,8 +2799,10 @@
         DATA = json;
         for (const g of DATA.galaxies) galaxyMap[g.id] = g;
         for (const gh of (DATA.ghosts || [])) ghostMap[gh.id] = gh;
+        for (const n of DATA.nodes) { n.ox = n.x; n.opy = n.py; }
         assign3DDepths();
         setSpectralMode("origin");
+        layoutGalaxies(false);
         updateStatsHeader();
         fitCamera();
       })
