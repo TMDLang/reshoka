@@ -11,6 +11,15 @@ KEY_RE = re.compile(r"^\s*\?=\s*(\S+)\s*$")
 TEMPO_RE = re.compile(r"^\s*!=\s*(\S+)\s*$")
 METER_RE = re.compile(r"^\s*<(\d+/\d+)>\s*$")
 BLOCK_COMMENT_RE = re.compile(r"/\*(.*?)\*/", re.DOTALL)
+TRACK_START_RE = re.compile(r"^\s*[A-Za-z0-9_]+\s*:[^{}\n]*\{", re.MULTILINE)
+
+
+def _extract_header_text(text: str) -> str:
+    """Return text before the first TMD track block (safe against `{...}` inside header comments)."""
+    m = TRACK_START_RE.search(text)
+    if m:
+        return text[: m.start()]
+    return text.split("{", 1)[0]
 
 
 def parse_metadata(text: str) -> tuple[str, list[str], list[str], dict[str, str]]:
@@ -18,7 +27,7 @@ def parse_metadata(text: str) -> tuple[str, list[str], list[str], dict[str, str]
     credits: list[str] = []
     sources: list[str] = []
     score_info: dict[str, str] = {}
-    header_text = text.split("{", 1)[0]
+    header_text = _extract_header_text(text)
     for line in header_text.splitlines():
         title_match = TITLE_RE.match(line)
         if title_match and title == "未命名曲目":
@@ -70,7 +79,7 @@ def extract_notes_and_lyrics(
     sources: list[str] | None = None,
     score_info: dict[str, str] | None = None,
 ) -> tuple[str, str]:
-    header_text = main_text.split("{", 1)[0]
+    header_text = _extract_header_text(main_text)
     comments = [clean_comment(block) for block in BLOCK_COMMENT_RE.findall(header_text)]
     comments = [block for block in comments if any(line.strip() for line in block)]
 
@@ -85,10 +94,15 @@ def extract_notes_and_lyrics(
         "Key:",
         "掃描檔",
     )
-    explicit_lyric_headers = ("【原書歌詞", "【歌詞全文", "Lyrics:")
+    explicit_lyric_headers = ("【原書歌詞", "【歌詞全文", "【歌詞】", "歌詞全文：", "Lyrics:")
 
     note_texts: list[str] = []
     lyric_texts: list[str] = []
+
+    def _clean_lyric_line(line: str) -> str:
+        cleaned = re.sub(r"^(?:>\s*)+", "", line).strip()
+        cleaned = re.sub(r"^\*\*(.+?)\*\*$", r"\1", cleaned)
+        return cleaned
 
     for block in comments:
         joined = "\n".join(block)
@@ -103,20 +117,21 @@ def extract_notes_and_lyrics(
                     break
             note_part = [line for line in block[:split_idx] if line]
             lyric_part = [
-                line
+                _clean_lyric_line(line)
                 for line in block[split_idx + 1 :]
-                if not re.match(r"^\s*[（(]語譯", line)
+                if not re.match(r"^\s*[（(]語譯", _clean_lyric_line(line))
             ]
             if note_part:
                 note_texts.append("\n".join(note_part).strip())
-            if lyric_part:
+            if any(lyric_part):
                 lyric_texts.append("\n".join(lyric_part).strip())
         elif has_note:
             split_idx = None
             for index, line in enumerate(block):
+                probe = _clean_lyric_line(line)
                 if index > 0 and re.match(
                     r"^(?:[一二三四五六七八九十]+(?:\s+|、|　|$)|[（(][一二三四五六七八九十1-9][)）]|1[\.\s])",
-                    line,
+                    probe,
                 ):
                     split_idx = index
                     break
@@ -128,13 +143,13 @@ def extract_notes_and_lyrics(
             if split_idx is not None and split_idx < len(block):
                 note_part = [line for line in block[:split_idx] if line]
                 lyric_part = [
-                    line
+                    _clean_lyric_line(line)
                     for line in block[split_idx:]
-                    if not re.match(r"^\s*[（(]語譯", line)
+                    if not re.match(r"^\s*[（(]語譯", _clean_lyric_line(line))
                 ]
                 if note_part:
                     note_texts.append("\n".join(note_part).strip())
-                if lyric_part:
+                if any(lyric_part):
                     lyric_texts.append("\n".join(lyric_part).strip())
             else:
                 note_texts.append("\n".join(block).strip())

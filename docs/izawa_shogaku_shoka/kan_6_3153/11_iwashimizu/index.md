@@ -44,7 +44,6 @@ tmd_source:
 調性與拍號：變ホ調（Eb 大調）八分ノ六拍子
 作曲：メーソン氏（Lowell Mason，原曲《Diligence / Work, for the Night is Coming》）
 作歌：晃山樵夫
-【歌詞】
 
 
 ## 歌詞
