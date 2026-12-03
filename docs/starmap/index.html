@@ -682,6 +682,9 @@
       <label class="toggle-lbl" title="同一歌詞重新譜曲">
         <input type="checkbox" id="toggle-lyr" /> 重新譜曲
       </label>
+      <label class="toggle-lbl" title="未掃描但已考證為館藏源頭的歷史刊物（暗星）">
+        <input type="checkbox" id="toggle-ghost" /> 未收錄源頭
+      </label>
     </div>
   </div>
 
@@ -700,7 +703,7 @@
     </div>
     <div class="legend-grid" id="legend-grid"></div>
     <div class="legend-hint" style="margin-top:6px;padding-top:5px;">
-      <span>● 一般曲目　✦ 長壽經典（≥4書或≥20年）　◆ 儀式歌</span>
+      <span>● 一般曲目　✦ 長壽經典　◆ 儀式歌　◌ 未收錄源頭</span>
     </div>
     <div class="legend-hint" id="legend-hint" style="margin-top:4px;padding-top:4px;border-top:none;">
       <span>北天：日本內地 ／ 南天：臺灣在地</span>
@@ -733,6 +736,7 @@
     let spectralMap = {};
     let activeSpectralCfg = null;
     let galaxyMap = {};
+    let ghostMap = {};
     let bgStars = [];
 
     function getNodeSpecVal(n) {
@@ -760,6 +764,7 @@
     // Cached 3D screen projections for accurate hit-testing
     let projNodes = [];
     let projGalLabels = [];
+    let projGhostLabels = [];
 
     // Smooth animation state (2D <-> 3D morph & fly-to)
     let mode = "2d";        // "2d" | "3d"
@@ -775,13 +780,16 @@
       showCer: false,       // default OFF
       showMel: false,
       showLyr: false,
+      showGhost: false,     // un-scanned source publications (暗星)
       originFilter: null,   // null or active spectral class id
       searchQuery: "",
       searchMatches: new Set(),
       hoverNode: null,
       hoverGalaxy: null,
+      hoverGhost: null,
       selectedNode: null,
       selectedGalaxy: null,
+      selectedGhost: null,
     };
 
     let dpr = Math.min(window.devicePixelRatio || 1, 2);
@@ -972,6 +980,16 @@
             focusNodes.add(b.i);
           }
         });
+        return { hasFocus: true, focusNodes, focusLinks };
+      }
+
+      const activeGhost = state.selectedGhost || state.hoverGhost;
+      if (activeGhost && state.showGhost && ghostMap[activeGhost]) {
+        const gh = ghostMap[activeGhost];
+        for (const tidx of gh.targets) {
+          const tn = DATA.nodes[tidx];
+          if (tn && nodeVisible(tn)) focusNodes.add(tidx);
+        }
         return { hasFocus: true, focusNodes, focusLinks };
       }
 
@@ -1233,6 +1251,66 @@
         }
       }
 
+      // 3b. Ghost source galaxies (未收錄源頭 / 暗星) in 3D
+      projGhostLabels = [];
+      if (state.showGhost && DATA.ghosts) {
+        const activeGhost = state.selectedGhost || state.hoverGhost;
+        for (const gh of DATA.ghosts) {
+          const isSel = activeGhost === gh.id;
+          const pc = project3D(gh.cx, gh.cy, 0);
+          if (pc) {
+            const haloR = Math.max(14, (gh.r * 1.45) * pc.p);
+            const grad = ctx.createRadialGradient(pc.sx, pc.sy, 2, pc.sx, pc.sy, haloR);
+            grad.addColorStop(0, isSel ? "rgba(196, 181, 253, 0.24)" : "rgba(196, 181, 253, 0.10)");
+            grad.addColorStop(1, "rgba(196, 181, 253, 0)");
+            ctx.fillStyle = grad;
+            ctx.beginPath();
+            ctx.arc(pc.sx, pc.sy, haloR, 0, Math.PI * 2);
+            ctx.fill();
+
+            ctx.save();
+            ctx.setLineDash([5, 5]);
+            ctx.strokeStyle = isSel ? "rgba(221, 214, 254, 0.92)" : "rgba(196, 181, 253, 0.45)";
+            ctx.lineWidth = isSel ? 1.8 : 1.1;
+            ctx.beginPath();
+            const steps = 28;
+            const wrx = gh.r * 1.12;
+            const wry = gh.r * 0.92;
+            let started = false;
+            for (let s = 0; s <= steps; s++) {
+              const ang = (s / steps) * Math.PI * 2;
+              const rp = project3D(gh.cx + Math.cos(ang) * wrx, gh.cy + Math.sin(ang) * wry, 0);
+              if (!rp) continue;
+              if (!started) { ctx.moveTo(rp.sx, rp.sy); started = true; }
+              else ctx.lineTo(rp.sx, rp.sy);
+            }
+            ctx.stroke();
+            ctx.restore();
+          }
+          const pl = project3D(gh.cx, gh.cy + gh.r * 0.92 + 24, 0);
+          if (pl) {
+            const depthAlpha = Math.max(0.32, Math.min(1, 2900 / pl.depth));
+            const labelAlpha = (hasFocus && !isSel ? 0.35 : 0.90) * depthAlpha;
+            const titlePx = Math.max(9.5, Math.min(16, 14 * pl.p * 1.5));
+            ctx.textAlign = "center";
+            ctx.fillStyle = isSel ? "#e9d5ff" : `rgba(216, 206, 245, ${labelAlpha.toFixed(3)})`;
+            ctx.font = `600 ${titlePx}px "Hiragino Mincho ProN", serif`;
+            ctx.fillText(`◌ ${gh.title}`, pl.sx, pl.sy);
+            ctx.fillStyle = `rgba(176, 168, 208, ${(labelAlpha * 0.78).toFixed(3)})`;
+            ctx.font = `400 ${titlePx * 0.76}px -apple-system, sans-serif`;
+            ctx.fillText(`${gh.yearLabel} · 考證 ${gh.targets.length}首`, pl.sx, pl.sy + titlePx * 1.15);
+            projGhostLabels.push({
+              id: gh.id,
+              sx: pl.sx,
+              sy: pl.sy + titlePx * 0.3,
+              hw: Math.max(46, titlePx * (gh.title.length + 2) * 0.55),
+              hh: titlePx * 1.5,
+              depth: pl.depth,
+            });
+          }
+        }
+      }
+
       // 4. Pre-project all visible nodes once (used by links, stars, and hit-testing)
       const nodeProjById = new Array(DATA.nodes.length);
       projNodes = [];
@@ -1242,6 +1320,36 @@
         if (!pr) continue;
         nodeProjById[n.i] = pr;
         projNodes.push({ n, pr });
+      }
+
+      // 4b. 3D Dashed links for ghost source galaxies (未收錄源頭)
+      if (state.showGhost && DATA.ghosts) {
+        const activeGhost = state.selectedGhost || state.hoverGhost;
+        for (const gh of DATA.ghosts) {
+          const isSel = activeGhost === gh.id;
+          if (hasFocus && !isSel) continue;
+          const pg = project3D(gh.cx, gh.cy, 0);
+          if (!pg) continue;
+          ctx.save();
+          ctx.setLineDash([5, 5]);
+          ctx.strokeStyle = isSel ? "rgba(216, 180, 254, 0.72)" : "rgba(196, 181, 253, 0.16)";
+          ctx.lineWidth = isSel ? 1.5 : 0.85;
+          for (const tidx of gh.targets) {
+            const pb = nodeProjById[tidx];
+            if (!pb) continue;
+            const tn = DATA.nodes[tidx];
+            const mx = (gh.cx + tn.x) / 2;
+            const my = (gh.cy + tn.py) / 2 - 42;
+            const mz = ((tn.pz || 0) / 2) + 55;
+            const pm = project3D(mx, my, mz);
+            ctx.beginPath();
+            ctx.moveTo(pg.sx, pg.sy);
+            if (pm) ctx.quadraticCurveTo(pm.sx, pm.sy, pb.sx, pb.sy);
+            else ctx.lineTo(pb.sx, pb.sy);
+            ctx.stroke();
+          }
+          ctx.restore();
+        }
       }
 
       // 5. 3D Curved trajectory arcs
@@ -1517,6 +1625,67 @@
         ctx.fillText(`${g.yearLabel} · ${visCount}首`, g.cx, g.cy + ry + 37);
       }
 
+      // 3b. Ghost source galaxies & dashed links (未收錄源頭 / 暗星) in 2D
+      if (state.showGhost && DATA.ghosts) {
+        const activeGhost = state.selectedGhost || state.hoverGhost;
+        for (const gh of DATA.ghosts) {
+          const isSel = activeGhost === gh.id;
+          // Dashed links to digitized songs
+          if (!hasFocus || isSel) {
+            ctx.save();
+            ctx.setLineDash([6 / cam.scale, 6 / cam.scale]);
+            ctx.strokeStyle = isSel ? "rgba(216, 180, 254, 0.65)" : "rgba(196, 181, 253, 0.16)";
+            ctx.lineWidth = (isSel ? 1.5 : 0.85) / cam.scale;
+            for (const tidx of gh.targets) {
+              const tn = DATA.nodes[tidx];
+              if (!tn || !nodeVisible(tn)) continue;
+              ctx.beginPath();
+              drawCurve({ x: gh.cx, py: gh.cy }, tn, gh.region === "japan" ? -1 : 1);
+              ctx.stroke();
+            }
+            ctx.restore();
+          }
+
+          // Hollow dashed ghost circle + subtle violet halo
+          const rx = gh.r * 1.12;
+          const ry = gh.r * 0.92;
+          const grad = ctx.createRadialGradient(gh.cx, gh.cy, 4, gh.cx, gh.cy, rx * 1.35);
+          grad.addColorStop(0, isSel ? "rgba(196, 181, 253, 0.24)" : "rgba(196, 181, 253, 0.09)");
+          grad.addColorStop(1, "rgba(196, 181, 253, 0)");
+          ctx.fillStyle = grad;
+          ctx.beginPath();
+          ctx.ellipse(gh.cx, gh.cy, rx * 1.35, ry * 1.35, 0, 0, Math.PI * 2);
+          ctx.fill();
+
+          ctx.save();
+          ctx.setLineDash([6 / cam.scale, 5 / cam.scale]);
+          ctx.strokeStyle = isSel ? "rgba(233, 213, 255, 0.92)" : "rgba(196, 181, 253, 0.48)";
+          ctx.lineWidth = (isSel ? 2.0 : 1.2) / cam.scale;
+          ctx.beginPath();
+          ctx.ellipse(gh.cx, gh.cy, rx, ry, 0, 0, Math.PI * 2);
+          ctx.stroke();
+          ctx.restore();
+
+          // Small hollow core star
+          ctx.strokeStyle = isSel ? "#f3e8ff" : "rgba(216, 180, 254, 0.72)";
+          ctx.lineWidth = 1.4 / cam.scale;
+          ctx.beginPath();
+          ctx.arc(gh.cx, gh.cy, 5 / cam.scale, 0, Math.PI * 2);
+          ctx.stroke();
+
+          // Label
+          const labelAlpha = hasFocus && !isSel ? 0.35 : 0.90;
+          ctx.textAlign = "center";
+          ctx.fillStyle = isSel ? "#e9d5ff" : `rgba(216, 206, 245, ${labelAlpha})`;
+          const titlePx = Math.max(12, Math.min(18, 13.5 / Math.pow(cam.scale, 0.25)));
+          ctx.font = `600 ${titlePx}px "Hiragino Mincho ProN", serif`;
+          ctx.fillText(`◌ ${gh.title}`, gh.cx, gh.cy + ry + 18);
+          ctx.fillStyle = `rgba(176, 168, 208, ${labelAlpha * 0.78})`;
+          ctx.font = `400 ${titlePx * 0.76}px -apple-system, sans-serif`;
+          ctx.fillText(`${gh.yearLabel} · 未收錄源頭（${gh.targets.length}首）`, gh.cx, gh.cy + ry + 34);
+        }
+      }
+
       // 4. Cross-textbook trajectory links
       DATA.links.forEach((lk, idx) => {
         if (!linkVisible(lk)) return;
@@ -1665,7 +1834,7 @@
 
     // Hit testing (supports both 2D and 3D screen-projected hits)
     function hitTest(sx, sy) {
-      if (!DATA) return { node: null, galaxy: null };
+      if (!DATA) return { node: null, galaxy: null, ghost: null };
       if (mode === "3d" || morph > 0.001) {
         let bestNode = null;
         let bestScore = Infinity;
@@ -1677,14 +1846,21 @@
             bestNode = n.i;
           }
         }
-        if (bestNode !== null) return { node: bestNode, galaxy: null };
+        if (bestNode !== null) return { node: bestNode, galaxy: null, ghost: null };
 
-        for (const gl of projGalLabels) {
-          if (Math.abs(sx - gl.sx) <= gl.hw && Math.abs(sy - gl.sy) <= gl.hh) {
-            return { node: null, galaxy: gl.id };
+        if (state.showGhost) {
+          for (const ghl of projGhostLabels) {
+            if (Math.abs(sx - ghl.sx) <= ghl.hw && Math.abs(sy - ghl.sy) <= ghl.hh) {
+              return { node: null, galaxy: null, ghost: ghl.id };
+            }
           }
         }
-        return { node: null, galaxy: null };
+        for (const gl of projGalLabels) {
+          if (Math.abs(sx - gl.sx) <= gl.hw && Math.abs(sy - gl.sy) <= gl.hh) {
+            return { node: null, galaxy: gl.id, ghost: null };
+          }
+        }
+        return { node: null, galaxy: null, ghost: null };
       }
 
       const [wx, wy] = screenToWorld(sx, sy);
@@ -1699,16 +1875,27 @@
           bestNode = n.i;
         }
       }
-      if (bestNode !== null) return { node: bestNode, galaxy: null };
+      if (bestNode !== null) return { node: bestNode, galaxy: null, ghost: null };
+
+      // Check ghost source ellipse / label click
+      if (state.showGhost && DATA.ghosts) {
+        for (const gh of DATA.ghosts) {
+          const rx = gh.r * 1.12;
+          const ry = gh.r * 0.92;
+          const inCircle = Math.hypot((wx - gh.cx) / rx, (wy - gh.cy) / ry) <= 1.1;
+          const inLabel = Math.abs(wx - gh.cx) < Math.max(95, rx) && wy >= gh.cy + ry && wy <= gh.cy + ry + 44;
+          if (inCircle || inLabel) return { node: null, galaxy: null, ghost: gh.id };
+        }
+      }
 
       // Check galaxy label / ellipse click
       for (const g of DATA.galaxies) {
         const rx = g.r * 1.18 + 18;
         const ry = g.r * 0.94 + 18;
         const inLabel = Math.abs(wx - g.cx) < Math.max(95, rx) && wy >= g.cy + ry && wy <= g.cy + ry + 48;
-        if (inLabel) return { node: null, galaxy: g.id };
+        if (inLabel) return { node: null, galaxy: g.id, ghost: null };
       }
-      return { node: null, galaxy: null };
+      return { node: null, galaxy: null, ghost: null };
     }
 
     // Tooltip
@@ -1730,6 +1917,15 @@
         `;
         tooltipEl.style.left = Math.min(viewW - 290, sx + 16) + "px";
         tooltipEl.style.top = Math.min(viewH - 110, sy + 16) + "px";
+        tooltipEl.classList.add("visible");
+      } else if (state.hoverGhost && ghostMap[state.hoverGhost]) {
+        const gh = ghostMap[state.hoverGhost];
+        tooltipEl.innerHTML = `
+          <div class="tt-title">◌ ${escHtml(gh.fullTitle)}</div>
+          <div class="tt-meta">${gh.yearLabel} · 未收錄原刊 · 館藏考證對應 ${gh.targets.length} 首（點擊查看）</div>
+        `;
+        tooltipEl.style.left = Math.min(viewW - 310, sx + 16) + "px";
+        tooltipEl.style.top = Math.min(viewH - 90, sy + 16) + "px";
         tooltipEl.classList.add("visible");
       } else if (state.hoverGalaxy) {
         const g = galaxyMap[state.hoverGalaxy];
@@ -1887,16 +2083,67 @@
         .map((s) => `<div><span style="color:${s.color}">●</span> ${escHtml(s.label)}</div><div>${bySpec[s.id]} 首</div>`)
         .join("");
 
-      // Find cross-textbook songs in this galaxy
+      // Find cross-textbook songs in this galaxy & compute flow stats
       const linked = galNodes
         .filter((n) => (n.cnt || 1) >= 2)
         .sort((a, b) => (b.span || 0) - (a.span || 0) || (b.cnt || 0) - (a.cnt || 0));
+
+      const ghostTargetSet = new Set();
+      if (state.showGhost && DATA.ghosts) {
+        for (const gh of DATA.ghosts) {
+          for (const tidx of gh.targets) {
+            const tn = DATA.nodes[tidx];
+            if (tn && gh.year <= tn.y) ghostTargetSet.add(tidx);
+          }
+        }
+      }
+
+      let fromPastCount = 0;
+      let toFutureCount = 0;
+      const crossGroupIds = new Set();
+      for (const n of galNodes) {
+        let hasPast = ghostTargetSet.has(n.i);
+        let hasFuture = false;
+        if (n.dg && DATA.groups[n.dg]) {
+          const members = DATA.groups[n.dg].m;
+          const myPos = members.indexOf(n.i);
+          let hasOtherGal = false;
+          for (let mi = 0; mi < members.length; mi++) {
+            const m = DATA.nodes[members[mi]];
+            if (!m || m.c === galId || !nodeVisible(m)) continue;
+            hasOtherGal = true;
+            if (m.y < n.y || (m.y === n.y && mi < myPos)) hasPast = true;
+            if (m.y > n.y || (m.y === n.y && mi > myPos)) hasFuture = true;
+          }
+          if (hasOtherGal) crossGroupIds.add(n.dg);
+        }
+        if (hasPast) fromPastCount++;
+        if (hasFuture) toFutureCount++;
+      }
+
+      const statBoxStyle = "background:rgba(255,255,255,0.035);border:1px solid rgba(255,255,255,0.08);border-radius:8px;padding:8px 6px;text-align:center;";
+      const statNumStyle = "font-size:17px;font-weight:700;line-height:1.2;";
+      const statLblStyle = "font-size:10.5px;color:var(--muted);margin-top:3px;";
 
       let html = `
         <div class="badges">
           <span class="badge">${g.yearLabel}</span>
           <span class="badge">${g.region === "japan" ? "日本內地書目" : "臺灣在地書目"}</span>
           <span class="badge gold">${galNodes.length} 首（${linked.length} 首跨書目）</span>
+        </div>
+        <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:10px 0 12px;">
+          <div style="${statBoxStyle}" title="本書目中承接自較早年代書目（開啟暗星時亦計入較早未收錄源頭）的曲數">
+            <div style="${statNumStyle}color:#7cc4ff;">${fromPastCount}</div>
+            <div style="${statLblStyle}">來自過去</div>
+          </div>
+          <div style="${statBoxStyle}" title="本書目中持續流傳至後續書目的曲數">
+            <div style="${statNumStyle}color:#f5d487;">${toFutureCount}</div>
+            <div style="${statLblStyle}">未來存活</div>
+          </div>
+          <div style="${statBoxStyle}" title="本書目涵蓋的不重複跨書目歌曲組數">
+            <div style="${statNumStyle}color:#c4b5fd;">${crossGroupIds.size}</div>
+            <div style="${statLblStyle}">歌曲組數</div>
+          </div>
         </div>
         <div class="insp-actions">
           <a class="btn-secondary" href="../${encodeURI(g.id)}/" target="_blank" rel="noopener">瀏覽完整書目目錄 ↗</a>
@@ -1929,9 +2176,51 @@
       });
     }
 
+    function openGhostInspector(ghostId) {
+      const gh = ghostMap[ghostId];
+      if (!gh) return;
+      inspTitle.textContent = `◌ ${gh.fullTitle}`;
+      const visibleTargets = gh.targets
+        .map((i) => DATA.nodes[i])
+        .filter((n) => n && nodeVisible(n))
+        .sort((a, b) => a.y - b.y || a.t.localeCompare(b.t, "ja"));
+
+      const rows = visibleTargets.map((n) => {
+        const g = galaxyMap[n.c];
+        return `
+          <li class="tl-item" data-node="${n.i}">
+            <div class="tl-year">${n.y} · ${escHtml(g ? g.title : n.c)}</div>
+            <div class="tl-book">${escHtml(n.t)}</div>
+            <div class="tl-sub">${escHtml(n.v)}</div>
+          </li>
+        `;
+      }).join("");
+
+      const linkBtn = gh.url
+        ? `<div class="insp-actions"><a class="btn-secondary" href="${gh.url}" target="_blank" rel="noopener">閱讀相關考證專文 ↗</a></div>`
+        : "";
+
+      inspBody.innerHTML = `
+        <div class="badges">
+          <span class="badge" style="border-color:rgba(196,181,253,0.45);color:#e9d5ff;">◌ 未收錄原刊（暗星）</span>
+          <span class="badge">${gh.yearLabel}</span>
+          <span class="badge">${gh.region === "japan" ? "日本內地源頭" : "臺灣在地散佚原刊"}</span>
+        </div>
+        <p style="font-size:12.5px;line-height:1.65;color:var(--text);margin:8px 0 10px;">${escHtml(gh.note)}</p>
+        ${linkBtn}
+        <div class="section-h">館藏已收錄對應曲目（${visibleTargets.length} 首）</div>
+        <ul class="timeline">${rows || '<li class="tl-item"><div class="tl-sub">目前篩選條件下無對應曲目</div></li>'}</ul>
+      `;
+      inspEl.classList.add("open");
+      inspBody.querySelectorAll(".tl-item[data-node]").forEach((el) => {
+        el.addEventListener("click", () => selectNode(Number(el.dataset.node), true));
+      });
+    }
+
     function selectNode(idx, panTo = false) {
       state.selectedNode = idx;
       state.selectedGalaxy = null;
+      state.selectedGhost = null;
       openNodeInspector(idx);
       if (panTo) {
         const n = DATA.nodes[idx];
@@ -1955,13 +2244,23 @@
     function selectGalaxy(galId) {
       state.selectedGalaxy = galId;
       state.selectedNode = null;
+      state.selectedGhost = null;
       openGalaxyInspector(galId);
+      requestDraw();
+    }
+
+    function selectGhost(ghostId) {
+      state.selectedGhost = ghostId;
+      state.selectedNode = null;
+      state.selectedGalaxy = null;
+      openGhostInspector(ghostId);
       requestDraw();
     }
 
     function clearSelection() {
       state.selectedNode = null;
       state.selectedGalaxy = null;
+      state.selectedGhost = null;
       inspEl.classList.remove("open");
       const player = document.getElementById("audio-player");
       if (player) player.pause();
@@ -2025,10 +2324,11 @@
       }
       if (e.target !== canvas) return;
       const hit = hitTest(e.clientX, e.clientY);
-      const changed = hit.node !== state.hoverNode || hit.galaxy !== state.hoverGalaxy;
+      const changed = hit.node !== state.hoverNode || hit.galaxy !== state.hoverGalaxy || hit.ghost !== state.hoverGhost;
       state.hoverNode = hit.node;
       state.hoverGalaxy = hit.galaxy;
-      canvas.classList.toggle("pointer", hit.node !== null || hit.galaxy !== null);
+      state.hoverGhost = hit.ghost;
+      canvas.classList.toggle("pointer", hit.node !== null || hit.galaxy !== null || hit.ghost !== null);
       updateTooltip(e.clientX, e.clientY);
       if (changed) requestDraw();
     });
@@ -2042,6 +2342,8 @@
         const hit = hitTest(e.clientX, e.clientY);
         if (hit.node !== null) {
           selectNode(hit.node, false);
+        } else if (hit.ghost) {
+          selectGhost(hit.ghost);
         } else if (hit.galaxy) {
           selectGalaxy(hit.galaxy);
         } else {
@@ -2154,6 +2456,7 @@
             lastTapTime = now;
             const hit = hitTest(touchLast.x, touchLast.y);
             if (hit.node !== null) selectNode(hit.node, false);
+            else if (hit.ghost) selectGhost(hit.ghost);
             else if (hit.galaxy) selectGalaxy(hit.galaxy);
           }
         }
@@ -2221,6 +2524,8 @@
     document.getElementById("toggle-cer").addEventListener("change", (e) => {
       state.showCer = e.target.checked;
       updateStatsHeader();
+      if (state.selectedGalaxy) openGalaxyInspector(state.selectedGalaxy);
+      if (state.selectedGhost) openGhostInspector(state.selectedGhost);
       requestDraw();
     });
     document.getElementById("toggle-mel").addEventListener("change", (e) => {
@@ -2229,6 +2534,12 @@
     });
     document.getElementById("toggle-lyr").addEventListener("change", (e) => {
       state.showLyr = e.target.checked;
+      requestDraw();
+    });
+    document.getElementById("toggle-ghost").addEventListener("change", (e) => {
+      state.showGhost = e.target.checked;
+      if (!state.showGhost && state.selectedGhost) clearSelection();
+      if (state.selectedGalaxy) openGalaxyInspector(state.selectedGalaxy);
       requestDraw();
     });
 
@@ -2377,6 +2688,7 @@
       .then((json) => {
         DATA = json;
         for (const g of DATA.galaxies) galaxyMap[g.id] = g;
+        for (const gh of (DATA.ghosts || [])) ghostMap[gh.id] = gh;
         assign3DDepths();
         setSpectralMode("origin");
         updateStatsHeader();

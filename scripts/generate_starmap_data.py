@@ -139,6 +139,119 @@ ORIGIN_MAP = {
     "unknown": "unidentified",
 }
 
+# Un-scanned / lost historical source publications ("Ghost Galaxies / 暗星")
+# Shown only when the user toggles "未收錄源頭" on the starmap; never counted in stats.
+GHOST_SOURCES: list[dict] = [
+    {
+        "id": "ghost_shogaku_shokashu",
+        "short": "小學唱歌集",
+        "full": "文部省音樂取調掛《小學唱歌集》（未收錄母本）",
+        "year": 1881,
+        "year_label": "1881–1884",
+        "region": "japan",
+        "cx": 150,
+        "cy": 215,
+        "note": "明治 14–17 年文部省音樂取調掛（伊澤修二・L. W. Mason）編纂之日本最早官定唱歌集，奠定〈蝶々〉、〈螢の光〉、〈仰げば尊し〉等西洋旋律填詞範式。",
+        "header_re": r"小學唱歌集|小学唱歌集",
+        "titles": ["蝶々", "蝶", "螢の光", "蛍の光", "仰げば尊し", "庭の千草", "見渡せば", "かすみか雲か", "霞か雲か"],
+    },
+    {
+        "id": "ghost_yonen_shoka",
+        "short": "幼年唱歌",
+        "full": "納所弁次郎・田村虎藏編《幼年唱歌》（未收錄母本）",
+        "year": 1900,
+        "year_label": "1900–1902",
+        "region": "japan",
+        "cx": 520,
+        "cy": 205,
+        "note": "明治 33–35 年十字屋發行，開啟「言文一致唱歌」風潮（〈金太郎〉、〈花咲爺〉、〈桃太郎〉、〈大黒様〉等），深刻影響臺灣公學校低年級教材。",
+        "header_re": r"(?<!大正)幼年唱歌",
+        "titles": ["金太郎", "花咲爺", "花さかぢぢい", "大黒様", "大黑樣", "うさぎとかめ", "兎と龜"],
+    },
+    {
+        "id": "ghost_chugaku_shoka",
+        "short": "中學唱歌",
+        "full": "東京音樂學校編《中學唱歌》（未收錄母本）",
+        "year": 1901,
+        "year_label": "1901",
+        "region": "japan",
+        "cx": 880,
+        "cy": 215,
+        "note": "明治 34 年東京音樂學校編纂，首刊瀧廉太郎〈荒城の月〉、〈箱根八里〉及〈雲雀の歌〉等名作，後廣泛收入臺灣高等科與青年團歌本。",
+        "header_re": r"中學唱歌|中学唱歌",
+        "titles": ["荒城の月", "箱根八里", "雲雀の歌"],
+    },
+    {
+        "id": "ghost_akai_tori",
+        "short": "赤い鳥",
+        "full": "鈴木三重吉主編《赤い鳥》（未收錄母本）",
+        "year": 1918,
+        "year_label": "1918–1936",
+        "region": "japan",
+        "cx": 1350,
+        "cy": 195,
+        "note": "大正 7 年創刊之大正新童謠運動旗艦雜誌，北原白秋、西條八十、成田為三、弘田龍太郎、草川信、山田耕筰等人在此發表大量藝術童謠，迅速傳入 1920 年代臺灣校園。",
+        "url": "../shokacho/horai_taisho_doyo/",
+        "header_re": r"赤い鳥",
+        "titles": ["かなりや", "カナリヤ", "赤い鳥小鳥", "赤とんぼ", "赤蜻蛉", "あわて床屋", "からたちの花", "ゆりかごのうた", "搖籃のうた", "浜辺の歌", "濱邊の歌", "夕焼小焼", "夕燒小燒"],
+    },
+    {
+        "id": "ghost_kin_no_fune",
+        "short": "金の船・金の星",
+        "full": "童話雜誌《金の船》／《金の星》（未收錄母本）",
+        "year": 1919,
+        "year_label": "1919–1929",
+        "region": "japan",
+        "cx": 1820,
+        "cy": 525,
+        "note": "大正 8 年創刊，野口雨情、本居長世、中山晉平、弘田龍太郎發表〈青い眼の人形〉、〈十五夜お月さん〉、〈七つの子〉、〈赤い靴〉、〈しゃぼん玉〉、〈靴が鳴る〉等名曲，經《蓬萊唱歌集》等直接進入臺灣公學校。",
+        "url": "../shokacho/horai_taisho_doyo/",
+        "header_re": r"金の船|金の星",
+        "titles": ["青い眼の人形", "青い目の人形", "十五夜お月さん", "七つの子", "赤い靴", "靴が鳴る", "くつがなる", "しゃぼん玉", "シヤボン玉", "叱られて", "てるてる坊主", "照る照る坊主", "雨降りお月", "證城寺の狸囃子"],
+    },
+    {
+        "id": "ghost_kodomo_no_kuni",
+        "short": "子供の國",
+        "full": "東京社繪雜誌《子供の國》（未收錄母本）",
+        "year": 1922,
+        "year_label": "1922–1944",
+        "region": "japan",
+        "cx": 2090,
+        "cy": 230,
+        "note": "大正 11 年創刊之兒童藝術繪雜誌，楊金土《唱歌帖》第 1 冊中段即直接剪貼《子供の國》童謠樂譜，並收錄於臺灣 1930 年代唱歌教材。",
+        "header_re": r"子供の國|子供の国|コドモノクニ",
+        "titles": ["こがね虫", "黃金蟲", "砂山", "肩たたき", "あめふり"],
+    },
+    {
+        "id": "ghost_suminomiya",
+        "short": "澄宮殿下御作童謡集",
+        "full": "《澄宮殿下御作 童謡集》（未收錄母本）",
+        "year": 1925,
+        "year_label": "1925",
+        "region": "japan",
+        "cx": 2160,
+        "cy": 500,
+        "note": "大正 14 年由本居長世、永井幸次為澄宮崇仁親王（三笠宮）御作童謠譜曲成集；楊金土《唱歌帖》第 10 冊前半即系統性抄錄此集 6 首作品。",
+        "url": "../shokacho/vol_10/",
+        "header_re": r"澄宮",
+        "titles": [],
+    },
+    {
+        "id": "ghost_horai_shokashu",
+        "short": "蓬萊唱歌集（散佚原刊）",
+        "full": "臺北市蓬萊公學校《蓬萊唱歌集》（散佚原刊）",
+        "year": 1925,
+        "year_label": "1924–1926",
+        "region": "taiwan",
+        "cx": 1680,
+        "cy": 1620,
+        "note": "1920 年代大稻埕蓬萊公學校自編歌集，原刊目前散佚，賴老松公學校楊金土於 1927 年抄錄於《唱歌帖》第 7、8 冊方得重建 45+3 首目次（含陳英聲〈牛よ牛よ〉1927 修訂版與郭水返〈水グルマ〉）。",
+        "url": "../shokacho/horai_shokashu/",
+        "header_re": r"蓬萊唱歌集|horai_shokashu",
+        "titles": [],
+    },
+]
+
 # Hand-tuned galaxy coordinates (canvas: 3400 x 1800) so eras flow cleanly left->right
 # without overlapping galaxies. North Sky (y < 760) = Japan mainland; South Sky (y > 840) = Taiwan.
 GALAXY_CONFIG: dict[str, dict] = {
@@ -169,10 +282,10 @@ GALAXY_CONFIG: dict[str, dict] = {
     },
     "taisho_yonen_shoka": {
         "short": "大正幼年唱歌",
-        "year": 1925,
-        "year_label": "1915–1925",
+        "year": 1918,
+        "year_label": "1915–1921（1925合本）",
         "region": "japan",
-        "cx": 1820,
+        "cx": 1520,
         "cy": 380,
     },
     # --- South Sky: Taiwan ---
@@ -712,6 +825,55 @@ def main() -> None:
         else:
             n["lf"] = "short"
 
+    # 5b. Compute Ghost Sources ("未收錄源頭 / 暗星") without affecting real corpus stats
+    track_start_re = re.compile(r"^\s*[A-Za-z0-9_]+\s*:[^{}\n]*\{", re.M)
+    node_headers: list[str] = []
+    for n in nodes:
+        tmd_dir = DOCS_ROOT / n["id"]
+        hdr = ""
+        try:
+            tmd_path = choose_main_tmd(tmd_dir)
+            raw = tmd_path.read_text(encoding="utf-8", errors="ignore")
+            m_tr = track_start_re.search(raw)
+            hdr = raw[: m_tr.start()] if m_tr else raw[:2000]
+        except Exception:
+            pass
+        node_headers.append(hdr)
+
+    ghosts_out: list[dict] = []
+    for gs in GHOST_SOURCES:
+        hdr_pat = re.compile(gs["header_re"]) if gs.get("header_re") else None
+        title_set = set(gs.get("titles", []))
+        targets: list[int] = []
+        for idx, n in enumerate(nodes):
+            t_clean = re.sub(r"\s*[（(].*?[)）]\s*$", "", n["t"]).strip()
+            matched = False
+            if hdr_pat and hdr_pat.search(node_headers[idx]):
+                matched = True
+            elif t_clean in title_set or n["t"].strip() in title_set:
+                matched = True
+            if matched:
+                targets.append(idx)
+        if not targets:
+            continue
+        r = max(24.0, min(58.0, 18.0 + math.sqrt(len(targets)) * 5.2))
+        ghosts_out.append(
+            {
+                "id": gs["id"],
+                "title": gs["short"],
+                "fullTitle": gs["full"],
+                "year": gs["year"],
+                "yearLabel": gs["year_label"],
+                "region": gs["region"],
+                "cx": gs["cx"],
+                "cy": gs["cy"],
+                "r": round(r, 1),
+                "note": gs["note"],
+                "url": gs.get("url", ""),
+                "targets": targets,
+            }
+        )
+
     non_cer_nodes = [n for n in nodes if not n.get("cer")]
     non_cer_groups = [g for g in dup_groups_out.values() if not g["cer"] and g["cols"] >= 2]
     long_lived_20 = [g for g in non_cer_groups if g["span"] >= 20]
@@ -732,11 +894,13 @@ def main() -> None:
             "nonCerSongs": len(non_cer_nodes),
             "cerSongs": len(nodes) - len(non_cer_nodes),
             "galaxyCount": len(galaxies),
+            "ghostCount": len(ghosts_out),
             "crossTextbookGroups": len(non_cer_groups),
             "span20Groups": len(long_lived_20),
             "span40Groups": len(long_lived_40),
         },
         "galaxies": galaxies,
+        "ghosts": ghosts_out,
         "nodes": nodes,
         "links": links,
         "groups": dup_groups_out,
