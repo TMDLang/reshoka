@@ -18,9 +18,9 @@ image: "0_book_info/P001.jpg"
 | 第 1 課 | [**靖國神社**](1_yasukuni_jinja/index.md) | 詞：文部省（尋常小學唱歌） / 曲：文部省（尋常小學唱歌） | `?=G` `<2/4>` `!=66` | P007.jpg, P008.jpg, P009.jpg, P010.jpg |
 | 第 2 課 | [**お手玉**](2_otedama/index.md) | — | `?=F` `<2/4>` `!=100` | P011.jpg, P012.jpg |
 | 第 3 課 | [**南の風**](3_minami_no_kaze/index.md) | — | `?=F` `<4/4>` `!=96` | P013.jpg, P014.jpg, P015.jpg, P016.jpg |
-| 第 4 課 | [**初夏の夜**](4_shoka_no_yoru/index.md) | 曲：山本壽 | `?=Bb` `<4/4>` `!=76` | P017.jpg, P018.jpg |
+| 第 4 課 | [**初夏の夜**](4_shoka_no_yoru/index.md) | 曲：山本壽 | `?=B,` `<4/4>` `!=76` | P017.jpg, P018.jpg |
 | 第 5 課 | [**花火**](5_hanabi/index.md) | — | `?=G` `<3/4>` `!=100` | P019.jpg, P020.jpg |
-| 第 6 課 | [**かげろふ**](6_kagerou/index.md) | 詞：吉村守（昭和八年臺灣總督府文教局懸賞募集入選） | `?=Eb` `<4/4>` `!=96` | P021.jpg, P022.jpg |
+| 第 6 課 | [**かげろふ**](6_kagerou/index.md) | 詞：吉村守（昭和八年臺灣總督府文教局懸賞募集入選） | `?=E,` `<4/4>` `!=96` | P021.jpg, P022.jpg |
 | 第 7 課 | [**夕立**](7_yudachi/index.md) | 詞：公學校用國民讀本 / 曲：宮島慎三郎 | `?=D` `<2/4>` `!=120` | P023.jpg, P024.jpg |
 | 第 8 課 | [**漁船**](8_gyosen/index.md) | 詞：文部省（尋常小學唱歌） / 曲：文部省（尋常小學唱歌） | `?=D` `<2/4>` `!=76` | P025.jpg, P026.jpg |
 | 第 9 課 | [**櫻井の訣別**](9_sakurai_no_ketsubetsu/index.md) | 詞：落合直文 / 曲：奧山朝恭 | `?=C` `<2/4>` `!=114` | P027.jpg, P028.jpg, P029.jpg, P030.jpg |
@@ -33,5 +33,5 @@ image: "0_book_info/P001.jpg"
 | 第 16 課 | [**觀兵式**](16_kanpeishiki/index.md) | 詞：文部省（新訂尋常小學唱歌） / 曲：文部省（新訂尋常小學唱歌） | `?=F` `<2/4>` `!=100` | P047.jpg, P048.jpg, P049.jpg, P050.jpg |
 | 第 17 課 | [**子守唄**](17_komoriuta/index.md) | — | `?=E` `<4/4>` `!=60` | P051.jpg, P052.jpg |
 | 第 18 課 | [**昭和の子供**](18_showa_no_kodomo/index.md) | — | `?=F` `<2/4>` `!=112` | P053.jpg, P054.jpg, P055.jpg, P056.jpg |
-| 第 19 課 | [**ひなまつり**](19_hinamatsuri/index.md) | — | `?=Eb` `<2/4>` `!=76` | P057.jpg, P058.jpg |
+| 第 19 課 | [**ひなまつり**](19_hinamatsuri/index.md) | — | `?=E,` `<2/4>` `!=76` | P057.jpg, P058.jpg |
 | 第 20 課 | [**我が帝國**](20_waga_teikoku/index.md) | 詞：文部省讀本 / 曲：田村虎藏 | `?=F` `<4/4>` `!=108` | P059.jpg, P060.jpg |

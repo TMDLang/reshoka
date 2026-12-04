@@ -1227,6 +1227,7 @@ FLAT_TABLE_FIRST_COL: dict[str, str] = {
     "taiwan_no_uta_1930": "曲次",
     "taiwan_seinen_ka_1930": "曲次",
     "taiwan_banzoku_no_uta_1935": "曲次",
+    "koto_shogaku_shoka": "曲次",
 }
 
 # ---------------------------------------------------------------------------
@@ -1336,6 +1337,9 @@ FLAT_NUMBER_FORMATTERS: dict[str, Callable[[str, list[str]], str]] = {
         f"第 {int(parts[0])} 曲" if parts[0].isdigit() else parts[0]
     ),
     "taiwan_banzoku_no_uta_1935": lambda _, parts: (
+        f"第 {int(parts[0])} 曲" if parts[0].isdigit() else parts[0]
+    ),
+    "koto_shogaku_shoka": lambda _, parts: (
         f"第 {int(parts[0])} 曲" if parts[0].isdigit() else parts[0]
     ),
 }

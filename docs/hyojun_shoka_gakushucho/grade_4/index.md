@@ -19,7 +19,7 @@ image: "0_book_info/cp_01.jpg"
 | 第 5 課 | [**村の鍛冶屋**](05_mura_no_kajiya/index.md) | — | `?=F` `<2/4>` `!=96` | P014.jpg, P015.jpg |
 | 第 6 課 | [**蟲なく野邊**](06_mushi_naku_nobe/index.md) | — | `?=G` `<2/4>` `!=84` | P016.jpg, P017.jpg |
 | 第 7 課 | [**飛行機**](07_hikoki/index.md) | — | `?=F` `<2/4>` `!=96` | P018.jpg, P019.jpg |
-| 第 8 課 | [**六氏先生**](08_rokushi_sensei/index.md) | 曲：宮島慎三郎 | `?=F` `<4/4>` `!=96` | P020.jpg, P021.jpg |
+| 第 8 課 | [**六氏先生**](08_rokushi_sensei/index.md) | 曲：宮島慎三郎 | `?=B,` `<4/4>` `!=96` | P020.jpg, P021.jpg |
 | 第 9 課 | [**神風**](09_kamikaze/index.md) | — | `?=D` `<3/4>` `!=100` | P022.jpg, P023.jpg |
 | 第 10 課 | [**君が代**](10_kimigayo/index.md) | 詞：古歌 / 曲：林廣守 | `?=C` `<4/4>` `!=69` | P024.jpg, P025.jpg |
 | 第 11 課 | [**天長節**](11_tenchosetsu/index.md) | 詞：黒川真頼 / 曲：奥好義 | `?=D` `<3/4>` `!=96` | P026.jpg, P027.jpg |

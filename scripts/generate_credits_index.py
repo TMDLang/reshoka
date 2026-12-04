@@ -38,6 +38,10 @@ PERSON_ALIASES: dict[str, str] = {
     "川路柳江": "川路柳虹",
     "武島又次郎": "武島羽衣",
     "葛原𦱳": "葛原しげる",
+    "山田耕作": "山田耕筰",
+    "大和田建樹歌": "大和田建樹",
+    "兒玉花外歌": "兒玉花外",
+    "陸軍戶山學校軍樂隊曲": "陸軍戶山學校軍樂隊",
     "文部省《尋常小學唱歌》": "文部省",
     "文部省《中學唱歌》": "文部省",
     "文部省唱歌": "文部省",
@@ -89,13 +93,57 @@ CJK_VARIANT_TABLE = str.maketrans({
     "徳": "德",
     "浜": "濱",
     "酔": "醉",
+    "奥": "奧",
+    "為": "爲",
+    "戸": "戶",
 })
 
 _CJK_SPACE_RE = re.compile(r"(?<=[\u3040-\u30ff\u3400-\u9fff])\s+(?=[\u3040-\u30ff\u3400-\u9fff])")
 _LEADING_VERSE_RE = re.compile(r"^[（(][一二三四五六七八九十\d]+[）)]\s*")
 _TRAILING_PAREN_RE = re.compile(r"\s*[（(][^）)]*[）)]?\s*$")
-_HONORIFIC_RE = re.compile(r"(?:\s*(?:君等|君|氏|先生|教諭|御歌|御製|選曲|作歌|作詞|作曲|編曲|採譜|譯詞|訳詞|譯|訳|改作))+$")
+_HONORIFIC_RE = re.compile(r"(?:\s*(?:君等|君|氏|先生|教諭|御製歌|御歌|御製|謹曲|選曲|作歌|作詞|作曲|編曲|採譜|譯詞|訳詞|譯|訳|改作))+$")
 _NORM_TITLE_PAREN_RE = re.compile(r"[（(][^）)]*[）)]")
+
+
+def _split_outside_parens(text: str, delimiters: set[str]) -> list[str]:
+    """Split text on delimiters only when outside （...） and (...)."""
+    parts: list[str] = []
+    buf: list[str] = []
+    depth = 0
+    for ch in text:
+        if ch in {"（", "("}:
+            depth += 1
+            buf.append(ch)
+        elif ch in {"）", ")"}:
+            depth = max(0, depth - 1)
+            buf.append(ch)
+        elif depth == 0 and ch in delimiters:
+            parts.append("".join(buf))
+            buf = []
+        else:
+            buf.append(ch)
+    parts.append("".join(buf))
+    return parts
+
+
+def _unwrap_outer_parens(text: str) -> str:
+    """Unwrap one or more matching outer paren pairs wrapping the entire string."""
+    while len(text) >= 2 and text[0] in {"（", "("} and text[-1] in {"）", ")"}:
+        depth = 0
+        wraps_all = True
+        for i, ch in enumerate(text):
+            if ch in {"（", "("}:
+                depth += 1
+            elif ch in {"）", ")"}:
+                depth -= 1
+                if depth == 0 and i < len(text) - 1:
+                    wraps_all = False
+                    break
+        if wraps_all and depth == 0:
+            text = text[1:-1].strip()
+        else:
+            break
+    return text
 
 
 def normalize_person_name(raw: str) -> str:
@@ -106,6 +154,7 @@ def normalize_person_name(raw: str) -> str:
     if not person:
         return ""
     person = _LEADING_VERSE_RE.sub("", person).strip()
+    person = _unwrap_outer_parens(person)
     if person == "幼年唱歌（石原和三郎）":
         return "石原和三郎"
     # Strip trailing parenthetical annotations (possibly nested/repeated)
@@ -220,8 +269,9 @@ def _add_credit(
     title: str,
     link: str,
 ) -> None:
-    # Split multi-author strings separated by 、 (e.g. "花井貞雄君（第一）、村橋靖彥")
-    for part in re.split(r"、", person):
+    # Split multi-author strings separated by 、 outside parentheses
+    # (e.g. "花井貞雄君（第一）、村橋靖彥", but NOT "三澤糾（臺北高等學校初代校長、文學博士）")
+    for part in _split_outside_parens(person, {"、"}):
         norm = normalize_person_name(part)
         if not norm:
             continue
@@ -232,7 +282,7 @@ def parse_credit_value(value: str) -> list[tuple[str, str]]:
     """Return (role, person) pairs from one credits entry."""
     value = value.strip()
     pairs: list[tuple[str, str]] = []
-    chunks = re.split(r"\s*[/／]\s*", value)
+    chunks = _split_outside_parens(value, {"/", "／"})
     for chunk in chunks:
         chunk = chunk.strip()
         if not chunk:

@@ -4,7 +4,7 @@ song_title: "六氏先生"
 song_id: "hyojun_shoka_gakushucho_grade_4_08_rokushi_sensei"
 collection: "hyojun_shoka_gakushucho"
 volume: "grade_4"
-description: "〈六氏先生〉收錄於日治時期臺灣《標準唱歌學習帖》（第四學年 兒童用（國臺圖 0729 47））（曲：宮島慎三郎），調號拍號：F 4/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：やよや兒等（こら）　はげめやよ 學（まな）べこら　こどもらよ…"
+description: "〈六氏先生〉收錄於日治時期臺灣《標準唱歌學習帖》（第四學年 兒童用（國臺圖 0729 47））（曲：宮島慎三郎），調號拍號：B, 4/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：やよや兒等（こら）　はげめやよ 學（まな）べこら　こどもらよ…"
 keywords: "六氏先生, 標準唱歌學習帖, 第四學年 兒童用, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 宮島慎三郎"
 schema_type: "MusicComposition"
 is_part_of: "《標準唱歌學習帖》 第四學年 兒童用（國臺圖 0729 47）"
@@ -12,7 +12,7 @@ credits:
   - "曲：宮島慎三郎"
 sources:
   - "臺北師範學校附屬小學校內 正榕會編《標準唱歌學習帖 第四學年 兒童用》（昭和二年五月十七日發行，索書號 0729 47）"
-musical_key: "F"
+musical_key: "B,"
 meter: "4/4"
 tempo: "96"
 image:
@@ -39,8 +39,7 @@ tmd_source:
 ## 說明
 
 原書資訊與歌詞全文（對應 P020.jpg–P021.jpg，原書 pp. 20–21，第 8 首）：
-調性與拍號：ニ短調（D 小調，1 個降記號，關係大調 F，`?= F`、`key= Dm`）4/4 拍，♩=96
-註：本曲在《標準唱歌學習帖 第四學年》為適合成員音域移低四度至 D 小調（原大正四年《公學校唱歌集》為 G 小調）。
+調性與拍號：ト短調（G 小調，2 個降記號，關係大調 B♭，`?= B,`、`key= Gm`）4/4 拍，♩=96
 
 
 ## 歌詞
@@ -67,8 +66,8 @@ tmd_source:
 
 ## TMD 檔案連結
 
-- [主旋律 TMD 檔案](rokushi_sensei.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7PKqMzPKs2LL87Iz06MT0_MLi3OKE3OyFeCqy3LzynNTbVKL0pMSY03QYgX55cWJadaFQMV5-fEl6RWlCTl52ejy8cXJKanWgUYGBnoAglDhHRBUX5Zal5iHtCIgqLMvJLUFLAZCAWpZZkpqSDp4uTEvPiy1KLMtMzUFCR3pRYVgzwAtaekKDGvOLkoswDkK4Sq_KKSjHyg2wsyKq0yMotL8osykxNz4rMT8xIRikoyUoE-hEhXogtDPZiTmZaKkCpKTQfZXZKYWZ6IYltmeiZMOD4_LS0zOTMxR4lLS0vhaevaZxv6n7Z2PJ8yX0FLi0vRVsHSjMveVsGNKzu10lbBJZfLxkTfxA5k1rPZm97vmfV03bqnm7c9a-17sqPzZXMf2JYX7bue9kx_umP18_UtT9fueLZg4cuZLU83rnkKNBrMfdq6XOHZ2sXPlk19Nqf5-fYVjxu6nq2Y-WzXtKdTNj5b2wNU9Hz_pKc7pik8X7Pm6ezZQP7TnVuAjpv0fPXS51OAyrvf7-l4NmPt00k9T3b1AOWe7JrybE7H097GJzuan01f-nzmnhcLe97v6Xm-ZdGz2TtezJyvYGBuZKlgYv5-T6cSF5e-loIttQCXgoLC0775IGs2t79Y0fWiox3ohRcr5z1tXfFsWjvQoU839D5r71QAJS-9rIL0Rw2TQYkMxAS6EKJVoaBAT8HIAChlZAhy9po1ChYKL5dNAzoXGMYgK16s2v-sYTnI8O5eoH-Aoo-bu5_PXwsUB1rhogAMWzCzx1DhaUP3y5m9L1bMAKvreTl9zpP9TU-XLAfKK7gBBRJA8ZnwuKExARqnCUBrgLGqADQaKP1o5kpbYKSD7FyxG2jPszlrgFH9dA5xsQSMm-dNu142rnw6oeNZx4Snkxe-nL_56fz5z5fvfrK3D6Rs17IX7ZsVEC7uAAYB0HXA9ACSBZnQ9bR1DTShgG16ObsNYqyCO1xX5-OGJi6QI5_saAB6BcR63NTyuKkDSIISylpgwHU8bpz8uAnIACpueNy4_nHjpMdNjRBl4GhbuwOsaN_jxlUgRY07IRrAqic_blz5uKkJxIWoftw4_XHj_MeNO-AMiCiQtfVxU8_jxmUgkxv3A6UhGQhs9uzHTUCTZj9ubAHZ0DQJ7uxdPTBnN7ZBjMPq7GcNc8EiXUC3gN24A-H-lw2bgP7B4dv-x42rHzeuAxndBLUHZAbY_VAG2IzGtS9nL4bke6ByAi4HaqA8x0CBgpY-F1dQPqgszwxOzStOzbQKyEzMy3eoMaipBtmkYGOhZQdmYMuvoFQHjHtgPlfQMAEli-frG3TgmUwTiwagfSDDahSqcwtqFcziFXSRCBCsUTCEsmA0UC1QqRGQZQzEIBokU6NgDtMCggYgIbDRPoY1Co-blwD5j5tXgEkQG2LQ46bNUPbj5pUI0eZ-kEjTJrD4QrgekAzIBBgE2Qe1wwgo19gGUtk4H0zuQJjWOBlmR1MnkmgXWKQJrhqYhKBu6sCwA3-A7-ohO8CRwxYSivCAR4oBUHiDQxekBMwAS9YomMar4wnzefCwBfu1eSa-MAeLPm4GhdDj5kVwWUJhDjITbBaYBcxVeMMcHK-Nq8HkOjAJii2Q7SB9pIT5jk7ywjwNmshhEJR8a8AJGSUUFapBCpFETcCiINU4QrtpO5Lc46b90LCbge4v4lUihTIo_hA6QGkWJApL40hmE6sSf-gC6xxKQxdIISdUUMDBSgxIYoDHAiQLABUjiWELX1A4gVLlVCBeA2aB8juibAHne3jYgnTshoVDMyTFg0RA4rDy53EzqIRBD-upEDlgaQKsAcG6QGkZpK8XLA5Jw8DaDpSAoVY1zoYHOSThg0RA4qAiBSI-CW5VLReXrp0CSiEf7WMYC3YCpoQRXEKZCwA)]
-- [鋼琴伴奏 TMD 檔案](rokushi_sensei_piano.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7PKqMzPKs2LL87Iz06MT0_MLi3OKE3OyFeCqy3LzynNTbVKL0pMSY03QYgX55cWJadaFQMV5-fEl6RWlCTl52ejy8cXJKanWgUYGBnoAglDhHRBUX5Zal5iHtCI1JTMkvyizMSc-MSiosS89NTc1LwShMrUssyUVJC6xOTk_NyCxLxMVPmy1KJikE8KMhPz8uNxKMovKsnIB_qhIKPSKjc_JbUoLz47MS8RoaAkA2itVUZmMdAplejCUE_mZKalIqSKUtNB1pYkZpYn5iHblJmeCROOz09Ly0wGek2JS0tL4Wnr2mcb-p-2djyfMv_9no6X3XueT9jyZM-Wp0v7n3d2vN_TqaClxaVoq2BpxmVvq-DGlZ1aaavgkstlY6JvYgey4NnsTe_3zHq6bt3TzduetfY92dH5srkPbPWL9l1Pe6Y_3bH6-fqWp2t3PFuw8OXMlqcb1zwF2gfmPm1drvBs7eJny6Y-m9P8fPuKxw1dz1bMfLZr2tMpG5-t7QEqer5_0tMd0xSer1nzdPZsIP_pzi1AF096vnrp8ylA5d1AFz-bsfbppJ4nu3qAck92TXk2p-Npb-OTHc3Ppi99PnPPi4U97_f0PN-y6NnsHS9mzlcwMDeyVDAxB_pLiYsrKB-UtDKDU_OKUzOtAkBxFeThUGNQU82lAAQ2Flp2YIa-loItOgC56cmOBqD5ChomCkAvPV_foKMASlR6WQXpmlg0aOmDDatRqM4tqFUwi1fQRSJAsEbBEMqC0UC1QKVGQJYxEINokEyNgjlMCwgagITARvsY1ig8bl4C5D9uXgEmQWyIQY-bNkPZj5tXIkSb-0EiTZvA4gvhekAyIBNgEGQf1A4jkFnLwLr2g0mYOpx2NK0CiyyCq8ZnB_4A39VDdoAjhy0kFOEBjxQDoPAGhy5ICZgBlqxRMI1XxxPm8-D-7gKTM_GGB0j0cXMnIlTAsoTCfCfMLDALElu47VgPFukGk31gXaDYAtkB0kdKmO_oJC_M06CJHAZBybcGnJBRQlGhGqQQSdQELApSjSO0m7YjycH9BU-HcH8RrxIplEFpFa4DHDu4zCZSJf7QBRZrlIYukEJOqKCAg5UYkMQAjwVIFgAqRhLDFr6gcAKF1yqgv9aAfdcG8R20bJkPloWFLUjHbng4QFIjSAQkDit_IKGFHtZ7oXLL4PkGpBtkz1qwODgNN22HJGByrKrFWsb7IJfxJtAyHhQk8QqG8drG8UgsYJEMY8IZwCCOVzCJ1wYGIZKYOVCPcbw2qJgAMQ2gHsVuAHarQPowRY0RBoOYCIMRiuDuwaYaSZ0JQh1cC5CBzUgk7yApBkrABXGoRfUayGhgJOjaKaDEQ7SPYSzYSkwJI7iEMhcA)]
+- [主旋律 TMD 檔案](rokushi_sensei.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7PKqMzPKs2LL87Iz06MT0_MLi3OKE3OyFeCqy3LzynNTbVKL0pMSY03QYgX55cWJadaFQMV5-fEl6RWlCTl52ejy8cXJKanWgUYGBnoAglDhHRBUX5Zal5iHtCIgqLMvJLUFLAZCAWpZZkpqSDp4uTEvPiy1KLMtMzUFCR3pRYVgzwAtaekKDGvOLkoswDkK4Sq_KKSjHyg2wsyKq0yMotL8osykxNz4rMT8xIRikoyUoE-hEhXogtDPZiTmZaKkCpKTQfZXZKYWZ6IYltmeiZMOD4_LS0zOTMxR4lLS0vhaevaZxv6n7Z2PJ8yX0FLi0vRVsHSjMveVsFJhys7tdJWwT2Xy8ZE38QOZNiz2Zve75n1dN26p5u3PWvte7Kj82VzH9iaF-27nvZMf7pj9fP1LU_X7ni2YOHLmS1PN655CjQbzH3aulzh2drFz5ZNfTan-fn2FY8bup6tmPls17SnUzY-W9sDVPR8_6SnO6YpPF-z5uns2UD-051bgK6b9Hz10udTgMq73-_peDZj7dNJPU929QDlnuya8mxOx9Pexic7mp9NX_p85p4XC3ve7-l5vmXRs9k7Xsycr2BgbmSpYGL-fk-nEheXvpaCLbUAl4KCwtO--SBrNre_WNH1oqMd6IUXK-c9bV3xbFo70KFPN_Q-a-9UAKUvvayC9EcNk0GpDMQEuhCiVaGgQE_ByAAoZWQIcvaaNQoWCi-XTQM6FxjGICterNr_rGE5yPDuXqB_gKKPmzuez18LFAda4a4ADFsws8dI4WlD98uZvS9WzACr63k5fc6T_U1PlywHyis4PZq5FiiWAI7ThMcNjQnQeE0AWgWMWQWg8UD5RzNX2gJjHmTxkx0NQGUg1uOmlsdNHUASFBFrgQ7reNw4-XETkNH5uKHhceP6x42THjc1QpSBg2XtDrCifY8bV4EUNe6EaACrnvy4ceXjpiYQF6L6ceP0x43zHzfugDMgokDW1sdNPY8bl4FMbtwPlIakULDZsx83AU2a_bixBWRD06THDU0QZ-_qgTm7sQ1iHFZnP2uYCxbpAroF7MYdCPe_bNgE9A8O3_Y_blz9uHEdyOgmqD0gM8DuhzLAZjSufTl7MSRjAZUTcDlQA-UpEgoUtPS5uILyQYVlZnBqXnFqplVAZmJevkONQU01yCYFGwstOzADW34A5T1g3APzkYKGCSh5PV_foANPxJpYNADtAxlWo2Acr6ALhmAGmKhRMIMJwhlQMXMQYQhjICkEQQOQENhYH8MahcfNS6Dij5tXgEkQHyjetBkuvhJu-uPmfpBI0yaw-EJk9WDdMAi2FmKHEVCusQ1mVuN8MLkDoqdxMky8qRNhR2MXWKQJrhKYfKBu6sCwA39g7-ohK7BhYQ3FNZBwBEE4owYRvoggR4onbCE9Dx6iYB82z8QX0mDRx82gcHncvAguSyikQWZCQhrEAuYjvCENjs3G1WByHZgExQ_IdpA-UkJ6RydFyRqeipHCGh6E8AgBQVCw40_RTduR5B437YeG2gx0HxGvEil8QTGH0AFKoyBRUCpFM5tYlfjDFVhVUxCuQMoEvbxApFZIIgDLwdMymCIQvKBgAiXHqUC8BswCZW9YUfK4GZzF4UEL0rEbLA5O0GA2iF4C1gEqSHAF9VSISmDhAazswHpAiRhkXi9YHJJ4gRUbKOVCrWqcDVcIYYPoFrCmSRhW1XJx6dopoJTn0T6GsWAnYEoYwSWUuQA)]
+- [鋼琴伴奏 TMD 檔案](rokushi_sensei_piano.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7PKqMzPKs2LL87Iz06MT0_MLi3OKE3OyFeCqy3LzynNTbVKL0pMSY03QYgX55cWJadaFQMV5-fEl6RWlCTl52ejy8cXJKanWgUYGBnoAglDhHRBUX5Zal5iHtCI1JTMkvyizMSc-MSiosS89NTc1LwShMrUssyUVJC6xOTk_NyCxLxMVPmy1KJikE8KMhPz8uNxKMovKsnIB_qhIKPSKjc_JbUoLz47MS8RoaAkA2itVUZmMdAplejCUE_mZKalIqSKUtNB1pYkZpYn5iHblJmeCROOz09Ly0wGek2JS0tL4Wnr2mcb-p-2djyfMv_9no6X3XueT9jyZM-Wp0v7n3d2vN_TqaClxaVoq2BpxmVvq-Ckw5WdWmmr4J7LZWOib2IHsuHZ7E3v98x6um7d083bnrX2PdnR-bK5D2z3i_ZdT3umP92x-vn6lqdrdzxbsPDlzJanG9c8BVoI5j5tXa7wbO3iZ8umPpvT_Hz7iscNXc9WzHy2a9rTKRufre0BKnq-f9LTHdMUnq9Z83T2bCD_6c4tQCdPer566fMpQOXdQCc_m7H26aSeJ7t6gHJPdk15NqfjaW_jkx3Nz6YvfT5zz4uFPe_39DzfsujZ7B0vZs5XMDA3slQwMQd6TImLKygflLYyg1PzilMzrQJAkRXk4VBjUFPNpQAENhZadmCGvpaCLToAuenJjgag-QoaJgpALz1f36CjAEpVelkF6ZpYNGjpgw2rUTCOV9AFQzADTNQomMEE4QyomDmIMIQxkBSCoAFICGysj2GNwuPmJVDxx80rwCSIDxRv2gwXXwk3_XFzP0ikaRNYfCGyerBuGARbC7HDCGTWMphZTfvBJEgtTjuaVoFFFsFV4rMDf2Dv6iErsGFhDcU1kHAEQTijBhG-iCBHiidsIT0P7tsuMDkTbyiARB83dyLCAixLKKR3wkMaxILEEW471oNFusFkH1gXKH5AdoD0kRLSOzopStbwVIwU1vAghEcICIKCHX-KbtqOJAf3ETglofiIeJVI4QtKm3Ad4HjBZTaRKvGHK7AIoyBcgZQJenmBSK2QRACWg6dlMEUgeEHBBAquVUBvrQF7rg3iOXA2fdw8HywLC1qQjt1gcXCCBrNB9BKMQEIP6r1QlcvgGQZkAsietWBxcOJt2g5JueRYVYu1OPdBLs5NEMX5i6bW5yvbXuzf-6xh7pOd3cD4eLFqPzB-nnX3Pl074en2Zc86uyG1ILj2aHi6f-uLrrlPN258un0acpWJHEvxCtHG8bmxSCxQ2APZZiA2ggURBakyhFDoygygIYdLO9QCuE0gMahRMJPRFCFMRDgOp4lAxUiSQIOjDTG9gs1EI7jlCLVITgQzgUYhCWGaCYxGXTsFlJiM9jGMBduFKWEEl1DmAgA)]
 
 ## 分析
 
@@ -77,24 +76,24 @@ tmd_source:
 📊 TMD Song Profile: [ 六氏先生 ]
 ================================================================================
 ⏱  Duration:       1:20 (80.0s), 32 measures total
-🎼 Key & Tempo:    首調基準 F, != 96.0 BPM, <4/4>
+🎼 Key & Tempo:    首調基準 B,, != 96.0 BPM, <4/4>
    - 分析範圍：      由實際發聲的音符與和弦推測調性；播放脈絡另行呈現
-🎤 人聲音域:    C#4 (MIDI 61) – D5 (MIDI 74) [跨度: 13 個半音 / 1.1 個八度, 難度: moderate]
-   - 最低音:  C#4 in [RokushiSensei[L1] #1 @ m.8, 0:17]
-   - 最高音: D5 in [RokushiSensei[L1] #1 @ m.11, 0:25]
+🎤 人聲音域:    D4 (MIDI 62) – D5 (MIDI 74) [跨度: 12 個半音 / 1.0 個八度, 難度: easy]
+   - 最低音:  D4 in [RokushiSensei[L1] #1 @ m.1, 0:00]
+   - 最高音: D5 in [RokushiSensei[L1] #1 @ m.5, 0:10]
    - 適合: soprano, mezzo-soprano, contralto, tenor, baritone, bass
 🏛  結構:      RokushiSensei[L1] (40.0s) -> RokushiSensei[L2] (40.0s)
 ⚡ 編曲密度:        Peak 1 軌道同時演奏
-🗝  調性診斷：       D 小調（流行色彩小調，未偵測到可信轉調）
-   - 風格氣質:    流行小調（略帶和弦色彩音與裝飾副屬和弦）
+🗝  調性診斷：       D 大調（流行色彩大調，未偵測到可信轉調）
+   - 風格氣質:    流行大調（略帶和弦色彩音與裝飾副屬和弦）
    - 轉調歷程:    全曲維持單一推測調性（未偵測到可信轉調）
-   - 核心骨幹音:  D, F, G, E, A
-   - 調性數值:    D 小調 [相關度: 0.89, 穩定度: High, 自然音純度: 94.9%]
-   - 候選調性 (K-S): D 小調 (0.89), D 大調 (0.65), G 大調 (0.46)
+   - 核心骨幹音:  D, G, A, A#, D#
+   - 調性數值:    D 大調 [相關度: 0.78, 穩定度: Moderate, 自然音純度: 91.5%]
+   - 候選調性 (K-S): D 大調 (0.78), G 大調 (0.70), G 小調 (0.68)
    - 五度圈歷程:   +2 -> +2
    - 各段落調性細節:
-     • [RokushiSensei[L1] #1]: D 小調 (r: 0.89, 自然音純度: 94.9%, 調外音: C#)
-     • [RokushiSensei[L2] #1]: D 小調 (r: 0.89, 自然音純度: 94.9%, 調外音: C#)
+     • [RokushiSensei[L1] #1]: D 大調 (r: 0.78, 自然音純度: 91.5%, 調外音: D#, A#)
+     • [RokushiSensei[L2] #1]: D 大調 (r: 0.78, 自然音純度: 91.5%, 調外音: D#, A#)
 
   [ 五度圈游移軌跡 ]
                C  
@@ -108,20 +107,20 @@ tmd_source:
 
   [ 十二半音累積音高分佈 ]
      C  :                            0.0%
-     C# : ███                        5.1%
-     D  : ████████████████████████  39.0%
-     D# :                            0.0%
-     E  : ███████                   11.0%
-     F  : ████████████              19.5%
+     C# :                            0.0%
+     D  : ████████████████████████  35.6%
+     D# : █                          1.7%
+     E  :                            0.0%
+     F  :                            0.0%
      F# :                            0.0%
-     G  : ████████                  13.6%
+     G  : █████████████████████     30.5%
      G# :                            0.0%
-     A  : ██████                    10.2%
-     A# : █                          1.7%
+     A  : █████████████████         25.4%
+     A# : █████                      6.8%
      B  :                            0.0%
 --------------------------------------------------------------------------------
 Assignment 軌道音域：
-  - Piano         : C#4 – D5 (13 個半音 / 1.1 個八度, 74 個音符)
+  - Piano         : D4 – D5 (12 個半音 / 1.0 個八度, 76 個音符)
 ================================================================================
 ```
 
