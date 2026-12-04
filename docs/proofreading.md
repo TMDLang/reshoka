@@ -1,6 +1,6 @@
 # 人工校對進度紀錄（Proofreading Checklist）
 
-本頁追蹤全站 **65 冊、1,984 首**歷史曲目之校對進度（目前已校對 **1,893 / 1,984** 首，完成率 **95.4%**；由 `scripts/generate_proofreading.py` 同步 `.tmd` `evidence:scan_verified` 與既有人工紀錄產生）。
+本頁追蹤全站 **69 冊、2,086 首**歷史曲目之校對進度（目前已校對 **1,995 / 2,086** 首，完成率 **95.6%**；由 `scripts/generate_proofreading.py` 同步 `.tmd` `evidence:scan_verified` 與既有人工紀錄產生）。
 
 ## 校對檢核要點
 
@@ -32,6 +32,10 @@
 | 《尋常小學唱歌》 | [第五學年用](#jinjo_shogaku_shoka_grade_5_4100) | 20 | 21 | 95% |
 | 《尋常小學唱歌》 | [第六學年用](#jinjo_shogaku_shoka_grade_6_4078) | 19 | 19 | 100% |
 | 《公學校唱歌集》 | [大正四年（全一冊）](#kogakko_shokashu_1915) | 46 | 46 | 100% |
+| 《普通學校唱歌書》 | [第一學年用](#futsu_gakko_shokasho_grade_1_1920) | 20 | 20 | 100% |
+| 《普通學校唱歌書》 | [第二學年用](#futsu_gakko_shokasho_grade_2_1920) | 19 | 19 | 100% |
+| 《普通學校唱歌書》 | [第三學年用](#futsu_gakko_shokasho_grade_3_1920) | 23 | 23 | 100% |
+| 《普通學校唱歌書》 | [第四學年用](#futsu_gakko_shokasho_grade_4_1920) | 23 | 23 | 100% |
 | 《新編 小學校・公學校 唱歌教材集》 | [尋常科 第一、二學年](#shoka_kyozai_shu_1923_grade_1_2) | 60 | 60 | 100% |
 | 《新編 小學校・公學校 唱歌教材集》 | [尋常科 第三、四學年](#shoka_kyozai_shu_1923_grade_3_4) | 50 | 50 | 100% |
 | 《新編 小學校・公學校 唱歌教材集》 | [尋常科 第五、六學年](#shoka_kyozai_shu_1923_grade_5_6) | 51 | 51 | 100% |
@@ -80,8 +84,8 @@
 | 《臺中州下青年團用 青年唱歌集》 | [昭和十四年（全一冊）](#seinen_shokashu_1939) | 89 | 89 | 100% |
 | 《臺北高等學校 歌曲集》 | [昭和十五年（全一冊）](#taihoku_koko_kashu_1940) | 27 | 27 | 100% |
 | 《うたのほん》（唱歌課本） | [下卷（初等科第二學年）](#utanohon_ge_2006.006.0878) | 20 | 20 | 100% |
-| 《校歌》 | [koka](#koka) | 3 | 3 | 100% |
-| **合計** | **全 65 冊** | **1,893** | **1,984** | **95.4%** |
+| 《校歌》 | [koka](#koka) | 20 | 20 | 100% |
+| **合計** | **全 69 冊** | **1,995** | **2,086** | **95.6%** |
 
 ---
 
@@ -476,6 +480,105 @@
 - [x] **6-07 臺灣の風景**（`E,` / `4/4`）— [單曲頁](kogakko_shokashu_1915/6_07_taiwan_no_fukei/index.md) · [主譜 TMD](kogakko_shokashu_1915/6_07_taiwan_no_fukei/taiwan_no_fukei.tmd) · [伴奏 TMD](kogakko_shokashu_1915/6_07_taiwan_no_fukei/taiwan_no_fukei_piano.tmd) — 已對照 P104–P107 切片轉錄與校對
 - [x] **6-08 開校記念日**（`D` / `4/4`）— [單曲頁](kogakko_shokashu_1915/6_08_kaiko_kinenbi/index.md) · [主譜 TMD](kogakko_shokashu_1915/6_08_kaiko_kinenbi/kaiko_kinenbi.tmd) · [伴奏 TMD](kogakko_shokashu_1915/6_08_kaiko_kinenbi/kaiko_kinenbi_piano.tmd) — 已對照 P108–P109 切片轉錄與校對
 - [x] **6-09 卒業の歌**（`E,` / `4/4`）— [單曲頁](kogakko_shokashu_1915/6_09_sotsugyo_no_uta/index.md) · [主譜 TMD](kogakko_shokashu_1915/6_09_sotsugyo_no_uta/sotsugyo_no_uta.tmd) · [伴奏 TMD](kogakko_shokashu_1915/6_09_sotsugyo_no_uta/sotsugyo_no_uta_piano.tmd) — 已對照 P110–P113 切片轉錄與校對
+
+## 《普通學校唱歌書》
+
+### 第一學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）（20 / 20 首） {#futsu_gakko_shokasho_grade_1_1920}
+
+- [x] **01 君ガヨ**（`C` / `4/4`）— [單曲頁](futsu_gakko_shokasho/grade_1_1920/01_kimigayo/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_1_1920/01_kimigayo/kimigayo.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_1_1920/01_kimigayo/kimigayo_piano.tmd) — scan_verified
+- [x] **02 학교**（`F` / `2/4`）— [單曲頁](futsu_gakko_shokasho/grade_1_1920/02_hakgyo/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_1_1920/02_hakgyo/hakgyo.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_1_1920/02_hakgyo/hakgyo_piano.tmd) — scan_verified
+- [x] **03 동모**（`F` / `2/4`）— [單曲頁](futsu_gakko_shokasho/grade_1_1920/03_dongmo/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_1_1920/03_dongmo/dongmo.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_1_1920/03_dongmo/dongmo_piano.tmd) — scan_verified
+- [x] **04 달**（`F` / `2/4`）— [單曲頁](futsu_gakko_shokasho/grade_1_1920/04_dal/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_1_1920/04_dal/dal.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_1_1920/04_dal/dal_piano.tmd) — scan_verified
+- [x] **05 연**（`F` / `2/4`）— [單曲頁](futsu_gakko_shokasho/grade_1_1920/05_yeon/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_1_1920/05_yeon/yeon.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_1_1920/05_yeon/yeon_piano.tmd) — scan_verified
+- [x] **06 기럭이**（`G` / `2/4`）— [單曲頁](futsu_gakko_shokasho/grade_1_1920/06_gireogi/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_1_1920/06_gireogi/gireogi.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_1_1920/06_gireogi/gireogi_piano.tmd) — scan_verified
+- [x] **07 피엿네 피엿네**（`C` / `2/4`）— [單曲頁](futsu_gakko_shokasho/grade_1_1920/07_piyeotne_piyeotne/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_1_1920/07_piyeotne_piyeotne/piyeotne_piyeotne.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_1_1920/07_piyeotne_piyeotne/piyeotne_piyeotne_piano.tmd) — scan_verified
+- [x] **08 톡기와 거북**（`D` / `2/4`）— [單曲頁](futsu_gakko_shokasho/grade_1_1920/08_tokkiwa_geobuk/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_1_1920/08_tokkiwa_geobuk/tokkiwa_geobuk.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_1_1920/08_tokkiwa_geobuk/tokkiwa_geobuk_piano.tmd) — scan_verified
+- [x] **09 시계**（`G` / `2/4`）— [單曲頁](futsu_gakko_shokasho/grade_1_1920/09_sigye/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_1_1920/09_sigye/sigye.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_1_1920/09_sigye/sigye_piano.tmd) — scan_verified
+- [x] **10 ガッコウ**（`F` / `2/4`）— [單曲頁](futsu_gakko_shokasho/grade_1_1920/10_gakko/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_1_1920/10_gakko/gakko.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_1_1920/10_gakko/gakko_piano.tmd) — scan_verified
+- [x] **11 トモダチ**（`F` / `2/4`）— [單曲頁](futsu_gakko_shokasho/grade_1_1920/11_tomodachi/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_1_1920/11_tomodachi/tomodachi.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_1_1920/11_tomodachi/tomodachi_piano.tmd) — scan_verified
+- [x] **12 鳩**（`F` / `2/4`）— [單曲頁](futsu_gakko_shokasho/grade_1_1920/12_hato/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_1_1920/12_hato/hato.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_1_1920/12_hato/hato_piano.tmd) — scan_verified
+- [x] **13 雁**（`G` / `2/4`）— [單曲頁](futsu_gakko_shokasho/grade_1_1920/13_gan/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_1_1920/13_gan/gan.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_1_1920/13_gan/gan_piano.tmd) — scan_verified
+- [x] **14 オ月サマ**（`G` / `4/4`）— [單曲頁](futsu_gakko_shokasho/grade_1_1920/14_otsukisama/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_1_1920/14_otsukisama/otsukisama.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_1_1920/14_otsukisama/otsukisama_piano.tmd) — scan_verified
+- [x] **15 ヒライタ ヒライタ**（`C` / `2/4`）— [單曲頁](futsu_gakko_shokasho/grade_1_1920/15_hiraita_hiraita/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_1_1920/15_hiraita_hiraita/hiraita_hiraita.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_1_1920/15_hiraita_hiraita/hiraita_hiraita_piano.tmd) — scan_verified
+- [x] **16 兎ト龜**（`D` / `2/4`）— [單曲頁](futsu_gakko_shokasho/grade_1_1920/16_usagi_to_kame/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_1_1920/16_usagi_to_kame/usagi_to_kame.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_1_1920/16_usagi_to_kame/usagi_to_kame_piano.tmd) — scan_verified
+- [x] **17 親ノ恩**（`G` / `4/4`）— [單曲頁](futsu_gakko_shokasho/grade_1_1920/17_oya_no_on/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_1_1920/17_oya_no_on/oya_no_on.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_1_1920/17_oya_no_on/oya_no_on_piano.tmd) — scan_verified
+- [x] **18 日ノマルノハタ**（`F` / `2/4`）— [單曲頁](futsu_gakko_shokasho/grade_1_1920/18_hinomaru_no_hata/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_1_1920/18_hinomaru_no_hata/hinomaru_no_hata.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_1_1920/18_hinomaru_no_hata/hinomaru_no_hata_piano.tmd) — scan_verified
+- [x] **19 タコ**（`F` / `2/4`）— [單曲頁](futsu_gakko_shokasho/grade_1_1920/19_tako/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_1_1920/19_tako/tako.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_1_1920/19_tako/tako_piano.tmd) — scan_verified
+- [x] **20 桃太郎**（`C` / `2/4`）— [單曲頁](futsu_gakko_shokasho/grade_1_1920/20_momotaro/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_1_1920/20_momotaro/momotaro.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_1_1920/20_momotaro/momotaro_piano.tmd) — scan_verified
+
+### 第二學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）（19 / 19 首） {#futsu_gakko_shokasho_grade_2_1920}
+
+- [x] **01 君ガヨ**（`C` / `4/4`）— [單曲頁](futsu_gakko_shokasho/grade_2_1920/01_kimigayo/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_2_1920/01_kimigayo/kimigayo.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_2_1920/01_kimigayo/kimigayo_piano.tmd) — scan_verified
+- [x] **02 天長節**（`D` / `4/4`）— [單曲頁](futsu_gakko_shokasho/grade_2_1920/02_tenchosetsu/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_2_1920/02_tenchosetsu/tenchosetsu.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_2_1920/02_tenchosetsu/tenchosetsu_piano.tmd) — scan_verified
+- [x] **03 木ウエ**（`E,` / `4/4`）— [單曲頁](futsu_gakko_shokasho/grade_2_1920/03_kiue/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_2_1920/03_kiue/kiue.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_2_1920/03_kiue/kiue_piano.tmd) — scan_verified
+- [x] **04 サクラ**（`G` / `2/4`）— [單曲頁](futsu_gakko_shokasho/grade_2_1920/04_sakura/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_2_1920/04_sakura/sakura.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_2_1920/04_sakura/sakura_piano.tmd) — scan_verified
+- [x] **05 ヨク學ビヨク遊ベ**（`F` / `4/4`）— [單曲頁](futsu_gakko_shokasho/grade_2_1920/05_yoku_manabi_yoku_asobe/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_2_1920/05_yoku_manabi_yoku_asobe/yoku_manabi_yoku_asobe.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_2_1920/05_yoku_manabi_yoku_asobe/yoku_manabi_yoku_asobe_piano.tmd) — scan_verified
+- [x] **06 花サカセジジイ**（`D` / `2/4`）— [單曲頁](futsu_gakko_shokasho/grade_2_1920/06_hanasakase_jijii/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_2_1920/06_hanasakase_jijii/hanasakase_jijii.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_2_1920/06_hanasakase_jijii/hanasakase_jijii_piano.tmd) — scan_verified
+- [x] **07 カタツムリ**（`D` / `2/4`）— [單曲頁](futsu_gakko_shokasho/grade_2_1920/07_katatsumuri/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_2_1920/07_katatsumuri/katatsumuri.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_2_1920/07_katatsumuri/katatsumuri_piano.tmd) — scan_verified
+- [x] **08 池ノ鯉**（`G` / `2/4`）— [單曲頁](futsu_gakko_shokasho/grade_2_1920/08_ike_no_koi/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_2_1920/08_ike_no_koi/ike_no_koi.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_2_1920/08_ike_no_koi/ike_no_koi_piano.tmd) — scan_verified
+- [x] **09 ヒヨコ**（`F` / `4/4`）— [單曲頁](futsu_gakko_shokasho/grade_2_1920/09_hiyoko/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_2_1920/09_hiyoko/hiyoko.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_2_1920/09_hiyoko/hiyoko_piano.tmd) — scan_verified
+- [x] **10 小馬**（`D` / `2/4`）— [單曲頁](futsu_gakko_shokasho/grade_2_1920/10_kouma/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_2_1920/10_kouma/kouma.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_2_1920/10_kouma/kouma_piano.tmd) — scan_verified
+- [x] **11 田植**（`C` / `2/4`）— [單曲頁](futsu_gakko_shokasho/grade_2_1920/11_taue/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_2_1920/11_taue/taue.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_2_1920/11_taue/taue_piano.tmd) — scan_verified
+- [x] **12 雨**（`D` / `4/4`）— [單曲頁](futsu_gakko_shokasho/grade_2_1920/12_ame/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_2_1920/12_ame/ame.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_2_1920/12_ame/ame_piano.tmd) — scan_verified
+- [x] **13 時計**（`G` / `2/4`）— [單曲頁](futsu_gakko_shokasho/grade_2_1920/13_tokei/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_2_1920/13_tokei/tokei.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_2_1920/13_tokei/tokei_piano.tmd) — scan_verified
+- [x] **14 物言う龜**（`D` / `4/4`）— [單曲頁](futsu_gakko_shokasho/grade_2_1920/14_mono_iu_kame/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_2_1920/14_mono_iu_kame/mono_iu_kame.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_2_1920/14_mono_iu_kame/mono_iu_kame_piano.tmd) — scan_verified
+- [x] **15 汽車**（`G` / `2/4`）— [單曲頁](futsu_gakko_shokasho/grade_2_1920/15_kisha/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_2_1920/15_kisha/kisha.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_2_1920/15_kisha/kisha_piano.tmd) — scan_verified
+- [x] **16 運動會**（`G` / `4/4`）— [單曲頁](futsu_gakko_shokasho/grade_2_1920/16_undokai/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_2_1920/16_undokai/undokai.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_2_1920/16_undokai/undokai_piano.tmd) — scan_verified
+- [x] **17 兎**（`D` / `2/4`）— [單曲頁](futsu_gakko_shokasho/grade_2_1920/17_usagi/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_2_1920/17_usagi/usagi.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_2_1920/17_usagi/usagi_piano.tmd) — scan_verified
+- [x] **18 富士山**（`D` / `4/4`）— [單曲頁](futsu_gakko_shokasho/grade_2_1920/18_fujisan/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_2_1920/18_fujisan/fujisan.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_2_1920/18_fujisan/fujisan_piano.tmd) — scan_verified
+- [x] **19 牡丹臺**（`G` / `2/4`）— [單曲頁](futsu_gakko_shokasho/grade_2_1920/19_botandai/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_2_1920/19_botandai/botandai.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_2_1920/19_botandai/botandai_piano.tmd) — scan_verified
+
+### 第三學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）（23 / 23 首） {#futsu_gakko_shokasho_grade_3_1920}
+
+- [x] **01 君がよ**（`C` / `4/4`）— [單曲頁](futsu_gakko_shokasho/grade_3_1920/01_kimigayo/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_3_1920/01_kimigayo/kimigayo.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_3_1920/01_kimigayo/kimigayo_piano.tmd) — scan_verified
+- [x] **02 一月一日**（`D` / `4/4`）— [單曲頁](futsu_gakko_shokasho/grade_3_1920/02_ichigatsu_ichijitsu/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_3_1920/02_ichigatsu_ichijitsu/ichigatsu_ichijitsu.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_3_1920/02_ichigatsu_ichijitsu/ichigatsu_ichijitsu_piano.tmd) — scan_verified
+- [x] **03 紀元節**（`C` / `4/4`）— [單曲頁](futsu_gakko_shokasho/grade_3_1920/03_kigensetsu/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_3_1920/03_kigensetsu/kigensetsu.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_3_1920/03_kigensetsu/kigensetsu_piano.tmd) — scan_verified
+- [x] **04 天長節**（`D` / `4/4`）— [單曲頁](futsu_gakko_shokasho/grade_3_1920/04_tenchosetsu/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_3_1920/04_tenchosetsu/tenchosetsu.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_3_1920/04_tenchosetsu/tenchosetsu_piano.tmd) — scan_verified
+- [x] **05 勅語奉答**（`D` / `4/4`）— [單曲頁](futsu_gakko_shokasho/grade_3_1920/05_chokugo_hoto/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_3_1920/05_chokugo_hoto/chokugo_hoto.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_3_1920/05_chokugo_hoto/chokugo_hoto_piano.tmd) — scan_verified
+- [x] **06 卒業式**（`G` / `4/4`）— [單曲頁](futsu_gakko_shokasho/grade_3_1920/06_sotsugyoshiki/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_3_1920/06_sotsugyoshiki/sotsugyoshiki.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_3_1920/06_sotsugyoshiki/sotsugyoshiki_piano.tmd) — scan_verified
+- [x] **07 春が來た**（`C` / `4/4`）— [單曲頁](futsu_gakko_shokasho/grade_3_1920/07_haru_ga_kita/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_3_1920/07_haru_ga_kita/haru_ga_kita.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_3_1920/07_haru_ga_kita/haru_ga_kita_piano.tmd) — scan_verified
+- [x] **08 鴨綠江**（`G` / `3/4`）— [單曲頁](futsu_gakko_shokasho/grade_3_1920/08_oryokko/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_3_1920/08_oryokko/oryokko.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_3_1920/08_oryokko/oryokko_piano.tmd) — scan_verified
+- [x] **09 雲雀**（`F` / `4/4`）— [單曲頁](futsu_gakko_shokasho/grade_3_1920/09_hibari/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_3_1920/09_hibari/hibari.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_3_1920/09_hibari/hibari_piano.tmd) — scan_verified
+- [x] **10 二宮金次郎**（`D` / `2/4`）— [單曲頁](futsu_gakko_shokasho/grade_3_1920/10_ninomiya_kinjiro/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_3_1920/10_ninomiya_kinjiro/ninomiya_kinjiro.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_3_1920/10_ninomiya_kinjiro/ninomiya_kinjiro_piano.tmd) — scan_verified
+- [x] **11 燕**（`D` / `4/4`）— [單曲頁](futsu_gakko_shokasho/grade_3_1920/11_tsubame/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_3_1920/11_tsubame/tsubame.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_3_1920/11_tsubame/tsubame_piano.tmd) — scan_verified
+- [x] **12 あさがお**（`F` / `2/4`）— [單曲頁](futsu_gakko_shokasho/grade_3_1920/12_asagao/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_3_1920/12_asagao/asagao.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_3_1920/12_asagao/asagao_piano.tmd) — scan_verified
+- [x] **13 鶴**（`D` / `6/8`）— [單曲頁](futsu_gakko_shokasho/grade_3_1920/13_tsuru/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_3_1920/13_tsuru/tsuru.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_3_1920/13_tsuru/tsuru_piano.tmd) — scan_verified
+- [x] **14 京城**（`D` / `6/8`）— [單曲頁](futsu_gakko_shokasho/grade_3_1920/14_keijo/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_3_1920/14_keijo/keijo.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_3_1920/14_keijo/keijo_piano.tmd) — scan_verified
+- [x] **15 取入れ**（`F` / `4/4`）— [單曲頁](futsu_gakko_shokasho/grade_3_1920/15_toriire/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_3_1920/15_toriire/toriire.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_3_1920/15_toriire/toriire_piano.tmd) — scan_verified
+- [x] **16 菊**（`G` / `2/4`）— [單曲頁](futsu_gakko_shokasho/grade_3_1920/16_kiku/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_3_1920/16_kiku/kiku.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_3_1920/16_kiku/kiku_piano.tmd) — scan_verified
+- [x] **17 運動會**（`G` / `2/4`）— [單曲頁](futsu_gakko_shokasho/grade_3_1920/17_undokai/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_3_1920/17_undokai/undokai.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_3_1920/17_undokai/undokai_piano.tmd) — scan_verified
+- [x] **18 秋の山**（`G` / `2/4`）— [單曲頁](futsu_gakko_shokasho/grade_3_1920/18_aki_no_yama/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_3_1920/18_aki_no_yama/aki_no_yama.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_3_1920/18_aki_no_yama/aki_no_yama_piano.tmd) — scan_verified
+- [x] **19 釜山港**（`C` / `3/4`）— [單曲頁](futsu_gakko_shokasho/grade_3_1920/19_fusanko/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_3_1920/19_fusanko/fusanko.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_3_1920/19_fusanko/fusanko_piano.tmd) — scan_verified
+- [x] **20 師の恩**（`G` / `4/4`）— [單曲頁](futsu_gakko_shokasho/grade_3_1920/20_shi_no_on/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_3_1920/20_shi_no_on/shi_no_on.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_3_1920/20_shi_no_on/shi_no_on_piano.tmd) — scan_verified
+- [x] **21 おもいやり**（`G` / `4/4`）— [單曲頁](futsu_gakko_shokasho/grade_3_1920/21_omoiyari/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_3_1920/21_omoiyari/omoiyari.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_3_1920/21_omoiyari/omoiyari_piano.tmd) — scan_verified
+- [x] **22 雪の朝**（`G` / `4/4`）— [單曲頁](futsu_gakko_shokasho/grade_3_1920/22_yuki_no_ashita/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_3_1920/22_yuki_no_ashita/yuki_no_ashita.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_3_1920/22_yuki_no_ashita/yuki_no_ashita_piano.tmd) — scan_verified
+- [x] **23 女子の務**（`E,` / `6/8`）— [單曲頁](futsu_gakko_shokasho/grade_3_1920/23_joshi_no_tsutome/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_3_1920/23_joshi_no_tsutome/joshi_no_tsutome.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_3_1920/23_joshi_no_tsutome/joshi_no_tsutome_piano.tmd) — scan_verified
+
+### 第四學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）（23 / 23 首） {#futsu_gakko_shokasho_grade_4_1920}
+
+- [x] **01 君がよ**（`C` / `4/4`）— [單曲頁](futsu_gakko_shokasho/grade_4_1920/01_kimigayo/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_4_1920/01_kimigayo/kimigayo.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_4_1920/01_kimigayo/kimigayo_piano.tmd) — scan_verified
+- [x] **02 一月一日**（`D` / `4/4`）— [單曲頁](futsu_gakko_shokasho/grade_4_1920/02_ichigatsu_ichijitsu/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_4_1920/02_ichigatsu_ichijitsu/ichigatsu_ichijitsu.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_4_1920/02_ichigatsu_ichijitsu/ichigatsu_ichijitsu_piano.tmd) — scan_verified
+- [x] **03 紀元節**（`C` / `4/4`）— [單曲頁](futsu_gakko_shokasho/grade_4_1920/03_kigensetsu/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_4_1920/03_kigensetsu/kigensetsu.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_4_1920/03_kigensetsu/kigensetsu_piano.tmd) — scan_verified
+- [x] **04 天長節**（`D` / `4/4`）— [單曲頁](futsu_gakko_shokasho/grade_4_1920/04_tenchosetsu/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_4_1920/04_tenchosetsu/tenchosetsu.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_4_1920/04_tenchosetsu/tenchosetsu_piano.tmd) — scan_verified
+- [x] **05 勅語奉答**（`D` / `4/4`）— [單曲頁](futsu_gakko_shokasho/grade_4_1920/05_chokugo_hoto/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_4_1920/05_chokugo_hoto/chokugo_hoto.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_4_1920/05_chokugo_hoto/chokugo_hoto_piano.tmd) — scan_verified
+- [x] **06 卒業式**（`G` / `4/4`）— [單曲頁](futsu_gakko_shokasho/grade_4_1920/06_sotsugyoshiki/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_4_1920/06_sotsugyoshiki/sotsugyoshiki.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_4_1920/06_sotsugyoshiki/sotsugyoshiki_piano.tmd) — scan_verified
+- [x] **07 明治天皇御製**（`G` / `4/4`）— [單曲頁](futsu_gakko_shokasho/grade_4_1920/07_meiji_tenno_gyosei/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_4_1920/07_meiji_tenno_gyosei/meiji_tenno_gyosei.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_4_1920/07_meiji_tenno_gyosei/meiji_tenno_gyosei_piano.tmd) — scan_verified
+- [x] **08 みがかずば**（`C` / `4/4`）— [單曲頁](futsu_gakko_shokasho/grade_4_1920/08_migakazuba/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_4_1920/08_migakazuba/migakazuba.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_4_1920/08_migakazuba/migakazuba_piano.tmd) — scan_verified
+- [x] **09 養蠶**（`D` / `4/4`）— [單曲頁](futsu_gakko_shokasho/grade_4_1920/09_yosan/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_4_1920/09_yosan/yosan.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_4_1920/09_yosan/yosan_piano.tmd) — scan_verified
+- [x] **10 日本の國**（`D` / `2/4`）— [單曲頁](futsu_gakko_shokasho/grade_4_1920/10_nihon_no_kuni/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_4_1920/10_nihon_no_kuni/nihon_no_kuni.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_4_1920/10_nihon_no_kuni/nihon_no_kuni_piano.tmd) — scan_verified
+- [x] **11 開校記念日**（`D` / `4/4`）— [單曲頁](futsu_gakko_shokasho/grade_4_1920/11_kaiko_kinenbi/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_4_1920/11_kaiko_kinenbi/kaiko_kinenbi.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_4_1920/11_kaiko_kinenbi/kaiko_kinenbi_piano.tmd) — scan_verified
+- [x] **12 水師營の會見**（`B,` / `4/4`）— [單曲頁](futsu_gakko_shokasho/grade_4_1920/12_suishiei_no_kaiken/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_4_1920/12_suishiei_no_kaiken/suishiei_no_kaiken.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_4_1920/12_suishiei_no_kaiken/suishiei_no_kaiken_piano.tmd) — scan_verified
+- [x] **13 職業**（`C` / `4/4`）— [單曲頁](futsu_gakko_shokasho/grade_4_1920/13_shokugyo/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_4_1920/13_shokugyo/shokugyo.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_4_1920/13_shokugyo/shokugyo_piano.tmd) — scan_verified
+- [x] **14 つとめてやまず**（`F` / `4/4`）— [單曲頁](futsu_gakko_shokasho/grade_4_1920/14_tsutomete_yamazu/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_4_1920/14_tsutomete_yamazu/tsutomete_yamazu.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_4_1920/14_tsutomete_yamazu/tsutomete_yamazu_piano.tmd) — scan_verified
+- [x] **15 かぞへ歌**（`G` / `4/4`）— [單曲頁](futsu_gakko_shokasho/grade_4_1920/15_kazoe_uta/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_4_1920/15_kazoe_uta/kazoe_uta.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_4_1920/15_kazoe_uta/kazoe_uta_piano.tmd) — scan_verified
+- [x] **16 鄭民赫**（`D` / `4/4`）— [單曲頁](futsu_gakko_shokasho/grade_4_1920/16_tei_minkaku/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_4_1920/16_tei_minkaku/tei_minkaku.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_4_1920/16_tei_minkaku/tei_minkaku_piano.tmd) — scan_verified
+- [x] **17 勤儉**（`G` / `4/4`）— [單曲頁](futsu_gakko_shokasho/grade_4_1920/17_kinken/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_4_1920/17_kinken/kinken.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_4_1920/17_kinken/kinken_piano.tmd) — scan_verified
+- [x] **18 金剛山**（`G` / `4/4`）— [單曲頁](futsu_gakko_shokasho/grade_4_1920/18_kongosan/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_4_1920/18_kongosan/kongosan.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_4_1920/18_kongosan/kongosan_piano.tmd) — scan_verified
+- [x] **19 日本海海戰**（`D` / `3/4`）— [單曲頁](futsu_gakko_shokasho/grade_4_1920/19_nihonkai_kaisen/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_4_1920/19_nihonkai_kaisen/nihonkai_kaisen.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_4_1920/19_nihonkai_kaisen/nihonkai_kaisen_piano.tmd) — scan_verified
+- [x] **20 冬景色**（`G` / `3/4`）— [單曲頁](futsu_gakko_shokasho/grade_4_1920/20_fuyugeshiki/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_4_1920/20_fuyugeshiki/fuyugeshiki.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_4_1920/20_fuyugeshiki/fuyugeshiki_piano.tmd) — scan_verified
+- [x] **21 金剛石 水は器**（`C` / `4/4`）— [單曲頁](futsu_gakko_shokasho/grade_4_1920/21_kongoseki_mizu_wa_utsuwa/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_4_1920/21_kongoseki_mizu_wa_utsuwa/kongoseki_mizu_wa_utsuwa.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_4_1920/21_kongoseki_mizu_wa_utsuwa/kongoseki_mizu_wa_utsuwa_piano.tmd) — scan_verified
+- [x] **22 正直**（`F` / `4/4`）— [單曲頁](futsu_gakko_shokasho/grade_4_1920/22_shojiki/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_4_1920/22_shojiki/shojiki.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_4_1920/22_shojiki/shojiki_piano.tmd) — scan_verified
+- [x] **23 婦德**（`A,` / `3/4`）— [單曲頁](futsu_gakko_shokasho/grade_4_1920/23_futoku/index.md) · [主譜 TMD](futsu_gakko_shokasho/grade_4_1920/23_futoku/futoku.tmd) · [伴奏 TMD](futsu_gakko_shokasho/grade_4_1920/23_futoku/futoku_piano.tmd) — scan_verified
 
 ## 《新編 小學校・公學校 唱歌教材集》
 
@@ -2304,8 +2407,25 @@
 
 ## 《校歌》
 
-### 日治時期臺灣各校校歌（3 / 3 首） {#koka}
+### 日治時期臺灣各校校歌（20 / 20 首） {#koka}
 
 - [x] **01 太平公學校校歌**（`G` / `4/4`）— [單曲頁](koka/01_taihei_kogakko_koka/index.md) · [主譜 TMD](koka/01_taihei_kogakko_koka/taihei_kogakko_koka.tmd) · [伴奏 TMD](koka/01_taihei_kogakko_koka/taihei_kogakko_koka_piano.tmd) — scan_verified
 - [x] **02 北投公學校校歌**（`F` / `4/4`）— [單曲頁](koka/02_hokuto_kogakko_koka/index.md) · [主譜 TMD](koka/02_hokuto_kogakko_koka/hokuto_kogakko_koka.tmd) · [伴奏 TMD](koka/02_hokuto_kogakko_koka/hokuto_kogakko_koka_piano.tmd) — scan_verified
 - [x] **03 高雄州立高雄中學校校歌**（`C` / `4/4`）— [單曲頁](koka/03_takao_chugakko_koka/index.md) · [主譜 TMD](koka/03_takao_chugakko_koka/takao_chugakko_koka.tmd) · [伴奏 TMD](koka/03_takao_chugakko_koka/takao_chugakko_koka_piano.tmd) — scan_verified
+- [x] **04 淡水公學校校歌**（`C` / `2/4`）— [單曲頁](koka/04_tansui_kogakko_koka/index.md) · [主譜 TMD](koka/04_tansui_kogakko_koka/tansui_kogakko_koka.tmd) · [伴奏 TMD](koka/04_tansui_kogakko_koka/tansui_kogakko_koka_piano.tmd) — scan_verified
+- [x] **05 臺中高等女學校校歌**（`C` / `4/4`）— [單曲頁](koka/05_taichu_koto_jogakko_koka/index.md) · [主譜 TMD](koka/05_taichu_koto_jogakko_koka/taichu_koto_jogakko_koka.tmd) · [伴奏 TMD](koka/05_taichu_koto_jogakko_koka/taichu_koto_jogakko_koka_piano.tmd) — scan_verified
+- [x] **06 臺北第一師範學校校歌**（`G` / `4/4`）— [單曲頁](koka/06_taihoku_daiichi_shihan_koka/index.md) · [主譜 TMD](koka/06_taihoku_daiichi_shihan_koka/taihoku_daiichi_shihan_koka.tmd) · [伴奏 TMD](koka/06_taihoku_daiichi_shihan_koka/taihoku_daiichi_shihan_koka_piano.tmd) — scan_verified
+- [x] **07 和尚洲公學校校歌**（`F` / `2/4`）— [單曲頁](koka/07_oshoshu_kogakko_koka/index.md) · [主譜 TMD](koka/07_oshoshu_kogakko_koka/oshoshu_kogakko_koka.tmd) · [伴奏 TMD](koka/07_oshoshu_kogakko_koka/oshoshu_kogakko_koka_piano.tmd) — scan_verified
+- [x] **08 嘉義中學校校歌**（`C` / `4/4`）— [單曲頁](koka/08_kagi_chugakko_koka/index.md) · [主譜 TMD](koka/08_kagi_chugakko_koka/kagi_chugakko_koka.tmd) · [伴奏 TMD](koka/08_kagi_chugakko_koka/kagi_chugakko_koka_piano.tmd) — scan_verified
+- [x] **09 士林公學校校歌**（`F` / `4/4`）— [單曲頁](koka/09_shirin_kogakko_koka/index.md) · [主譜 TMD](koka/09_shirin_kogakko_koka/shirin_kogakko_koka.tmd) · [伴奏 TMD](koka/09_shirin_kogakko_koka/shirin_kogakko_koka_piano.tmd) — scan_verified
+- [x] **10 大竹公學校校歌**（`G` / `2/4`）— [單曲頁](koka/10_otake_kogakko_koka/index.md) · [主譜 TMD](koka/10_otake_kogakko_koka/otake_kogakko_koka.tmd) · [伴奏 TMD](koka/10_otake_kogakko_koka/otake_kogakko_koka_piano.tmd) — scan_verified
+- [x] **11 宜蘭公學校校歌**（`F` / `4/4`）— [單曲頁](koka/11_giran_kogakko_koka/index.md) · [主譜 TMD](koka/11_giran_kogakko_koka/giran_kogakko_koka.tmd) · [伴奏 TMD](koka/11_giran_kogakko_koka/giran_kogakko_koka_piano.tmd) — scan_verified
+- [x] **12 宜蘭小學校校歌**（`E` / `4/4`）— [單曲頁](koka/12_giran_shogakko_koka/index.md) · [主譜 TMD](koka/12_giran_shogakko_koka/giran_shogakko_koka.tmd) · [伴奏 TMD](koka/12_giran_shogakko_koka/giran_shogakko_koka_piano.tmd) — scan_verified
+- [x] **13 拓殖大學校歌**（`G` / `3/4`）— [單曲頁](koka/13_takushoku_daigaku_koka/index.md) · [主譜 TMD](koka/13_takushoku_daigaku_koka/takushoku_daigaku_koka.tmd) · [伴奏 TMD](koka/13_takushoku_daigaku_koka/takushoku_daigaku_koka_piano.tmd) — scan_verified
+- [x] **14 松山公學校校歌**（`B,` / `4/4`）— [單曲頁](koka/14_matsuyama_kogakko_koka/index.md) · [主譜 TMD](koka/14_matsuyama_kogakko_koka/matsuyama_kogakko_koka.tmd) · [伴奏 TMD](koka/14_matsuyama_kogakko_koka/matsuyama_kogakko_koka_piano.tmd) — scan_verified
+- [x] **15 松山公學校行進歌**（`D` / `2/4`）— [單曲頁](koka/15_matsuyama_kogakko_koshinka/index.md) · [主譜 TMD](koka/15_matsuyama_kogakko_koshinka/matsuyama_kogakko_koshinka.tmd) · [伴奏 TMD](koka/15_matsuyama_kogakko_koshinka/matsuyama_kogakko_koshinka_piano.tmd) — scan_verified
+- [x] **16 臺北第二師範學校校歌**（`G` / `2/4`）— [單曲頁](koka/16_taihoku_daini_shihan_koka/index.md) · [主譜 TMD](koka/16_taihoku_daini_shihan_koka/taihoku_daini_shihan_koka.tmd) · [伴奏 TMD](koka/16_taihoku_daini_shihan_koka/taihoku_daini_shihan_koka_piano.tmd) — scan_verified
+- [x] **17 臺北第一高等女學校校歌**（`E,` / `4/4`）— [單曲頁](koka/17_taihoku_daiichi_koto_jogakko_koka/index.md) · [主譜 TMD](koka/17_taihoku_daiichi_koto_jogakko_koka/taihoku_daiichi_koto_jogakko_koka.tmd) · [伴奏 TMD](koka/17_taihoku_daiichi_koto_jogakko_koka/taihoku_daiichi_koto_jogakko_koka_piano.tmd) — scan_verified
+- [x] **18 臺北第一高等女學校寮歌**（`E` / `4/4`）— [單曲頁](koka/18_taihoku_daiichi_koto_jogakko_ryoka/index.md) · [主譜 TMD](koka/18_taihoku_daiichi_koto_jogakko_ryoka/taihoku_daiichi_koto_jogakko_ryoka.tmd) · [伴奏 TMD](koka/18_taihoku_daiichi_koto_jogakko_ryoka/taihoku_daiichi_koto_jogakko_ryoka_piano.tmd) — scan_verified
+- [x] **19 長榮中學校校歌**（`E,` / `4/4`）— [單曲頁](koka/19_choei_chugakko_koka/index.md) · [主譜 TMD](koka/19_choei_chugakko_koka/choei_chugakko_koka.tmd) · [伴奏 TMD](koka/19_choei_chugakko_koka/choei_chugakko_koka_piano.tmd) — scan_verified
+- [x] **20 龍山公學校校歌**（`C` / `4/4`）— [單曲頁](koka/20_ryuzan_kogakko_koka/index.md) · [主譜 TMD](koka/20_ryuzan_kogakko_koka/ryuzan_kogakko_koka.tmd) · [伴奏 TMD](koka/20_ryuzan_kogakko_koka/ryuzan_kogakko_koka_piano.tmd) — scan_verified

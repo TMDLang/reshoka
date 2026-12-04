@@ -83,8 +83,8 @@ tmd_source:
 
 ## TMD 檔案連結
 
-- [主旋律 TMD 檔案](taihei_kogakko_koka.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7PKzs9OVIJLlOXnlOamogkW55cWJadaFSdn5OfnxBfn56Uj5AqK8stS8xLzgPIFRZl5Jakp8SWpFSUIBallmSmpIOni5MS8-LLUosy0zNQUJBtTi4pB7oBYEl9SlJhXnFyUWQByHEJVflFJRn56UWJBRqVVRmZxSX5RZnJiTnx2Yh6SO4GC6Zl5ViWJmeVAq_LT0jKTMxNzEPIlGalAv0G9kZOZloouVZCTmIwhmJxalJqbn1epxKWlpfB0yaqnOzc_bV3zdO2OZwsWgtDaHgUtLS5FWwVLIy57WwV3LhsTfRM7kCFP23e9mDn1_Z5ZaLoeN3RBND5u6H7aN_95Z8ezFU0v1s55v6fj6ZLlz9Yuftrb-GRXz9OdW57PagfpXTvhxcKep1PnP9_S8HT_1ie7lz7d1_N-T6cSF5e-loIttQCXgoIC0DlAh7zY3P5iRdeLjnagG1-snPe0dcWzae0g123ofdbeqQAM4IzUzPjs_PTE7Ox8IJ2dqJdVkA50EdCvIFMeN--GGPRsxcwXK2YARV8uBHq2B-br3scNjY-bO15O3f5i1X6guYYKT4Eh0Qu0dMaLmfOB5gDlgYGo8Ky7FyjrDBF4NHMlKIzf7-l5umfji63bFQwh8j1PWzcqGJopPN3Q_3x9w-OGJqgLns3e9GTH2udr1jzZ0fl86qpn_ROe9ncBHfF0-qynE_egBbTC46b-x409z6Yvfdy47um-hcAgBzIeN7Y8blz-uHHf48bpjxtXAx0OtO550y4FQ0sjYwWgtmdzNz5dtw7oxmcz1j6d1PN0yUpgjAGdC4muF-27njcuBsbVs86Gp-tmPdnZDRR52jMdayICORzk8ic7gH5oBLGe71_wonPTs_3Njxt7n3b1Ptu7FugkcCStW_d0Y-vLaZNf7J8IdNaT3RseN_Y9blwCRCDpF42bHzd2PF_d_bhx4ePG-Y-bup91ANWBQh9mwPL9jxvXA0Wfr-0ECr1Y1f64cdXjpi6IA3YB3QJ2ANipy59uXA8Kk81AS4ABMuVx4wqwqv3rHjc1AM1-2TgZaBYopJpaXq6e8bixH-yGpfufbV_4bMMWkPHAuG_sB7NXg-SeTQLqAAbpGrCTVzxuany-etvjxq3IbtgBinGwG7DFFjiGiYgwsAH9QEt6n63d8rR_E9yhz5YBlXY8blwGduvavTAJoBCIfLFn7uPGiTDHPJ09G-oYsPHTINEHsrZx6fMp25-2TgKbsmnNk927gQa9bO8FehcYLC8bFwCdAfFO77Np20E6mmY-bmoDhtrjRmAMrIIGFjAZAOWeLQXG72qwSyaBfQAMjQaQNOU5GwoUtPS5uELAmdcbmGetAjIT8_IdanQNa6pB9ijYWGjZgRnYShUFaK7TVgBnqQZgrCpo5OoZPGqYbKKJRTnQLpBRNQoGCrpwXJ2bVqtgGg9k1UAoEDQGMaCChmARIwVjkBBEGUwVEINka4CyEBGYaA3YIh_DGgWQGTAMDGGw6seNK6FqgfEJFm-BiDf1QkQbJwMxiA2McqjMZJiOxvlgfSA-yKR1SDZDzYfYbYRuN8g8kA6QfojqBch2N66AughkN8hUhGvXwnVAxKeg6ID5ZBLCbmN0u5ugOkA0ki_gdk-HmtECZLeBZWZAZbbCdawGkyC3IIcHRF8_wm4TdLthdkzDYfcOqCjIboj_MMMcHFLwMAe5DRHms8F2406koLS5qweaNk2BadMCb9qEJC4zMA1OSigJ0AySJqtzC6CJFpQCQakPohQ5HYLYiHQICltYaE0Au3sf1DeLoP7ohocxLLYQYd8HJpdAxUE0wv9zEfYA09zjxqlwexrAZDdUFyg1gdQvBOL1yDGAcBk0ZmA6QLGKsAfkNkT6Aha0UPFNGOkVEm8gUYgdwPIXKgPyM0QOlOKgZiLZAhID-RqRliD5BqIWkgIgrgfJgPIuyIdNULciXLAQbhoojzxu3A0Vh6RzVJvwp5wdoIoblHIsgSnH0Ahv0gEXZZDUoqtgDkodyKWTsYIJkEQuwYzB8pCUAyvTIIkPJeU0boa7uANMgmIJ4UsQHxLL0HwIjxtYXELyNGZpNRNhDzjlwEIHvYwDqYOkW2hMN8HMg6UQSMg_blwKFQfFK8IesHsRKQfsVogMKG4fN4FcixzT03GkUFDahvkIFBIgPctQbALHM1LaAZUbELdDUg7I9SBxUJ4B8VcBMaj8gfsIyW0QH61C8ylEDpx38accYBMBmnIMjUFJxwxv0gFFOSgpgJIKcqIBpiJwkWMIlEMum0AqQSKw1AaCoNoUOdnAMigweUCCE5Y8wAEO4nfCsy4sg8CLXGjFCPU-mAeD4CIQkWzAQQcJFGADDsyCFVSwKq0RFtWQwgqa9RDBScAWcHEDKTpAbkdPHKCkAOFD2IgCDJ4NwAkIUbHgsAecZEBuAandDE_ssEwFqcDABRHUBeAqF-42dN-Ail9UW2q5uHTtFBDNLQUgT5kLAA)]
-- [鋼琴伴奏 TMD 檔案](taihei_kogakko_koka_piano.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7PKzs9OVIJLlOXnlOamogkW55cWJadaFSdn5OfnxBfn56Uj5AqK8stS8xLzgPKpKZkl-UWZiTnxiUVFiXnpqbmpeSUIlallmSmpIHWJycn5uQWJeZmo8mWpRcUgBxVkJublx-NQlF9UkpGfXpRYkFFplZufklqUF5-dmIfkVqAD0jPzrEoSM8sT8-Lz09Iyk4EuQsiXZACdBfNKTmZaKrpUQU5iMoZgcmpRam5-XqUSl5aWwtMlq57u3Py0dc3TtTueLVgIQmt73u_peNm95_mELU_2bHm6tP95Z8f7PZ0KWlpcirYKlkZc9rYK7lw2JvomdiCTn7bvejFz6vs9s9CMetzQBTHtcUP30775QEOerWh6sXYO0PCnS5Y_W7v4aW_jk109T3dueT6rHaR37YQXC3ueTp3_fEvD0_1bn-xe-nQf0CWdSlxcIYmZGamZ3sB4tAoABWiQh0ONrmFNNZcCENhYaNmBGfpaCrboQOHpno0vtm5X0FZ4vmbNkx0NQBsUNHL1DB41TDbRxKJcSx9sVI2CgYIuHFfnptUqmMYDWTUQCgSNQQyooCFYxEjBGCQEUQZTBcQg2RqgLEQEJloDtsjHsEYBZAYMP27cD1b9uHElVO3jpi6weAtEvKkXIto4GYhB7MeNE6Eyk2E6GueD9YH4IJPWIdkMNR9itxG63SDzQDpA-iGqFyDb3bgC6iKQ3SBTEa5dC9cBEZ-CogMmB_IJ1G5jdLuboDpANJIv4HZPf9zUDpVog9IzHje1QmUhQiDB1WAS5B7kMIG4ux9hvwm6_TB7puGwfwdUtAXuR8xwB4cWPNxnoPh9Nthu3AkVlD539UDTpykwfVrgTZ-QBGYGpsHJCSURmkHSZXVuATThglIhKAVClCKnRRAbkRYfN4H8C_MpiNyH4pvHjd3wMIbFGChWIXJ9YHIJVBxEI_w_F2EPMN09bpwKk2lqAJPdUF2gFAVSvxAaX4iUj3AZJGZgOkCqEPaA3IZIY48be6DimzDSLCTeQKIwvy6HyoD8DJGbjjATyRaQ2FaEPcC0BMk7ELWQFABNbfDwedzUBHUrwgUL4aaB8gk0f0BtRbcJf8rZ0QlNOZbAlGNohDfpgIszSGrRVTAHpQ7kEspYwQRIIpdixmB5SMqBlWuQxIeScho3w13cASZBsYTwJYgPiWVEyEDiBlKawTI2Zok1E2EPOOXAQge9nAOpQ8mhTTDzYCkEEvKPG2dBxUHxirAH7F5EygG7FSIDitvHTSDXIsf0dBwpFJS2IakTEhIgPctQbNqNsAmcdkDlBiSNQMIB5HqQOCjPgPirYGEK8xGS2yA-WoXmU4gcOO_iTzlPZ8-GphxDY1DSMcObdEBRDkoKoKSCnGiAqQhc5BgC5ZDLJpBKkAgstYEgqEZFTjawDApKHuDghCUPcICD-J3wrAsOOHjWBclBKkeo98E8GAQXgYhkAw46SKA8blwDZsEKKli11giLakhhBU2QiOAkYAu4uIEUHSC3oycOUARCkyeYjSjA4NkAnIAQFQsOe8BJBuQWkNrN8MQOy1SQCgxcEDWuB7MmQWVgxRqqb0DFL6ottZgtLh-UFpcJosX1oq_rZXsvpKEHTEvPunuB7bink3peNG6CNB6BzT13YCtz-YtV-8GNSEQDCwRN4-Oh3gI1reIVok3jYxVMgAywhIIhUMQwFkbB-cYglWABuB4wAyQENQyHTjOQMrP4XLheoBhcK6ppBuhmYVEHcimK-XD7cBiFsB-LaWBJhBDMSpAUsgUg04BRpGungIilaB-gHJqIEYaIMYaICVhEmQsA)]
+- [主旋律 TMD 檔案](taihei_kogakko_koka.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7PKzs9OVIJLlOXnlOamogkW55cWJadaFSdn5OfnxBfn56Uj5AqK8stS8xLzgPIFRZl5Jakp8SWpFSUIBallmSmpIOni5MS8-LLUosy0zNQUJBtTi4pB7oBYEl9SlJhXnFyUWQByHEJVflFJRn56UWJBRqVVRmZxSX5RZnJiTnx2Yh6SO4GC6Zl5ViWJmeVAq_LT0jKTMxNzEPIlGalAv0G9kZOZloouVZCTmIwhmJxalJqbn1epxKWlpfB0yaqnOzc_bV3zdO2OZwsWgtDaHgUtLS5FWwVLIy57WwV3LhsTfRM7kCFP23e9mDn1_Z5ZaLoeN3RBND5u6H7aN_95Z8ezFU0v1s55v6fj6ZLlz9Yuftrb-GRXz9OdW57PagfpXTvhxcKep1PnP9_S8HT_1ie7lz7d1_N-T6cSF5e-loIttQCXgoIC0DlAh7zY3P5iRdeLjnagG1-snPe0dcWzae0g123ofdbeqQAM4IzUzPjs_PTE7Ox8IJ2dqJdVkA50EdCvIFMeN--GGPRsxcwXK2YARV8uBHq2B-br3scNjY-bO15O3f5i1X6guYYKT4Eh0Qu0dMaLmfOB5gDlgYGo8Ky7FyjrDBF4NHMlKIzf7-l5umfji63bFQwh8j1PWzcqGJopPN3Q_3x9w-OGJqgLns3e9GTH2udr1jzZ0fl86qpn_ROe9ncBHfF0-qynE_egBbTC46b-x409z6Yvfdy47um-hcAgBzIeN7Y8blz-uHHf48bpjxtXAx0OtO550y4FQ0sjYwWgtmdzNz5dtw7oxmcz1j6d1PN0yUpgjAGdC4muF-27njcuBsbVs86Gp-tmPdnZDRR52jMdayICORzk8ic7gH5oBLGe71_wonPTs_3Njxt7n3b1Ptu7FugkcCStW_d0Y-vLaZNf7J8IdNaT3RseN_Y9blwCRCDpF42bHzd2PF_d_bhx4ePG-Y-bup91ANWBQh9mwPL9jxvXA0Wfr-0ECr1Y1f64cdXjpi6IA3YB3QJ2ANipy59uXA8Kk81AS4ABMuVx4wqwqv3rHjc1AM1-2TgZaBYopJpaXq6e8bixH-yGpfufbV_4bMMWkPHAuG_sB7NXg-SeTQLqAAbpGrCTVzxuany-etvjxq3IbtgBinGwG7DFFjiGiYgwsAH9QEt6n63d8rR_E9yhz5YBlXY8blwGduvavTAJoBCIfLFn7uPGiTDHPJ09G-oYsPHTINEHsrZx6fMp25-2TgKbsmnNk927gQa9bO8FehcYLC8bFwCdAfFO77Np20E6mmY-bmoDhtrjRmAMrIIGFjAZAOWeLQXG72qwSyaBfQAMjQaQNOU5GwoUtPS5uELAmdcbmGetAjIT8_IdanQNa6pB9ijYWGjZgRnYShUFaK7TVgBnqQZgrCpo5OoZPGqYbKKJRTnQLpBRNQoGCrpwXJ2bVqtgGg9k1UAoEDQGMaCChmARIwVjkBBEGUwVEINka4CyEBGYaA3YIh_DGgWQGTAMDGGw6seNK6FqgfEJFm-BiDf1QkQbJwMxiA2McqjMZJiOxvlgfSA-yKR1SDZDzYfYbYRuN8g8kA6QfojqBch2N66AughkN8hUhGvXwnVAxKeg6ID5ZBLCbmN0u5ugOkA0ki_gdk-HmtECZLeBZWZAZbbCdawGkyC3IIcHRF8_wm4TdLthdkzDYfcOqCjIboj_MMMcHFLwMAe5DRHms8F2406koLS5qweaNk2BadMCb9qEJC4zMA1OSigJ0AySJqtzC6CJFpQCQakPWSkEgkQR6RAUtrDQmgB29z6obxZB_dEND2NYbCHCvg9MLoGKg2iE_-ci7AGmuceNU-H2NIDJbqguUGoCqV8IxOuRYwDhMmjMwHSAYhVhD8htiPQFLGih4psw0isk3kCiEDuA5S9UBuRniBwoxUHNRLIFJAbyNSItQfINRC0kBUBcD5IB5V2QD5ugbkW4YCHcNFAeedy4GyoOSeeoNuFPOTtAFTco5VgCU46hEd6kAy7KYEURKCmAkwA4aegqmIBTlBlYBJLGjMFqIAkHVqRB0h5KwmncDHdwB5gERRLCkyA-JJKh2RAeNbCohGRpzMJqJsIecMKBBQ56EQdSB0m20IhugpkHSyCQgH_cuBQqDopWhD1g9yISDtitEBlQ1D5uArkWOaKn40igoKQN8xEoJEB6lqHYBI5mpKQDKjYgbockHJDrQeKgLAPirwJiUPED9xGS2yA-WoXmU4gcOOviTzjAFgI04Rgag1KOGd6UA4pyWIKAFjGQdATkgIsZQ6AkctlkDC6PUAscUG2KnG5gGRSYPiDhCUsf4BAH8TvhWReWQeBFLrRihPofzINBsPsQ6QYcdpBQATbgwCxYQQWr0hphcQ0prKBZDxGeBGwBFzeQogPkdvTUAUoLED6EjSjA4PkAnIIQFQsOe8BpBuQWkNrN8NQOy1WQCgxcEEFdAK5y4W5D9w2o-EW1pZaLS9dOAdHcivYxjFUAiihzAQA)]
+- [鋼琴伴奏 TMD 檔案](taihei_kogakko_koka_piano.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7PKzs9OVIJLlOXnlOamogkW55cWJadaFSdn5OfnxBfn56Uj5AqK8stS8xLzgPKpKZkl-UWZiTnxiUVFiXnpqbmpeSUIlallmSmpIHWJycn5uQWJeZmo8mWpRcUgBxVkJublx-NQlF9UkpGfXpRYkFFplZufklqUF5-dmIfkVqAD0jPzrEoSM8sT8-Lz09Iyk4EuQsiXZACdBfNKTmZaKrpUQU5iMoZgcmpRam5-XqUSl5aWwtMlq57u3Py0dc3TtTueLVgIQmt73u_peNm95_mELU_2bHm6tP95Z8f7PZ0KWlpcirYKlkZc9rYK7lw2JvomdiCTn7bvejFz6vs9s9CMetzQBTHtcUP30775QEOerWh6sXYO0PCnS5Y_W7v4aW_jk109T3dueT6rHaR37YQXC3ueTp3_fEvD0_1bn-xe-nQf0CWdSlxcIYmZGamZ3sB4tAoABWiQh0ONrmFNNZcCENhYaNmBGfpaCrboQOHpno0vtm5X0FZ4vmbNkx0NQBsUNHL1DB41TDbRxKJcSx9sVI2CgYIuHFfnptUqmMYDWTUQCgSNQQyooCFYxEjBGCQEUQZTBcQg2RqgLEQEJloDtsjHsEYBZAYMP27cD1b9uHElVO3jpi6weAtEvKkXIto4GYhB7MeNE6Eyk2E6GueD9YH4IJPWIdkMNR9itxG63SDzQDpA-iGqFyDb3bgC6iKQ3SBTEa5dC9cBEZ-CogPmk0kIu43R7W6C6gDRSL6A2z0dakYLkN0GlpkBldkK17EaTILcghweEH39CLtN0O2G2TENh907oKIguyH-wwxzcEjBwxzkNkSYzwbbjTuRgtLmrh5o2jQFpk0LvGkTkrjMwDQ4KaEkQDNImqzOLYAmWlAKBKU-ZKUQCBJFpENQ2MJCawLY3fugvlkE9Uc3PIxhsYUI-z4wuQQqDqIR_p-LsAeY5h43ToXb0wAmu6G6QKkJpH4hEK9HjgGEy6AxA9MBilWEPSC3IdLX48YeqPgmjPQKiTeQKMSOx43LoTIgP0PkQCkOaiaSLSAxkK8RaQmSbyBqISkA4nqQDCjvgnzYBHUrwgUL4aaB8sjjxt1QcUg6R7UJf8rZ0QlNOZbAlGNohDfpgIsyWFEESgrgJABOGroKJuAUZQYWgaQxY7AaSMKBFWmQtIeScBo3wx3cASZBkYTwJIgPiWRoNoRHDSwqIVkas7CaibAHnHBggYNexIHUQZItNKKbYObBEggk4B83LoWKg6IVYQ_YvYiEA3YrRAYUtY-bQK5FjujpOBIoKGnDfAQKCZCeZSg2gaMZKemAig2I2yEJB-R6kDgoy4D4q4AYVPzAfYTkNoiPVqH5FCIHzrr4E87T2bOhCcfQGJRyzPCmHFCUwxIEtIiBpCMgB1zMGAIlkcsmY3B5hFrggGpT5HQDy6DA9AEJT1j6AIc4iN8Jz7qwDAIvcqEVI9T_YB4Mgt2HSDfgsIOEyuPGNWAWrKCCVWmNsLiGFFbQrIcITwK2gIsbSNEBcjt66gClBQgfwkYUYPB8AE5BiIoFhz3gNANyC0jtZnhqh-UqSAUGLoigLgBXuXC3ofsGVPyi2lKL2dryQWltmSBaWy_6ul6290IaecDE9Ky7F9iGezqp50XjJkjDEdjUcwe2MJe_WLUf3IBENK5A0DQ-HuotYCKJV4g2jAULgWi4AJSC843hCsBKTeOR9KAaha7TDKTMLD4XrhfFOhTTDOBmoVoCYoDNA_FAxprABFAsxGGWCUgYpAPOwOJtFJfB7YMaDzILGD-6dgqIKIr2AcqhiRhhiBhjiJiARZS5AA)]
 
 ## 分析
 
@@ -96,20 +96,20 @@ tmd_source:
 🎼 Key & Tempo:    首調基準 G, != 92.0 BPM, <4/4>
    - 分析範圍：      由實際發聲的音符與和弦推測調性；播放脈絡另行呈現
 🎤 人聲音域:    B3 (MIDI 59) – E5 (MIDI 76) [跨度: 17 個半音 / 1.4 個八度, 難度: challenging]
-   - 最低音:  B3 in [TaiheiKoka #1 @ m.2, 0:03]
-   - 最高音: E5 in [TaiheiKoka #1 @ m.6, 0:14]
+   - 最低音:  B3 in [TaiheiKoka[L1] #1 @ m.2, 0:03]
+   - 最高音: E5 in [TaiheiKoka[L1] #1 @ m.6, 0:14]
    - 適合: soprano, mezzo-soprano, contralto, tenor, baritone, bass
-🏛  結構:      TaiheiKoka (41.7s)
+🏛  結構:      TaiheiKoka[L1] (41.7s)
 ⚡ 編曲密度:        Peak 1 軌道同時演奏
-🗝  調性診斷：       D 大調（純淨自然大調，未偵測到可信轉調）
+🗝  調性診斷：       G 調性不明確（純淨自然大調，未偵測到可信轉調）
    - 風格氣質:    純淨自然大調（陽光明朗、易唱易記，無明顯調外色彩）
    - 轉調歷程:    全曲維持單一推測調性（未偵測到可信轉調）
-   - 核心骨幹音:  D, A, G, B, E
-   - 調性數值:    D 大調 [相關度: 0.87, 穩定度: Moderate, 自然音純度: 98.4%]
-   - 候選調性 (K-S): D 大調 (0.87), G 大調 (0.81), B 小調 (0.64)
+   - 核心骨幹音:  D, G, B, A, E
+   - 調性數值:    G 調性不明確 [相關度: 0.84, 穩定度: Ambiguous, 自然音純度: 100.0%]
+   - 候選調性 (K-S): G 大調 (0.84), D 大調 (0.83), B 小調 (0.66)
    - 五度圈歷程:   +2
    - 各段落調性細節:
-     • [TaiheiKoka #1]: D 大調 (r: 0.89, 自然音純度: 98.4%, 調外音: C)
+     • [TaiheiKoka[L1] #1]: D 大調 (r: 0.84, 自然音純度: 99.2%, 調外音: C)
 
   [ 五度圈游移軌跡 ]
                C  
@@ -122,18 +122,18 @@ tmd_source:
      (* = active key center)
 
   [ 十二半音累積音高分佈 ]
-     C  : █                          1.6%
+     C  : █                          0.8%
      C# :                            0.0%
-     D  : ████████████████████████  28.9%
+     D  : ████████████████████████  30.5%
      D# :                            0.0%
-     E  : ███████                    8.6%
+     E  : █████████                 10.9%
      F  :                            0.0%
-     F# : ██                         2.3%
-     G  : █████████████████         20.3%
+     F# :                            0.0%
+     G  : █████████████████         21.9%
      G# :                            0.0%
-     A  : ██████████████████        21.1%
+     A  : ██████████████            17.2%
      A# :                            0.0%
-     B  : ██████████████            17.2%
+     B  : ███████████████           18.7%
 --------------------------------------------------------------------------------
 Assignment 軌道音域：
   - Piano         : B3 – E5 (17 個半音 / 1.4 個八度, 56 個音符)

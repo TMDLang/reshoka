@@ -1,13 +1,13 @@
 {
-  "total_corpus_songs": 1984,
-  "unique_song_count": 1419,
-  "duplicate_group_count": 315,
-  "duplicate_occurrence_count": 880,
+  "total_corpus_songs": 2086,
+  "unique_song_count": 1479,
+  "duplicate_group_count": 319,
+  "duplicate_occurrence_count": 926,
   "theme_categories": [
     {
       "id": "ritual_and_commemoration",
       "label": "儀式與紀念",
-      "duplicate_group_count": 15
+      "duplicate_group_count": 17
     },
     {
       "id": "national_military",
@@ -52,7 +52,7 @@
     {
       "id": "other",
       "label": "其他",
-      "duplicate_group_count": 174
+      "duplicate_group_count": 176
     }
   ],
   "duplicate_groups": [
@@ -118,7 +118,7 @@
     },
     {
       "id": "dojo",
-      "title": "おもひやり／同情",
+      "title": "おもひやり／同情／おもいやり",
       "theme_category": "other",
       "theme_category_label": "其他",
       "entries": [
@@ -139,6 +139,12 @@
           "md_file": "shintei_jido_shoka/grade_3_2020.006.0847.0003/3_02_omoiyari/index.md",
           "book_label": "《新定兒童唱歌》尋常科第三學年用（2020.006.0847.0003）",
           "raw_title": "おもひやり（體貼同理）"
+        },
+        {
+          "rel_dir": "futsu_gakko_shokasho/grade_3_1920/21_omoiyari",
+          "md_file": "futsu_gakko_shokasho/grade_3_1920/21_omoiyari/index.md",
+          "book_label": "《普通學校唱歌書》 第三學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+          "raw_title": "おもいやり"
         }
       ]
     },
@@ -315,6 +321,12 @@
           "md_file": "kyoyusho_shoka_1935/1_15_katatsumuri/index.md",
           "book_label": "《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）",
           "raw_title": "かたつむり"
+        },
+        {
+          "rel_dir": "futsu_gakko_shokasho/grade_2_1920/07_katatsumuri",
+          "md_file": "futsu_gakko_shokasho/grade_2_1920/07_katatsumuri/index.md",
+          "book_label": "《普通學校唱歌書》 第二學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+          "raw_title": "カタツムリ"
         }
       ]
     },
@@ -373,6 +385,12 @@
           "md_file": "kogakko_shoka/grade_3/11_kisha/index.md",
           "book_label": "《公學校唱歌》第三學年（昭和10年／1935）",
           "raw_title": "きしゃ（火車）"
+        },
+        {
+          "rel_dir": "futsu_gakko_shokasho/grade_2_1920/15_kisha",
+          "md_file": "futsu_gakko_shokasho/grade_2_1920/15_kisha/index.md",
+          "book_label": "《普通學校唱歌書》 第二學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+          "raw_title": "汽車"
         },
         {
           "rel_dir": "hyojun_shoka_gakushucho/grade_3/07_kisha",
@@ -689,10 +707,36 @@
           "raw_title": "はる が きた（春が來た）"
         },
         {
+          "rel_dir": "futsu_gakko_shokasho/grade_3_1920/07_haru_ga_kita",
+          "md_file": "futsu_gakko_shokasho/grade_3_1920/07_haru_ga_kita/index.md",
+          "book_label": "《普通學校唱歌書》 第三學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+          "raw_title": "春が來た"
+        },
+        {
           "rel_dir": "hyojun_shoka_gakushucho/grade_3/01_haru_ga_kita",
           "md_file": "hyojun_shoka_gakushucho/grade_3/01_haru_ga_kita/index.md",
           "book_label": "《標準唱歌學習帖》第三學年 兒童用（昭和2年／1927，國臺圖 0729 47）",
           "raw_title": "春が來た"
+        }
+      ]
+    },
+    {
+      "id": "hiraitahiraita",
+      "title": "ひらいた ひらいた／ヒライタ ヒライタ",
+      "theme_category": "other",
+      "theme_category_label": "其他",
+      "entries": [
+        {
+          "rel_dir": "shoka_kyozai_shu_1923/grade_1_2/17_hiraita_hiraita",
+          "md_file": "shoka_kyozai_shu_1923/grade_1_2/17_hiraita_hiraita/index.md",
+          "book_label": "《新編小公學校唱歌教材集》第一、二學年（大正12年／1923，國臺圖 0725-41）",
+          "raw_title": "ひらいた ひらいた"
+        },
+        {
+          "rel_dir": "futsu_gakko_shokasho/grade_1_1920/15_hiraita_hiraita",
+          "md_file": "futsu_gakko_shokasho/grade_1_1920/15_hiraita_hiraita/index.md",
+          "book_label": "《普通學校唱歌書》 第一學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+          "raw_title": "ヒライタ ヒライタ"
         }
       ]
     },
@@ -732,6 +776,12 @@
           "rel_dir": "shoka_kyozai_shu_1923/grade_5_6/28_migakazuba",
           "md_file": "shoka_kyozai_shu_1923/grade_5_6/28_migakazuba/index.md",
           "book_label": "《新編小公學校唱歌教材集》第五、六學年（大正12年／1923，國臺圖 0725-41）",
+          "raw_title": "みがかずば"
+        },
+        {
+          "rel_dir": "futsu_gakko_shokasho/grade_4_1920/08_migakazuba",
+          "md_file": "futsu_gakko_shokasho/grade_4_1920/08_migakazuba/index.md",
+          "book_label": "《普通學校唱歌書》 第四學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
           "raw_title": "みがかずば"
         }
       ]
@@ -793,6 +843,12 @@
           "md_file": "kyoyusho_shoka_1935/3_21_momotaro/index.md",
           "book_label": "《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）",
           "raw_title": "桃太郎"
+        },
+        {
+          "rel_dir": "futsu_gakko_shokasho/grade_1_1920/20_momotaro",
+          "md_file": "futsu_gakko_shokasho/grade_1_1920/20_momotaro/index.md",
+          "book_label": "《普通學校唱歌書》 第一學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+          "raw_title": "桃太郎"
         }
       ]
     },
@@ -813,6 +869,12 @@
           "md_file": "shintei_jido_shoka/grade_2_2020.006.0847.0002/1_02_yoku_manabi_yoku_asobe/index.md",
           "book_label": "《新定兒童唱歌》尋常科第二學年用（2020.006.0847.0002）",
           "raw_title": "ヨクマナビ ヨクアソベ（好好學習，好好遊玩）"
+        },
+        {
+          "rel_dir": "futsu_gakko_shokasho/grade_2_1920/05_yoku_manabi_yoku_asobe",
+          "md_file": "futsu_gakko_shokasho/grade_2_1920/05_yoku_manabi_yoku_asobe/index.md",
+          "book_label": "《普通學校唱歌書》 第二學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+          "raw_title": "ヨク學ビヨク遊ベ"
         },
         {
           "rel_dir": "hyojun_shoka_gakushucho/grade_2/06_yoku_manabi_yoku_asobe",
@@ -1111,6 +1173,26 @@
           "md_file": "shintei_jido_shoka/grade_1_2020.006.0847.0001/3_03_karensan/index.md",
           "book_label": "《新定兒童唱歌》尋常科第一學年用（2020.006.0847.0001）",
           "raw_title": "カーレンサン（花蓮港）"
+        }
+      ]
+    },
+    {
+      "id": "gakko",
+      "title": "ガクカウ／ガッコウ",
+      "theme_category": "other",
+      "theme_category_label": "其他",
+      "entries": [
+        {
+          "rel_dir": "shintei_jido_shoka/grade_1_2020.006.0847.0001/4_01_gakko",
+          "md_file": "shintei_jido_shoka/grade_1_2020.006.0847.0001/4_01_gakko/index.md",
+          "book_label": "《新定兒童唱歌》尋常科第一學年用（2020.006.0847.0001）",
+          "raw_title": "ガクカウ（學校）"
+        },
+        {
+          "rel_dir": "futsu_gakko_shokasho/grade_1_1920/10_gakko",
+          "md_file": "futsu_gakko_shokasho/grade_1_1920/10_gakko/index.md",
+          "book_label": "《普通學校唱歌書》 第一學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+          "raw_title": "ガッコウ"
         }
       ]
     },
@@ -1445,32 +1527,6 @@
       "theme_category_label": "動物與植物",
       "entries": [
         {
-          "rel_dir": "shokacho/vol_02/p070b_hiyoko",
-          "md_file": "shokacho/vol_02/p070b_hiyoko/index.md",
-          "book_label": "楊金土手抄《唱歌帖》第 2 冊・II（2020.006.0843）",
-          "raw_title": "ヒヨコ"
-        },
-        {
-          "rel_dir": "hyojun_shoka_gakushucho/grade_1/04_hiyoko",
-          "md_file": "hyojun_shoka_gakushucho/grade_1/04_hiyoko/index.md",
-          "book_label": "《標準唱歌學習帖》第一學年 兒童用（昭和2年／1927，國臺圖 0729 47）",
-          "raw_title": "ヒヨコ"
-        },
-        {
-          "rel_dir": "taisho_yonen_shoka/gappon_987580/5_06_hiyoko",
-          "md_file": "taisho_yonen_shoka/gappon_987580/5_06_hiyoko/index.md",
-          "book_label": "《大正幼年唱歌》 合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580）",
-          "raw_title": "ひよこ"
-        }
-      ]
-    },
-    {
-      "id": "hiyoko",
-      "title": "ヒヨコ／ひよこ",
-      "theme_category": "animals_and_plants",
-      "theme_category_label": "動物與植物",
-      "entries": [
-        {
           "rel_dir": "jinjo_shogaku_shoka/grade_1_4103/5_hiyoko",
           "md_file": "jinjo_shogaku_shoka/grade_1_4103/5_hiyoko/index.md",
           "book_label": "文部省《尋常小學唱歌》第一學年用（明治44年／1911）",
@@ -1492,6 +1548,38 @@
           "rel_dir": "kyoyusho_shoka_1935/1_16_hiyoko",
           "md_file": "kyoyusho_shoka_1935/1_16_hiyoko/index.md",
           "book_label": "《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）",
+          "raw_title": "ひよこ"
+        },
+        {
+          "rel_dir": "futsu_gakko_shokasho/grade_2_1920/09_hiyoko",
+          "md_file": "futsu_gakko_shokasho/grade_2_1920/09_hiyoko/index.md",
+          "book_label": "《普通學校唱歌書》 第二學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+          "raw_title": "ヒヨコ"
+        }
+      ]
+    },
+    {
+      "id": "hiyoko",
+      "title": "ヒヨコ／ひよこ",
+      "theme_category": "animals_and_plants",
+      "theme_category_label": "動物與植物",
+      "entries": [
+        {
+          "rel_dir": "shokacho/vol_02/p070b_hiyoko",
+          "md_file": "shokacho/vol_02/p070b_hiyoko/index.md",
+          "book_label": "楊金土手抄《唱歌帖》第 2 冊・II（2020.006.0843）",
+          "raw_title": "ヒヨコ"
+        },
+        {
+          "rel_dir": "hyojun_shoka_gakushucho/grade_1/04_hiyoko",
+          "md_file": "hyojun_shoka_gakushucho/grade_1/04_hiyoko/index.md",
+          "book_label": "《標準唱歌學習帖》第一學年 兒童用（昭和2年／1927，國臺圖 0729 47）",
+          "raw_title": "ヒヨコ"
+        },
+        {
+          "rel_dir": "taisho_yonen_shoka/gappon_987580/5_06_hiyoko",
+          "md_file": "taisho_yonen_shoka/gappon_987580/5_06_hiyoko/index.md",
+          "book_label": "《大正幼年唱歌》 合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580）",
           "raw_title": "ひよこ"
         }
       ]
@@ -1768,6 +1856,18 @@
           "rel_dir": "kyoyusho_shoka_1935/0_05_ichigatsu_ichijitsu",
           "md_file": "kyoyusho_shoka_1935/0_05_ichigatsu_ichijitsu/index.md",
           "book_label": "《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）",
+          "raw_title": "一月一日"
+        },
+        {
+          "rel_dir": "futsu_gakko_shokasho/grade_3_1920/02_ichigatsu_ichijitsu",
+          "md_file": "futsu_gakko_shokasho/grade_3_1920/02_ichigatsu_ichijitsu/index.md",
+          "book_label": "《普通學校唱歌書》 第三學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+          "raw_title": "一月一日"
+        },
+        {
+          "rel_dir": "futsu_gakko_shokasho/grade_4_1920/02_ichigatsu_ichijitsu",
+          "md_file": "futsu_gakko_shokasho/grade_4_1920/02_ichigatsu_ichijitsu/index.md",
+          "book_label": "《普通學校唱歌書》 第四學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
           "raw_title": "一月一日"
         },
         {
@@ -2099,12 +2199,18 @@
           "md_file": "kyoyusho_shoka_1935/2_25_usagi/index.md",
           "book_label": "《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）",
           "raw_title": "兎"
+        },
+        {
+          "rel_dir": "futsu_gakko_shokasho/grade_2_1920/17_usagi",
+          "md_file": "futsu_gakko_shokasho/grade_2_1920/17_usagi/index.md",
+          "book_label": "《普通學校唱歌書》 第二學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+          "raw_title": "兎"
         }
       ]
     },
     {
       "id": "usagitokame",
-      "title": "兎と龜／ウサギトカメ",
+      "title": "兎と龜／ウサギトカメ／兎ト龜",
       "theme_category": "other",
       "theme_category_label": "其他",
       "entries": [
@@ -2125,6 +2231,12 @@
           "md_file": "kyoyusho_shoka_1935/1_22_usagi_to_kame/index.md",
           "book_label": "《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）",
           "raw_title": "兎と龜"
+        },
+        {
+          "rel_dir": "futsu_gakko_shokasho/grade_1_1920/16_usagi_to_kame",
+          "md_file": "futsu_gakko_shokasho/grade_1_1920/16_usagi_to_kame/index.md",
+          "book_label": "《普通學校唱歌書》 第一學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+          "raw_title": "兎ト龜"
         }
       ]
     },
@@ -2332,6 +2444,26 @@
     },
     {
       "id": "chokugohoto",
+      "title": "勅語奉答",
+      "theme_category": "ritual_and_commemoration",
+      "theme_category_label": "儀式與紀念",
+      "entries": [
+        {
+          "rel_dir": "futsu_gakko_shokasho/grade_3_1920/05_chokugo_hoto",
+          "md_file": "futsu_gakko_shokasho/grade_3_1920/05_chokugo_hoto/index.md",
+          "book_label": "《普通學校唱歌書》 第三學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+          "raw_title": "勅語奉答"
+        },
+        {
+          "rel_dir": "futsu_gakko_shokasho/grade_4_1920/05_chokugo_hoto",
+          "md_file": "futsu_gakko_shokasho/grade_4_1920/05_chokugo_hoto/index.md",
+          "book_label": "《普通學校唱歌書》 第四學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+          "raw_title": "勅語奉答"
+        }
+      ]
+    },
+    {
+      "id": "chokugohoto",
       "title": "勅語奉答／勅語奉答（あな尊しや）",
       "theme_category": "ritual_and_commemoration",
       "theme_category_label": "儀式與紀念",
@@ -2476,6 +2608,26 @@
     },
     {
       "id": "sotsugyoshiki",
+      "title": "卒業式",
+      "theme_category": "ritual_and_commemoration",
+      "theme_category_label": "儀式與紀念",
+      "entries": [
+        {
+          "rel_dir": "futsu_gakko_shokasho/grade_3_1920/06_sotsugyoshiki",
+          "md_file": "futsu_gakko_shokasho/grade_3_1920/06_sotsugyoshiki/index.md",
+          "book_label": "《普通學校唱歌書》 第三學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+          "raw_title": "卒業式"
+        },
+        {
+          "rel_dir": "futsu_gakko_shokasho/grade_4_1920/06_sotsugyoshiki",
+          "md_file": "futsu_gakko_shokasho/grade_4_1920/06_sotsugyoshiki/index.md",
+          "book_label": "《普通學校唱歌書》 第四學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+          "raw_title": "卒業式"
+        }
+      ]
+    },
+    {
+      "id": "sotsugyoshiki",
       "title": "卒業式／卒業式歌",
       "theme_category": "ritual_and_commemoration",
       "theme_category_label": "儀式與紀念",
@@ -2575,6 +2727,12 @@
           "md_file": "shintei_jido_shoka/grade_3_2020.006.0847.0003/2_06_toriire/index.md",
           "book_label": "《新定兒童唱歌》尋常科第三學年用（2020.006.0847.0003）",
           "raw_title": "取入れ（秋收）"
+        },
+        {
+          "rel_dir": "futsu_gakko_shokasho/grade_3_1920/15_toriire",
+          "md_file": "futsu_gakko_shokasho/grade_3_1920/15_toriire/index.md",
+          "book_label": "《普通學校唱歌書》 第三學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+          "raw_title": "取入れ"
         }
       ]
     },
@@ -2599,8 +2757,28 @@
       ]
     },
     {
+      "id": "kimigayonohatsuharu",
+      "title": "君が代の初春",
+      "theme_category": "other",
+      "theme_category_label": "其他",
+      "entries": [
+        {
+          "rel_dir": "shoka_kyozai_shu_1923/koto_1_2/29_kimigayo_no_hatsuharu",
+          "md_file": "shoka_kyozai_shu_1923/koto_1_2/29_kimigayo_no_hatsuharu/index.md",
+          "book_label": "《新編小公學校唱歌教材集》高等一、二學年（大正12年／1923，國臺圖 0725-41）",
+          "raw_title": "君が代の初春（二部）"
+        },
+        {
+          "rel_dir": "shintei_jido_shoka/grade_6_2020.006.0847.0006/3_02_kimigayo_no_hatsuharu",
+          "md_file": "shintei_jido_shoka/grade_6_2020.006.0847.0006/3_02_kimigayo_no_hatsuharu/index.md",
+          "book_label": "《新定兒童唱歌》尋常科第六學年用（2020.006.0847.0006）",
+          "raw_title": "君が代の初春"
+        }
+      ]
+    },
+    {
       "id": "kimigayo",
-      "title": "君が代",
+      "title": "君が代／君ガヨ／君がよ",
       "theme_category": "ritual_and_commemoration",
       "theme_category_label": "儀式與紀念",
       "entries": [
@@ -2647,6 +2825,30 @@
           "raw_title": "君が代"
         },
         {
+          "rel_dir": "futsu_gakko_shokasho/grade_1_1920/01_kimigayo",
+          "md_file": "futsu_gakko_shokasho/grade_1_1920/01_kimigayo/index.md",
+          "book_label": "《普通學校唱歌書》 第一學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+          "raw_title": "君ガヨ"
+        },
+        {
+          "rel_dir": "futsu_gakko_shokasho/grade_2_1920/01_kimigayo",
+          "md_file": "futsu_gakko_shokasho/grade_2_1920/01_kimigayo/index.md",
+          "book_label": "《普通學校唱歌書》 第二學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+          "raw_title": "君ガヨ"
+        },
+        {
+          "rel_dir": "futsu_gakko_shokasho/grade_3_1920/01_kimigayo",
+          "md_file": "futsu_gakko_shokasho/grade_3_1920/01_kimigayo/index.md",
+          "book_label": "《普通學校唱歌書》 第三學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+          "raw_title": "君がよ"
+        },
+        {
+          "rel_dir": "futsu_gakko_shokasho/grade_4_1920/01_kimigayo",
+          "md_file": "futsu_gakko_shokasho/grade_4_1920/01_kimigayo/index.md",
+          "book_label": "《普通學校唱歌書》 第四學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+          "raw_title": "君がよ"
+        },
+        {
           "rel_dir": "hyojun_shoka_gakushucho/grade_1/12_kimigayo",
           "md_file": "hyojun_shoka_gakushucho/grade_1/12_kimigayo/index.md",
           "book_label": "《標準唱歌學習帖》第一學年 兒童用（昭和2年／1927，國臺圖 0729 47）",
@@ -2687,26 +2889,6 @@
           "md_file": "seinen_shokashu_1939/01_kimigayo/index.md",
           "book_label": "《臺中州下青年團用 青年唱歌集》",
           "raw_title": "君が代"
-        }
-      ]
-    },
-    {
-      "id": "kimigayonohatsuharu",
-      "title": "君が代の初春",
-      "theme_category": "other",
-      "theme_category_label": "其他",
-      "entries": [
-        {
-          "rel_dir": "shoka_kyozai_shu_1923/koto_1_2/29_kimigayo_no_hatsuharu",
-          "md_file": "shoka_kyozai_shu_1923/koto_1_2/29_kimigayo_no_hatsuharu/index.md",
-          "book_label": "《新編小公學校唱歌教材集》高等一、二學年（大正12年／1923，國臺圖 0725-41）",
-          "raw_title": "君が代の初春（二部）"
-        },
-        {
-          "rel_dir": "shintei_jido_shoka/grade_6_2020.006.0847.0006/3_02_kimigayo_no_hatsuharu",
-          "md_file": "shintei_jido_shoka/grade_6_2020.006.0847.0006/3_02_kimigayo_no_hatsuharu/index.md",
-          "book_label": "《新定兒童唱歌》尋常科第六學年用（2020.006.0847.0006）",
-          "raw_title": "君が代の初春"
         }
       ]
     },
@@ -3123,6 +3305,62 @@
       "theme_category_label": "儀式與紀念",
       "entries": [
         {
+          "rel_dir": "kogakko_shokashu_1915/2_01_tenchosetsu",
+          "md_file": "kogakko_shokashu_1915/2_01_tenchosetsu/index.md",
+          "book_label": "《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）",
+          "raw_title": "天長節"
+        },
+        {
+          "rel_dir": "shoka_kyozai_shu_1923/grade_3_4/03_tenchosetsu",
+          "md_file": "shoka_kyozai_shu_1923/grade_3_4/03_tenchosetsu/index.md",
+          "book_label": "《新編小公學校唱歌教材集》第三、四學年（大正12年／1923，國臺圖 0725-41）",
+          "raw_title": "天長節"
+        },
+        {
+          "rel_dir": "shokacho/vol_01/p126_tenchosetsu",
+          "md_file": "shokacho/vol_01/p126_tenchosetsu/index.md",
+          "book_label": "楊金土手抄《唱歌帖》第 1 冊（2020.006.0843）",
+          "raw_title": "天長節"
+        },
+        {
+          "rel_dir": "shintei_jido_shoka/grade_1_2020.006.0847.0001/0_03_tenchosetsu",
+          "md_file": "shintei_jido_shoka/grade_1_2020.006.0847.0001/0_03_tenchosetsu/index.md",
+          "book_label": "《新定兒童唱歌》尋常科第一學年用（2020.006.0847.0001）",
+          "raw_title": "天長節"
+        },
+        {
+          "rel_dir": "kyoyusho_shoka_1935/0_03_tenchosetsu",
+          "md_file": "kyoyusho_shoka_1935/0_03_tenchosetsu/index.md",
+          "book_label": "《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）",
+          "raw_title": "天長節"
+        },
+        {
+          "rel_dir": "futsu_gakko_shokasho/grade_2_1920/02_tenchosetsu",
+          "md_file": "futsu_gakko_shokasho/grade_2_1920/02_tenchosetsu/index.md",
+          "book_label": "《普通學校唱歌書》 第二學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+          "raw_title": "天長節"
+        },
+        {
+          "rel_dir": "futsu_gakko_shokasho/grade_3_1920/04_tenchosetsu",
+          "md_file": "futsu_gakko_shokasho/grade_3_1920/04_tenchosetsu/index.md",
+          "book_label": "《普通學校唱歌書》 第三學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+          "raw_title": "天長節"
+        },
+        {
+          "rel_dir": "futsu_gakko_shokasho/grade_4_1920/04_tenchosetsu",
+          "md_file": "futsu_gakko_shokasho/grade_4_1920/04_tenchosetsu/index.md",
+          "book_label": "《普通學校唱歌書》 第四學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+          "raw_title": "天長節"
+        }
+      ]
+    },
+    {
+      "id": "tenchosetsu",
+      "title": "天長節",
+      "theme_category": "ritual_and_commemoration",
+      "theme_category_label": "儀式與紀念",
+      "entries": [
+        {
           "rel_dir": "hyojun_shoka_gakushucho/grade_1/13_tenchosetsu",
           "md_file": "hyojun_shoka_gakushucho/grade_1/13_tenchosetsu/index.md",
           "book_label": "《標準唱歌學習帖》第一學年 兒童用（昭和2年／1927，國臺圖 0729 47）",
@@ -3156,44 +3394,6 @@
           "rel_dir": "hyojun_shoka_gakushucho/grade_6/13_tenchosetsu",
           "md_file": "hyojun_shoka_gakushucho/grade_6/13_tenchosetsu/index.md",
           "book_label": "《標準唱歌學習帖》第六學年 兒童用（昭和2年／1927，國臺圖 0729 47）",
-          "raw_title": "天長節"
-        }
-      ]
-    },
-    {
-      "id": "tenchosetsu",
-      "title": "天長節",
-      "theme_category": "ritual_and_commemoration",
-      "theme_category_label": "儀式與紀念",
-      "entries": [
-        {
-          "rel_dir": "kogakko_shokashu_1915/2_01_tenchosetsu",
-          "md_file": "kogakko_shokashu_1915/2_01_tenchosetsu/index.md",
-          "book_label": "《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）",
-          "raw_title": "天長節"
-        },
-        {
-          "rel_dir": "shoka_kyozai_shu_1923/grade_3_4/03_tenchosetsu",
-          "md_file": "shoka_kyozai_shu_1923/grade_3_4/03_tenchosetsu/index.md",
-          "book_label": "《新編小公學校唱歌教材集》第三、四學年（大正12年／1923，國臺圖 0725-41）",
-          "raw_title": "天長節"
-        },
-        {
-          "rel_dir": "shokacho/vol_01/p126_tenchosetsu",
-          "md_file": "shokacho/vol_01/p126_tenchosetsu/index.md",
-          "book_label": "楊金土手抄《唱歌帖》第 1 冊（2020.006.0843）",
-          "raw_title": "天長節"
-        },
-        {
-          "rel_dir": "shintei_jido_shoka/grade_1_2020.006.0847.0001/0_03_tenchosetsu",
-          "md_file": "shintei_jido_shoka/grade_1_2020.006.0847.0001/0_03_tenchosetsu/index.md",
-          "book_label": "《新定兒童唱歌》尋常科第一學年用（2020.006.0847.0001）",
-          "raw_title": "天長節"
-        },
-        {
-          "rel_dir": "kyoyusho_shoka_1935/0_03_tenchosetsu",
-          "md_file": "kyoyusho_shoka_1935/0_03_tenchosetsu/index.md",
-          "book_label": "《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）",
           "raw_title": "天長節"
         }
       ]
@@ -3485,6 +3685,12 @@
           "md_file": "kogakko_shoka/grade_2/8_fujisan/index.md",
           "book_label": "《公學校唱歌》第二學年用（昭和11年／1936）",
           "raw_title": "フジサン（富士山）"
+        },
+        {
+          "rel_dir": "futsu_gakko_shokasho/grade_2_1920/18_fujisan",
+          "md_file": "futsu_gakko_shokasho/grade_2_1920/18_fujisan/index.md",
+          "book_label": "《普通學校唱歌書》 第二學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+          "raw_title": "富士山"
         }
       ]
     },
@@ -3537,6 +3743,12 @@
           "md_file": "shintei_jido_shoka/grade_2_2020.006.0847.0002/1_04_kouma/index.md",
           "book_label": "《新定兒童唱歌》尋常科第二學年用（2020.006.0847.0002）",
           "raw_title": "小ウマ"
+        },
+        {
+          "rel_dir": "futsu_gakko_shokasho/grade_2_1920/10_kouma",
+          "md_file": "futsu_gakko_shokasho/grade_2_1920/10_kouma/index.md",
+          "book_label": "《普通學校唱歌書》 第二學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+          "raw_title": "小馬"
         }
       ]
     },
@@ -3877,6 +4089,12 @@
           "md_file": "kyoyusho_shoka_1935/4_35_kazoeuta/index.md",
           "book_label": "《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）",
           "raw_title": "數へ歌"
+        },
+        {
+          "rel_dir": "futsu_gakko_shokasho/grade_4_1920/15_kazoe_uta",
+          "md_file": "futsu_gakko_shokasho/grade_4_1920/15_kazoe_uta/index.md",
+          "book_label": "《普通學校唱歌書》 第四學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+          "raw_title": "かぞへ歌"
         }
       ]
     },
@@ -3942,7 +4160,7 @@
     },
     {
       "id": "hinomarunohata",
-      "title": "日の丸の旗／ヒノマルノハタ／ヒノマル ノ ハタ",
+      "title": "日の丸の旗／ヒノマルノハタ／ヒノマル ノ ハタ／日ノマルノハタ",
       "theme_category": "other",
       "theme_category_label": "其他",
       "entries": [
@@ -3981,6 +4199,12 @@
           "md_file": "kyoyusho_shoka_1935/1_01_hinomaru_no_hata/index.md",
           "book_label": "《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）",
           "raw_title": "日の丸の旗"
+        },
+        {
+          "rel_dir": "futsu_gakko_shokasho/grade_1_1920/18_hinomaru_no_hata",
+          "md_file": "futsu_gakko_shokasho/grade_1_1920/18_hinomaru_no_hata/index.md",
+          "book_label": "《普通學校唱歌書》 第一學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+          "raw_title": "日ノマルノハタ"
         }
       ]
     },
@@ -4026,6 +4250,12 @@
           "rel_dir": "shoka_kyozai_shu_1923/grade_5_6/07_nihon_koku",
           "md_file": "shoka_kyozai_shu_1923/grade_5_6/07_nihon_koku/index.md",
           "book_label": "《新編小公學校唱歌教材集》第五、六學年（大正12年／1923，國臺圖 0725-41）",
+          "raw_title": "日本の國"
+        },
+        {
+          "rel_dir": "futsu_gakko_shokasho/grade_4_1920/10_nihon_no_kuni",
+          "md_file": "futsu_gakko_shokasho/grade_4_1920/10_nihon_no_kuni/index.md",
+          "book_label": "《普通學校唱歌書》 第四學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
           "raw_title": "日本の國"
         }
       ]
@@ -4073,6 +4303,12 @@
           "md_file": "kogakko_shoka/grade_6/4_nihonkai_kaisen/index.md",
           "book_label": "《公學校唱歌》第六學年用（昭和15年／1940，國臺圖 523.37 4322-4）",
           "raw_title": "日本海海戰"
+        },
+        {
+          "rel_dir": "futsu_gakko_shokasho/grade_4_1920/19_nihonkai_kaisen",
+          "md_file": "futsu_gakko_shokasho/grade_4_1920/19_nihonkai_kaisen/index.md",
+          "book_label": "《普通學校唱歌書》 第四學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+          "raw_title": "日本海海戰"
         }
       ]
     },
@@ -4104,6 +4340,12 @@
           "rel_dir": "kogakko_shoka/grade_6/1_meiji_tenno_gyosei",
           "md_file": "kogakko_shoka/grade_6/1_meiji_tenno_gyosei/index.md",
           "book_label": "《公學校唱歌》第六學年用（昭和15年／1940，國臺圖 523.37 4322-4）",
+          "raw_title": "明治天皇御製"
+        },
+        {
+          "rel_dir": "futsu_gakko_shokasho/grade_4_1920/07_meiji_tenno_gyosei",
+          "md_file": "futsu_gakko_shokasho/grade_4_1920/07_meiji_tenno_gyosei/index.md",
+          "book_label": "《普通學校唱歌書》 第四學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
           "raw_title": "明治天皇御製"
         }
       ]
@@ -4241,6 +4483,12 @@
           "md_file": "kyoyusho_shoka_1935/2_15_tokei_no_uta/index.md",
           "book_label": "《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）",
           "raw_title": "時計の歌"
+        },
+        {
+          "rel_dir": "futsu_gakko_shokasho/grade_2_1920/13_tokei",
+          "md_file": "futsu_gakko_shokasho/grade_2_1920/13_tokei/index.md",
+          "book_label": "《普通學校唱歌書》 第二學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+          "raw_title": "時計"
         }
       ]
     },
@@ -4492,7 +4740,7 @@
     },
     {
       "id": "asagao",
-      "title": "朝顏／朝顔／アサガホ／あさがほ",
+      "title": "朝顏／朝顔／アサガホ／あさがほ／あさがお",
       "theme_category": "animals_and_plants",
       "theme_category_label": "動物與植物",
       "entries": [
@@ -4519,6 +4767,12 @@
           "md_file": "kyoyusho_shoka_1935/1_12_asagao/index.md",
           "book_label": "《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）",
           "raw_title": "あさがほ"
+        },
+        {
+          "rel_dir": "futsu_gakko_shokasho/grade_3_1920/12_asagao",
+          "md_file": "futsu_gakko_shokasho/grade_3_1920/12_asagao/index.md",
+          "book_label": "《普通學校唱歌書》 第三學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+          "raw_title": "あさがお"
         },
         {
           "rel_dir": "hyojun_shoka_gakushucho/grade_1/03_asagaho",
@@ -5037,6 +5291,12 @@
           "md_file": "kogakko_shoka/grade_6/12_suishiei_no_kaiken/index.md",
           "book_label": "《公學校唱歌》第六學年用（昭和15年／1940，國臺圖 523.37 4322-4）",
           "raw_title": "水師營の會見"
+        },
+        {
+          "rel_dir": "futsu_gakko_shokasho/grade_4_1920/12_suishiei_no_kaiken",
+          "md_file": "futsu_gakko_shokasho/grade_4_1920/12_suishiei_no_kaiken/index.md",
+          "book_label": "《普通學校唱歌書》 第四學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+          "raw_title": "水師營の會見"
         }
       ]
     },
@@ -5094,7 +5354,7 @@
     },
     {
       "id": "ikenokoi",
-      "title": "池の鯉／イケノコヒ",
+      "title": "池の鯉／イケノコヒ／池ノ鯉",
       "theme_category": "other",
       "theme_category_label": "其他",
       "entries": [
@@ -5109,6 +5369,12 @@
           "md_file": "shintei_jido_shoka/grade_1_2020.006.0847.0001/1_05_ike_no_koi/index.md",
           "book_label": "《新定兒童唱歌》尋常科第一學年用（2020.006.0847.0001）",
           "raw_title": "イケノコヒ（池中鯉魚）"
+        },
+        {
+          "rel_dir": "futsu_gakko_shokasho/grade_2_1920/08_ike_no_koi",
+          "md_file": "futsu_gakko_shokasho/grade_2_1920/08_ike_no_koi/index.md",
+          "book_label": "《普通學校唱歌書》 第二學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+          "raw_title": "池ノ鯉"
         }
       ]
     },
@@ -6035,6 +6301,56 @@
       "theme_category_label": "儀式與紀念",
       "entries": [
         {
+          "rel_dir": "kogakko_shokashu_1915/3_06_kigensetsu",
+          "md_file": "kogakko_shokashu_1915/3_06_kigensetsu/index.md",
+          "book_label": "《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）",
+          "raw_title": "紀元節"
+        },
+        {
+          "rel_dir": "shoka_kyozai_shu_1923/grade_1_2/31_kigensetsu",
+          "md_file": "shoka_kyozai_shu_1923/grade_1_2/31_kigensetsu/index.md",
+          "book_label": "《新編小公學校唱歌教材集》第一、二學年（大正12年／1923，國臺圖 0725-41）",
+          "raw_title": "紀元節"
+        },
+        {
+          "rel_dir": "shokacho/vol_01/p124_kigensetsu",
+          "md_file": "shokacho/vol_01/p124_kigensetsu/index.md",
+          "book_label": "楊金土手抄《唱歌帖》第 1 冊（2020.006.0843）",
+          "raw_title": "紀元節"
+        },
+        {
+          "rel_dir": "shintei_jido_shoka/grade_1_2020.006.0847.0001/0_04_kigensetsu",
+          "md_file": "shintei_jido_shoka/grade_1_2020.006.0847.0001/0_04_kigensetsu/index.md",
+          "book_label": "《新定兒童唱歌》尋常科第一學年用（2020.006.0847.0001）",
+          "raw_title": "紀元節"
+        },
+        {
+          "rel_dir": "kyoyusho_shoka_1935/0_04_kigensetsu",
+          "md_file": "kyoyusho_shoka_1935/0_04_kigensetsu/index.md",
+          "book_label": "《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）",
+          "raw_title": "紀元節"
+        },
+        {
+          "rel_dir": "futsu_gakko_shokasho/grade_3_1920/03_kigensetsu",
+          "md_file": "futsu_gakko_shokasho/grade_3_1920/03_kigensetsu/index.md",
+          "book_label": "《普通學校唱歌書》 第三學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+          "raw_title": "紀元節"
+        },
+        {
+          "rel_dir": "futsu_gakko_shokasho/grade_4_1920/03_kigensetsu",
+          "md_file": "futsu_gakko_shokasho/grade_4_1920/03_kigensetsu/index.md",
+          "book_label": "《普通學校唱歌書》 第四學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+          "raw_title": "紀元節"
+        }
+      ]
+    },
+    {
+      "id": "kigensetsu",
+      "title": "紀元節",
+      "theme_category": "ritual_and_commemoration",
+      "theme_category_label": "儀式與紀念",
+      "entries": [
+        {
           "rel_dir": "hyojun_shoka_gakushucho/grade_1/16_kigensetsu",
           "md_file": "hyojun_shoka_gakushucho/grade_1/16_kigensetsu/index.md",
           "book_label": "《標準唱歌學習帖》第一學年 兒童用（昭和2年／1927，國臺圖 0729 47）",
@@ -6068,44 +6384,6 @@
           "rel_dir": "hyojun_shoka_gakushucho/grade_6/16_kigensetsu",
           "md_file": "hyojun_shoka_gakushucho/grade_6/16_kigensetsu/index.md",
           "book_label": "《標準唱歌學習帖》第六學年 兒童用（昭和2年／1927，國臺圖 0729 47）",
-          "raw_title": "紀元節"
-        }
-      ]
-    },
-    {
-      "id": "kigensetsu",
-      "title": "紀元節",
-      "theme_category": "ritual_and_commemoration",
-      "theme_category_label": "儀式與紀念",
-      "entries": [
-        {
-          "rel_dir": "kogakko_shokashu_1915/3_06_kigensetsu",
-          "md_file": "kogakko_shokashu_1915/3_06_kigensetsu/index.md",
-          "book_label": "《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）",
-          "raw_title": "紀元節"
-        },
-        {
-          "rel_dir": "shoka_kyozai_shu_1923/grade_1_2/31_kigensetsu",
-          "md_file": "shoka_kyozai_shu_1923/grade_1_2/31_kigensetsu/index.md",
-          "book_label": "《新編小公學校唱歌教材集》第一、二學年（大正12年／1923，國臺圖 0725-41）",
-          "raw_title": "紀元節"
-        },
-        {
-          "rel_dir": "shokacho/vol_01/p124_kigensetsu",
-          "md_file": "shokacho/vol_01/p124_kigensetsu/index.md",
-          "book_label": "楊金土手抄《唱歌帖》第 1 冊（2020.006.0843）",
-          "raw_title": "紀元節"
-        },
-        {
-          "rel_dir": "shintei_jido_shoka/grade_1_2020.006.0847.0001/0_04_kigensetsu",
-          "md_file": "shintei_jido_shoka/grade_1_2020.006.0847.0001/0_04_kigensetsu/index.md",
-          "book_label": "《新定兒童唱歌》尋常科第一學年用（2020.006.0847.0001）",
-          "raw_title": "紀元節"
-        },
-        {
-          "rel_dir": "kyoyusho_shoka_1935/0_04_kigensetsu",
-          "md_file": "kyoyusho_shoka_1935/0_04_kigensetsu/index.md",
-          "book_label": "《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）",
           "raw_title": "紀元節"
         }
       ]
@@ -6172,7 +6450,7 @@
     },
     {
       "id": "takonouta",
-      "title": "紙鳶の歌／紙鳶／たこのうた",
+      "title": "紙鳶の歌／紙鳶／たこのうた／タコ",
       "theme_category": "daily_life_and_play",
       "theme_category_label": "日常生活與遊戲",
       "entries": [
@@ -6193,6 +6471,12 @@
           "md_file": "shintei_jido_shoka/grade_2_2020.006.0847.0002/2_05_tako_no_uta/index.md",
           "book_label": "《新定兒童唱歌》尋常科第二學年用（2020.006.0847.0002）",
           "raw_title": "たこのうた（風箏之歌）"
+        },
+        {
+          "rel_dir": "futsu_gakko_shokasho/grade_1_1920/19_tako",
+          "md_file": "futsu_gakko_shokasho/grade_1_1920/19_tako/index.md",
+          "book_label": "《普通學校唱歌書》 第一學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+          "raw_title": "タコ"
         }
       ]
     },
@@ -6874,7 +7158,7 @@
     },
     {
       "id": "oyanoon",
-      "title": "親の恩",
+      "title": "親の恩／親ノ恩",
       "theme_category": "other",
       "theme_category_label": "其他",
       "entries": [
@@ -6895,6 +7179,12 @@
           "md_file": "kyoyusho_shoka_1935/3_30_oya_no_on/index.md",
           "book_label": "《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）",
           "raw_title": "親の恩"
+        },
+        {
+          "rel_dir": "futsu_gakko_shokasho/grade_1_1920/17_oya_no_on",
+          "md_file": "futsu_gakko_shokasho/grade_1_1920/17_oya_no_on/index.md",
+          "book_label": "《普通學校唱歌書》 第一學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+          "raw_title": "親ノ恩"
         }
       ]
     },
@@ -7248,7 +7538,7 @@
     },
     {
       "id": "kongoseki",
-      "title": "金剛石・水はうつは／金剛石・水は器／金剛石、水は器／金剛石",
+      "title": "金剛石・水はうつは／金剛石・水は器／金剛石、水は器／金剛石／金剛石 水は器",
       "theme_category": "ritual_and_commemoration",
       "theme_category_label": "儀式與紀念",
       "entries": [
@@ -7293,6 +7583,12 @@
           "md_file": "kogakko_shoka/grade_5/1_kongoseki_mizu_wa_utsuwa/index.md",
           "book_label": "《公學校唱歌》第五學年用（昭和13年／1938）",
           "raw_title": "金剛石・水はうつは"
+        },
+        {
+          "rel_dir": "futsu_gakko_shokasho/grade_4_1920/21_kongoseki_mizu_wa_utsuwa",
+          "md_file": "futsu_gakko_shokasho/grade_4_1920/21_kongoseki_mizu_wa_utsuwa/index.md",
+          "book_label": "《普通學校唱歌書》 第四學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+          "raw_title": "金剛石 水は器"
         },
         {
           "rel_dir": "seinen_shokashu_1939/02_kongoseki",
@@ -7350,6 +7646,12 @@
           "rel_dir": "shokacho/vol_02/p100_kaiko_kinenbi",
           "md_file": "shokacho/vol_02/p100_kaiko_kinenbi/index.md",
           "book_label": "楊金土手抄《唱歌帖》第 2 冊・II（2020.006.0843）",
+          "raw_title": "開校記念日"
+        },
+        {
+          "rel_dir": "futsu_gakko_shokasho/grade_4_1920/11_kaiko_kinenbi",
+          "md_file": "futsu_gakko_shokasho/grade_4_1920/11_kaiko_kinenbi/index.md",
+          "book_label": "《普通學校唱歌書》 第四學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
           "raw_title": "開校記念日"
         }
       ]
@@ -7807,6 +8109,12 @@
           "md_file": "kyoyusho_shoka_1935/1_03_hato/index.md",
           "book_label": "《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）",
           "raw_title": "はと"
+        },
+        {
+          "rel_dir": "futsu_gakko_shokasho/grade_1_1920/12_hato",
+          "md_file": "futsu_gakko_shokasho/grade_1_1920/12_hato/index.md",
+          "book_label": "《普通學校唱歌書》 第一學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+          "raw_title": "鳩"
         },
         {
           "rel_dir": "hyojun_shoka_gakushucho/grade_1/01_hato",

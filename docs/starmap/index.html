@@ -709,7 +709,7 @@
       <span>● 一般曲目　✦ 長壽經典　◆ 儀式歌　◌ 未收錄源頭</span>
     </div>
     <div class="legend-hint" id="legend-hint" style="margin-top:4px;padding-top:4px;border-top:none;">
-      <span>北天：日本內地 ／ 南天：臺灣在地</span>
+      <span>北天：日本內地 ／ 中天：朝鮮半島 ／ 南天：臺灣在地</span>
       <span>點選星體或書目看詳情</span>
     </div>
   </div>
@@ -931,7 +931,7 @@
       // Assign gentle Z-depth to each galaxy for parallax separation
       DATA.galaxies.forEach((g, idx) => {
         const wave = ((idx % 3) - 1) * 135;
-        const regionOffset = g.region === "japan" ? -75 : 55;
+        const regionOffset = g.region === "japan" ? -95 : (g.region === "korea" ? 0 : 85);
         g.cz = wave + regionOffset + (hash01(g.id) - 0.5) * 90;
       });
 
@@ -1194,7 +1194,7 @@
       if (hint) {
         hint.innerHTML = mode === "3d"
           ? `<span>左鍵旋轉 · ✥平移/空白鍵拖曳/WASD移動</span><span>滾輪飛入星系</span>`
-          : `<span>北天：日本內地 ／ 南天：臺灣在地</span><span>點選星體或書目看詳情</span>`;
+          : `<span>北天：日本內地 ／ 中天：朝鮮半島 ／ 南天：臺灣在地</span><span>點選星體或書目看詳情</span>`;
       }
       ensureAnimLoop();
     }
@@ -1234,13 +1234,22 @@
           ctx.stroke();
         }
       }
-      const eq1 = project3D(60, 665, 0);
-      const eq2 = project3D(cw - 40, 665, 0);
+      const eq1 = project3D(60, 655, 0);
+      const eq2 = project3D(cw - 40, 655, 0);
       if (eq1 && eq2) {
         ctx.strokeStyle = "rgba(124, 196, 255, 0.18)";
         ctx.beginPath();
         ctx.moveTo(eq1.sx, eq1.sy);
         ctx.lineTo(eq2.sx, eq2.sy);
+        ctx.stroke();
+      }
+      const eq3 = project3D(60, 985, 0);
+      const eq4 = project3D(cw - 40, 985, 0);
+      if (eq3 && eq4) {
+        ctx.strokeStyle = "rgba(110, 231, 183, 0.20)";
+        ctx.beginPath();
+        ctx.moveTo(eq3.sx, eq3.sy);
+        ctx.lineTo(eq4.sx, eq4.sy);
         ctx.stroke();
       }
       ctx.setLineDash([]);
@@ -1261,13 +1270,19 @@
       }
 
       // Hemisphere labels
-      const pN = project3D(110, 642, -60);
-      const pS = project3D(110, 698, 45);
+      const pN = project3D(110, 634, -75);
+      const pK = project3D(110, 686, 0);
+      const pS = project3D(110, 1018, 65);
       ctx.textAlign = "left";
       if (pN) {
         ctx.fillStyle = "rgba(124, 196, 255, 0.48)";
         ctx.font = `600 ${Math.max(10, Math.min(16, 17 * pN.p * 1.5))}px "Hiragino Mincho ProN", serif`;
         ctx.fillText("▲ 北天 · 日本內地書目與童謠集", pN.sx, pN.sy);
+      }
+      if (pK) {
+        ctx.fillStyle = "rgba(110, 231, 183, 0.56)";
+        ctx.font = `600 ${Math.max(10, Math.min(16, 17 * pK.p * 1.5))}px "Hiragino Mincho ProN", serif`;
+        ctx.fillText("◆ 中天 · 朝鮮半島書目", pK.sx, pK.sy);
       }
       if (pS) {
         ctx.fillStyle = "rgba(235, 194, 107, 0.54)";
@@ -1301,6 +1316,9 @@
           if (g.region === "japan") {
             grad.addColorStop(0, `rgba(96, 165, 250, ${haloAlpha})`);
             grad.addColorStop(1, "rgba(96, 165, 250, 0)");
+          } else if (g.region === "korea") {
+            grad.addColorStop(0, `rgba(52, 211, 153, ${haloAlpha * 1.15})`);
+            grad.addColorStop(1, "rgba(52, 211, 153, 0)");
           } else {
             grad.addColorStop(0, `rgba(235, 194, 107, ${haloAlpha})`);
             grad.addColorStop(1, "rgba(235, 194, 107, 0)");
@@ -1653,11 +1671,16 @@
         ctx.lineTo(era.x1, ch - 40);
         ctx.stroke();
       }
-      // Celestial equator separating Japan (North Sky) and Taiwan (South Sky)
+      // Celestial equators separating Japan (North Sky), Korea (Mid Sky), and Taiwan (South Sky)
       ctx.strokeStyle = "rgba(124, 196, 255, 0.16)";
       ctx.beginPath();
-      ctx.moveTo(60, 665);
-      ctx.lineTo(cw - 40, 665);
+      ctx.moveTo(60, 655);
+      ctx.lineTo(cw - 40, 655);
+      ctx.stroke();
+      ctx.strokeStyle = "rgba(110, 231, 183, 0.18)";
+      ctx.beginPath();
+      ctx.moveTo(60, 985);
+      ctx.lineTo(cw - 40, 985);
       ctx.stroke();
       ctx.setLineDash([]);
 
@@ -1677,9 +1700,11 @@
       ctx.textAlign = "left";
       ctx.fillStyle = "rgba(124, 196, 255, 0.48)";
       ctx.font = `600 18px "Hiragino Mincho ProN", serif`;
-      ctx.fillText("▲ 北天 · 日本內地書目與童謠集", 95, 646);
+      ctx.fillText("▲ 北天 · 日本內地書目與童謠集", 95, 636);
+      ctx.fillStyle = "rgba(110, 231, 183, 0.56)";
+      ctx.fillText("◆ 中天 · 朝鮮半島書目", 95, 686);
       ctx.fillStyle = "rgba(235, 194, 107, 0.54)";
-      ctx.fillText("▼ 南天 · 臺灣在地書目與手抄本", 95, 695);
+      ctx.fillText("▼ 南天 · 臺灣在地書目與手抄本", 95, 1016);
       ctx.restore();
 
       const { hasFocus, focusNodes, focusLinks } = getFocusSets();
@@ -1697,6 +1722,9 @@
         if (g.region === "japan") {
           grad.addColorStop(0, `rgba(96, 165, 250, ${haloAlpha})`);
           grad.addColorStop(1, "rgba(96, 165, 250, 0)");
+        } else if (g.region === "korea") {
+          grad.addColorStop(0, `rgba(52, 211, 153, ${haloAlpha * 1.15})`);
+          grad.addColorStop(1, "rgba(52, 211, 153, 0)");
         } else {
           grad.addColorStop(0, `rgba(235, 194, 107, ${haloAlpha})`);
           grad.addColorStop(1, "rgba(235, 194, 107, 0)");
@@ -2103,7 +2131,7 @@
           const isCur = mIdx === n.i;
           html += `
             <li class="tl-item ${isCur ? "current" : ""}" data-node="${mIdx}">
-              <div class="tl-year">${mn.y} 年 · ${mg.region === "japan" ? "日本內地" : "臺灣"}</div>
+              <div class="tl-year">${mn.y} 年 · ${mg.region === "japan" ? "日本內地" : (mg.region === "korea" ? "朝鮮半島" : "臺灣")}</div>
               <div class="tl-book">${escHtml(mg.title)} <a class="tl-link" href="../${encodeURI(mn.id)}/" target="_blank" rel="noopener" onclick="event.stopPropagation()">樂譜 ↗</a></div>
               <div class="tl-sub">${escHtml(mn.t)}（${escHtml(mn.v)}）</div>
             </li>
@@ -2233,7 +2261,7 @@
       let html = `
         <div class="badges">
           <span class="badge">${g.yearLabel}</span>
-          <span class="badge">${g.region === "japan" ? "日本內地書目" : "臺灣在地書目"}</span>
+          <span class="badge">${g.region === "japan" ? "日本內地書目" : (g.region === "korea" ? "朝鮮半島書目" : "臺灣在地書目")}</span>
           <span class="badge gold">${galNodes.length} 首（${linked.length} 首跨書目）</span>
         </div>
         <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:10px 0 12px;">

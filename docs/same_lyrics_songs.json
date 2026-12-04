@@ -1,6 +1,6 @@
 {
-  "total_corpus_songs": 1984,
-  "same_lyrics_different_melody_group_count": 31,
+  "total_corpus_songs": 2086,
+  "same_lyrics_different_melody_group_count": 33,
   "groups": [
     {
       "lyrics": "あさかぜさつとふいてきておおはたひらひらこはたひらひろうんどうかいがいまはじまつたあかほうしろぼうみどりのぼうしならぶせいとはけんきにみちてかけだすあしなみいさ",
@@ -108,7 +108,7 @@
       ],
       "versions": [
         {
-          "id": "jinjo_shogaku_shoka/grade_2_4102/12_fujisan",
+          "id": "futsu_gakko_shokasho/grade_2_1920/18_fujisan",
           "year": 1911,
           "occurrences": [
             {
@@ -124,6 +124,13 @@
               "book_label": "《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）",
               "raw_title": "富士山",
               "year": 1915
+            },
+            {
+              "rel_dir": "futsu_gakko_shokasho/grade_2_1920/18_fujisan",
+              "md_file": "futsu_gakko_shokasho/grade_2_1920/18_fujisan/index.md",
+              "book_label": "《普通學校唱歌書》 第二學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+              "raw_title": "富士山",
+              "year": 1920
             },
             {
               "rel_dir": "shoka_kyozai_shu_1923/grade_3_4/07_fujisan",
@@ -288,7 +295,7 @@
       ],
       "versions": [
         {
-          "id": "jinjo_shogaku_shoka/grade_3_4079/6_kisha",
+          "id": "futsu_gakko_shokasho/grade_2_1920/15_kisha",
           "year": 1912,
           "occurrences": [
             {
@@ -304,6 +311,13 @@
               "book_label": "《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）",
               "raw_title": "汽車",
               "year": 1915
+            },
+            {
+              "rel_dir": "futsu_gakko_shokasho/grade_2_1920/15_kisha",
+              "md_file": "futsu_gakko_shokasho/grade_2_1920/15_kisha/index.md",
+              "book_label": "《普通學校唱歌書》 第二學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+              "raw_title": "汽車",
+              "year": 1920
             },
             {
               "rel_dir": "shoka_kyozai_shu_1923/grade_3_4/08_kisha",
@@ -482,13 +496,13 @@
       ]
     },
     {
-      "lyrics": "きょうのよきひはおおきみのうまれたまひしよきひなりひかりあまねききみがよおいはへもろびともろともに",
+      "lyrics": "きょうのよきひはおうぎみのうまれたまいしよきひなりひかりあまねききみがよおいわえもろびともろともに",
       "titles": [
         "天長節"
       ],
       "versions": [
         {
-          "id": "kogakko_shokashu_1915/2_01_tenchosetsu",
+          "id": "futsu_gakko_shokasho/grade_2_1920/02_tenchosetsu",
           "year": 1915,
           "occurrences": [
             {
@@ -497,6 +511,27 @@
               "book_label": "《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）",
               "raw_title": "天長節",
               "year": 1915
+            },
+            {
+              "rel_dir": "futsu_gakko_shokasho/grade_3_1920/04_tenchosetsu",
+              "md_file": "futsu_gakko_shokasho/grade_3_1920/04_tenchosetsu/index.md",
+              "book_label": "《普通學校唱歌書》 第三學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+              "raw_title": "天長節",
+              "year": 1920
+            },
+            {
+              "rel_dir": "futsu_gakko_shokasho/grade_2_1920/02_tenchosetsu",
+              "md_file": "futsu_gakko_shokasho/grade_2_1920/02_tenchosetsu/index.md",
+              "book_label": "《普通學校唱歌書》 第二學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+              "raw_title": "天長節",
+              "year": 1920
+            },
+            {
+              "rel_dir": "futsu_gakko_shokasho/grade_4_1920/04_tenchosetsu",
+              "md_file": "futsu_gakko_shokasho/grade_4_1920/04_tenchosetsu/index.md",
+              "book_label": "《普通學校唱歌書》 第四學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+              "raw_title": "天長節",
+              "year": 1920
             },
             {
               "rel_dir": "shoka_kyozai_shu_1923/grade_3_4/03_tenchosetsu",
@@ -759,6 +794,40 @@
               "book_label": "《小學唱歌》巻六（明治26年／1893）",
               "raw_title": "歲暮歌",
               "year": 1892
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lyrics": "さぎりきゆるみなとえのふねにしろしあさのしもただみずとりのこえはしていまださめずきしのいへ",
+      "titles": [
+        "冬景色"
+      ],
+      "versions": [
+        {
+          "id": "jinjo_shogaku_shoka/grade_5_4100/13_fuyugeshiki",
+          "year": 1913,
+          "occurrences": [
+            {
+              "rel_dir": "jinjo_shogaku_shoka/grade_5_4100/13_fuyugeshiki",
+              "md_file": "jinjo_shogaku_shoka/grade_5_4100/13_fuyugeshiki/index.md",
+              "book_label": "文部省《尋常小學唱歌》第五學年用（大正2年／1913）",
+              "raw_title": "冬景色",
+              "year": 1913
+            }
+          ]
+        },
+        {
+          "id": "futsu_gakko_shokasho/grade_4_1920/20_fuyugeshiki",
+          "year": 1920,
+          "occurrences": [
+            {
+              "rel_dir": "futsu_gakko_shokasho/grade_4_1920/20_fuyugeshiki",
+              "md_file": "futsu_gakko_shokasho/grade_4_1920/20_fuyugeshiki/index.md",
+              "book_label": "《普通學校唱歌書》 第四學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+              "raw_title": "冬景色",
+              "year": 1920
             }
           ]
         }
@@ -1085,6 +1154,40 @@
       ]
     },
     {
+      "lyrics": "ひたいにあせしてはたらくもこころおくだきていそしむもおなじくみくにのためにしてひとのみちなりつとめなり",
+      "titles": [
+        "つとめてやまず"
+      ],
+      "versions": [
+        {
+          "id": "jinjo_shogaku_shoka/grade_4_4080/19_tsutomete_yamazu",
+          "year": 1912,
+          "occurrences": [
+            {
+              "rel_dir": "jinjo_shogaku_shoka/grade_4_4080/19_tsutomete_yamazu",
+              "md_file": "jinjo_shogaku_shoka/grade_4_4080/19_tsutomete_yamazu/index.md",
+              "book_label": "文部省《尋常小學唱歌》第四學年用（大正元年／1912）",
+              "raw_title": "つとめてやまず",
+              "year": 1912
+            }
+          ]
+        },
+        {
+          "id": "futsu_gakko_shokasho/grade_4_1920/14_tsutomete_yamazu",
+          "year": 1920,
+          "occurrences": [
+            {
+              "rel_dir": "futsu_gakko_shokasho/grade_4_1920/14_tsutomete_yamazu",
+              "md_file": "futsu_gakko_shokasho/grade_4_1920/14_tsutomete_yamazu/index.md",
+              "book_label": "《普通學校唱歌書》 第四學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+              "raw_title": "つとめてやまず",
+              "year": 1920
+            }
+          ]
+        }
+      ]
+    },
+    {
       "lyrics": "ひとひのあせおゆあみにながしゆうがほだなのしたかげしめておやこはらからひとつむしろにこころおおかぬむつびがたりむつびがたりたのしや",
       "titles": [
         "納涼"
@@ -1166,7 +1269,7 @@
       ],
       "versions": [
         {
-          "id": "jinjo_shogaku_shoka/grade_2_4102/7_ame",
+          "id": "futsu_gakko_shokasho/grade_2_1920/12_ame",
           "year": 1911,
           "occurrences": [
             {
@@ -1175,6 +1278,13 @@
               "book_label": "文部省《尋常小學唱歌》第二學年用（明治44年／1911）",
               "raw_title": "雨",
               "year": 1911
+            },
+            {
+              "rel_dir": "futsu_gakko_shokasho/grade_2_1920/12_ame",
+              "md_file": "futsu_gakko_shokasho/grade_2_1920/12_ame/index.md",
+              "book_label": "《普通學校唱歌書》 第二學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+              "raw_title": "雨",
+              "year": 1920
             },
             {
               "rel_dir": "shoka_kyozai_shu_1923/grade_1_2/44_ame",

@@ -244,7 +244,7 @@ GHOST_SOURCES: list[dict] = [
         "year_label": "1924–1926",
         "region": "taiwan",
         "cx": 1680,
-        "cy": 1620,
+        "cy": 1940,
         "note": "1920 年代大稻埕蓬萊公學校自編歌集，原刊目前散佚，賴老松公學校楊金土於 1927 年抄錄於《唱歌帖》第 7、8 冊方得重建 45+3 首目次（含陳英聲〈牛よ牛よ〉1927 修訂版與郭水返〈水グルマ〉）。",
         "url": "../shokacho/horai_shokashu/",
         "header_re": r"蓬萊唱歌集|horai_shokashu",
@@ -252,8 +252,9 @@ GHOST_SOURCES: list[dict] = [
     },
 ]
 
-# Hand-tuned galaxy coordinates (canvas: 3400 x 1800) so eras flow cleanly left->right
-# without overlapping galaxies. North Sky (y < 760) = Japan mainland; South Sky (y > 840) = Taiwan.
+# Hand-tuned galaxy coordinates (canvas: 3400 x 2140) so eras flow cleanly left->right
+# without overlapping galaxies.
+# North Sky (y < 655) = Japan mainland; Mid Sky (655 < y < 985) = Korean Peninsula; South Sky (y > 985) = Taiwan.
 GALAXY_CONFIG: dict[str, dict] = {
     # --- North Sky: Japan Mainland ---
     "izawa_shogaku_shoka": {
@@ -296,6 +297,15 @@ GALAXY_CONFIG: dict[str, dict] = {
         "cx": 2450,
         "cy": 380,
     },
+    # --- Mid Sky: Korean Peninsula ---
+    "futsu_gakko_shokasho": {
+        "short": "普通學校唱歌書（朝鮮）",
+        "year": 1920,
+        "year_label": "1920",
+        "region": "korea",
+        "cx": 1480,
+        "cy": 820,
+    },
     # --- South Sky: Taiwan ---
     "taiwan_shuyu_shoka": {
         "short": "臺灣周遊唱歌",
@@ -303,7 +313,7 @@ GALAXY_CONFIG: dict[str, dict] = {
         "year_label": "1910",
         "region": "taiwan",
         "cx": 860,
-        "cy": 1030,
+        "cy": 1350,
     },
     "kogakko_shokashu_1915": {
         "short": "公學校唱歌集",
@@ -311,7 +321,7 @@ GALAXY_CONFIG: dict[str, dict] = {
         "year_label": "1915",
         "region": "taiwan",
         "cx": 1180,
-        "cy": 1220,
+        "cy": 1540,
     },
     "banjin_no_ongaku": {
         "short": "蕃人ノ音樂",
@@ -319,7 +329,7 @@ GALAXY_CONFIG: dict[str, dict] = {
         "year_label": "1922–1925",
         "region": "taiwan",
         "cx": 1460,
-        "cy": 1540,
+        "cy": 1860,
     },
     "shoka_kyozai_shu_1923": {
         "short": "新編唱歌教材集",
@@ -327,7 +337,7 @@ GALAXY_CONFIG: dict[str, dict] = {
         "year_label": "1923",
         "region": "taiwan",
         "cx": 1550,
-        "cy": 1030,
+        "cy": 1350,
     },
     "shokacho": {
         "short": "楊金土手抄唱歌帖",
@@ -335,7 +345,7 @@ GALAXY_CONFIG: dict[str, dict] = {
         "year_label": "1923–1927",
         "region": "taiwan",
         "cx": 1880,
-        "cy": 1390,
+        "cy": 1710,
     },
     "hyojun_shoka_gakushucho": {
         "short": "標準唱歌學習帖",
@@ -343,7 +353,7 @@ GALAXY_CONFIG: dict[str, dict] = {
         "year_label": "1927",
         "region": "taiwan",
         "cx": 1990,
-        "cy": 960,
+        "cy": 1280,
     },
     "taiwan_no_uta": {
         "short": "臺灣の歌",
@@ -351,7 +361,7 @@ GALAXY_CONFIG: dict[str, dict] = {
         "year_label": "1929",
         "region": "taiwan",
         "cx": 2200,
-        "cy": 790,
+        "cy": 1110,
     },
     "taiwan_no_uta_1930": {
         "short": "臺灣の歌 審査員作曲",
@@ -359,7 +369,7 @@ GALAXY_CONFIG: dict[str, dict] = {
         "year_label": "1930",
         "region": "taiwan",
         "cx": 2360,
-        "cy": 770,
+        "cy": 1090,
     },
     "taiwan_seinen_ka_1930": {
         "short": "新作臺灣青年歌",
@@ -367,7 +377,7 @@ GALAXY_CONFIG: dict[str, dict] = {
         "year_label": "1930",
         "region": "taiwan",
         "cx": 2490,
-        "cy": 840,
+        "cy": 1160,
     },
     "shintei_jido_shoka": {
         "short": "新定兒童唱歌",
@@ -375,7 +385,7 @@ GALAXY_CONFIG: dict[str, dict] = {
         "year_label": "1930",
         "region": "taiwan",
         "cx": 2340,
-        "cy": 1220,
+        "cy": 1540,
     },
     "kogakko_shoka": {
         "short": "公學校唱歌",
@@ -383,7 +393,7 @@ GALAXY_CONFIG: dict[str, dict] = {
         "year_label": "1934–1942",
         "region": "taiwan",
         "cx": 2740,
-        "cy": 1020,
+        "cy": 1340,
     },
     "kyoyusho_shoka_1935": {
         "short": "教育所用唱歌教材集",
@@ -391,7 +401,7 @@ GALAXY_CONFIG: dict[str, dict] = {
         "year_label": "1935",
         "region": "taiwan",
         "cx": 2770,
-        "cy": 1450,
+        "cy": 1770,
     },
     "taiwan_banzoku_no_uta_1935": {
         "short": "台灣蕃族の歌",
@@ -399,7 +409,7 @@ GALAXY_CONFIG: dict[str, dict] = {
         "year_label": "1935",
         "region": "taiwan",
         "cx": 2440,
-        "cy": 1620,
+        "cy": 1940,
     },
     "kayocho_taiwan_angya": {
         "short": "歌謠調臺灣行腳",
@@ -407,7 +417,7 @@ GALAXY_CONFIG: dict[str, dict] = {
         "year_label": "1938",
         "region": "taiwan",
         "cx": 3020,
-        "cy": 810,
+        "cy": 1130,
     },
     "seinen_shokashu_1939": {
         "short": "青年唱歌集",
@@ -415,7 +425,7 @@ GALAXY_CONFIG: dict[str, dict] = {
         "year_label": "1939",
         "region": "taiwan",
         "cx": 3130,
-        "cy": 1150,
+        "cy": 1470,
     },
     "taihoku_koko_kashu_1940": {
         "short": "臺北高等學校歌曲集",
@@ -423,7 +433,7 @@ GALAXY_CONFIG: dict[str, dict] = {
         "year_label": "1940",
         "region": "taiwan",
         "cx": 3100,
-        "cy": 1520,
+        "cy": 1840,
     },
     "utanohon": {
         "short": "うたのほん（下卷）",
@@ -431,7 +441,7 @@ GALAXY_CONFIG: dict[str, dict] = {
         "year_label": "1943",
         "region": "taiwan",
         "cx": 3270,
-        "cy": 910,
+        "cy": 1230,
     },
     "koka": {
         "short": "校歌",
@@ -439,15 +449,7 @@ GALAXY_CONFIG: dict[str, dict] = {
         "year_label": "1923–",
         "region": "taiwan",
         "cx": 1820,
-        "cy": 1560,
-    },
-    "futsu_gakko_shokasho": {
-        "short": "普通學校唱歌書（朝鮮）",
-        "year": 1920,
-        "year_label": "1920",
-        "region": "japan",
-        "cx": 1460,
-        "cy": 430,
+        "cy": 1880,
     },
 }
 
@@ -781,18 +783,47 @@ def main() -> None:
                 nodes[idx]["span"] = span
                 nodes[idx]["cnt"] = len(cols)
 
-            # Chain consecutive occurrences chronologically
-            for a, b in zip(member_idxs, member_idxs[1:]):
+            # Branching colonial lineage:
+            # Japan mainland feeds Taiwan and Korea independently; never chain Taiwan <-> Korea directly.
+            jp_idxs = [i for i in member_idxs if GALAXY_CONFIG[nodes[i]["c"]]["region"] == "japan"]
+            tw_idxs = [i for i in member_idxs if GALAXY_CONFIG[nodes[i]["c"]]["region"] == "taiwan"]
+            kr_idxs = [i for i in member_idxs if GALAXY_CONFIG[nodes[i]["c"]]["region"] == "korea"]
+
+            def _chain(seq: list[int]) -> None:
+                for a, b in zip(seq, seq[1:]):
+                    links.append(
+                        {
+                            "s": a,
+                            "t": b,
+                            "k": "dup",
+                            "g": gid,
+                            "span": span,
+                            "cols": len(cols),
+                        }
+                    )
+
+            def _attach_from_japan(branch: list[int]) -> None:
+                if not jp_idxs or not branch:
+                    return
+                first_y = nodes[branch[0]]["y"]
+                earlier_jp = [i for i in jp_idxs if nodes[i]["y"] <= first_y]
+                src = earlier_jp[-1] if earlier_jp else jp_idxs[0]
                 links.append(
                     {
-                        "s": a,
-                        "t": b,
+                        "s": src,
+                        "t": branch[0],
                         "k": "dup",
                         "g": gid,
                         "span": span,
                         "cols": len(cols),
                     }
                 )
+
+            _chain(jp_idxs)
+            _chain(tw_idxs)
+            _chain(kr_idxs)
+            _attach_from_japan(tw_idxs)
+            _attach_from_japan(kr_idxs)
 
     # 4. Add same_melody (換詞續命) and same_lyrics (重新譜曲) links
     def add_variant_links(json_filename: str, link_kind: str) -> None:
@@ -817,9 +848,13 @@ def main() -> None:
             reps.sort(key=lambda idx: (nodes[idx]["y"], idx))
             years = [nodes[idx]["y"] for idx in reps]
             span = max(years) - min(years)
-            for a, b in zip(reps, reps[1:]):
+            jp_reps = [i for i in reps if GALAXY_CONFIG[nodes[i]["c"]]["region"] == "japan"]
+            tw_reps = [i for i in reps if GALAXY_CONFIG[nodes[i]["c"]]["region"] == "taiwan"]
+            kr_reps = [i for i in reps if GALAXY_CONFIG[nodes[i]["c"]]["region"] == "korea"]
+
+            def _add_vlink(a: int, b: int) -> None:
                 if a == b:
-                    continue
+                    return
                 links.append(
                     {
                         "s": a,
@@ -830,6 +865,15 @@ def main() -> None:
                         "cols": len(reps),
                     }
                 )
+
+            for seq in (jp_reps, tw_reps, kr_reps):
+                for a, b in zip(seq, seq[1:]):
+                    _add_vlink(a, b)
+            for branch in (tw_reps, kr_reps):
+                if jp_reps and branch:
+                    earlier_jp = [i for i in jp_reps if nodes[i]["y"] <= nodes[branch[0]]["y"]]
+                    src = earlier_jp[-1] if earlier_jp else jp_reps[0]
+                    _add_vlink(src, branch[0])
 
     add_variant_links("same_melody_songs.json", "mel")
     add_variant_links("same_lyrics_songs.json", "lyr")
@@ -904,7 +948,7 @@ def main() -> None:
     long_lived_40 = [g for g in non_cer_groups if g["span"] >= 40]
 
     output = {
-        "canvas": {"width": 3400, "height": 1800},
+        "canvas": {"width": 3400, "height": 2140},
         "eras": [
             {"label": "明治期", "years": "1892–1911", "x1": 80, "x2": 1030},
             {"label": "大正期", "years": "1912–1926", "x1": 1030, "x2": 1950},

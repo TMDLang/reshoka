@@ -1,6 +1,6 @@
 {
-  "total_corpus_songs": 1984,
-  "same_melody_different_lyrics_group_count": 16,
+  "total_corpus_songs": 2086,
+  "same_melody_different_lyrics_group_count": 26,
   "groups": [
     {
       "versions": [
@@ -22,8 +22,8 @@
           ]
         },
         {
-          "id": "jinjo_shogaku_shoka/grade_3_4079/20_kazoeuta",
-          "lyrics": "ひとつとやひとびとちゆうぎおだいいちにだいいちにあふげやたかききみのおんくにのおん",
+          "id": "futsu_gakko_shokasho/grade_4_1920/15_kazoe_uta",
+          "lyrics": "ひとつとやひとびとちゅうぎおだいいちにだいいちにあふげやたかききみのおんくにのおん",
           "titles": [
             "かぞへ歌",
             "數へ歌"
@@ -45,6 +45,13 @@
               "year": 1915
             },
             {
+              "rel_dir": "futsu_gakko_shokasho/grade_4_1920/15_kazoe_uta",
+              "md_file": "futsu_gakko_shokasho/grade_4_1920/15_kazoe_uta/index.md",
+              "book_label": "《普通學校唱歌書》 第四學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+              "raw_title": "かぞへ歌",
+              "year": 1920
+            },
+            {
               "rel_dir": "shoka_kyozai_shu_1923/grade_3_4/33_kazoeuta",
               "md_file": "shoka_kyozai_shu_1923/grade_3_4/33_kazoeuta/index.md",
               "book_label": "《新編小公學校唱歌教材集》第三、四學年（大正12年／1923，國臺圖 0725-41）",
@@ -62,6 +69,45 @@
         }
       ],
       "id": "001_17_kazoeuta"
+    },
+    {
+      "versions": [
+        {
+          "id": "izawa_shogaku_shoka/kan_1_855321/3_kari",
+          "lyrics": "かりかりわたれおおきなかりはさきちひさなかりはあとなかよかたれ",
+          "titles": [
+            "かり"
+          ],
+          "year": 1892,
+          "occurrences": [
+            {
+              "rel_dir": "izawa_shogaku_shoka/kan_1_855321/3_kari",
+              "md_file": "izawa_shogaku_shoka/kan_1_855321/3_kari/index.md",
+              "book_label": "《小學唱歌》巻一（明治25年／1892）",
+              "raw_title": "かり",
+              "year": 1892
+            }
+          ]
+        },
+        {
+          "id": "futsu_gakko_shokasho/grade_1_1920/13_gan",
+          "lyrics": "がんがんわたれおうきながんはさきにちいさながんはあとになかよかたれ",
+          "titles": [
+            "雁"
+          ],
+          "year": 1920,
+          "occurrences": [
+            {
+              "rel_dir": "futsu_gakko_shokasho/grade_1_1920/13_gan",
+              "md_file": "futsu_gakko_shokasho/grade_1_1920/13_gan/index.md",
+              "book_label": "《普通學校唱歌書》 第一學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+              "raw_title": "雁",
+              "year": 1920
+            }
+          ]
+        }
+      ],
+      "id": "002_3_kari"
     },
     {
       "versions": [
@@ -100,7 +146,7 @@
           ]
         }
       ],
-      "id": "002_11_yasukuni_jinja"
+      "id": "003_11_yasukuni_jinja"
     },
     {
       "versions": [
@@ -139,7 +185,7 @@
           ]
         }
       ],
-      "id": "003_16_santo"
+      "id": "004_16_santo"
     },
     {
       "versions": [
@@ -193,52 +239,13 @@
           ]
         }
       ],
-      "id": "004_14_kiku_no_hana"
+      "id": "005_14_kiku_no_hana"
     },
     {
       "versions": [
         {
-          "id": "jinjo_shogaku_shoka/grade_6_4078/19_sotsugyo_no_uta",
-          "lyrics": "うれしゅうれしようれしやなひとのこどものおしなべちょうむおみくにのおきてなるまなびのみちのむとせおばおへしきょうこそうれしけれやなぎさくらのはるにほふにしきおそ",
-          "titles": [
-            "卒業の歌"
-          ],
-          "year": 1914,
-          "occurrences": [
-            {
-              "rel_dir": "jinjo_shogaku_shoka/grade_6_4078/19_sotsugyo_no_uta",
-              "md_file": "jinjo_shogaku_shoka/grade_6_4078/19_sotsugyo_no_uta/index.md",
-              "book_label": "文部省《尋常小學唱歌》第六學年用（大正3年／1914）",
-              "raw_title": "卒業の歌",
-              "year": 1914
-            }
-          ]
-        },
-        {
-          "id": "kogakko_shokashu_1915/6_09_sotsugyo_no_uta",
-          "lyrics": "うれしゅうれしようれしやないろはのいおもわきまへぬみのいつしかにつみえたるにしもひがしもしらざりしみのいつしかにわけえたるよのひとなみのもじのかずよのひとなみの",
-          "titles": [
-            "卒業の歌"
-          ],
-          "year": 1915,
-          "occurrences": [
-            {
-              "rel_dir": "kogakko_shokashu_1915/6_09_sotsugyo_no_uta",
-              "md_file": "kogakko_shokashu_1915/6_09_sotsugyo_no_uta/index.md",
-              "book_label": "《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）",
-              "raw_title": "卒業の歌",
-              "year": 1915
-            }
-          ]
-        }
-      ],
-      "id": "005_19_sotsugyo_no_uta"
-    },
-    {
-      "versions": [
-        {
-          "id": "jinjo_shogaku_shoka/grade_6_4078/1_meiji_tenno_gyosei",
-          "lyrics": "ものまなぶみちにたつこよおこたりにまされるあだはなしとしらなむ",
+          "id": "futsu_gakko_shokasho/grade_4_1920/07_meiji_tenno_gyosei",
+          "lyrics": "ものまなぶみちにたつこよおこたりにまされるあたはなしとしらなん",
           "titles": [
             "明治天皇御製"
           ],
@@ -250,6 +257,13 @@
               "book_label": "文部省《尋常小學唱歌》第六學年用（大正3年／1914）",
               "raw_title": "明治天皇御製",
               "year": 1914
+            },
+            {
+              "rel_dir": "futsu_gakko_shokasho/grade_4_1920/07_meiji_tenno_gyosei",
+              "md_file": "futsu_gakko_shokasho/grade_4_1920/07_meiji_tenno_gyosei/index.md",
+              "book_label": "《普通學校唱歌書》 第四學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+              "raw_title": "明治天皇御製",
+              "year": 1920
             },
             {
               "rel_dir": "shintei_jido_shoka/grade_6_2020.006.0847.0006/2_10_meiji_tenno_gyosei",
@@ -296,6 +310,516 @@
         }
       ],
       "id": "006_1_meiji_tenno_gyosei"
+    },
+    {
+      "versions": [
+        {
+          "id": "jinjo_shogaku_shoka/grade_6_4078/19_sotsugyo_no_uta",
+          "lyrics": "うれしゅうれしようれしやなひとのこどものおしなべちょうむおみくにのおきてなるまなびのみちのむとせおばおへしきょうこそうれしけれやなぎさくらのはるにほふにしきおそ",
+          "titles": [
+            "卒業の歌"
+          ],
+          "year": 1914,
+          "occurrences": [
+            {
+              "rel_dir": "jinjo_shogaku_shoka/grade_6_4078/19_sotsugyo_no_uta",
+              "md_file": "jinjo_shogaku_shoka/grade_6_4078/19_sotsugyo_no_uta/index.md",
+              "book_label": "文部省《尋常小學唱歌》第六學年用（大正3年／1914）",
+              "raw_title": "卒業の歌",
+              "year": 1914
+            }
+          ]
+        },
+        {
+          "id": "kogakko_shokashu_1915/6_09_sotsugyo_no_uta",
+          "lyrics": "うれしゅうれしようれしやないろはのいおもわきまへぬみのいつしかにつみえたるにしもひがしもしらざりしみのいつしかにわけえたるよのひとなみのもじのかずよのひとなみの",
+          "titles": [
+            "卒業の歌"
+          ],
+          "year": 1915,
+          "occurrences": [
+            {
+              "rel_dir": "kogakko_shokashu_1915/6_09_sotsugyo_no_uta",
+              "md_file": "kogakko_shokashu_1915/6_09_sotsugyo_no_uta/index.md",
+              "book_label": "《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）",
+              "raw_title": "卒業の歌",
+              "year": 1915
+            }
+          ]
+        }
+      ],
+      "id": "007_19_sotsugyo_no_uta"
+    },
+    {
+      "versions": [
+        {
+          "id": "kogakko_shokashu_1915/1_03_nawatobi",
+          "lyrics": "あぎさんおいであじんさんおいでこれからいっしょになわとびしませういっぺんにへんさんべんしへんなんどとんでもかからずに",
+          "titles": [
+            "なはとび",
+            "繩飛び"
+          ],
+          "year": 1915,
+          "occurrences": [
+            {
+              "rel_dir": "kogakko_shokashu_1915/1_03_nawatobi",
+              "md_file": "kogakko_shokashu_1915/1_03_nawatobi/index.md",
+              "book_label": "《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）",
+              "raw_title": "なはとび",
+              "year": 1915
+            },
+            {
+              "rel_dir": "shoka_kyozai_shu_1923/grade_1_2/08_nawatobi",
+              "md_file": "shoka_kyozai_shu_1923/grade_1_2/08_nawatobi/index.md",
+              "book_label": "《新編小公學校唱歌教材集》第一、二學年（大正12年／1923，國臺圖 0725-41）",
+              "raw_title": "繩飛び",
+              "year": 1923
+            }
+          ]
+        },
+        {
+          "id": "futsu_gakko_shokasho/grade_1_1920/11_tomodachi",
+          "lyrics": "いつもさそってがっこうにいってておひきあっていっしょにかえるいくもうれしくかえるもたのしがっこうともだちいちばんだいじ",
+          "titles": [
+            "トモダチ"
+          ],
+          "year": 1920,
+          "occurrences": [
+            {
+              "rel_dir": "futsu_gakko_shokasho/grade_1_1920/11_tomodachi",
+              "md_file": "futsu_gakko_shokasho/grade_1_1920/11_tomodachi/index.md",
+              "book_label": "《普通學校唱歌書》 第一學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+              "raw_title": "トモダチ",
+              "year": 1920
+            }
+          ]
+        }
+      ],
+      "id": "008_1_03_nawatobi"
+    },
+    {
+      "versions": [
+        {
+          "id": "kogakko_shokashu_1915/3_06_kigensetsu",
+          "lyrics": "くもにそびゆるたかちほのたかねおろしにくさもきもなびきふしけんおおみよおあふぐきょうこそたのしけれ",
+          "titles": [
+            "紀元節"
+          ],
+          "year": 1915,
+          "occurrences": [
+            {
+              "rel_dir": "kogakko_shokashu_1915/3_06_kigensetsu",
+              "md_file": "kogakko_shokashu_1915/3_06_kigensetsu/index.md",
+              "book_label": "《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）",
+              "raw_title": "紀元節",
+              "year": 1915
+            },
+            {
+              "rel_dir": "shoka_kyozai_shu_1923/grade_1_2/31_kigensetsu",
+              "md_file": "shoka_kyozai_shu_1923/grade_1_2/31_kigensetsu/index.md",
+              "book_label": "《新編小公學校唱歌教材集》第一、二學年（大正12年／1923，國臺圖 0725-41）",
+              "raw_title": "紀元節",
+              "year": 1923
+            },
+            {
+              "rel_dir": "shokacho/vol_01/p124_kigensetsu",
+              "md_file": "shokacho/vol_01/p124_kigensetsu/index.md",
+              "book_label": "楊金土手抄《唱歌帖》第 1 冊（2020.006.0843）",
+              "raw_title": "紀元節",
+              "year": 1923
+            },
+            {
+              "rel_dir": "shintei_jido_shoka/grade_1_2020.006.0847.0001/0_04_kigensetsu",
+              "md_file": "shintei_jido_shoka/grade_1_2020.006.0847.0001/0_04_kigensetsu/index.md",
+              "book_label": "《新定兒童唱歌》尋常科第一學年用（2020.006.0847.0001）",
+              "raw_title": "紀元節",
+              "year": 1934
+            },
+            {
+              "rel_dir": "kyoyusho_shoka_1935/0_04_kigensetsu",
+              "md_file": "kyoyusho_shoka_1935/0_04_kigensetsu/index.md",
+              "book_label": "《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）",
+              "raw_title": "紀元節",
+              "year": 1935
+            }
+          ]
+        },
+        {
+          "id": "futsu_gakko_shokasho/grade_3_1920/03_kigensetsu",
+          "lyrics": "ちよにやちよにゆるぎなきくにのみはしらたてまししたかきみいつおあおぎつついわえもろびときょうのひお",
+          "titles": [
+            "紀元節"
+          ],
+          "year": 1920,
+          "occurrences": [
+            {
+              "rel_dir": "futsu_gakko_shokasho/grade_3_1920/03_kigensetsu",
+              "md_file": "futsu_gakko_shokasho/grade_3_1920/03_kigensetsu/index.md",
+              "book_label": "《普通學校唱歌書》 第三學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+              "raw_title": "紀元節",
+              "year": 1920
+            },
+            {
+              "rel_dir": "futsu_gakko_shokasho/grade_4_1920/03_kigensetsu",
+              "md_file": "futsu_gakko_shokasho/grade_4_1920/03_kigensetsu/index.md",
+              "book_label": "《普通學校唱歌書》 第四學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+              "raw_title": "紀元節",
+              "year": 1920
+            }
+          ]
+        }
+      ],
+      "id": "009_3_06_kigensetsu"
+    },
+    {
+      "versions": [
+        {
+          "id": "futsu_gakko_shokasho/grade_1_1920/10_gakko",
+          "lyrics": "がっこうよいとこよいせんせいによいことたくさんおしえてもろうほんおよんだりてならいしたりまいにちまいにちよいことなろう",
+          "titles": [
+            "ガッコウ"
+          ],
+          "year": 1920,
+          "occurrences": [
+            {
+              "rel_dir": "futsu_gakko_shokasho/grade_1_1920/10_gakko",
+              "md_file": "futsu_gakko_shokasho/grade_1_1920/10_gakko/index.md",
+              "book_label": "《普通學校唱歌書》 第一學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+              "raw_title": "ガッコウ",
+              "year": 1920
+            }
+          ]
+        },
+        {
+          "id": "shintei_jido_shoka/grade_1_2020.006.0847.0001/4_01_gakko",
+          "lyrics": "わたしのがくこうよいがくこうよきょうじょうひろいにはひろいかけずやごほんやいろいろなめずらしいものたくさんあつて",
+          "titles": [
+            "ガクカウ"
+          ],
+          "year": 1934,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jido_shoka/grade_1_2020.006.0847.0001/4_01_gakko",
+              "md_file": "shintei_jido_shoka/grade_1_2020.006.0847.0001/4_01_gakko/index.md",
+              "book_label": "《新定兒童唱歌》尋常科第一學年用（2020.006.0847.0001）",
+              "raw_title": "ガクカウ（學校）",
+              "year": 1934
+            }
+          ]
+        }
+      ],
+      "id": "010_10_gakko"
+    },
+    {
+      "versions": [
+        {
+          "id": "futsu_gakko_shokasho/grade_2_1920/19_botandai",
+          "lyrics": "のぼれのぼれあかつちやまにここはなだかきぼたんだいだいどうこうはひろびろながれとんでいきたいりょうらとう",
+          "titles": [
+            "牡丹臺"
+          ],
+          "year": 1920,
+          "occurrences": [
+            {
+              "rel_dir": "futsu_gakko_shokasho/grade_2_1920/19_botandai",
+              "md_file": "futsu_gakko_shokasho/grade_2_1920/19_botandai/index.md",
+              "book_label": "《普通學校唱歌書》 第二學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+              "raw_title": "牡丹臺",
+              "year": 1920
+            }
+          ]
+        },
+        {
+          "id": "kyoyusho_shoka_1935/5_07_kyuyu",
+          "lyrics": "ふたたびきみとておとりかはしむかしおかたるうれしさよおもへばゆめかしゃうかおともにゅうたひしまつのしたかげに",
+          "titles": [
+            "舊友"
+          ],
+          "year": 1935,
+          "occurrences": [
+            {
+              "rel_dir": "kyoyusho_shoka_1935/5_07_kyuyu",
+              "md_file": "kyoyusho_shoka_1935/5_07_kyuyu/index.md",
+              "book_label": "《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）",
+              "raw_title": "舊友",
+              "year": 1935
+            }
+          ]
+        }
+      ],
+      "id": "011_19_botandai"
+    },
+    {
+      "versions": [
+        {
+          "id": "futsu_gakko_shokasho/grade_3_1920/08_oryokko",
+          "lyrics": "はくとうさんからわきでてにしえやまやまたにだにけわしいなかおはるばるながれてにひゃくりあまりにっぽんだいいちああおうりょっこう",
+          "titles": [
+            "鴨綠江"
+          ],
+          "year": 1920,
+          "occurrences": [
+            {
+              "rel_dir": "futsu_gakko_shokasho/grade_3_1920/08_oryokko",
+              "md_file": "futsu_gakko_shokasho/grade_3_1920/08_oryokko/index.md",
+              "book_label": "《普通學校唱歌書》 第三學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+              "raw_title": "鴨綠江",
+              "year": 1920
+            }
+          ]
+        },
+        {
+          "id": "shintei_jido_shoka/grade_6_2020.006.0847.0006/4_15_yosuko",
+          "lyrics": "すいげんはるかにすいりゃうおおくせかいにくゎんたるたいがのながれれきしはいくたびへんせんすともだいなるながれはむかしのままに",
+          "titles": [
+            "揚子江"
+          ],
+          "year": 1934,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jido_shoka/grade_6_2020.006.0847.0006/4_15_yosuko",
+              "md_file": "shintei_jido_shoka/grade_6_2020.006.0847.0006/4_15_yosuko/index.md",
+              "book_label": "《新定兒童唱歌》尋常科第六學年用（2020.006.0847.0006）",
+              "raw_title": "揚子江",
+              "year": 1934
+            }
+          ]
+        }
+      ],
+      "id": "012_08_oryokko"
+    },
+    {
+      "versions": [
+        {
+          "id": "futsu_gakko_shokasho/grade_3_1920/14_keijo",
+          "lyrics": "はくがくなんざんむかいたつなかににぎおうけいじょうはにじうごまんのひとすんでわがそうとくふあるところ",
+          "titles": [
+            "京城"
+          ],
+          "year": 1920,
+          "occurrences": [
+            {
+              "rel_dir": "futsu_gakko_shokasho/grade_3_1920/14_keijo",
+              "md_file": "futsu_gakko_shokasho/grade_3_1920/14_keijo/index.md",
+              "book_label": "《普通學校唱歌書》 第三學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+              "raw_title": "京城",
+              "year": 1920
+            }
+          ]
+        },
+        {
+          "id": "shoka_kyozai_shu_1923/grade_5_6/19_gyosen",
+          "lyrics": "あさなぎひろきゅうみのうへにみつよつうかぶあまのおぶねつれたるうおはなにとなにぞかつおかたひかあじかさばか",
+          "titles": [
+            "漁船"
+          ],
+          "year": 1923,
+          "occurrences": [
+            {
+              "rel_dir": "shoka_kyozai_shu_1923/grade_5_6/19_gyosen",
+              "md_file": "shoka_kyozai_shu_1923/grade_5_6/19_gyosen/index.md",
+              "book_label": "《新編小公學校唱歌教材集》第五、六學年（大正12年／1923，國臺圖 0725-41）",
+              "raw_title": "漁船",
+              "year": 1923
+            }
+          ]
+        }
+      ],
+      "id": "013_14_keijo"
+    },
+    {
+      "versions": [
+        {
+          "id": "futsu_gakko_shokasho/grade_3_1920/18_aki_no_yama",
+          "lyrics": "われらのこのむあききたれりわらじふみしめやまにのぼるもみじうつくしみねもたにもしらくもわきたつあしのもとに",
+          "titles": [
+            "秋の山"
+          ],
+          "year": 1920,
+          "occurrences": [
+            {
+              "rel_dir": "futsu_gakko_shokasho/grade_3_1920/18_aki_no_yama",
+              "md_file": "futsu_gakko_shokasho/grade_3_1920/18_aki_no_yama/index.md",
+              "book_label": "《普通學校唱歌書》 第三學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+              "raw_title": "秋の山",
+              "year": 1920
+            }
+          ]
+        },
+        {
+          "id": "shintei_jido_shoka/grade_6_2020.006.0847.0006/2_01_kokyo_no_sora",
+          "lyrics": "ゆうぞらはれてあきかぜふきつきかげおちてすずむしなくおもへばとおしこきょうのそらああわがちちははいかにおはす",
+          "titles": [
+            "故郷の空"
+          ],
+          "year": 1934,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jido_shoka/grade_6_2020.006.0847.0006/2_01_kokyo_no_sora",
+              "md_file": "shintei_jido_shoka/grade_6_2020.006.0847.0006/2_01_kokyo_no_sora/index.md",
+              "book_label": "《新定兒童唱歌》尋常科第六學年用（2020.006.0847.0006）",
+              "raw_title": "故郷の空",
+              "year": 1934
+            }
+          ]
+        }
+      ],
+      "id": "014_18_aki_no_yama"
+    },
+    {
+      "versions": [
+        {
+          "id": "futsu_gakko_shokasho/grade_3_1920/19_fusanko",
+          "lyrics": "おうふねこぶねいでいりてきしゃのひびきもたえまなくここぞないちにれんらくのとうあのかんもんふさんこう",
+          "titles": [
+            "釜山港"
+          ],
+          "year": 1920,
+          "occurrences": [
+            {
+              "rel_dir": "futsu_gakko_shokasho/grade_3_1920/19_fusanko",
+              "md_file": "futsu_gakko_shokasho/grade_3_1920/19_fusanko/index.md",
+              "book_label": "《普通學校唱歌書》 第三學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+              "raw_title": "釜山港",
+              "year": 1920
+            }
+          ]
+        },
+        {
+          "id": "shintei_jido_shoka/grade_3_2020.006.0847.0003/2_09_minato",
+          "lyrics": "そらもみなともよははれてつきにかずますふねのかげはしけのかよひにぎやかによせくるなみもこがねなり",
+          "titles": [
+            "港"
+          ],
+          "year": 1923,
+          "occurrences": [
+            {
+              "rel_dir": "shoka_kyozai_shu_1923/grade_5_6/15_minato",
+              "md_file": "shoka_kyozai_shu_1923/grade_5_6/15_minato/index.md",
+              "book_label": "《新編小公學校唱歌教材集》第五、六學年（大正12年／1923，國臺圖 0725-41）",
+              "raw_title": "港",
+              "year": 1923
+            },
+            {
+              "rel_dir": "shintei_jido_shoka/grade_3_2020.006.0847.0003/2_09_minato",
+              "md_file": "shintei_jido_shoka/grade_3_2020.006.0847.0003/2_09_minato/index.md",
+              "book_label": "《新定兒童唱歌》尋常科第三學年用（2020.006.0847.0003）",
+              "raw_title": "港",
+              "year": 1934
+            }
+          ]
+        }
+      ],
+      "id": "015_19_fusanko"
+    },
+    {
+      "versions": [
+        {
+          "id": "futsu_gakko_shokasho/grade_3_1920/22_yuki_no_ashita",
+          "lyrics": "いちどにはなさくかれののくさばいずこもはるめくふゆぎのさくろうつくしゆきふるけしきおもしろあしたのながめ",
+          "titles": [
+            "雪の朝"
+          ],
+          "year": 1920,
+          "occurrences": [
+            {
+              "rel_dir": "futsu_gakko_shokasho/grade_3_1920/22_yuki_no_ashita",
+              "md_file": "futsu_gakko_shokasho/grade_3_1920/22_yuki_no_ashita/index.md",
+              "book_label": "《普通學校唱歌書》 第三學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+              "raw_title": "雪の朝",
+              "year": 1920
+            }
+          ]
+        },
+        {
+          "id": "shoka_kyozai_shu_1923/grade_5_6/01_hibari_no_uta",
+          "lyrics": "あけゆくみそらにとくおきいでてくもまにあそべるわれはあさひばりたのしきのぞみもちてとびゆくすがたおみよや",
+          "titles": [
+            "雲雀の歌"
+          ],
+          "year": 1923,
+          "occurrences": [
+            {
+              "rel_dir": "shoka_kyozai_shu_1923/grade_5_6/01_hibari_no_uta",
+              "md_file": "shoka_kyozai_shu_1923/grade_5_6/01_hibari_no_uta/index.md",
+              "book_label": "《新編小公學校唱歌教材集》第五、六學年（大正12年／1923，國臺圖 0725-41）",
+              "raw_title": "雲雀の歌",
+              "year": 1923
+            },
+            {
+              "rel_dir": "shokacho/vol_01/p150_hibari_no_uta",
+              "md_file": "shokacho/vol_01/p150_hibari_no_uta/index.md",
+              "book_label": "楊金土手抄《唱歌帖》第 1 冊（2020.006.0843）",
+              "raw_title": "雲雀の歌",
+              "year": 1923
+            }
+          ]
+        },
+        {
+          "id": "seinen_shokashu_1939/79_natsu_no_umi",
+          "lyrics": "みどりのうなばらしほかぜわたるひらひらとべとべましろきかもめうたふはまつふくかぜかはしるはわれらのほぶね",
+          "titles": [
+            "夏の海"
+          ],
+          "year": 9999,
+          "occurrences": [
+            {
+              "rel_dir": "seinen_shokashu_1939/79_natsu_no_umi",
+              "md_file": "seinen_shokashu_1939/79_natsu_no_umi/index.md",
+              "book_label": "《臺中州下青年團用 青年唱歌集》",
+              "raw_title": "夏の海",
+              "year": 9999
+            }
+          ]
+        }
+      ],
+      "id": "016_22_yuki_no_ashita"
+    },
+    {
+      "versions": [
+        {
+          "id": "futsu_gakko_shokasho/grade_4_1920/18_kongosan",
+          "lyrics": "いちまんとにせんのやまやまおみおろしおうぞらにそびゆるびるほうのいただきとらかししかせんにんかきしんかたてるすがたおもしろやばんぶつそう",
+          "titles": [
+            "金剛山"
+          ],
+          "year": 1920,
+          "occurrences": [
+            {
+              "rel_dir": "futsu_gakko_shokasho/grade_4_1920/18_kongosan",
+              "md_file": "futsu_gakko_shokasho/grade_4_1920/18_kongosan/index.md",
+              "book_label": "《普通學校唱歌書》 第四學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+              "raw_title": "金剛山",
+              "year": 1920
+            }
+          ]
+        },
+        {
+          "id": "shoka_kyozai_shu_1923/grade_5_6/17_matsushima",
+          "lyrics": "たちならぶまつのきせんねんのこみどりわだかまるおいまつそのすがたおもしろなみはしろくまさごじはきよらかまほやかたほおきとおくこぎゆく",
+          "titles": [
+            "松島"
+          ],
+          "year": 1923,
+          "occurrences": [
+            {
+              "rel_dir": "shoka_kyozai_shu_1923/grade_5_6/17_matsushima",
+              "md_file": "shoka_kyozai_shu_1923/grade_5_6/17_matsushima/index.md",
+              "book_label": "《新編小公學校唱歌教材集》第五、六學年（大正12年／1923，國臺圖 0725-41）",
+              "raw_title": "松島",
+              "year": 1923
+            },
+            {
+              "rel_dir": "shokacho/vol_10/p215_matsushima",
+              "md_file": "shokacho/vol_10/p215_matsushima/index.md",
+              "book_label": "楊金土手抄《唱歌帖》第 10 冊・X（2020.006.0843）",
+              "raw_title": "松島 (松島)",
+              "year": 1923
+            }
+          ]
+        }
+      ],
+      "id": "017_18_kongosan"
     },
     {
       "versions": [
@@ -365,7 +889,7 @@
           ]
         }
       ],
-      "id": "007_p042_hotaru_no_hikari"
+      "id": "018_p042_hotaru_no_hikari"
     },
     {
       "versions": [
@@ -411,53 +935,7 @@
           ]
         }
       ],
-      "id": "008_p069_osaru"
-    },
-    {
-      "versions": [
-        {
-          "id": "shoka_kyozai_shu_1923/grade_5_6/01_hibari_no_uta",
-          "lyrics": "あけゆくみそらにとくおきいでてくもまにあそべるわれはあさひばりたのしきのぞみもちてとびゆくすがたおみよや",
-          "titles": [
-            "雲雀の歌"
-          ],
-          "year": 1923,
-          "occurrences": [
-            {
-              "rel_dir": "shoka_kyozai_shu_1923/grade_5_6/01_hibari_no_uta",
-              "md_file": "shoka_kyozai_shu_1923/grade_5_6/01_hibari_no_uta/index.md",
-              "book_label": "《新編小公學校唱歌教材集》第五、六學年（大正12年／1923，國臺圖 0725-41）",
-              "raw_title": "雲雀の歌",
-              "year": 1923
-            },
-            {
-              "rel_dir": "shokacho/vol_01/p150_hibari_no_uta",
-              "md_file": "shokacho/vol_01/p150_hibari_no_uta/index.md",
-              "book_label": "楊金土手抄《唱歌帖》第 1 冊（2020.006.0843）",
-              "raw_title": "雲雀の歌",
-              "year": 1923
-            }
-          ]
-        },
-        {
-          "id": "seinen_shokashu_1939/79_natsu_no_umi",
-          "lyrics": "みどりのうなばらしほかぜわたるひらひらとべとべましろきかもめうたふはまつふくかぜかはしるはわれらのほぶね",
-          "titles": [
-            "夏の海"
-          ],
-          "year": 9999,
-          "occurrences": [
-            {
-              "rel_dir": "seinen_shokashu_1939/79_natsu_no_umi",
-              "md_file": "seinen_shokashu_1939/79_natsu_no_umi/index.md",
-              "book_label": "《臺中州下青年團用 青年唱歌集》",
-              "raw_title": "夏の海",
-              "year": 9999
-            }
-          ]
-        }
-      ],
-      "id": "009_01_hibari_no_uta"
+      "id": "019_p069_osaru"
     },
     {
       "versions": [
@@ -504,7 +982,7 @@
           ]
         }
       ],
-      "id": "010_20_dosokai"
+      "id": "020_20_dosokai"
     },
     {
       "versions": [
@@ -543,7 +1021,7 @@
           ]
         }
       ],
-      "id": "011_p043_yukedomo"
+      "id": "021_p043_yukedomo"
     },
     {
       "versions": [
@@ -582,7 +1060,7 @@
           ]
         }
       ],
-      "id": "012_p044_kotaishi_denka_hogei_no_uta"
+      "id": "022_p044_kotaishi_denka_hogei_no_uta"
     },
     {
       "versions": [
@@ -621,7 +1099,7 @@
           ]
         }
       ],
-      "id": "013_p053_rikugun_kinembi_koshinka"
+      "id": "023_p053_rikugun_kinembi_koshinka"
     },
     {
       "versions": [
@@ -674,7 +1152,7 @@
           ]
         }
       ],
-      "id": "014_11_04_kabin_no_hana"
+      "id": "024_11_04_kabin_no_hana"
     },
     {
       "versions": [
@@ -720,7 +1198,7 @@
           ]
         }
       ],
-      "id": "015_1_2_05_yamato_damashii"
+      "id": "025_1_2_05_yamato_damashii"
     },
     {
       "versions": [
@@ -759,7 +1237,7 @@
           ]
         }
       ],
-      "id": "016_1_3_05_sakuradamon_gai"
+      "id": "026_1_3_05_sakuradamon_gai"
     }
   ]
 }
