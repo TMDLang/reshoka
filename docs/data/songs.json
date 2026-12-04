@@ -270,6 +270,450 @@
     "url": "banjin_no_ongaku/vol_03_paiwan_bunun_tayal/16_kosaku_shuen_no_uta/"
   },
   {
+    "title": "君ガヨ",
+    "collection": "《普通學校唱歌書》",
+    "volume": "第一學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+    "url": "futsu_gakko_shokasho/grade_1_1920/01_kimigayo/"
+  },
+  {
+    "title": "학교",
+    "collection": "《普通學校唱歌書》",
+    "volume": "第一學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+    "url": "futsu_gakko_shokasho/grade_1_1920/02_hakgyo/"
+  },
+  {
+    "title": "동모",
+    "collection": "《普通學校唱歌書》",
+    "volume": "第一學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+    "url": "futsu_gakko_shokasho/grade_1_1920/03_dongmo/"
+  },
+  {
+    "title": "달",
+    "collection": "《普通學校唱歌書》",
+    "volume": "第一學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+    "url": "futsu_gakko_shokasho/grade_1_1920/04_dal/"
+  },
+  {
+    "title": "연",
+    "collection": "《普通學校唱歌書》",
+    "volume": "第一學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+    "url": "futsu_gakko_shokasho/grade_1_1920/05_yeon/"
+  },
+  {
+    "title": "기럭이",
+    "collection": "《普通學校唱歌書》",
+    "volume": "第一學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+    "url": "futsu_gakko_shokasho/grade_1_1920/06_gireogi/"
+  },
+  {
+    "title": "피엿네 피엿네",
+    "collection": "《普通學校唱歌書》",
+    "volume": "第一學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+    "url": "futsu_gakko_shokasho/grade_1_1920/07_piyeotne_piyeotne/"
+  },
+  {
+    "title": "톡기와 거북",
+    "collection": "《普通學校唱歌書》",
+    "volume": "第一學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+    "url": "futsu_gakko_shokasho/grade_1_1920/08_tokkiwa_geobuk/"
+  },
+  {
+    "title": "시계",
+    "collection": "《普通學校唱歌書》",
+    "volume": "第一學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+    "url": "futsu_gakko_shokasho/grade_1_1920/09_sigye/"
+  },
+  {
+    "title": "ガッコウ",
+    "collection": "《普通學校唱歌書》",
+    "volume": "第一學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+    "url": "futsu_gakko_shokasho/grade_1_1920/10_gakko/"
+  },
+  {
+    "title": "トモダチ",
+    "collection": "《普通學校唱歌書》",
+    "volume": "第一學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+    "url": "futsu_gakko_shokasho/grade_1_1920/11_tomodachi/"
+  },
+  {
+    "title": "鳩",
+    "collection": "《普通學校唱歌書》",
+    "volume": "第一學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+    "url": "futsu_gakko_shokasho/grade_1_1920/12_hato/"
+  },
+  {
+    "title": "雁",
+    "collection": "《普通學校唱歌書》",
+    "volume": "第一學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+    "url": "futsu_gakko_shokasho/grade_1_1920/13_gan/"
+  },
+  {
+    "title": "オ月サマ",
+    "collection": "《普通學校唱歌書》",
+    "volume": "第一學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+    "url": "futsu_gakko_shokasho/grade_1_1920/14_otsukisama/"
+  },
+  {
+    "title": "ヒライタ ヒライタ",
+    "collection": "《普通學校唱歌書》",
+    "volume": "第一學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+    "url": "futsu_gakko_shokasho/grade_1_1920/15_hiraita_hiraita/"
+  },
+  {
+    "title": "兎ト龜",
+    "collection": "《普通學校唱歌書》",
+    "volume": "第一學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+    "url": "futsu_gakko_shokasho/grade_1_1920/16_usagi_to_kame/"
+  },
+  {
+    "title": "親ノ恩",
+    "collection": "《普通學校唱歌書》",
+    "volume": "第一學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+    "url": "futsu_gakko_shokasho/grade_1_1920/17_oya_no_on/"
+  },
+  {
+    "title": "日ノマルノハタ",
+    "collection": "《普通學校唱歌書》",
+    "volume": "第一學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+    "url": "futsu_gakko_shokasho/grade_1_1920/18_hinomaru_no_hata/"
+  },
+  {
+    "title": "タコ",
+    "collection": "《普通學校唱歌書》",
+    "volume": "第一學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+    "url": "futsu_gakko_shokasho/grade_1_1920/19_tako/"
+  },
+  {
+    "title": "桃太郎",
+    "collection": "《普通學校唱歌書》",
+    "volume": "第一學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+    "url": "futsu_gakko_shokasho/grade_1_1920/20_momotaro/"
+  },
+  {
+    "title": "君ガヨ",
+    "collection": "《普通學校唱歌書》",
+    "volume": "第二學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+    "url": "futsu_gakko_shokasho/grade_2_1920/01_kimigayo/"
+  },
+  {
+    "title": "木ウエ",
+    "collection": "《普通學校唱歌書》",
+    "volume": "第二學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+    "url": "futsu_gakko_shokasho/grade_2_1920/03_kiue/"
+  },
+  {
+    "title": "サクラ",
+    "collection": "《普通學校唱歌書》",
+    "volume": "第二學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+    "url": "futsu_gakko_shokasho/grade_2_1920/04_sakura/"
+  },
+  {
+    "title": "ヨク學ビヨク遊ベ",
+    "collection": "《普通學校唱歌書》",
+    "volume": "第二學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+    "url": "futsu_gakko_shokasho/grade_2_1920/05_yoku_manabi_yoku_asobe/"
+  },
+  {
+    "title": "花サカセジジイ",
+    "collection": "《普通學校唱歌書》",
+    "volume": "第二學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+    "url": "futsu_gakko_shokasho/grade_2_1920/06_hanasakase_jijii/"
+  },
+  {
+    "title": "カタツムリ",
+    "collection": "《普通學校唱歌書》",
+    "volume": "第二學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+    "url": "futsu_gakko_shokasho/grade_2_1920/07_katatsumuri/"
+  },
+  {
+    "title": "池ノ鯉",
+    "collection": "《普通學校唱歌書》",
+    "volume": "第二學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+    "url": "futsu_gakko_shokasho/grade_2_1920/08_ike_no_koi/"
+  },
+  {
+    "title": "ヒヨコ",
+    "collection": "《普通學校唱歌書》",
+    "volume": "第二學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+    "url": "futsu_gakko_shokasho/grade_2_1920/09_hiyoko/"
+  },
+  {
+    "title": "小馬",
+    "collection": "《普通學校唱歌書》",
+    "volume": "第二學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+    "url": "futsu_gakko_shokasho/grade_2_1920/10_kouma/"
+  },
+  {
+    "title": "田植",
+    "collection": "《普通學校唱歌書》",
+    "volume": "第二學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+    "url": "futsu_gakko_shokasho/grade_2_1920/11_taue/"
+  },
+  {
+    "title": "雨",
+    "collection": "《普通學校唱歌書》",
+    "volume": "第二學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+    "url": "futsu_gakko_shokasho/grade_2_1920/12_ame/"
+  },
+  {
+    "title": "時計",
+    "collection": "《普通學校唱歌書》",
+    "volume": "第二學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+    "url": "futsu_gakko_shokasho/grade_2_1920/13_tokei/"
+  },
+  {
+    "title": "物言う龜",
+    "collection": "《普通學校唱歌書》",
+    "volume": "第二學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+    "url": "futsu_gakko_shokasho/grade_2_1920/14_mono_iu_kame/"
+  },
+  {
+    "title": "汽車",
+    "collection": "《普通學校唱歌書》",
+    "volume": "第二學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+    "url": "futsu_gakko_shokasho/grade_2_1920/15_kisha/"
+  },
+  {
+    "title": "運動會",
+    "collection": "《普通學校唱歌書》",
+    "volume": "第二學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+    "url": "futsu_gakko_shokasho/grade_2_1920/16_undokai/"
+  },
+  {
+    "title": "兎",
+    "collection": "《普通學校唱歌書》",
+    "volume": "第二學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+    "url": "futsu_gakko_shokasho/grade_2_1920/17_usagi/"
+  },
+  {
+    "title": "富士山",
+    "collection": "《普通學校唱歌書》",
+    "volume": "第二學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+    "url": "futsu_gakko_shokasho/grade_2_1920/18_fujisan/"
+  },
+  {
+    "title": "牡丹臺",
+    "collection": "《普通學校唱歌書》",
+    "volume": "第二學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+    "url": "futsu_gakko_shokasho/grade_2_1920/19_botandai/"
+  },
+  {
+    "title": "君がよ",
+    "collection": "《普通學校唱歌書》",
+    "volume": "第三學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+    "url": "futsu_gakko_shokasho/grade_3_1920/01_kimigayo/"
+  },
+  {
+    "title": "卒業式",
+    "collection": "《普通學校唱歌書》",
+    "volume": "第三學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+    "url": "futsu_gakko_shokasho/grade_3_1920/06_sotsugyoshiki/"
+  },
+  {
+    "title": "春が來た",
+    "collection": "《普通學校唱歌書》",
+    "volume": "第三學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+    "url": "futsu_gakko_shokasho/grade_3_1920/07_haru_ga_kita/"
+  },
+  {
+    "title": "鴨綠江",
+    "collection": "《普通學校唱歌書》",
+    "volume": "第三學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+    "url": "futsu_gakko_shokasho/grade_3_1920/08_oryokko/"
+  },
+  {
+    "title": "雲雀",
+    "collection": "《普通學校唱歌書》",
+    "volume": "第三學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+    "url": "futsu_gakko_shokasho/grade_3_1920/09_hibari/"
+  },
+  {
+    "title": "二宮金次郎",
+    "collection": "《普通學校唱歌書》",
+    "volume": "第三學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+    "url": "futsu_gakko_shokasho/grade_3_1920/10_ninomiya_kinjiro/"
+  },
+  {
+    "title": "燕",
+    "collection": "《普通學校唱歌書》",
+    "volume": "第三學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+    "url": "futsu_gakko_shokasho/grade_3_1920/11_tsubame/"
+  },
+  {
+    "title": "あさがお",
+    "collection": "《普通學校唱歌書》",
+    "volume": "第三學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+    "url": "futsu_gakko_shokasho/grade_3_1920/12_asagao/"
+  },
+  {
+    "title": "鶴",
+    "collection": "《普通學校唱歌書》",
+    "volume": "第三學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+    "url": "futsu_gakko_shokasho/grade_3_1920/13_tsuru/"
+  },
+  {
+    "title": "京城",
+    "collection": "《普通學校唱歌書》",
+    "volume": "第三學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+    "url": "futsu_gakko_shokasho/grade_3_1920/14_keijo/"
+  },
+  {
+    "title": "取入れ",
+    "collection": "《普通學校唱歌書》",
+    "volume": "第三學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+    "url": "futsu_gakko_shokasho/grade_3_1920/15_toriire/"
+  },
+  {
+    "title": "菊",
+    "collection": "《普通學校唱歌書》",
+    "volume": "第三學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+    "url": "futsu_gakko_shokasho/grade_3_1920/16_kiku/"
+  },
+  {
+    "title": "運動會",
+    "collection": "《普通學校唱歌書》",
+    "volume": "第三學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+    "url": "futsu_gakko_shokasho/grade_3_1920/17_undokai/"
+  },
+  {
+    "title": "秋の山",
+    "collection": "《普通學校唱歌書》",
+    "volume": "第三學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+    "url": "futsu_gakko_shokasho/grade_3_1920/18_aki_no_yama/"
+  },
+  {
+    "title": "釜山港",
+    "collection": "《普通學校唱歌書》",
+    "volume": "第三學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+    "url": "futsu_gakko_shokasho/grade_3_1920/19_fusanko/"
+  },
+  {
+    "title": "師の恩",
+    "collection": "《普通學校唱歌書》",
+    "volume": "第三學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+    "url": "futsu_gakko_shokasho/grade_3_1920/20_shi_no_on/"
+  },
+  {
+    "title": "おもいやり",
+    "collection": "《普通學校唱歌書》",
+    "volume": "第三學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+    "url": "futsu_gakko_shokasho/grade_3_1920/21_omoiyari/"
+  },
+  {
+    "title": "雪の朝",
+    "collection": "《普通學校唱歌書》",
+    "volume": "第三學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+    "url": "futsu_gakko_shokasho/grade_3_1920/22_yuki_no_ashita/"
+  },
+  {
+    "title": "女子の務",
+    "collection": "《普通學校唱歌書》",
+    "volume": "第三學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+    "url": "futsu_gakko_shokasho/grade_3_1920/23_joshi_no_tsutome/"
+  },
+  {
+    "title": "君がよ",
+    "collection": "《普通學校唱歌書》",
+    "volume": "第四學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+    "url": "futsu_gakko_shokasho/grade_4_1920/01_kimigayo/"
+  },
+  {
+    "title": "卒業式",
+    "collection": "《普通學校唱歌書》",
+    "volume": "第四學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+    "url": "futsu_gakko_shokasho/grade_4_1920/06_sotsugyoshiki/"
+  },
+  {
+    "title": "明治天皇御製",
+    "collection": "《普通學校唱歌書》",
+    "volume": "第四學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+    "url": "futsu_gakko_shokasho/grade_4_1920/07_meiji_tenno_gyosei/"
+  },
+  {
+    "title": "養蠶",
+    "collection": "《普通學校唱歌書》",
+    "volume": "第四學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+    "url": "futsu_gakko_shokasho/grade_4_1920/09_yosan/"
+  },
+  {
+    "title": "日本の國",
+    "collection": "《普通學校唱歌書》",
+    "volume": "第四學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+    "url": "futsu_gakko_shokasho/grade_4_1920/10_nihon_no_kuni/"
+  },
+  {
+    "title": "開校記念日",
+    "collection": "《普通學校唱歌書》",
+    "volume": "第四學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+    "url": "futsu_gakko_shokasho/grade_4_1920/11_kaiko_kinenbi/"
+  },
+  {
+    "title": "水師營の會見",
+    "collection": "《普通學校唱歌書》",
+    "volume": "第四學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+    "url": "futsu_gakko_shokasho/grade_4_1920/12_suishiei_no_kaiken/"
+  },
+  {
+    "title": "職業",
+    "collection": "《普通學校唱歌書》",
+    "volume": "第四學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+    "url": "futsu_gakko_shokasho/grade_4_1920/13_shokugyo/"
+  },
+  {
+    "title": "つとめてやまず",
+    "collection": "《普通學校唱歌書》",
+    "volume": "第四學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+    "url": "futsu_gakko_shokasho/grade_4_1920/14_tsutomete_yamazu/"
+  },
+  {
+    "title": "かぞへ歌",
+    "collection": "《普通學校唱歌書》",
+    "volume": "第四學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+    "url": "futsu_gakko_shokasho/grade_4_1920/15_kazoe_uta/"
+  },
+  {
+    "title": "鄭民赫",
+    "collection": "《普通學校唱歌書》",
+    "volume": "第四學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+    "url": "futsu_gakko_shokasho/grade_4_1920/16_tei_minkaku/"
+  },
+  {
+    "title": "勤儉",
+    "collection": "《普通學校唱歌書》",
+    "volume": "第四學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+    "url": "futsu_gakko_shokasho/grade_4_1920/17_kinken/"
+  },
+  {
+    "title": "金剛山",
+    "collection": "《普通學校唱歌書》",
+    "volume": "第四學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+    "url": "futsu_gakko_shokasho/grade_4_1920/18_kongosan/"
+  },
+  {
+    "title": "日本海海戰",
+    "collection": "《普通學校唱歌書》",
+    "volume": "第四學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+    "url": "futsu_gakko_shokasho/grade_4_1920/19_nihonkai_kaisen/"
+  },
+  {
+    "title": "冬景色",
+    "collection": "《普通學校唱歌書》",
+    "volume": "第四學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+    "url": "futsu_gakko_shokasho/grade_4_1920/20_fuyugeshiki/"
+  },
+  {
+    "title": "正直",
+    "collection": "《普通學校唱歌書》",
+    "volume": "第四學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+    "url": "futsu_gakko_shokasho/grade_4_1920/22_shojiki/"
+  },
+  {
+    "title": "婦德",
+    "collection": "《普通學校唱歌書》",
+    "volume": "第四學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+    "url": "futsu_gakko_shokasho/grade_4_1920/23_futoku/"
+  },
+  {
     "title": "鳩",
     "collection": "《標準唱歌學習帖》",
     "volume": "第一學年 兒童用（國臺圖 0729 47）",
@@ -3064,6 +3508,126 @@
     "collection": "《公學校唱歌集》",
     "volume": "大正四年版（國臺圖 0725 26）",
     "url": "kogakko_shokashu_1915/6_09_sotsugyo_no_uta/"
+  },
+  {
+    "title": "太平公學校校歌",
+    "collection": "《校歌》",
+    "volume": "日治時期臺灣各校校歌",
+    "url": "koka/01_taihei_kogakko_koka/"
+  },
+  {
+    "title": "北投公學校校歌",
+    "collection": "《校歌》",
+    "volume": "日治時期臺灣各校校歌",
+    "url": "koka/02_hokuto_kogakko_koka/"
+  },
+  {
+    "title": "高雄州立高雄中學校校歌",
+    "collection": "《校歌》",
+    "volume": "日治時期臺灣各校校歌",
+    "url": "koka/03_takao_chugakko_koka/"
+  },
+  {
+    "title": "淡水公學校校歌",
+    "collection": "《校歌》",
+    "volume": "日治時期臺灣各校校歌",
+    "url": "koka/04_tansui_kogakko_koka/"
+  },
+  {
+    "title": "臺中高等女學校校歌",
+    "collection": "《校歌》",
+    "volume": "日治時期臺灣各校校歌",
+    "url": "koka/05_taichu_koto_jogakko_koka/"
+  },
+  {
+    "title": "臺北第一師範學校校歌",
+    "collection": "《校歌》",
+    "volume": "日治時期臺灣各校校歌",
+    "url": "koka/06_taihoku_daiichi_shihan_koka/"
+  },
+  {
+    "title": "和尚洲公學校校歌",
+    "collection": "《校歌》",
+    "volume": "日治時期臺灣各校校歌",
+    "url": "koka/07_oshoshu_kogakko_koka/"
+  },
+  {
+    "title": "嘉義中學校校歌",
+    "collection": "《校歌》",
+    "volume": "日治時期臺灣各校校歌",
+    "url": "koka/08_kagi_chugakko_koka/"
+  },
+  {
+    "title": "士林公學校校歌",
+    "collection": "《校歌》",
+    "volume": "日治時期臺灣各校校歌",
+    "url": "koka/09_shirin_kogakko_koka/"
+  },
+  {
+    "title": "大竹公學校校歌",
+    "collection": "《校歌》",
+    "volume": "日治時期臺灣各校校歌",
+    "url": "koka/10_otake_kogakko_koka/"
+  },
+  {
+    "title": "宜蘭公學校校歌",
+    "collection": "《校歌》",
+    "volume": "日治時期臺灣各校校歌",
+    "url": "koka/11_giran_kogakko_koka/"
+  },
+  {
+    "title": "宜蘭小學校校歌",
+    "collection": "《校歌》",
+    "volume": "日治時期臺灣各校校歌",
+    "url": "koka/12_giran_shogakko_koka/"
+  },
+  {
+    "title": "拓殖大學校歌",
+    "collection": "《校歌》",
+    "volume": "日治時期臺灣各校校歌",
+    "url": "koka/13_takushoku_daigaku_koka/"
+  },
+  {
+    "title": "松山公學校校歌",
+    "collection": "《校歌》",
+    "volume": "日治時期臺灣各校校歌",
+    "url": "koka/14_matsuyama_kogakko_koka/"
+  },
+  {
+    "title": "松山公學校行進歌",
+    "collection": "《校歌》",
+    "volume": "日治時期臺灣各校校歌",
+    "url": "koka/15_matsuyama_kogakko_koshinka/"
+  },
+  {
+    "title": "臺北第二師範學校校歌",
+    "collection": "《校歌》",
+    "volume": "日治時期臺灣各校校歌",
+    "url": "koka/16_taihoku_daini_shihan_koka/"
+  },
+  {
+    "title": "臺北第一高等女學校校歌",
+    "collection": "《校歌》",
+    "volume": "日治時期臺灣各校校歌",
+    "url": "koka/17_taihoku_daiichi_koto_jogakko_koka/"
+  },
+  {
+    "title": "臺北第一高等女學校寮歌",
+    "collection": "《校歌》",
+    "volume": "日治時期臺灣各校校歌",
+    "url": "koka/18_taihoku_daiichi_koto_jogakko_ryoka/"
+  },
+  {
+    "title": "長榮中學校校歌",
+    "collection": "《校歌》",
+    "volume": "日治時期臺灣各校校歌",
+    "url": "koka/19_choei_chugakko_koka/"
+  },
+  {
+    "title": "龍山公學校校歌",
+    "collection": "《校歌》",
+    "volume": "日治時期臺灣各校校歌",
+    "url": "koka/20_ryuzan_kogakko_koka/"
   },
   {
     "title": "日本帝國",

@@ -104,9 +104,11 @@ nav:
           - 009 雲雀の歌／夏の海: same_melody_songs/009_01_hibari_no_uta.md
           - 010 同窓會／同窓會（二部合唱）／誠實: same_melody_songs/010_20_dosokai.md
           - 011 行けども／樂シキ我家: same_melody_songs/011_p043_yukedomo.md
-          - 012 花瓶の花／一日の終: same_melody_songs/012_11_04_kabin_no_hana.md
-          - 013 大和魂／殖民の歌: same_melody_songs/013_1_2_05_yamato_damashii.md
-          - 014 櫻田門外／進軍: same_melody_songs/014_1_3_05_sakuradamon_gai.md
+          - 012 皇太子殿下奉迎の歌／皇太子殿下御成婚奉祝提燈行列進行歌: same_melody_songs/012_p044_kotaishi_denka_hogei_no_uta.md
+          - 013 陸軍記念日行進歌／橘中佐: same_melody_songs/013_p053_rikugun_kinembi_koshinka.md
+          - 014 花瓶の花／一日の終: same_melody_songs/014_11_04_kabin_no_hana.md
+          - 015 大和魂／殖民の歌: same_melody_songs/015_1_2_05_yamato_damashii.md
+          - 016 櫻田門外／進軍: same_melody_songs/016_1_3_05_sakuradamon_gai.md
       - 《小學校唱歌教授書》: archives/kogakko_shoka_kyoju/index.md
       - 赤尾寅吉編《拔萃兒童唱歌集》（1933）: archives/akao_torakichi_1933/index.md
       - 延伸館藏與日本國會圖書館調查筆記: archives/index.md
@@ -510,9 +512,108 @@ nav:
       - "6-07 臺灣の風景": kogakko_shokashu_1915/6_07_taiwan_no_fukei/index.md
       - "6-08 開校記念日": kogakko_shokashu_1915/6_08_kaiko_kinenbi/index.md
       - "6-09 卒業の歌": kogakko_shokashu_1915/6_09_sotsugyo_no_uta/index.md
+  - 普通學校唱歌書（朝鮮總督府編纂／大正九年／1920）:
+      - 第一學年用:
+          - 總覽: futsu_gakko_shokasho/grade_1_1920/index.md
+          - 書訊與掃描頁: futsu_gakko_shokasho/grade_1_1920/0_book_info/index.md
+          - "01 君ガヨ": futsu_gakko_shokasho/grade_1_1920/01_kimigayo/index.md
+          - "02 학교": futsu_gakko_shokasho/grade_1_1920/02_hakgyo/index.md
+          - "03 동모": futsu_gakko_shokasho/grade_1_1920/03_dongmo/index.md
+          - "04 달": futsu_gakko_shokasho/grade_1_1920/04_dal/index.md
+          - "05 연": futsu_gakko_shokasho/grade_1_1920/05_yeon/index.md
+          - "06 기럭이": futsu_gakko_shokasho/grade_1_1920/06_gireogi/index.md
+          - "07 피엿네 피엿네": futsu_gakko_shokasho/grade_1_1920/07_piyeotne_piyeotne/index.md
+          - "08 톡기와 거북": futsu_gakko_shokasho/grade_1_1920/08_tokkiwa_geobuk/index.md
+          - "09 시계": futsu_gakko_shokasho/grade_1_1920/09_sigye/index.md
+          - "10 ガッコウ": futsu_gakko_shokasho/grade_1_1920/10_gakko/index.md
+          - "11 トモダチ": futsu_gakko_shokasho/grade_1_1920/11_tomodachi/index.md
+          - "12 鳩": futsu_gakko_shokasho/grade_1_1920/12_hato/index.md
+          - "13 雁": futsu_gakko_shokasho/grade_1_1920/13_gan/index.md
+          - "14 オ月サマ": futsu_gakko_shokasho/grade_1_1920/14_otsukisama/index.md
+          - "15 ヒライタ ヒライタ": futsu_gakko_shokasho/grade_1_1920/15_hiraita_hiraita/index.md
+          - "16 兎ト龜": futsu_gakko_shokasho/grade_1_1920/16_usagi_to_kame/index.md
+          - "17 親ノ恩": futsu_gakko_shokasho/grade_1_1920/17_oya_no_on/index.md
+          - "18 日ノマルノハタ": futsu_gakko_shokasho/grade_1_1920/18_hinomaru_no_hata/index.md
+          - "19 タコ": futsu_gakko_shokasho/grade_1_1920/19_tako/index.md
+          - "20 桃太郎": futsu_gakko_shokasho/grade_1_1920/20_momotaro/index.md
+      - 第二學年用:
+          - 總覽: futsu_gakko_shokasho/grade_2_1920/index.md
+          - 書訊與掃描頁: futsu_gakko_shokasho/grade_2_1920/0_book_info/index.md
+          - "01 君ガヨ": futsu_gakko_shokasho/grade_2_1920/01_kimigayo/index.md
+          - "02 天長節": futsu_gakko_shokasho/grade_2_1920/02_tenchosetsu/index.md
+          - "03 木ウエ": futsu_gakko_shokasho/grade_2_1920/03_kiue/index.md
+          - "04 サクラ": futsu_gakko_shokasho/grade_2_1920/04_sakura/index.md
+          - "05 ヨク學ビヨク遊ベ": futsu_gakko_shokasho/grade_2_1920/05_yoku_manabi_yoku_asobe/index.md
+          - "06 花サカセジジイ": futsu_gakko_shokasho/grade_2_1920/06_hanasakase_jijii/index.md
+          - "07 カタツムリ": futsu_gakko_shokasho/grade_2_1920/07_katatsumuri/index.md
+          - "08 池ノ鯉": futsu_gakko_shokasho/grade_2_1920/08_ike_no_koi/index.md
+          - "09 ヒヨコ": futsu_gakko_shokasho/grade_2_1920/09_hiyoko/index.md
+          - "10 小馬": futsu_gakko_shokasho/grade_2_1920/10_kouma/index.md
+          - "11 田植": futsu_gakko_shokasho/grade_2_1920/11_taue/index.md
+          - "12 雨": futsu_gakko_shokasho/grade_2_1920/12_ame/index.md
+          - "13 時計": futsu_gakko_shokasho/grade_2_1920/13_tokei/index.md
+          - "14 物言う龜": futsu_gakko_shokasho/grade_2_1920/14_mono_iu_kame/index.md
+          - "15 汽車": futsu_gakko_shokasho/grade_2_1920/15_kisha/index.md
+          - "16 運動會": futsu_gakko_shokasho/grade_2_1920/16_undokai/index.md
+          - "17 兎": futsu_gakko_shokasho/grade_2_1920/17_usagi/index.md
+          - "18 富士山": futsu_gakko_shokasho/grade_2_1920/18_fujisan/index.md
+          - "19 牡丹臺": futsu_gakko_shokasho/grade_2_1920/19_botandai/index.md
+      - 第三學年用:
+          - 總覽: futsu_gakko_shokasho/grade_3_1920/index.md
+          - 書訊與掃描頁: futsu_gakko_shokasho/grade_3_1920/0_book_info/index.md
+          - "01 君がよ": futsu_gakko_shokasho/grade_3_1920/01_kimigayo/index.md
+          - "02 一月一日": futsu_gakko_shokasho/grade_3_1920/02_ichigatsu_ichijitsu/index.md
+          - "03 紀元節": futsu_gakko_shokasho/grade_3_1920/03_kigensetsu/index.md
+          - "04 天長節": futsu_gakko_shokasho/grade_3_1920/04_tenchosetsu/index.md
+          - "05 勅語奉答": futsu_gakko_shokasho/grade_3_1920/05_chokugo_hoto/index.md
+          - "06 卒業式": futsu_gakko_shokasho/grade_3_1920/06_sotsugyoshiki/index.md
+          - "07 春が來た": futsu_gakko_shokasho/grade_3_1920/07_haru_ga_kita/index.md
+          - "08 鴨綠江": futsu_gakko_shokasho/grade_3_1920/08_oryokko/index.md
+          - "09 雲雀": futsu_gakko_shokasho/grade_3_1920/09_hibari/index.md
+          - "10 二宮金次郎": futsu_gakko_shokasho/grade_3_1920/10_ninomiya_kinjiro/index.md
+          - "11 燕": futsu_gakko_shokasho/grade_3_1920/11_tsubame/index.md
+          - "12 あさがお": futsu_gakko_shokasho/grade_3_1920/12_asagao/index.md
+          - "13 鶴": futsu_gakko_shokasho/grade_3_1920/13_tsuru/index.md
+          - "14 京城": futsu_gakko_shokasho/grade_3_1920/14_keijo/index.md
+          - "15 取入れ": futsu_gakko_shokasho/grade_3_1920/15_toriire/index.md
+          - "16 菊": futsu_gakko_shokasho/grade_3_1920/16_kiku/index.md
+          - "17 運動會": futsu_gakko_shokasho/grade_3_1920/17_undokai/index.md
+          - "18 秋の山": futsu_gakko_shokasho/grade_3_1920/18_aki_no_yama/index.md
+          - "19 釜山港": futsu_gakko_shokasho/grade_3_1920/19_fusanko/index.md
+          - "20 師の恩": futsu_gakko_shokasho/grade_3_1920/20_shi_no_on/index.md
+          - "21 おもいやり": futsu_gakko_shokasho/grade_3_1920/21_omoiyari/index.md
+          - "22 雪の朝": futsu_gakko_shokasho/grade_3_1920/22_yuki_no_ashita/index.md
+          - "23 女子の務": futsu_gakko_shokasho/grade_3_1920/23_joshi_no_tsutome/index.md
+      - 第四學年用:
+          - 總覽: futsu_gakko_shokasho/grade_4_1920/index.md
+          - 書訊與掃描頁: futsu_gakko_shokasho/grade_4_1920/0_book_info/index.md
+          - "01 君がよ": futsu_gakko_shokasho/grade_4_1920/01_kimigayo/index.md
+          - "02 一月一日": futsu_gakko_shokasho/grade_4_1920/02_ichigatsu_ichijitsu/index.md
+          - "03 紀元節": futsu_gakko_shokasho/grade_4_1920/03_kigensetsu/index.md
+          - "04 天長節": futsu_gakko_shokasho/grade_4_1920/04_tenchosetsu/index.md
+          - "05 勅語奉答": futsu_gakko_shokasho/grade_4_1920/05_chokugo_hoto/index.md
+          - "06 卒業式": futsu_gakko_shokasho/grade_4_1920/06_sotsugyoshiki/index.md
+          - "07 明治天皇御製": futsu_gakko_shokasho/grade_4_1920/07_meiji_tenno_gyosei/index.md
+          - "08 みがかずば": futsu_gakko_shokasho/grade_4_1920/08_migakazuba/index.md
+          - "09 養蠶": futsu_gakko_shokasho/grade_4_1920/09_yosan/index.md
+          - "10 日本の國": futsu_gakko_shokasho/grade_4_1920/10_nihon_no_kuni/index.md
+          - "11 開校記念日": futsu_gakko_shokasho/grade_4_1920/11_kaiko_kinenbi/index.md
+          - "12 水師營の會見": futsu_gakko_shokasho/grade_4_1920/12_suishiei_no_kaiken/index.md
+          - "13 職業": futsu_gakko_shokasho/grade_4_1920/13_shokugyo/index.md
+          - "14 つとめてやまず": futsu_gakko_shokasho/grade_4_1920/14_tsutomete_yamazu/index.md
+          - "15 かぞへ歌": futsu_gakko_shokasho/grade_4_1920/15_kazoe_uta/index.md
+          - "16 鄭民赫": futsu_gakko_shokasho/grade_4_1920/16_tei_minkaku/index.md
+          - "17 勤儉": futsu_gakko_shokasho/grade_4_1920/17_kinken/index.md
+          - "18 金剛山": futsu_gakko_shokasho/grade_4_1920/18_kongosan/index.md
+          - "19 日本海海戰": futsu_gakko_shokasho/grade_4_1920/19_nihonkai_kaisen/index.md
+          - "20 冬景色": futsu_gakko_shokasho/grade_4_1920/20_fuyugeshiki/index.md
+          - "21 金剛石 水は器": futsu_gakko_shokasho/grade_4_1920/21_kongoseki_mizu_wa_utsuwa/index.md
+          - "22 正直": futsu_gakko_shokasho/grade_4_1920/22_shojiki/index.md
+          - "23 婦德": futsu_gakko_shokasho/grade_4_1920/23_futoku/index.md
   - 新編小學校・公學校唱歌教材集（大正十二年／1923）:
       - 總覽與書訊: shoka_kyozai_shu_1923/index.md
       - 專題統計: shoka_kyozai_shu_1923/analysis.md
+      - 未署名曲目作者調查清單: shoka_kyozai_shu_1923/uncredited_investigation.md
       - 尋常科 第一、二學年:
           - 總覽: shoka_kyozai_shu_1923/grade_1_2/index.md
           - 書訊與掃描頁: shoka_kyozai_shu_1923/grade_1_2/0_book_info/index.md
@@ -2371,6 +2472,28 @@ nav:
           - "18 日本": utanohon/ge_2006.006.0878/18_nippon/index.md
           - "19 おばあさん（老奶奶／阿嬤）": utanohon/ge_2006.006.0878/19_obaasan/index.md
           - "20 ひな祭（女兒節／雛祭）": utanohon/ge_2006.006.0878/20_hinamatsuri/index.md
+  - 校歌:
+      - 總覽: koka/index.md
+      - "01 太平公學校校歌": koka/01_taihei_kogakko_koka/index.md
+      - "02 北投公學校校歌": koka/02_hokuto_kogakko_koka/index.md
+      - "03 高雄州立高雄中學校校歌": koka/03_takao_chugakko_koka/index.md
+      - "04 淡水公學校校歌": koka/04_tansui_kogakko_koka/index.md
+      - "05 臺中高等女學校校歌": koka/05_taichu_koto_jogakko_koka/index.md
+      - "06 臺北第一師範學校校歌": koka/06_taihoku_daiichi_shihan_koka/index.md
+      - "07 和尚洲公學校校歌": koka/07_oshoshu_kogakko_koka/index.md
+      - "08 嘉義中學校校歌": koka/08_kagi_chugakko_koka/index.md
+      - "09 士林公學校校歌": koka/09_shirin_kogakko_koka/index.md
+      - "10 大竹公學校校歌": koka/10_otake_kogakko_koka/index.md
+      - "11 宜蘭公學校校歌": koka/11_giran_kogakko_koka/index.md
+      - "12 宜蘭小學校校歌": koka/12_giran_shogakko_koka/index.md
+      - "13 拓殖大學校歌": koka/13_takushoku_daigaku_koka/index.md
+      - "14 松山公學校校歌": koka/14_matsuyama_kogakko_koka/index.md
+      - "15 松山公學校行進歌": koka/15_matsuyama_kogakko_koshinka/index.md
+      - "16 臺北第二師範學校校歌": koka/16_taihoku_daini_shihan_koka/index.md
+      - "17 臺北第一高等女學校校歌": koka/17_taihoku_daiichi_koto_jogakko_koka/index.md
+      - "18 臺北第一高等女學校寮歌": koka/18_taihoku_daiichi_koto_jogakko_ryoka/index.md
+      - "19 長榮中學校校歌": koka/19_choei_chugakko_koka/index.md
+      - "20 龍山公學校校歌": koka/20_ryuzan_kogakko_koka/index.md
   - 典藏檔案與文獻:
       - 《公學校唱歌》與《教育所用唱歌教材集》曲目對照: archives/kogakko_vs_kyoyusho/index.md
       - 《小學校唱歌教授書》: archives/kogakko_shoka_kyoju/index.md

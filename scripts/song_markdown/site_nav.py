@@ -197,6 +197,7 @@ COLLECTION_EXTRA_NAV_ITEMS: dict[str, list[NavItem]] = {
     "shoka_kyozai_shu_1923": [
         ("總覽與書訊", "shoka_kyozai_shu_1923/index.md"),
         ("專題統計", "shoka_kyozai_shu_1923/analysis.md"),
+        ("未署名曲目作者調查清單", "shoka_kyozai_shu_1923/uncredited_investigation.md"),
     ],
     "kogakko_shoka": [
         ("專題統計", "kogakko_shoka/statistics.md"),
@@ -490,6 +491,7 @@ def update_site_indexes_and_mkdocs(docs_dir: Path, mkdocs_path: Path) -> None:
             "kayocho_taiwan_angya",
             "seinen_shokashu_1939",
             "taihoku_koko_kashu_1940",
+            "koka",
         ):
             generate_volume_index(col_dir)
             vol_title = VOLUME_TITLES.get(col_slug, col_slug)

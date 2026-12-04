@@ -433,6 +433,22 @@ GALAXY_CONFIG: dict[str, dict] = {
         "cx": 3270,
         "cy": 910,
     },
+    "koka": {
+        "short": "校歌",
+        "year": 1925,
+        "year_label": "1923–",
+        "region": "taiwan",
+        "cx": 1820,
+        "cy": 1560,
+    },
+    "futsu_gakko_shokasho": {
+        "short": "普通學校唱歌書（朝鮮）",
+        "year": 1920,
+        "year_label": "1920",
+        "region": "japan",
+        "cx": 1460,
+        "cy": 430,
+    },
 }
 
 CEREMONIAL_TITLE_RE = re.compile(

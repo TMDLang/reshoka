@@ -30,8 +30,8 @@ description: "日治時期臺灣《新編 小學校・公學校 唱歌教材集�
 | (19) | [**漁船**](19_gyosen/index.md) | — | `?=F` `<6/8>` `!=140` | P270.jpg, P271.jpg |
 | (20) | [**鐘**](20_kane/index.md) | — | `?=C` `<2/4>` `!=64` | P272.jpg, P273.jpg |
 | (21) | [**菊**](21_kiku/index.md) | — | `?=B,` `<4/4>` `!=112` | P274.jpg, P275.jpg |
-| (22) | [**學友**](22_gakuyu/index.md) | 詞：大和田建樹 | `?=D` `<4/4>` `!=112` | P276.jpg, P277.jpg |
-| (23) | [**開校記念日**](23_kaiko_kinenbi/index.md) | — | `?=D` `<4/4>` `!=86` | P278.jpg, P279.jpg |
+| (22) | [**學友**](22_gakuyu/index.md) | 曲：リユーイス（米）（自他冊反查） / 詞：大和田建樹 | `?=D` `<4/4>` `!=112` | P276.jpg, P277.jpg |
+| (23) | [**開校記念日**](23_kaiko_kinenbi/index.md) | 詞：文部省（自他冊反查） / 曲：文部省（自他冊反查） | `?=D` `<4/4>` `!=86` | P278.jpg, P279.jpg |
 | (24) | [**星**](24_hoshi/index.md) | — | `?=C` `<4/4>` `!=86` | P280.jpg, P281.jpg |
 | (25) | [**赤いポスト**](25_akai_posuto/index.md) | — | `?=C` `<2/4>` `!=100` | P282.jpg, P283.jpg |
 | (26) | [**森の小鳥**](26_mori_no_kotori/index.md) | — | `?=G` `<2/4>` `!=92` | P284.jpg, P285.jpg |
@@ -40,7 +40,7 @@ description: "日治時期臺灣《新編 小學校・公學校 唱歌教材集�
 | (29) | [**朝**](29_asa/index.md) | — | `?=D` `<4/4>` `!=120` | P292.jpg, P293.jpg |
 | (30) | [**農商工**](30_no_sho_ko/index.md) | composer: 宮島慎三郎 | `?=G` `<2/4>` `!=120` | P294.jpg, P295.jpg, P296.jpg, P297.jpg |
 | (31) | [**泉**](31_izumi/index.md) | — | `?=G` `<4/4>` `!=100` | P298.jpg, P299.jpg |
-| (32) | [**汽車の旅**](32_kisha_no_tabi/index.md) | — | `?=A` `<2/4>` `!=84` | P300.jpg, P301.jpg |
+| (32) | [**汽車の旅**](32_kisha_no_tabi/index.md) | 詞：吉丸一昌（自他冊反查） / 曲：北村季晴（自他冊反查） | `?=A` `<2/4>` `!=84` | P300.jpg, P301.jpg |
 | (33) | [**燈臺**](33_todai/index.md) | — | `?=E,` `<4/4>` `!=104` | P302.jpg, P303.jpg |
 | (34) | [**臺灣の風景**](34_taiwan_no_fukei/index.md) | composer: 宮島慎三郎 | `?=E,` `<4/4>` `!=120` | P304.jpg, P305.jpg, P306.jpg, P307.jpg |
 | (35) | [**助け舟**](35_tasukebune/index.md) | — | `?=B,` `<6/8>` `!=72` | P308.jpg, P309.jpg |
@@ -53,10 +53,10 @@ description: "日治時期臺灣《新編 小學校・公學校 唱歌教材集�
 | (42) | [**湖上のすずみ**](42_kojo_no_suzumi/index.md) | — | `?=C` `<4/4>` `!=132` | P324.jpg, P325.jpg |
 | (43) | [**南洋の歌**](43_nanyo_no_uta/index.md) | — | `?=C` `<2/4>` `!=112` | P326.jpg, P327.jpg |
 | (44) | [**秘密の歌**](44_himitsu_no_uta/index.md) | lyricist: 蘆谷蘆村 / composer: 本居長世 | `?=B,` `<2/2>` `!=144` | P328.jpg, P329.jpg |
-| (45) | [**懷友**](45_kaiyu/index.md) | — | `?=C` `<4/4>` `!=100` | P330.jpg, P331.jpg |
+| (45) | [**懷友**](45_kaiyu/index.md) | 詞：武島羽衣（自他冊反查） / 曲：Tomer（自他冊反查） | `?=C` `<4/4>` `!=100` | P330.jpg, P331.jpg |
 | (46) | [**別れ**](46_wakare/index.md) | lyricist: 文部省 / composer: 文部省 | `?=C` `<4/4>` `!=100` | P332.jpg, P333.jpg |
-| (47) | [**羽衣**](47_hagoromo/index.md) | — | `?=E,` `<4/4>` `!=88` | P334.jpg, P335.jpg |
+| (47) | [**羽衣**](47_hagoromo/index.md) | 曲：梁田貞（自他冊反查） | `?=E,` `<4/4>` `!=88` | P334.jpg, P335.jpg |
 | (48) | [**蓮池**](48_hasuike/index.md) | lyricist: 文部省 / composer: 文部省 | `?=G` `<6/8>` `!=66` | P336.jpg, P337.jpg |
-| (49) | [**卒業式**](49_sotsugyoshiki/index.md) | — | `?=F` `<4/4>` `!=108` | P338.jpg, P339.jpg |
+| (49) | [**卒業式**](49_sotsugyoshiki/index.md) | 詞：山田美妙（自他冊反查） / 曲：山田源一郎（自他冊反查） | `?=F` `<4/4>` `!=108` | P338.jpg, P339.jpg |
 | (50) | [**二つの里**](50_futatsu_no_sato/index.md) | — | `?=C` `<6/8>` `!=66` | P340.jpg, P341.jpg |
 | (51) | [**波と磯の石**](51_nami_to_iso_no_ishi/index.md) | — | `?=B,` `<3/4>` `!=100` | P342.jpg, P343.jpg |

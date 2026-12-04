@@ -4,7 +4,7 @@ song_title: "亡友"
 song_id: "shokacho_vol_03_p062_boyu"
 collection: "shokacho"
 volume: "vol_03"
-description: "〈亡友〉收錄於日治時期臺灣《楊金土手抄唱歌帖》（原編第 3 冊・I（2020.006.0843，P031–P064））（曲：不詳），調號拍號：E, 2/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：イツコ ユキシ ワガトモ　オモカゲヲ ノコシテ トモニ マナビ ハゲミテ　ムツビシハ タダユメ…"
+description: "〈亡友〉收錄於日治時期臺灣《楊金土手抄唱歌帖》（原編第 3 冊・I（2020.006.0843，P031–P064））（曲：不詳），調號拍號：E, 2/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：イツコ ユキシ ワガトモ　オモカゲヲ ノコシテ トモニ マナビ ハゲミテ　ムツビシハ タダユメ…"
 keywords: "亡友, 楊金土手抄唱歌帖, 第 3 冊（I）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 楊金土, 唱歌帖, 不詳"
 schema_type: "MusicComposition"
 is_part_of: "《楊金土手抄唱歌帖》 原編第 3 冊・I（2020.006.0843，P031–P064）"
@@ -19,6 +19,9 @@ audio:
   - id: "boyu"
     label: "鋼琴伴奏版"
     file: "boyu.mp3"
+  - id: "boyu_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "boyu_neutrino.mp3"
 tmd_source:
   - "boyu.tmd"
   - "boyu_piano.tmd"
@@ -29,6 +32,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="boyu.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="boyu_neutrino.mp3"></audio>
 
 - 曲：不詳
 

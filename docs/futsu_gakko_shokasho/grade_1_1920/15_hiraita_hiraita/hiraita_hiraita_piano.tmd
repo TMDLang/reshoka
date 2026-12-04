@@ -1,0 +1,38 @@
+::SCORE::
+~ "tag: collection:futsu_gakko_shokasho"
+~ "tag: volume:grade_1_1920"
+~ "tag: source:school_textbook"
+~ "tag: source_page:P034"
+~ "tag: provenance:printed_text"
+~ "tag: evidence:accompaniment"
+~ "tag: version:piano_arrangement"
+~ "tag: theme:sport"
+~ "tag: origin:meiji_textbook"
+** ヒライタ ヒライタ（鋼琴伴奏版） **
+!= 88
+?= C
+<2/4>
+~ "詞：わらべうた（《教科適用幼年唱歌》）"
+~ "曲：わらべうた（《教科適用幼年唱歌》）"
+~ "朝鮮總督府編纂《普通學校唱歌書 第一學年用》（大正九年三月二十五日發行，韓國國立中央圖書館 CNTS-00048001928）"
+
+HiraitaHiraita:PianoRH@|0|{
+    <8*>
+    /* ================= 第一行 (5 小節, P034.jpg) ================= */
+    | 6 - 6 5 | 6 6 3 0 | 6 5 5 5 | 6 6 3 0 | 6 6 6 7 |
+    L1| ひ - らい た | ひ らい た _ | なん の は なが | ひ らい た _ | れん げの は なが |
+    L2| つ - ぼん だ | つ ぼん だ _ | なん の は なが | つ ぼん だ _ | れん げの は なが |
+
+    /* ================= 第二行 (5 小節, P034.jpg) ================= */
+    | 6 6 3 0 | 6 5 5 5 | 5 5 5 5 | 6 5 6 7 | 6 6 3 0 |
+    L1| ひ らい た _ | ひ らい た と | お もっ た ら | み る ま に | つ ぼん だ _ |
+    L2| つ ぼん だ _ | つ ぼん だ と | お もっ た ら | み る ま に | ひ らい た _ |
+}
+
+HiraitaHiraita:PianoLH@|0|{
+    <4*>
+    | 6_+3 6_+3 | 6_+3 3_ | 6_+3 3_+7_ | 6_+3 3_ | 6_+3 6_+3 |
+    | 6_+3 3_ | 6_+3 3_+7_ | 3_+7_ 3_+7_ | 6_+3 6_+3 | 6_+3 0 |
+}
+
+-> HiraitaHiraita[L1] -> HiraitaHiraita[L2] -> #

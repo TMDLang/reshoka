@@ -1,0 +1,38 @@
+::SCORE::
+~ "tag: collection:futsu_gakko_shokasho"
+~ "tag: volume:grade_1_1920"
+~ "tag: source:school_textbook"
+~ "tag: source_page:P016"
+~ "tag: provenance:printed_text"
+~ "tag: evidence:accompaniment"
+~ "tag: version:piano_arrangement"
+~ "tag: theme:sport"
+~ "tag: theme:plant"
+~ "tag: origin:meiji_textbook"
+** 피엿네 피엿네（鋼琴伴奏版） **
+!= 88
+?= C
+<2/4>
+~ "原曲：わらべうた（《教科適用幼年唱歌》〈ヒライタ ヒライタ〉）"
+~ "朝鮮總督府編纂《普通學校唱歌書 第一學年用》（大正九年三月二十五日發行，韓國國立中央圖書館 CNTS-00048001928）"
+
+PiyeotnePiyeotne:PianoRH@|0|{
+    <8*>
+    /* ================= 第一行 (5 小節, P016.jpg) ================= */
+    | 6 - 6 5 | 6 6 3 0 | 6 5 5 5 | 6 6 3 0 | 6 - 6 7 |
+    L1| 피 - 엿 네 | 피 엿 네 _ | 무 슨 ᄭᅩᆺ 치 | 피 엿 나 _ | 련 - ᄭᅩᆺ 치 |
+    L2| 옴 - 쳣 네 | 옴 쳣 네 _ | 무 슨 ᄭᅩᆺ 치 | 옴 쳣 나 _ | 련 - ᄭᅩᆺ 치 |
+
+    /* ================= 第二行 (5 小節, P016.jpg) ================= */
+    | 6 6 3 0 | 6 5 5 5 | 5 5 5 5 | 6 5 6 7 | 6 6 3 0 |
+    L1| 피 엿 네 _ | 피 엿 다 고 | 하 얏 더 니 | 볼 동 안 에 | 옴 쳣 네 _ |
+    L2| 옴 쳣 네 _ | 옴 쳣 다 고 | 하 얏 더 니 | 볼 동 안 에 | 피 엿 네 _ |
+}
+
+PiyeotnePiyeotne:PianoLH@|0|{
+    <4*>
+    | 6_ [6_m] | 6_ [6_m] | 5_ [5_] | 6_ [6_m] | 6_ [3_m] |
+    | 6_ [6_m] | 5_ [5_] | 5_ [5_] | 5_ [3_m] | 6_ [6_m] |
+}
+
+-> PiyeotnePiyeotne[L1] -> PiyeotnePiyeotne[L2] -> #

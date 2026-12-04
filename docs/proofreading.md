@@ -1,6 +1,6 @@
 # 人工校對進度紀錄（Proofreading Checklist）
 
-本頁追蹤全站 **64 冊、1,981 首**歷史曲目之校對進度（目前已校對 **1,890 / 1,981** 首，完成率 **95.4%**；由 `scripts/generate_proofreading.py` 同步 `.tmd` `evidence:scan_verified` 與既有人工紀錄產生）。
+本頁追蹤全站 **65 冊、1,984 首**歷史曲目之校對進度（目前已校對 **1,893 / 1,984** 首，完成率 **95.4%**；由 `scripts/generate_proofreading.py` 同步 `.tmd` `evidence:scan_verified` 與既有人工紀錄產生）。
 
 ## 校對檢核要點
 
@@ -80,7 +80,8 @@
 | 《臺中州下青年團用 青年唱歌集》 | [昭和十四年（全一冊）](#seinen_shokashu_1939) | 89 | 89 | 100% |
 | 《臺北高等學校 歌曲集》 | [昭和十五年（全一冊）](#taihoku_koko_kashu_1940) | 27 | 27 | 100% |
 | 《うたのほん》（唱歌課本） | [下卷（初等科第二學年）](#utanohon_ge_2006.006.0878) | 20 | 20 | 100% |
-| **合計** | **全 64 冊** | **1,890** | **1,981** | **95.4%** |
+| 《校歌》 | [koka](#koka) | 3 | 3 | 100% |
+| **合計** | **全 65 冊** | **1,893** | **1,984** | **95.4%** |
 
 ---
 
@@ -2300,3 +2301,11 @@
 - [x] **18 日本**（`C` / `2/4`）— [單曲頁](utanohon/ge_2006.006.0878/18_nippon/index.md) · [主譜 TMD](utanohon/ge_2006.006.0878/18_nippon/nippon.tmd) · [伴奏 TMD](utanohon/ge_2006.006.0878/18_nippon/nippon_piano.tmd)
 - [x] **19 おばあさん（老奶奶／阿嬤）**（`C` / `2/4`）— [單曲頁](utanohon/ge_2006.006.0878/19_obaasan/index.md) · [主譜 TMD](utanohon/ge_2006.006.0878/19_obaasan/obaasan.tmd) · [伴奏 TMD](utanohon/ge_2006.006.0878/19_obaasan/obaasan_piano.tmd)
 - [x] **20 ひな祭（女兒節／雛祭）**（`F` / `2/4`）— [單曲頁](utanohon/ge_2006.006.0878/20_hinamatsuri/index.md) · [主譜 TMD](utanohon/ge_2006.006.0878/20_hinamatsuri/hinamatsuri.tmd) · [伴奏 TMD](utanohon/ge_2006.006.0878/20_hinamatsuri/hinamatsuri_piano.tmd)
+
+## 《校歌》
+
+### 日治時期臺灣各校校歌（3 / 3 首） {#koka}
+
+- [x] **01 太平公學校校歌**（`G` / `4/4`）— [單曲頁](koka/01_taihei_kogakko_koka/index.md) · [主譜 TMD](koka/01_taihei_kogakko_koka/taihei_kogakko_koka.tmd) · [伴奏 TMD](koka/01_taihei_kogakko_koka/taihei_kogakko_koka_piano.tmd) — scan_verified
+- [x] **02 北投公學校校歌**（`F` / `4/4`）— [單曲頁](koka/02_hokuto_kogakko_koka/index.md) · [主譜 TMD](koka/02_hokuto_kogakko_koka/hokuto_kogakko_koka.tmd) · [伴奏 TMD](koka/02_hokuto_kogakko_koka/hokuto_kogakko_koka_piano.tmd) — scan_verified
+- [x] **03 高雄州立高雄中學校校歌**（`C` / `4/4`）— [單曲頁](koka/03_takao_chugakko_koka/index.md) · [主譜 TMD](koka/03_takao_chugakko_koka/takao_chugakko_koka.tmd) · [伴奏 TMD](koka/03_takao_chugakko_koka/takao_chugakko_koka_piano.tmd) — scan_verified

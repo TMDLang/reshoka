@@ -4,7 +4,7 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 ---
 # 詞曲作者索引
 
-> 本頁由 `scripts/generate_credits_index.py` 產生；目前掃描 1982 首歌曲、整理 1835 筆作者標註，並自動合併同作者異體字／敬稱（如 `氏`、`君`、括號註記）與跨冊重複收錄曲目。
+> 本頁由 `scripts/generate_credits_index.py` 產生；目前掃描 2087 首歌曲、整理 2022 筆作者標註，並自動合併同作者異體字／敬稱（如 `氏`、`君`、括號註記）與跨冊重複收錄曲目。
 
 ## 作詞者
 
@@ -12,9 +12,17 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 
 - [水の流 (水流)](shokacho/vol_07/p251_mizu_no_nagare/index.md)
 
+### わらべうた（1 首）
+
+- [ヒライタ ヒライタ](futsu_gakko_shokasho/grade_1_1920/15_hiraita_hiraita/index.md)
+
 ### ラヂオ体操の會撰歌（1 首）
 
 - [ラヂオ體操の歌](kyoyusho_shoka_1935/5_10_rajio_taiso_no_uta/index.md)
+
+### 三屋靜（1 首）
+
+- [嘉義中學校校歌](koka/08_kagi_chugakko_koka/index.md)
 
 ### 三木露風（9 首，跨冊 11 筆）
 
@@ -48,6 +56,10 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 ### 下平加賀雄（1 首）
 
 - [土に生きん](kyoyusho_shoka_1935/7_12_tsuchi_ni_ikin/index.md)
+
+### 中台直記（1 首）
+
+- [宜蘭小學校校歌](koka/12_giran_shogakko_koka/index.md)
 
 ### 中山末一（1 首，跨冊 2 筆）
 
@@ -84,7 +96,11 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 
 - [小鳥](shintei_jido_shoka/koto_girls_2020.006.0849/1_2_02_kotori/index.md)
 
-### 佐々木信綱（10 首，跨冊 11 筆）
+### 伊澤修二（1 首）
+
+- [雁](futsu_gakko_shokasho/grade_1_1920/13_gan/index.md)
+
+### 佐々木信綱（11 首，跨冊 12 筆）
 
 - [のどけき春](shintei_jido_shoka/koto_girls_2020.006.0849/1_1_01_nodokeki_haru/index.md)
 - [伊勢神宮](shintei_jido_shoka/grade_6_2020.006.0847.0006/3_01_ise_jingu/index.md)
@@ -93,6 +109,7 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 - [夏は來ぬ](shintei_jido_shoka/grade_5_2020.006.0847.0005/1_04_natsu_wa_kinu/index.md)
 - [夕映](shintei_jido_shoka/koto_boys_2020.006.0848/1_5_04_yubae/index.md)
 - [大和魂](shintei_jido_shoka/koto_girls_2020.006.0849/1_2_05_yamato_damashii/index.md)
+- [水師營の會見](futsu_gakko_shokasho/grade_4_1920/12_suishiei_no_kaiken/index.md)
 - **水師營の會見**（2 冊收錄）：[文部省《尋常小學唱歌》第五學年用（大正2年／1913）](jinjo_shogaku_shoka/grade_5_4100/15_suishiei_no_kaiken/index.md) ／ [《公學校唱歌》第六學年用（昭和15年／1940，國臺圖 523.37 4322-4）](kogakko_shoka/grade_6/12_suishiei_no_kaiken/index.md)
 - [海邊眺望](shintei_jido_shoka/koto_girls_2020.006.0849/1_1_06_kaihen_chobo/index.md)
 - [秋の野](shintei_jido_shoka/grade_4_2020.006.0847.0004/4_09_aki_no_no/index.md)
@@ -146,6 +163,11 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 
 - [さよなら](kyoyusho_shoka_1935/1_25_sayonara/index.md)
 
+### 加藤春城（2 首）
+
+- [北投公學校校歌](koka/02_hokuto_kogakko_koka/index.md)
+- [宜蘭公學校校歌](koka/11_giran_kogakko_koka/index.md)
+
 ### 加藤義清（2 首，跨冊 3 筆）
 
 - [婦人從軍歌](kogakko_shoka/grade_6/6_fujin_jugunka/index.md)
@@ -156,9 +178,9 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 - [新高山](shoka_kyozai_shu_1923/koto_1_2/17_niitakayama/index.md)
 - [芝山巖](shoka_kyozai_shu_1923/koto_1_2/12_shizangan/index.md)
 
-### 勝安芳（1 首）
+### 勝安芳（1 首，跨冊 3 筆）
 
-- [勅語奉答](shokacho/vol_01/p121_chokugo_hoto/index.md)
+- **勅語奉答**（3 冊收錄）：[勅語奉答](futsu_gakko_shokasho/grade_3_1920/05_chokugo_hoto/index.md) ／ [勅語奉答](futsu_gakko_shokasho/grade_4_1920/05_chokugo_hoto/index.md) ／ [勅語奉答](shokacho/vol_01/p121_chokugo_hoto/index.md)
 
 ### 北原白秋（15 首，跨冊 17 筆）
 
@@ -178,8 +200,9 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 - [臺灣青年歌](kyoyusho_shoka_1935/6_03_taiwan_seinen_ka/index.md)
 - [里心](kyoyusho_shoka_1935/7_09_satogokoro/index.md)
 
-### 千家尊福（1 首，跨冊 11 筆）
+### 千家尊福（2 首，跨冊 13 筆）
 
+- **一月一日**（2 冊收錄）：[一月一日](futsu_gakko_shokasho/grade_3_1920/02_ichigatsu_ichijitsu/index.md) ／ [一月一日](futsu_gakko_shokasho/grade_4_1920/02_ichigatsu_ichijitsu/index.md)
 - **一月一日**（11 冊收錄）：[《標準唱歌學習帖》第一學年 兒童用（昭和2年／1927，國臺圖 0729 47）](hyojun_shoka_gakushucho/grade_1/15_ichigatsu_ichijitsu/index.md) ／ [《標準唱歌學習帖》第二學年 兒童用（昭和2年／1927，國臺圖 0729 47）](hyojun_shoka_gakushucho/grade_2/15_ichigatsu_ichijitsu/index.md) ／ [《標準唱歌學習帖》第三學年 兒童用（昭和2年／1927，國臺圖 0729 47）](hyojun_shoka_gakushucho/grade_3/15_ichigatsu_ichijitsu/index.md) ／ [《標準唱歌學習帖》第四學年 兒童用（昭和2年／1927，國臺圖 0729 47）](hyojun_shoka_gakushucho/grade_4/13_ichigatsu_ichijitsu/index.md) ／ [《標準唱歌學習帖》第五學年 兒童用（昭和2年／1927，國臺圖 0729 47）](hyojun_shoka_gakushucho/grade_5/14_ichigatsu_ichijitsu/index.md) ／ [《標準唱歌學習帖》第六學年 兒童用（昭和2年／1927，國臺圖 0729 47）](hyojun_shoka_gakushucho/grade_6/15_ichigatsu_ichijitsu/index.md) ／ [《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）](kogakko_shokashu_1915/4_08_ichigatsu_ichijitsu/index.md) ／ [《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/0_05_ichigatsu_ichijitsu/index.md) ／ [《新定兒童唱歌》尋常科第一學年用（2020.006.0847.0001）](shintei_jido_shoka/grade_1_2020.006.0847.0001/0_05_ichigatsu_ichijitsu/index.md) ／ [《新編小公學校唱歌教材集》第一、二學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_1_2/60_ichigatsu_ichijitsu/index.md) ／ [楊金土手抄《唱歌帖》第 1 冊（2020.006.0843）](shokacho/vol_01/p123_ichigatsu_ichijitsu/index.md)
 
 ### 原田敏夫（1 首）
@@ -190,14 +213,14 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 
 - [銀婚式奉祝行進歌](shokacho/vol_03/p056_ginkonshiki_hoshuku_koshinka/index.md)
 
-### 吉丸一昌（9 首，跨冊 11 筆）
+### 吉丸一昌（9 首，跨冊 12 筆）
 
 - [かみなりさま](shintei_jido_shoka/grade_3_2020.006.0847.0003/1_07_kaminarisama/index.md)
 - [つばめ（燕子）](shokacho/vol_07/p245_tsubame/index.md)
 - [天兵無敵](shintei_jido_shoka/koto_boys_2020.006.0848/1_1_04_tenpei_muteki/index.md)
 - [始政記念日](hyojun_shoka_gakushucho/grade_1/14_shisei_kinenbi/index.md)
 - [木の葉](shoka_kyozai_shu_1923/grade_3_4/20_ki_no_ha/index.md)
-- [汽車の旅（火車之旅）](shokacho/vol_08/p009_kisha_no_tabi/index.md)
+- **汽車の旅**（2 冊收錄）：[《新編小公學校唱歌教材集》第五、六學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_5_6/32_kisha_no_tabi/index.md) ／ [楊金土手抄《唱歌帖》第 8 冊・VIII（2020.006.0843）](shokacho/vol_08/p009_kisha_no_tabi/index.md)
 - [舞踏](shintei_jido_shoka/koto_girls_2020.006.0849/1_3_05_buto/index.md)
 - **荷車／にぐるま**（2 冊收錄）：[《新定兒童唱歌》尋常科第二學年用（2020.006.0847.0002）](shintei_jido_shoka/grade_2_2020.006.0847.0002/4_18_niguruma/index.md) ／ [《新編小公學校唱歌教材集》第三、四學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_3_4/12_niguruma/index.md)
 - **集會**（2 冊收錄）：[《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/5_05_shukai/index.md) ／ [《新定兒童唱歌》高等科男子用（2020.006.0848）](shintei_jido_shoka/koto_boys_2020.006.0848/1_3_02_shukai/index.md)
@@ -216,6 +239,10 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 ### 吉田信太（1 首）
 
 - [港](shintei_jido_shoka/grade_3_2020.006.0847.0003/2_09_minato/index.md)
+
+### 向山斧太郎（1 首）
+
+- [淡水公學校校歌](koka/04_tansui_kogakko_koka/index.md)
 
 ### 國家慶吉（1 首）
 
@@ -256,7 +283,7 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 
 - [海ゆかば](seinen_shokashu_1939/13_umi_yukaba/index.md)
 
-### 大和田建樹（20 首，跨冊 23 筆）
+### 大和田建樹（21 首，跨冊 24 筆）
 
 - [カザグルマトコドモ（風車與孩子）](shintei_jido_shoka/grade_1_2020.006.0847.0001/1_09_kazaguruma_to_kodomo/index.md)
 - [俊寛僧都](shintei_jido_shoka/koto_boys_2020.006.0848/2_1_05_shunkan_sozu/index.md)
@@ -272,6 +299,7 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 - [汐干狩](shintei_jido_shoka/koto_boys_2020.006.0848/2_1_03_shiohigari/index.md)
 - **海原**（2 冊收錄）：[《新定兒童唱歌》高等科男子用（2020.006.0848）](shintei_jido_shoka/koto_boys_2020.006.0848/1_2_01_unabara/index.md) ／ [《新定兒童唱歌》高等科女子用（2020.006.0849）](shintei_jido_shoka/koto_girls_2020.006.0849/1_2_01_unabara/index.md)
 - [燕](shintei_jido_shoka/koto_girls_2020.006.0849/1_5_02_tsubame/index.md)
+- [琵琶湖](shoka_kyozai_shu_1923/grade_3_4/43_biwako/index.md)
 - [皇祖](shintei_jido_shoka/koto_boys_2020.006.0848/2_1_04_koso/index.md)
 - [祝歌](shintei_jido_shoka/koto_girls_2020.006.0849/1_3_07_shukuka/index.md)
 - [突貫](shintei_jido_shoka/koto_boys_2020.006.0848/2_3_04_tokkan/index.md)
@@ -287,6 +315,10 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 
 - [女子青年團歌](seinen_shokashu_1939/29_joshi_seinendanka/index.md)
 
+### 大村民子（1 首）
+
+- [臺北第一高等女學校寮歌](koka/18_taihoku_daiichi_koto_jogakko_ryoka/index.md)
+
 ### 大橋藤孝（1 首）
 
 - [食前の反省](kyoyusho_shoka_1935/7_07_shokuzen_no_hansei/index.md)
@@ -295,6 +327,10 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 
 - [王政復古](shintei_jido_shoka/grade_6_2020.006.0847.0006/3_03_osei_fukko/index.md)
 - **雞**（2 冊收錄）：[《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/3_28_niwatori/index.md) ／ [《新定兒童唱歌》尋常科第四學年用（2020.006.0847.0004）](shintei_jido_shoka/grade_4_2020.006.0847.0004/3_02_niwatori/index.md)
+
+### 大欣鐵馬（1 首）
+
+- [龍山公學校校歌](koka/20_ryuzan_kogakko_koka/index.md)
 
 ### 天谷秀（1 首）
 
@@ -307,6 +343,14 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 ### 安東正郎（1 首，跨冊 2 筆）
 
 - **我が駒**（2 冊收錄）：[《公學校高等科唱歌》第二學年用（昭和11年／1936，國臺圖 0729 74）](kogakko_shoka/koto_2/11_waga_koma/index.md) ／ [《新定兒童唱歌》高等科女子用（2020.006.0849）](shintei_jido_shoka/koto_girls_2020.006.0849/2_1_07_waga_koma/index.md)
+
+### 安藤正次（1 首）
+
+- [臺北第一師範學校校歌](koka/06_taihoku_daiichi_shihan_koka/index.md)
+
+### 宮原民平（1 首）
+
+- [拓殖大學校歌](koka/13_takushoku_daigaku_koka/index.md)
 
 ### 富原義德（3 首，跨冊 4 筆）
 
@@ -371,13 +415,18 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 
 - **蕃山の唄**（2 冊收錄）：[蕃山の唄](taiwan_no_uta/12_banzan_no_uta/index.md) ／ [蕃山の唄](taiwan_no_uta_1930/01_banzan_no_uta/index.md)
 
+### 山口透（2 首）
+
+- [士林公學校校歌](koka/09_shirin_kogakko_koka/index.md)
+- [松山公學校校歌](koka/14_matsuyama_kogakko_koka/index.md)
+
 ### 山口重樹（1 首，跨冊 2 筆）
 
 - **子守歌**（2 冊收錄）：[《臺中州下青年團用 青年唱歌集》](seinen_shokashu_1939/67_komoriuta/index.md) ／ [《新定兒童唱歌》高等科女子用（2020.006.0849）](shintei_jido_shoka/koto_girls_2020.006.0849/1_2_06_komoriuta/index.md)
 
-### 山崎兵藏（1 首）
+### 山崎兵藏（1 首，跨冊 2 筆）
 
-- [進軍（進軍）](shokacho/vol_10/p195b_shingun/index.md)
+- **進軍**（2 冊收錄）：[《新編小公學校唱歌教材集》第三、四學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_3_4/25_shingun/index.md) ／ [楊金土手抄《唱歌帖》第 10 冊・X（2020.006.0843）](shokacho/vol_10/p195b_shingun/index.md)
 
 ### 山本奈良男（1 首，跨冊 2 筆）
 
@@ -387,9 +436,9 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 
 - [庭球部々歌](taihoku_koko_kashu_1940/26_teikyu_buka/index.md)
 
-### 山田美妙（2 首）
+### 山田美妙（2 首，跨冊 4 筆）
 
-- [卒業式歌](shintei_jido_shoka/grade_1_2020.006.0847.0001/0_08_sotsugyoshiki_uta/index.md)
+- **卒業式／卒業式歌**（3 冊收錄）：[《新編小公學校唱歌教材集》第一、二學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_1_2/59_sotsugyoshiki/index.md) ／ [《新編小公學校唱歌教材集》第五、六學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_5_6/49_sotsugyoshiki/index.md) ／ [《新定兒童唱歌》尋常科第一學年用（2020.006.0847.0001）](shintei_jido_shoka/grade_1_2020.006.0847.0001/0_08_sotsugyoshiki_uta/index.md)
 - [敵は幾萬](kogakko_shoka/grade_5/16_teki_wa_ikuman/index.md)
 
 ### 岡本新市（6 首）
@@ -420,11 +469,11 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 
 - [落葉（落葉）](shokacho/vol_07/p256_ochiba/index.md)
 
-### 巖谷小波（4 首，跨冊 5 筆）
+### 巖谷小波（4 首，跨冊 6 筆）
 
 - [タンジヤウビ（生日）](shintei_jido_shoka/grade_1_2020.006.0847.0001/3_07_tanjobi/index.md)
 - **一寸法師／一スンボウシ**（2 冊收錄）：[《新定兒童唱歌》尋常科第一學年用（2020.006.0847.0001）](shintei_jido_shoka/grade_1_2020.006.0847.0001/1_10_issunboshi/index.md) ／ [《新編小公學校唱歌教材集》第一、二學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_1_2/48_issunboshi/index.md)
-- [フジサン（富士山）](kogakko_shoka/grade_2/8_fujisan/index.md)
+- **富士山／ふじ山／フジサン**（2 冊收錄）：[《公學校唱歌》第二學年用（昭和11年／1936）](kogakko_shoka/grade_2/8_fujisan/index.md) ／ [《新編小公學校唱歌教材集》第三、四學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_3_4/07_fujisan/index.md)
 - [富士登山](shintei_jido_shoka/grade_4_2020.006.0847.0004/3_07_fuji_tozan/index.md)
 
 ### 川島傳（1 首，跨冊 3 筆）
@@ -456,47 +505,68 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 
 - **水牛／スヰギウ**（4 冊收錄）：[《公學校唱歌》第二學年用（昭和11年／1936）](kogakko_shoka/grade_2/6_suigyu/index.md) ／ [《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/2_11_suigyu/index.md) ／ [《新定兒童唱歌》尋常科第二學年用（2020.006.0847.0002）](shintei_jido_shoka/grade_2_2020.006.0847.0002/2_08_suigyu/index.md) ／ [《臺灣の歌》（昭和4年／1929，國臺圖 0786 8）](taiwan_no_uta/3_suigyu/index.md)
 
-### 文部省（81 首，跨冊 149 筆）
+### 文部省（116 首，跨冊 190 筆）
 
+- [あさがお](futsu_gakko_shokasho/grade_3_1920/12_asagao/index.md)
 - [おきやがりこぼし](jinjo_shogaku_shoka/grade_1_4103/3_okiyagarikoboshi/index.md)
+- [かくれんぼ](shoka_kyozai_shu_1923/grade_3_4/10_kakurenbo/index.md)
 - **かたつむり／カタツムリ**（5 冊收錄）：[文部省《尋常小學唱歌》第一學年用（明治44年／1911）](jinjo_shogaku_shoka/grade_1_4103/6_katatsumuri/index.md) ／ [《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/1_15_katatsumuri/index.md) ／ [《新編小公學校唱歌教材集》第一、二學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_1_2/09_katatsumuri/index.md) ／ [《公學校唱歌》第一學年用（昭和10年／1935）](kogakko_shoka/grade_1/6_katatsumuri/index.md) ／ [《新定兒童唱歌》尋常科第一學年用（2020.006.0847.0001）](shintei_jido_shoka/grade_1_2020.006.0847.0001/1_06_katatsumuri/index.md)
-- **きしゃ／汽車**（2 冊收錄）：[《標準唱歌學習帖》第三學年 兒童用（昭和2年／1927，國臺圖 0729 47）](hyojun_shoka_gakushucho/grade_3/07_kisha/index.md) ／ [《新定兒童唱歌》尋常科第三學年用（2020.006.0847.0003）](shintei_jido_shoka/grade_3_2020.006.0847.0003/2_10_kisha/index.md)
+- **きしゃ／汽車**（3 冊收錄）：[《標準唱歌學習帖》第三學年 兒童用（昭和2年／1927，國臺圖 0729 47）](hyojun_shoka_gakushucho/grade_3/07_kisha/index.md) ／ [《新編小公學校唱歌教材集》第三、四學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_3_4/08_kisha/index.md) ／ [《新定兒童唱歌》尋常科第三學年用（2020.006.0847.0003）](shintei_jido_shoka/grade_3_2020.006.0847.0003/2_10_kisha/index.md)
 - **こひのぼり**（2 冊收錄）：[文部省《尋常小學唱歌》第五學年用（大正2年／1913）](jinjo_shogaku_shoka/grade_5_4100/3_koinobori/index.md) ／ [《公學校唱歌》第五學年用（昭和13年／1938）](kogakko_shoka/grade_5/3_koinobori/index.md)
 - [たけがり](jinjo_shogaku_shoka/grade_4_4080/13_takegari/index.md)
 - [つとめてやまず](jinjo_shogaku_shoka/grade_4_4080/19_tsutomete_yamazu/index.md)
 - [ヨク學ビヨク遊ベ](hyojun_shoka_gakushucho/grade_2/06_yoku_manabi_yoku_asobe/index.md)
 - [ゐなかの四季](jinjo_shogaku_shoka/grade_4_4080/3_inaka_no_shiki/index.md)
 - [親牛子牛](hyojun_shoka_gakushucho/grade_1/10_oyausi_kousi/index.md)
+- [カタツムリ](futsu_gakko_shokasho/grade_2_1920/07_katatsumuri/index.md)
 - [樂隊遊](hyojun_shoka_gakushucho/grade_1/11_gakutai_asobi/index.md)
 - [コガハ（小河）](shintei_jido_shoka/grade_2_2020.006.0847.0002/1_06_kogawa/index.md)
+- [コロンブス](shoka_kyozai_shu_1923/koto_1_2/11_koronbusu/index.md)
+- [タコ](futsu_gakko_shokasho/grade_1_1920/19_tako/index.md)
+- [ヒヨコ](futsu_gakko_shokasho/grade_2_1920/09_hiyoko/index.md)
 - **ヒヨコ／ひよこ**（4 冊收錄）：[《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/1_16_hiyoko/index.md) ／ [文部省《尋常小學唱歌》第一學年用（明治44年／1911）](jinjo_shogaku_shoka/grade_1_4103/5_hiyoko/index.md) ／ [《公學校唱歌》第一學年用（昭和10年／1935）](kogakko_shoka/grade_1/5_hiyoko/index.md) ／ [《新定兒童唱歌》尋常科第一學年用（2020.006.0847.0001）](shintei_jido_shoka/grade_1_2020.006.0847.0001/1_03_hiyoko/index.md)
 - **人形／ニンギヤウ**（5 冊收錄）：[《公學校唱歌》第一學年用（昭和10年／1935）](kogakko_shoka/grade_1/10_ningyo/index.md) ／ [《新定兒童唱歌》尋常科第一學年用（2020.006.0847.0001）](shintei_jido_shoka/grade_1_2020.006.0847.0001/3_02_ningyo/index.md) ／ [文部省《尋常小學唱歌》第一學年用（明治44年／1911）](jinjo_shogaku_shoka/grade_1_4103/4_ningyo/index.md) ／ [《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）](kogakko_shokashu_1915/1_07_ningyo/index.md) ／ [《新編小公學校唱歌教材集》第一、二學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_1_2/14_ningyo/index.md)
+- [仁田四郎](shoka_kyozai_shu_1923/grade_1_2/47_nitan_shiro/index.md)
 - [何事も精神](jinjo_shogaku_shoka/grade_4_4080/11_nanigoto_mo_seishin/index.md)
+- [兄弟（二部輪唱）](shoka_kyozai_shu_1923/koto_1_2/13_kyodai/index.md)
+- [兎](futsu_gakko_shokasho/grade_2_1920/17_usagi/index.md)
 - **兎**（2 冊收錄）：[文部省《尋常小學唱歌》第一學年用（明治44年／1911）](jinjo_shogaku_shoka/grade_1_4103/17_usagi/index.md) ／ [《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/2_25_usagi/index.md)
 - [兒島高德](jinjo_shogaku_shoka/grade_6_4078/2_kojima_takanori/index.md)
 - [八幡太郎](jinjo_shogaku_shoka/grade_4_4080/15_hachimantaro/index.md)
+- [冬景色](futsu_gakko_shokasho/grade_4_1920/20_fuyugeshiki/index.md)
 - [出征兵士](jinjo_shogaku_shoka/grade_6_4078/6_shussei_heishi/index.md)
 - **別れ**（3 冊收錄）：[《公學校唱歌》第六學年用（昭和15年／1940，國臺圖 523.37 4322-4）](kogakko_shoka/grade_6/20_wakare/index.md) ／ [《新定兒童唱歌》尋常科第六學年用（2020.006.0847.0006）](shintei_jido_shoka/grade_6_2020.006.0847.0006/4_19_wakare/index.md) ／ [《新編小公學校唱歌教材集》第五、六學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_5_6/46_wakare/index.md)
 - [千里の山河](shintei_jido_shoka/grade_4_2020.006.0847.0004/2_10_senri_no_sanga/index.md)
 - [卒業の歌](jinjo_shogaku_shoka/grade_6_4078/19_sotsugyo_no_uta/index.md)
+- [取入れ](futsu_gakko_shokasho/grade_3_1920/15_toriire/index.md)
+- [取入れ](shoka_kyozai_shu_1923/grade_3_4/31_toriire/index.md)
+- [同窓會（二部）](shoka_kyozai_shu_1923/koto_1_2/20_dosokai/index.md)
 - [同胞すべて六千萬](jinjo_shogaku_shoka/grade_6_4078/11_doho_subete_rokusenman/index.md)
 - [四季の雨](jinjo_shogaku_shoka/grade_6_4078/12_shiki_no_ame/index.md)
 - [國産の歌](jinjo_shogaku_shoka/grade_6_4078/16_kokusan_no_uta/index.md)
+- [夏休](shoka_kyozai_shu_1923/grade_3_4/19_natsuyasumi/index.md)
 - [夕立](jinjo_shogaku_shoka/grade_1_4103/8_yudachi/index.md)
 - [夜の梅](jinjo_shogaku_shoka/grade_6_4078/17_yoru_no_ume/index.md)
 - [大日本](hyojun_shoka_gakushucho/grade_3/04_dainihon/index.md)
 - **天照大神**（2 冊收錄）：[文部省《尋常小學唱歌》第六學年用（大正3年／1914）](jinjo_shogaku_shoka/grade_6_4078/18_amaterasu_omikami/index.md) ／ [《公學校唱歌》第六學年用（昭和15年／1940，國臺圖 523.37 4322-4）](kogakko_shoka/grade_6/16_amaterasu_omikami/index.md)
 - [妙義山](shoka_kyozai_shu_1923/grade_5_6/11_myogisan/index.md)
 - [家の紋](jinjo_shogaku_shoka/grade_4_4080/8_ie_no_mon/index.md)
+- [富士山](futsu_gakko_shokasho/grade_2_1920/18_fujisan/index.md)
+- [小馬](futsu_gakko_shokasho/grade_2_1920/10_kouma/index.md)
+- [小馬](shoka_kyozai_shu_1923/grade_1_2/50_kouma/index.md)
 - **廣瀨中佐**（3 冊收錄）：[文部省《尋常小學唱歌》第四學年用（大正元年／1912）](jinjo_shogaku_shoka/grade_4_4080/12_hirose_chusa/index.md) ／ [《公學校唱歌》第五學年用（昭和13年／1938）](kogakko_shoka/grade_5/19_hirose_chusa/index.md) ／ [《新定兒童唱歌》尋常科第五學年用（2020.006.0847.0005）](shintei_jido_shoka/grade_5_2020.006.0847.0005/3_07_hirose_chusa/index.md)
 - **忍耐**（3 冊收錄）：[《公學校唱歌》第五學年用（昭和13年／1938）](kogakko_shoka/grade_5/20_nintai/index.md) ／ [《新定兒童唱歌》尋常科第四學年用（2020.006.0847.0004）](shintei_jido_shoka/grade_4_2020.006.0847.0004/3_05_nintai/index.md) ／ [《新編小公學校唱歌教材集》第五、六學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_5_6/03_nintai/index.md)
 - **我が帝國**（2 冊收錄）：[《公學校唱歌》第四學年用（昭和12年／1937）](kogakko_shoka/grade_4/20_waga_teikoku/index.md) ／ [《新定兒童唱歌》尋常科第四學年用（2020.006.0847.0004）](shintei_jido_shoka/grade_4_2020.006.0847.0004/3_04_waga_teikoku/index.md)
 - [我は海の子](jinjo_shogaku_shoka/grade_6_4078/4_ware_wa_umi_no_ko/index.md)
 - [我等の村](kogakko_shoka/grade_6/19_warera_no_mura/index.md)
+- [數へ歌](shoka_kyozai_shu_1923/grade_3_4/33_kazoeuta/index.md)
 - [新年](jinjo_shogaku_shoka/grade_6_4078/15_shinnen/index.md)
 - **日の丸の旗／ヒノマルノハタ／ヒノマル ノ ハタ**（6 冊收錄）：[《公學校唱歌》第一學年用（昭和10年／1935）](kogakko_shoka/grade_1/1_hinomaru_no_hata/index.md) ／ [《新定兒童唱歌》尋常科第一學年用（2020.006.0847.0001）](shintei_jido_shoka/grade_1_2020.006.0847.0001/1_01_hinomaru_no_hata/index.md) ／ [文部省《尋常小學唱歌》第一學年用（明治44年／1911）](jinjo_shogaku_shoka/grade_1_4103/1_hinomaru_no_hata/index.md) ／ [《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）](kogakko_shokashu_1915/3_02_hinomaru_no_hata/index.md) ／ [《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/1_01_hinomaru_no_hata/index.md) ／ [《新編小公學校唱歌教材集》第一、二學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_1_2/01_hinomaru_no_hata/index.md)
+- [日ノマルノハタ](futsu_gakko_shokasho/grade_1_1920/18_hinomaru_no_hata/index.md)
 - [日本の國](shoka_kyozai_shu_1923/grade_5_6/07_nihon_koku/index.md)
+- [日本海海戰](futsu_gakko_shokasho/grade_4_1920/19_nihonkai_kaisen/index.md)
 - [日本海海戰](kogakko_shoka/grade_6/4_nihonkai_kaisen/index.md)
+- **時計**（2 冊收錄）：[時計](futsu_gakko_shokasho/grade_2_1920/13_tokei/index.md) ／ [時計](shoka_kyozai_shu_1923/grade_3_4/22_tokei/index.md)
 - **時計の歌／時計／とけいのうた**（2 冊收錄）：[《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）](kogakko_shokashu_1915/2_06_tokei/index.md) ／ [《新編小公學校唱歌教材集》第一、二學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_1_2/39_tokei_no_uta/index.md)
 - [曾我兄弟](jinjo_shogaku_shoka/grade_4_4080/7_soga_kyodai/index.md)
 - **月／ツキ／つき**（5 冊收錄）：[《公學校唱歌》第一學年用（昭和10年／1935）](kogakko_shoka/grade_1/7_tsuki/index.md) ／ [《新定兒童唱歌》尋常科第一學年用（2020.006.0847.0001）](shintei_jido_shoka/grade_1_2020.006.0847.0001/2_08_tsuki/index.md) ／ [文部省《尋常小學唱歌》第一學年用（明治44年／1911）](jinjo_shogaku_shoka/grade_1_4103/15_tsuki/index.md) ／ [《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）](kogakko_shokashu_1915/2_04_tsuki/index.md) ／ [《新編小公學校唱歌教材集》第一、二學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_1_2/37_tsuki/index.md)
@@ -504,12 +574,16 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 - **朝顏／朝顔／アサガホ／あさがほ**（5 冊收錄）：[《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/1_12_asagao/index.md) ／ [《新定兒童唱歌》尋常科第一學年用（2020.006.0847.0001）](shintei_jido_shoka/grade_1_2020.006.0847.0001/1_07_asagao/index.md) ／ [《標準唱歌學習帖》第一學年 兒童用（昭和2年／1927，國臺圖 0729 47）](hyojun_shoka_gakushucho/grade_1/03_asagaho/index.md) ／ [文部省《尋常小學唱歌》第一學年用（明治44年／1911）](jinjo_shogaku_shoka/grade_1_4103/10_asagao/index.md) ／ [《新編小公學校唱歌教材集》第一、二學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_1_2/24_asagao/index.md)
 - **木の葉／木のは／キ ノ ハ**（4 冊收錄）：[《公學校唱歌》第一學年用（昭和10年／1935）](kogakko_shoka/grade_1/8_ki_no_ha/index.md) ／ [文部省《尋常小學唱歌》第一學年用（明治44年／1911）](jinjo_shogaku_shoka/grade_1_4103/16_ko_no_ha/index.md) ／ [《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/2_27_ki_no_ha/index.md) ／ [《新編小公學校唱歌教材集》第一、二學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_1_2/40_ki_no_ha/index.md)
 - [村の鍛冶屋](jinjo_shogaku_shoka/grade_4_4080/16_mura_no_kajiya/index.md)
+- [村祭（二部）](shoka_kyozai_shu_1923/koto_1_2/07_muramatsuri/index.md)
 - **桃太郎／モモタラウ**（3 冊收錄）：[《公學校唱歌》第一學年用（昭和10年／1935）](kogakko_shoka/grade_1/15_momotaro/index.md) ／ [《標準唱歌學習帖》第一學年 兒童用（昭和2年／1927，國臺圖 0729 47）](hyojun_shoka_gakushucho/grade_1/06_momotarau/index.md) ／ [文部省《尋常小學唱歌》第一學年用（明治44年／1911）](jinjo_shogaku_shoka/grade_1_4103/9_momotaro/index.md)
 - [橘中佐](jinjo_shogaku_shoka/grade_4_4080/20_tachibana_chusa/index.md)
 - **櫻井のわかれ**（2 冊收錄）：[文部省《尋常小學唱歌》第四學年用（大正元年／1912）](jinjo_shogaku_shoka/grade_4_4080/2_sakurai_no_wakare/index.md) ／ [《新編小公學校唱歌教材集》第五、六學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_5_6/06_sakurai_no_wakare/index.md)
 - **池の鯉／イケノコヒ**（2 冊收錄）：[《新定兒童唱歌》尋常科第一學年用（2020.006.0847.0001）](shintei_jido_shoka/grade_1_2020.006.0847.0001/1_05_ike_no_koi/index.md) ／ [文部省《尋常小學唱歌》第一學年用（明治44年／1911）](jinjo_shogaku_shoka/grade_1_4103/11_ike_no_koi/index.md)
+- [池ノ鯉](futsu_gakko_shokasho/grade_2_1920/08_ike_no_koi/index.md)
+- [汽車](futsu_gakko_shokasho/grade_2_1920/15_kisha/index.md)
+- [浦島太郎](shoka_kyozai_shu_1923/grade_1_2/51_urashima_taro/index.md)
 - **海／海（其二）**（2 冊收錄）：[《公學校唱歌》第五學年用（昭和13年／1938）](kogakko_shoka/grade_5/7_umi/index.md) ／ [《新編小公學校唱歌教材集》第五、六學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_5_6/08_umi/index.md)
-- **漁船**（3 冊收錄）：[文部省《尋常小學唱歌》第四學年用（大正元年／1912）](jinjo_shogaku_shoka/grade_4_4080/10_gyosen/index.md) ／ [《公學校唱歌》第四學年用（昭和12年／1937）](kogakko_shoka/grade_4/8_gyosen/index.md) ／ [《新定兒童唱歌》尋常科第四學年用（2020.006.0847.0004）](shintei_jido_shoka/grade_4_2020.006.0847.0004/2_02_gyosen/index.md)
+- **漁船**（4 冊收錄）：[文部省《尋常小學唱歌》第四學年用（大正元年／1912）](jinjo_shogaku_shoka/grade_4_4080/10_gyosen/index.md) ／ [《公學校唱歌》第四學年用（昭和12年／1937）](kogakko_shoka/grade_4/8_gyosen/index.md) ／ [《新定兒童唱歌》尋常科第四學年用（2020.006.0847.0004）](shintei_jido_shoka/grade_4_2020.006.0847.0004/2_02_gyosen/index.md) ／ [《新編小公學校唱歌教材集》第三、四學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_3_4/29_gyosen/index.md)
 - [瀨戶內海](kogakko_shoka/grade_6/2_seto_naikai/index.md)
 - **烏／カラス／からす**（3 冊收錄）：[《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/1_18_karasu/index.md) ／ [《新定兒童唱歌》尋常科第一學年用（2020.006.0847.0001）](shintei_jido_shoka/grade_1_2020.006.0847.0001/2_03_karasu/index.md) ／ [文部省《尋常小學唱歌》第一學年用（明治44年／1911）](jinjo_shogaku_shoka/grade_1_4103/13_karasu/index.md)
 - **燈臺**（2 冊收錄）：[文部省《尋常小學唱歌》第六學年用（大正3年／1914）](jinjo_shogaku_shoka/grade_6_4078/8_todai/index.md) ／ [《公學校唱歌》第四學年用（昭和12年／1937）](kogakko_shoka/grade_4/13_todai/index.md)
@@ -518,27 +592,45 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 - [白虎隊](shintei_jido_shoka/grade_6_2020.006.0847.0006/2_09_byakkotai/index.md)
 - **納涼**（2 冊收錄）：[文部省《尋常小學唱歌》第五學年用（大正2年／1913）](jinjo_shogaku_shoka/grade_5_4100/7_noryo/index.md) ／ [《新定兒童唱歌》尋常科第五學年用（2020.006.0847.0005）](shintei_jido_shoka/grade_5_2020.006.0847.0005/1_10_noryo/index.md)
 - **紙鳶の歌／紙鳶／たこのうた**（2 冊收錄）：[《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）](kogakko_shokashu_1915/2_05_tako/index.md) ／ [文部省《尋常小學唱歌》第一學年用（明治44年／1911）](jinjo_shogaku_shoka/grade_1_4103/18_tako_no_uta/index.md)
-- [花咲爺](jinjo_shogaku_shoka/grade_1_4103/20_hanasakajii/index.md)
+- **花咲爺**（2 冊收錄）：[文部省《尋常小學唱歌》第一學年用（明治44年／1911）](jinjo_shogaku_shoka/grade_1_4103/20_hanasakajii/index.md) ／ [《新編小公學校唱歌教材集》第三、四學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_3_4/09_hanasaka_jijii/index.md)
 - **花／ハナ**（2 冊收錄）：[《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）](kogakko_shokashu_1915/2_02_hana/index.md) ／ [《新編小公學校唱歌教材集》第一、二學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_1_2/33_hana/index.md)
 - [菊の花](jinjo_shogaku_shoka/grade_1_4103/14_kiku_no_hana/index.md)
 - **蓮池**（2 冊收錄）：[文部省《尋常小學唱歌》第六學年用（大正3年／1914）](jinjo_shogaku_shoka/grade_6_4078/7_hasuike/index.md) ／ [《新編小公學校唱歌教材集》第五、六學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_5_6/48_hasuike/index.md)
 - [藤の花](jinjo_shogaku_shoka/grade_4_4080/6_fuji_no_hana/index.md)
+- [蛙とくも](shoka_kyozai_shu_1923/grade_1_2/57_kaeru_to_kumo/index.md)
+- [螢狩](shoka_kyozai_shu_1923/koto_1_2/03_hotarugari/index.md)
+- [蟲の聲](shoka_kyozai_shu_1923/grade_3_4/04_mushi_no_koe/index.md)
 - [蠶](jinjo_shogaku_shoka/grade_4_4080/5_kaiko/index.md)
 - **親の恩**（3 冊收錄）：[文部省《尋常小學唱歌》第一學年用（明治44年／1911）](jinjo_shogaku_shoka/grade_1_4103/12_oya_no_on/index.md) ／ [《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）](kogakko_shokashu_1915/3_04_oya_no_on/index.md) ／ [《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/3_30_oya_no_on/index.md)
+- [親ノ恩](futsu_gakko_shokasho/grade_1_1920/17_oya_no_on/index.md)
 - [觀兵式](kogakko_shoka/grade_4/16_kanpeishiki/index.md)
 - [軍人](shintei_jido_shoka/grade_4_2020.006.0847.0004/4_14_gunjin/index.md)
 - [近江八景](jinjo_shogaku_shoka/grade_4_4080/18_omi_hakkei/index.md)
 - **遠足**（2 冊收錄）：[《公學校唱歌》第四學年用（昭和12年／1937）](kogakko_shoka/grade_4/10_ensoku/index.md) ／ [《新定兒童唱歌》尋常科第四學年用（2020.006.0847.0004）](shintei_jido_shoka/grade_4_2020.006.0847.0004/2_04_ensoku/index.md)
+- [那須與一](shoka_kyozai_shu_1923/grade_1_2/49_nasu_no_yoichi/index.md)
 - [鎌倉](jinjo_shogaku_shoka/grade_6_4078/14_kamakura/index.md)
-- [開校記念日](jinjo_shogaku_shoka/grade_6_4078/10_kaiko_kinenbi/index.md)
+- [開校記念日](futsu_gakko_shokasho/grade_4_1920/11_kaiko_kinenbi/index.md)
+- **開校記念日**（2 冊收錄）：[文部省《尋常小學唱歌》第六學年用（大正3年／1914）](jinjo_shogaku_shoka/grade_6_4078/10_kaiko_kinenbi/index.md) ／ [《新編小公學校唱歌教材集》第五、六學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_5_6/23_kaiko_kinenbi/index.md)
 - [雀](shoka_kyozai_shu_1923/grade_1_2/02_suzume/index.md)
-- [雨](hyojun_shoka_gakushucho/grade_2/01_ame/index.md)
+- [雁](shoka_kyozai_shu_1923/grade_3_4/21_kari/index.md)
+- **雨**（2 冊收錄）：[雨](futsu_gakko_shokasho/grade_2_1920/12_ame/index.md) ／ [雨](hyojun_shoka_gakushucho/grade_2/01_ame/index.md)
+- [雨](shoka_kyozai_shu_1923/grade_1_2/44_ame/index.md)
 - [雪合戰](jinjo_shogaku_shoka/grade_4_4080/17_yukigassen/index.md)
 - [雲](jinjo_shogaku_shoka/grade_4_4080/9_kumo/index.md)
+- [雲雀](shoka_kyozai_shu_1923/grade_1_2/32_hibari/index.md)
 - [雲雀の歌](shoka_kyozai_shu_1923/grade_5_6/01_hibari_no_uta/index.md)
 - [霜](jinjo_shogaku_shoka/grade_4_4080/14_shimo/index.md)
 - **靖國神社**（2 冊收錄）：[文部省《尋常小學唱歌》第四學年用（大正元年／1912）](jinjo_shogaku_shoka/grade_4_4080/4_yasukuni_jinja/index.md) ／ [《公學校唱歌》第四學年用（昭和12年／1937）](kogakko_shoka/grade_4/1_yasukuni_jinja/index.md)
+- [鳩](futsu_gakko_shokasho/grade_1_1920/12_hato/index.md)
 - **鳩／ハト／はと**（5 冊收錄）：[《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/1_03_hato/index.md) ／ [《公學校唱歌》第一學年用（昭和10年／1935）](kogakko_shoka/grade_1/2_hato/index.md) ／ [《新定兒童唱歌》尋常科第一學年用（2020.006.0847.0001）](shintei_jido_shoka/grade_1_2020.006.0847.0001/1_02_hato/index.md) ／ [《標準唱歌學習帖》第一學年 兒童用（昭和2年／1927，國臺圖 0729 47）](hyojun_shoka_gakushucho/grade_1/01_hato/index.md) ／ [文部省《尋常小學唱歌》第一學年用（明治44年／1911）](jinjo_shogaku_shoka/grade_1_4103/2_hato/index.md)
+
+### 文部省《尋常小學唱歌》改詞（1 首）
+
+- [花サカセジジイ](futsu_gakko_shokasho/grade_2_1920/06_hanasakase_jijii/index.md)
+
+### 文部省《高等小學唱歌》（1 首）
+
+- [秋の山](futsu_gakko_shokasho/grade_3_1920/18_aki_no_yama/index.md)
 
 ### 文部省選（1 首）
 
@@ -548,13 +640,13 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 
 - [第五回寮祭歌（春月賦）](taihoku_koko_kashu_1940/06_dai_5_kai_ryosaika_shungetsu_fu/index.md)
 
-### 旗野十一郎（9 首，跨冊 11 筆）
+### 旗野十一郎（9 首，跨冊 12 筆）
 
 - [出陣](shintei_jido_shoka/koto_boys_2020.006.0848/2_4_02_shutsujin/index.md)
 - [同窓會](shintei_jido_shoka/koto_boys_2020.006.0848/2_2_09_dosokai/index.md)
 - **太田道灌**（2 冊收錄）：[《新定兒童唱歌》高等科女子用（2020.006.0849）](shintei_jido_shoka/koto_girls_2020.006.0849/2_1_05_ota_dokan/index.md) ／ [《新編小公學校唱歌教材集》高等一、二學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/koto_1_2/36_ota_dokan/index.md)
 - [憲法發布](shintei_jido_shoka/koto_boys_2020.006.0848/1_3_04_kenpo_happu/index.md)
-- **我國兵士／我が國兵士**（2 冊收錄）：[《臺中州下青年團用 青年唱歌集》](seinen_shokashu_1939/54_wagakuni_heishi/index.md) ／ [《新定兒童唱歌》尋常科第六學年用（2020.006.0847.0006）](shintei_jido_shoka/grade_6_2020.006.0847.0006/1_10_wagakuni_heishi/index.md)
+- **我國兵士／我が國兵士**（3 冊收錄）：[《臺中州下青年團用 青年唱歌集》](seinen_shokashu_1939/54_wagakuni_heishi/index.md) ／ [《新定兒童唱歌》尋常科第六學年用（2020.006.0847.0006）](shintei_jido_shoka/grade_6_2020.006.0847.0006/1_10_wagakuni_heishi/index.md) ／ [《新編小公學校唱歌教材集》高等一、二學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/koto_1_2/32_wagakuni_heishi/index.md)
 - [故郷の空](shintei_jido_shoka/koto_boys_2020.006.0848/2_1_07_kokyo_no_sora/index.md)
 - [港](shoka_kyozai_shu_1923/grade_5_6/15_minato/index.md)
 - [花のあけくれ（花的晨昏）](shokacho/vol_08/p014_hana_no_akekure/index.md)
@@ -564,15 +656,18 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 
 - [伸び行く日本](seinen_shokashu_1939/53_nobiyuku_nihon/index.md)
 
-### 明治天皇（2 首，跨冊 4 筆）
+### 明治天皇（3 首，跨冊 5 筆）
 
 - [御製](kyoyusho_shoka_1935/5_01_gyosei/index.md)
+- [明治天皇御製](futsu_gakko_shokasho/grade_4_1920/07_meiji_tenno_gyosei/index.md)
 - **明治天皇御製**（3 冊收錄）：[文部省《尋常小學唱歌》第六學年用（大正3年／1914）](jinjo_shogaku_shoka/grade_6_4078/1_meiji_tenno_gyosei/index.md) ／ [《公學校唱歌》第六學年用（昭和15年／1940，國臺圖 523.37 4322-4）](kogakko_shoka/grade_6/1_meiji_tenno_gyosei/index.md) ／ [《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）](kogakko_shokashu_1915/5_08_meiji_tenno_gyosei/index.md)
 
-### 昭憲皇太后（3 首，跨冊 11 筆）
+### 昭憲皇太后（5 首，跨冊 13 筆）
 
+- [みがかずば](futsu_gakko_shokasho/grade_4_1920/08_migakazuba/index.md)
 - **みがかずば**（2 冊收錄）：[文部省《尋常小學唱歌》第五學年用（大正2年／1913）](jinjo_shogaku_shoka/grade_5_4100/0a_migakazuba/index.md) ／ [《新編小公學校唱歌教材集》第五、六學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_5_6/28_migakazuba/index.md)
 - [昭憲皇太后御歌](kogakko_shoka/koto_2/1_shoken_kotaigo_gyoka/index.md)
+- [金剛石 水は器](futsu_gakko_shokasho/grade_4_1920/21_kongoseki_mizu_wa_utsuwa/index.md)
 - **金剛石・水はうつは／金剛石・水は器／金剛石、水は器／金剛石**（8 冊收錄）：[《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/0_07_kongoseki/index.md) ／ [《臺中州下青年團用 青年唱歌集》](seinen_shokashu_1939/02_kongoseki/index.md) ／ [《新定兒童唱歌》尋常科第一學年用（2020.006.0847.0001）](shintei_jido_shoka/grade_1_2020.006.0847.0001/0_09_kongoseki/index.md) ／ [《新編小公學校唱歌教材集》第五、六學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_5_6/27_kongoseki/index.md) ／ [文部省《尋常小學唱歌》第五學年用（大正2年／1913）](jinjo_shogaku_shoka/grade_5_4100/0b_kongoseki_mizu_wa_utsuwa/index.md) ／ [《公學校唱歌》第五學年用（昭和13年／1938）](kogakko_shoka/grade_5/1_kongoseki_mizu_wa_utsuwa/index.md) ／ [《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）](kogakko_shokashu_1915/6_01_kongoseki_mizu_wa_utsuwa/index.md) ／ [楊金土手抄《唱歌帖》第 3 冊・I（2020.006.0843）](shokacho/vol_03/p051_kongoseki_mizu_wa_utsuwa/index.md)
 
 ### 時雨音羽（1 首，跨冊 2 筆）
@@ -662,6 +757,10 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 
 - [水泳部々歌（第三）](taihoku_koko_kashu_1940/25_suiei_buka_kyoku_3/index.md)
 
+### 松村逸雄（1 首）
+
+- [大竹公學校校歌](koka/10_otake_kogakko_koka/index.md)
+
 ### 林柳波（2 首）
 
 - [夕立](kyoyusho_shoka_1935/3_06_yudachi/index.md)
@@ -689,12 +788,12 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 
 - [勿忘草](shokacho/vol_01/p167_wasurenagusa/index.md)
 
-### 武島羽衣（6 首，跨冊 8 筆）
+### 武島羽衣（6 首，跨冊 9 筆）
 
 - [乃木大將](shoka_kyozai_shu_1923/koto_1_2/19_nogi_taisho/index.md)
 - [可憐の少女](shintei_jido_shoka/koto_girls_2020.006.0849/2_3_04_karen_no_shojo/index.md)
 - **天然の美／美しき天然**（3 冊收錄）：[楊金土手抄《唱歌帖》第 1 冊（2020.006.0843）](shokacho/vol_01/p131_tennen_no_bi/index.md) ／ [《公學校高等科唱歌》第二學年用（昭和11年／1936，國臺圖 0729 74）](kogakko_shoka/koto_2/20_utsukushiki_tennen/index.md) ／ [楊金土手抄《唱歌帖》第 2 冊・II（2020.006.0843）](shokacho/vol_02/p104_utsukushiki_tennen/index.md)
-- [懷友](shintei_jido_shoka/koto_girls_2020.006.0849/2_3_05_kaiyu/index.md)
+- **懷友／懐友**（2 冊收錄）：[《新定兒童唱歌》高等科女子用（2020.006.0849）](shintei_jido_shoka/koto_girls_2020.006.0849/2_3_05_kaiyu/index.md) ／ [《新編小公學校唱歌教材集》第五、六學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_5_6/45_kaiyu/index.md)
 - [花](shintei_jido_shoka/koto_girls_2020.006.0849/2_4_04_hana/index.md)
 - [豐太閤](shintei_jido_shoka/koto_girls_2020.006.0849/2_3_03_ho_taiko/index.md)
 
@@ -742,6 +841,10 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 - **日の丸音頭**（2 冊收錄）：[《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/5_19_hinomaru_ondo/index.md) ／ [《臺中州下青年團用 青年唱歌集》](seinen_shokashu_1939/49_hinomaru_ondo/index.md)
 - [雀の學校](kyoyusho_shoka_1935/1_26_suzume_no_gakko/index.md)
 - [靴が鳴る](kyoyusho_shoka_1935/1_21_kutsu_ga_naru/index.md)
+
+### 清水儀六（1 首）
+
+- [臺北第一高等女學校校歌](koka/17_taihoku_daiichi_koto_jogakko_koka/index.md)
 
 ### 澄宮崇仁親王（6 首）
 
@@ -791,10 +894,11 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 
 - **貴く生きん**（2 冊收錄）：[《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/5_04_totoku_ikin/index.md) ／ [《臺中州下青年團用 青年唱歌集》](seinen_shokashu_1939/30_totoku_ikin/index.md)
 
-### 田邊友三郎（2 首，跨冊 3 筆）
+### 田邊友三郎（3 首，跨冊 4 筆）
 
 - [とんぼ](kyoyusho_shoka_1935/4_09_tonbo/index.md)
 - **ももたらう／桃太郎**（2 冊收錄）：[《新定兒童唱歌》尋常科第二學年用（2020.006.0847.0002）](shintei_jido_shoka/grade_2_2020.006.0847.0002/2_04_momotaro/index.md) ／ [《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/3_21_momotaro/index.md)
+- [桃太郎](futsu_gakko_shokasho/grade_1_1920/20_momotaro/index.md)
 
 ### 白上貞利（1 首，跨冊 2 筆）
 
@@ -809,12 +913,12 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 - [ワニの子（小鱷魚）](shokacho/vol_07/p240_wani_no_ko/index.md)
 - [銀杏の樹（銀杏樹）](shokacho/vol_08/p005_icho_no_ki/index.md)
 
-### 石原和三郎（20 首，跨冊 31 筆）
+### 石原和三郎（21 首，跨冊 33 筆）
 
 - [おほさむ こさむ](kyoyusho_shoka_1935/3_26_ohosamu_kosamu/index.md)
 - [がん（雁）](shintei_jido_shoka/grade_2_2020.006.0847.0002/4_13_gan/index.md)
 - **さるかに／サル・カニ**（3 冊收錄）：[《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/3_24_sarukani/index.md) ／ [《新編小公學校唱歌教材集》第一、二學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_1_2/21_sarukani/index.md) ／ [《新定兒童唱歌》尋常科第一學年用（2020.006.0847.0001）](shintei_jido_shoka/grade_1_2020.006.0847.0001/3_06_sarukani/index.md)
-- [ポチ ト タマ](hyojun_shoka_gakushucho/grade_1/02_pochi_to_tama/index.md)
+- **ぽちとたま／ポチ ト タマ**（2 冊收錄）：[《新編小公學校唱歌教材集》第一、二學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_1_2/43_pochi_to_tama/index.md) ／ [《標準唱歌學習帖》第一學年 兒童用（昭和2年／1927，國臺圖 0729 47）](hyojun_shoka_gakushucho/grade_1/02_pochi_to_tama/index.md)
 - **オツキサマ／お月さま**（2 冊收錄）：[《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/2_13_otsukisama/index.md) ／ [《新定兒童唱歌》尋常科第一學年用（2020.006.0847.0001）](shintei_jido_shoka/grade_1_2020.006.0847.0001/4_15_otsukisama/index.md)
 - **オホシサマ／お星さま**（2 冊收錄）：[《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/2_22_ohoshisama/index.md) ／ [《新定兒童唱歌》尋常科第一學年用（2020.006.0847.0001）](shintei_jido_shoka/grade_1_2020.006.0847.0001/1_08_ohoshisama/index.md)
 - [キンタラウ（金太郎）](shintei_jido_shoka/grade_1_2020.006.0847.0001/4_04_kintaro/index.md)
@@ -824,6 +928,7 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 - [ヲノノタウフウ（小野道風）](shintei_jido_shoka/grade_2_2020.006.0847.0002/4_06_ono_no_tofu/index.md)
 - [兎](shoka_kyozai_shu_1923/grade_1_2/07_usagi/index.md)
 - **兎と龜／ウサギトカメ**（3 冊收錄）：[《新定兒童唱歌》尋常科第一學年用（2020.006.0847.0001）](shintei_jido_shoka/grade_1_2020.006.0847.0001/2_01_usagi_to_kame/index.md) ／ [《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/1_22_usagi_to_kame/index.md) ／ [《新編小公學校唱歌教材集》第一、二學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_1_2/34_usagi_to_kame/index.md)
+- [兎ト龜](futsu_gakko_shokasho/grade_1_1920/16_usagi_to_kame/index.md)
 - **國旗**（2 冊收錄）：[《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/4_28_kokki/index.md) ／ [《新定兒童唱歌》尋常科第四學年用（2020.006.0847.0004）](shintei_jido_shoka/grade_4_2020.006.0847.0004/3_01_kokki/index.md)
 - [新井白石](shintei_jido_shoka/grade_4_2020.006.0847.0004/2_07_arai_hakuseki/index.md)
 - **森の樂隊**（2 冊收錄）：[《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/4_07_mori_no_gakutai/index.md) ／ [《新定兒童唱歌》尋常科第三學年用（2020.006.0847.0003）](shintei_jido_shoka/grade_3_2020.006.0847.0003/1_01_mori_no_gakutai/index.md)
@@ -873,6 +978,10 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 
 - **ジヤンケン／じやんけんぽん**（2 冊收錄）：[《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/2_07_janken/index.md) ／ [《公學校唱歌》第一學年用（昭和10年／1935）](kogakko_shoka/grade_1/9_janken/index.md)
 
+### 粟津瀧藏（1 首）
+
+- [長榮中學校校歌](koka/19_choei_chugakko_koka/index.md)
+
 ### 臺中州選歌（4 首）
 
 - [島の總動員](seinen_shokashu_1939/06_shima_no_sodoin/index.md)
@@ -913,7 +1022,7 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 
 - [櫻井の訣別](kogakko_shoka/grade_4/9_sakurai_no_ketsubetsu/index.md)
 
-### 葛原しげる（40 首，跨冊 49 筆）
+### 葛原しげる（42 首，跨冊 51 筆）
 
 - [おきやくさま（客人）](shintei_jido_shoka/grade_2_2020.006.0847.0002/4_16_okyaku_sama/index.md)
 - [お庭の草花](kyoyusho_shoka_1935/4_05_oniwa_no_kusabana/index.md)
@@ -942,10 +1051,12 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 - [百舌鳥](shintei_jido_shoka/grade_4_2020.006.0847.0004/4_17_mozu/index.md)
 - [私の妹](kyoyusho_shoka_1935/2_19_watashi_no_imoto/index.md)
 - [競馬](shintei_jido_shoka/grade_4_2020.006.0847.0004/3_06_keiba/index.md)
+- [臺中高等女學校校歌](koka/05_taichu_koto_jogakko_koka/index.md)
 - [航海](shintei_jido_shoka/grade_5_2020.006.0847.0005/2_05_kokai/index.md)
 - [花ざかり](shintei_jido_shoka/grade_4_2020.006.0847.0004/4_01_hanazakari/index.md)
 - **花瓶の花**（2 冊收錄）：[《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/3_03_kabin_no_hana/index.md) ／ [《新定兒童唱歌》尋常科第三學年用（2020.006.0847.0003）](shintei_jido_shoka/grade_3_2020.006.0847.0003/4_02_kabin_no_hana/index.md)
 - [蓄音機](hyojun_shoka_gakushucho/grade_2/08_chikuonki/index.md)
+- [蓄音機](shoka_kyozai_shu_1923/grade_3_4/45_chikuonki/index.md)
 - [蓮の葉の露](shintei_jido_shoka/grade_3_2020.006.0847.0003/4_09_hasu_no_ha_no_tsuyu/index.md)
 - **近眼のしくじり**（2 冊收錄）：[楊金土手抄《唱歌帖》第 2 冊・II（2020.006.0843）](shokacho/vol_02/p080_kingan_no_shikujiri/index.md) ／ [楊金土手抄《唱歌帖》第 7 冊・VII（2020.006.0843）](shokacho/vol_07/p257_chikame_no_shikujiri/index.md)
 - [進軍](shintei_jido_shoka/grade_3_2020.006.0847.0003/4_17_shingun/index.md)
@@ -1107,11 +1218,13 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 
 - [新七星寮々歌](taihoku_koko_kashu_1940/04_shin_shichisei_ryoka/index.md)
 
-### 高野辰之（3 首，跨冊 8 筆）
+### 高野辰之（5 首，跨冊 10 筆）
 
 - **はる が きた／春が來た**（4 冊收錄）：[文部省《尋常小學唱歌》第三學年用（明治45年／1912）](jinjo_shogaku_shoka/grade_3_4079/1_haru_ga_kita/index.md) ／ [《公學校唱歌》第二學年用（昭和11年／1936）](kogakko_shoka/grade_2/15_haru_ga_kita/index.md) ／ [《標準唱歌學習帖》第三學年 兒童用（昭和2年／1927，國臺圖 0729 47）](hyojun_shoka_gakushucho/grade_3/01_haru_ga_kita/index.md) ／ [《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/3_01_haru_ga_kita/index.md)
 - [故郷](jinjo_shogaku_shoka/grade_6_4078/5_furusato/index.md)
+- [春が來た](futsu_gakko_shokasho/grade_3_1920/07_haru_ga_kita/index.md)
 - **朧月夜**（3 冊收錄）：[《新編小公學校唱歌教材集》第五、六學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_5_6/37_oborozukiyo/index.md) ／ [《新編小公學校唱歌教材集》高等一、二學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/koto_1_2/01_oborozukiyo/index.md) ／ [楊金土手抄《唱歌帖》第 10 冊・X（2020.006.0843）](shokacho/vol_10/p195a_oborozukiyo/index.md)
+- [臺北第二師範學校校歌](koka/16_taihoku_daini_shihan_koka/index.md)
 
 ### 鳥居忱（7 首，跨冊 8 筆）
 
@@ -1132,8 +1245,9 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 
 - [大陸行進曲](seinen_shokashu_1939/46_tairiku_koshinkyoku/index.md)
 
-### 黑川眞賴（2 首，跨冊 17 筆）
+### 黑川眞賴（3 首，跨冊 20 筆）
 
+- **天長節**（3 冊收錄）：[天長節](futsu_gakko_shokasho/grade_2_1920/02_tenchosetsu/index.md) ／ [天長節](futsu_gakko_shokasho/grade_3_1920/04_tenchosetsu/index.md) ／ [天長節](futsu_gakko_shokasho/grade_4_1920/04_tenchosetsu/index.md)
 - **天長節**（11 冊收錄）：[《標準唱歌學習帖》第一學年 兒童用（昭和2年／1927，國臺圖 0729 47）](hyojun_shoka_gakushucho/grade_1/13_tenchosetsu/index.md) ／ [《標準唱歌學習帖》第二學年 兒童用（昭和2年／1927，國臺圖 0729 47）](hyojun_shoka_gakushucho/grade_2/13_tenchosetsu/index.md) ／ [《標準唱歌學習帖》第三學年 兒童用（昭和2年／1927，國臺圖 0729 47）](hyojun_shoka_gakushucho/grade_3/13_tenchosetsu/index.md) ／ [《標準唱歌學習帖》第四學年 兒童用（昭和2年／1927，國臺圖 0729 47）](hyojun_shoka_gakushucho/grade_4/11_tenchosetsu/index.md) ／ [《標準唱歌學習帖》第五學年 兒童用（昭和2年／1927，國臺圖 0729 47）](hyojun_shoka_gakushucho/grade_5/12_tenchosetsu/index.md) ／ [《標準唱歌學習帖》第六學年 兒童用（昭和2年／1927，國臺圖 0729 47）](hyojun_shoka_gakushucho/grade_6/13_tenchosetsu/index.md) ／ [《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）](kogakko_shokashu_1915/2_01_tenchosetsu/index.md) ／ [《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/0_03_tenchosetsu/index.md) ／ [《新定兒童唱歌》尋常科第一學年用（2020.006.0847.0001）](shintei_jido_shoka/grade_1_2020.006.0847.0001/0_03_tenchosetsu/index.md) ／ [《新編小公學校唱歌教材集》第三、四學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_3_4/03_tenchosetsu/index.md) ／ [楊金土手抄《唱歌帖》第 1 冊（2020.006.0843）](shokacho/vol_01/p126_tenchosetsu/index.md)
 - **紀元節**（6 冊收錄）：[《標準唱歌學習帖》第一學年 兒童用（昭和2年／1927，國臺圖 0729 47）](hyojun_shoka_gakushucho/grade_1/16_kigensetsu/index.md) ／ [《標準唱歌學習帖》第二學年 兒童用（昭和2年／1927，國臺圖 0729 47）](hyojun_shoka_gakushucho/grade_2/16_kigensetsu/index.md) ／ [《標準唱歌學習帖》第三學年 兒童用（昭和2年／1927，國臺圖 0729 47）](hyojun_shoka_gakushucho/grade_3/16_kigensetsu/index.md) ／ [《標準唱歌學習帖》第四學年 兒童用（昭和2年／1927，國臺圖 0729 47）](hyojun_shoka_gakushucho/grade_4/14_kigensetsu/index.md) ／ [《標準唱歌學習帖》第五學年 兒童用（昭和2年／1927，國臺圖 0729 47）](hyojun_shoka_gakushucho/grade_5/15_kigensetsu/index.md) ／ [《標準唱歌學習帖》第六學年 兒童用（昭和2年／1927，國臺圖 0729 47）](hyojun_shoka_gakushucho/grade_6/16_kigensetsu/index.md)
 
@@ -1230,21 +1344,25 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 
 - [樂しき農夫](seinen_shokashu_1939/84_tanoshiki_nofu/index.md)
 
-### Schulz（1 首）
+### Schulz（1 首，跨冊 2 筆）
 
-- [卒業の歌](shintei_jido_shoka/koto_girls_2020.006.0849/2_3_07_sotsugyo_no_uta/index.md)
+- **卒業の歌**（2 冊收錄）：[《新定兒童唱歌》高等科女子用（2020.006.0849）](shintei_jido_shoka/koto_girls_2020.006.0849/2_3_07_sotsugyo_no_uta/index.md) ／ [《新編小公學校唱歌教材集》高等一、二學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/koto_1_2/38_sotsugyo_no_uta/index.md)
 
 ### S・O生（1 首）
 
 - [瑞芳小唄](kayocho_taiwan_angya/10_zuiho_kouta/index.md)
 
-### Tomer（1 首）
+### Tomer（1 首，跨冊 2 筆）
 
-- [懷友](shintei_jido_shoka/koto_girls_2020.006.0849/2_3_05_kaiyu/index.md)
+- **懷友／懐友**（2 冊收錄）：[《新定兒童唱歌》高等科女子用（2020.006.0849）](shintei_jido_shoka/koto_girls_2020.006.0849/2_3_05_kaiyu/index.md) ／ [《新編小公學校唱歌教材集》第五、六學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_5_6/45_kaiyu/index.md)
 
 ### V. Bellini（1 首）
 
 - [祝歌](shintei_jido_shoka/koto_girls_2020.006.0849/1_3_07_shukuka/index.md)
+
+### わらべうた（1 首）
+
+- [ヒライタ ヒライタ](futsu_gakko_shokasho/grade_1_1920/15_hiraita_hiraita/index.md)
 
 ### アーン（1 首，跨冊 2 筆）
 
@@ -1354,17 +1472,17 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 
 - [秋夜懷友](shintei_jido_shoka/koto_girls_2020.006.0849/2_2_05_shuya_kaiyu/index.md)
 
-### ランゲ（1 首，跨冊 2 筆）
+### ランゲ（1 首，跨冊 3 筆）
 
-- **我國兵士／我が國兵士**（2 冊收錄）：[《臺中州下青年團用 青年唱歌集》](seinen_shokashu_1939/54_wagakuni_heishi/index.md) ／ [《新定兒童唱歌》尋常科第六學年用（2020.006.0847.0006）](shintei_jido_shoka/grade_6_2020.006.0847.0006/1_10_wagakuni_heishi/index.md)
+- **我國兵士／我が國兵士**（3 冊收錄）：[《臺中州下青年團用 青年唱歌集》](seinen_shokashu_1939/54_wagakuni_heishi/index.md) ／ [《新定兒童唱歌》尋常科第六學年用（2020.006.0847.0006）](shintei_jido_shoka/grade_6_2020.006.0847.0006/1_10_wagakuni_heishi/index.md) ／ [《新編小公學校唱歌教材集》高等一、二學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/koto_1_2/32_wagakuni_heishi/index.md)
 
 ### リヒター（1 首）
 
 - [小菊](shintei_jido_shoka/grade_6_2020.006.0847.0006/4_12_kogiku/index.md)
 
-### リユーイス（1 首）
+### リユーイス（1 首，跨冊 2 筆）
 
-- [學友](shintei_jido_shoka/koto_boys_2020.006.0848/1_1_01_gakuyu/index.md)
+- **學友**（2 冊收錄）：[《新定兒童唱歌》高等科男子用（2020.006.0848）](shintei_jido_shoka/koto_boys_2020.006.0848/1_1_01_gakuyu/index.md) ／ [《新編小公學校唱歌教材集》第五、六學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_5_6/22_gakuyu/index.md)
 
 ### リール（1 首）
 
@@ -1378,17 +1496,33 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 
 - [オンマヨハシレ](hyojun_shoka_gakushucho/grade_1/09_onma_yo_hashire/index.md)
 
-### 一條（1 首）
+### 一條愼三郎（舊姓宮島）（25 首，跨冊 49 筆）
 
-- [銀婚式奉祝行進歌](shokacho/vol_03/p056_ginkonshiki_hoshuku_koshinka/index.md)
-
-### 一條愼三郎（5 首）
-
+- **かめ／龜**（2 冊收錄）：[《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）](kogakko_shokashu_1915/1_02_kame/index.md) ／ [《新編小公學校唱歌教材集》第一、二學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_1_2/06_kame/index.md)
+- [こだま](kogakko_shokashu_1915/3_03_kodama/index.md)
+- **さあ遊びませう／人形**（3 冊收錄）：[《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）](kogakko_shokashu_1915/2_07_saa_asobimasho/index.md) ／ [《新編小公學校唱歌教材集》第一、二學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_1_2/42_saa_asobimasho/index.md) ／ [《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/1_29_ningyo/index.md)
+- **せんたく**（2 冊收錄）：[《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）](kogakko_shokashu_1915/2_03_sentaku/index.md) ／ [《新編小公學校唱歌教材集》第一、二學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_1_2/36_sentaku/index.md)
+- **なはとび／繩飛び**（2 冊收錄）：[《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）](kogakko_shokashu_1915/1_03_nawatobi/index.md) ／ [《新編小公學校唱歌教材集》第一、二學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_1_2/08_nawatobi/index.md)
+- **六氏先生**（4 冊收錄）：[《標準唱歌學習帖》第四學年 兒童用（昭和2年／1927，國臺圖 0729 47）](hyojun_shoka_gakushucho/grade_4/08_rokushi_sensei/index.md) ／ [《公學校唱歌》第五學年用（昭和13年／1938）](kogakko_shoka/grade_5/18_rokushi_sensei/index.md) ／ [《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）](kogakko_shokashu_1915/4_02_rokushi_sensei/index.md) ／ [《新編小公學校唱歌教材集》第三、四學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_3_4/32_rokushi_sensei/index.md)
+- **勅語奉答／勅語奉答（あな尊しや）**（3 冊收錄）：[《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）](kogakko_shokashu_1915/3_01_chokugo_hoto/index.md) ／ [《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/0_02_chokugo_hoto/index.md) ／ [《新編小公學校唱歌教材集》第三、四學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_3_4/30_chokugo_hoto/index.md)
+- [北投公學校校歌](koka/02_hokuto_kogakko_koka/index.md)
 - [南の島](taiwan_no_uta_1930/02_minami_no_shima/index.md)
 - [南の風](kyoyusho_shoka_1935/5_16_minami_no_kaze/index.md)
+- [嘉義中學校校歌](koka/08_kagi_chugakko_koka/index.md)
 - [國語おぼえて](kyoyusho_shoka_1935/8_01_kokugo_oboete/index.md)
-- [始政記念日](hyojun_shoka_gakushucho/grade_1/14_shisei_kinenbi/index.md)
+- **夕立**（5 冊收錄）：[《公學校唱歌》第四學年用（昭和12年／1937）](kogakko_shoka/grade_4/7_yudachi/index.md) ／ [《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）](kogakko_shokashu_1915/4_04_yudachi/index.md) ／ [《新定兒童唱歌》尋常科第四學年用（2020.006.0847.0004）](shintei_jido_shoka/grade_4_2020.006.0847.0004/1_08_yudachi/index.md) ／ [《新編小公學校唱歌教材集》第三、四學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_3_4/28_yudachi_2/index.md) ／ [楊金土手抄《唱歌帖》第 1 冊（2020.006.0843）](shokacho/vol_01/p128_yudachi/index.md)
+- **始政紀念日／始政記念日**（5 冊收錄）：[《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）](kogakko_shokashu_1915/5_01_shisei_kinenbi/index.md) ／ [《新編小公學校唱歌教材集》第三、四學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_3_4/27_shisei_kinenbi/index.md) ／ [楊金土手抄《唱歌帖》第 3 冊・I（2020.006.0843）](shokacho/vol_03/p047_shisei_kinembi/index.md) ／ [《標準唱歌學習帖》第一學年 兒童用（昭和2年／1927，國臺圖 0729 47）](hyojun_shoka_gakushucho/grade_1/14_shisei_kinenbi/index.md) ／ [《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/0_09_shisei_kinenbi/index.md)
+- [宜蘭公學校校歌](koka/11_giran_kogakko_koka/index.md)
+- [宜蘭小學校校歌](koka/12_giran_shogakko_koka/index.md)
+- **猫と蛙／ネコトカヘル**（2 冊收錄）：[《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）](kogakko_shokashu_1915/1_05_neko_to_kaeru/index.md) ／ [《新編小公學校唱歌教材集》第一、二學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_1_2/11_neko_to_kaeru/index.md)
+- [臺北第一師範學校校歌](koka/06_taihoku_daiichi_shihan_koka/index.md)
+- **臺灣の風景**（2 冊收錄）：[《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）](kogakko_shokashu_1915/6_07_taiwan_no_fukei/index.md) ／ [《新編小公學校唱歌教材集》第五、六學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_5_6/34_taiwan_no_fukei/index.md)
 - [臺灣青年歌](taiwan_seinen_ka_1930/01_taiwan_seinen_ka/index.md)
+- [菊の花](kogakko_shokashu_1915/4_05_kiku_no_hana/index.md)
+- **蘭の花**（2 冊收錄）：[《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）](kogakko_shokashu_1915/1_06_ran_no_hana/index.md) ／ [《新編小公學校唱歌教材集》第一、二學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_1_2/13_ran_no_hana/index.md)
+- **農商工**（3 冊收錄）：[《公學校唱歌》第五學年用（昭和13年／1938）](kogakko_shoka/grade_5/9_no_sho_ko/index.md) ／ [《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）](kogakko_shokashu_1915/6_03_no_sho_ko/index.md) ／ [《新編小公學校唱歌教材集》第五、六學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_5_6/30_no_sho_ko/index.md)
+- **運動會**（2 冊收錄）：[《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）](kogakko_shokashu_1915/3_05_undokai/index.md) ／ [《新編小公學校唱歌教材集》第三、四學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_3_4/05_undokai/index.md)
+- [銀婚式奉祝行進歌](shokacho/vol_03/p056_ginkonshiki_hoshuku_koshinka/index.md)
 
 ### 丁抹（1 首）
 
@@ -1402,8 +1536,9 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 
 - [七星寮々歌](taihoku_koko_kashu_1940/03_shichisei_ryoka/index.md)
 
-### 上眞行（1 首，跨冊 11 筆）
+### 上眞行（2 首，跨冊 13 筆）
 
+- **一月一日**（2 冊收錄）：[一月一日](futsu_gakko_shokasho/grade_3_1920/02_ichigatsu_ichijitsu/index.md) ／ [一月一日](futsu_gakko_shokasho/grade_4_1920/02_ichigatsu_ichijitsu/index.md)
 - **一月一日**（11 冊收錄）：[《標準唱歌學習帖》第一學年 兒童用（昭和2年／1927，國臺圖 0729 47）](hyojun_shoka_gakushucho/grade_1/15_ichigatsu_ichijitsu/index.md) ／ [《標準唱歌學習帖》第二學年 兒童用（昭和2年／1927，國臺圖 0729 47）](hyojun_shoka_gakushucho/grade_2/15_ichigatsu_ichijitsu/index.md) ／ [《標準唱歌學習帖》第三學年 兒童用（昭和2年／1927，國臺圖 0729 47）](hyojun_shoka_gakushucho/grade_3/15_ichigatsu_ichijitsu/index.md) ／ [《標準唱歌學習帖》第四學年 兒童用（昭和2年／1927，國臺圖 0729 47）](hyojun_shoka_gakushucho/grade_4/13_ichigatsu_ichijitsu/index.md) ／ [《標準唱歌學習帖》第五學年 兒童用（昭和2年／1927，國臺圖 0729 47）](hyojun_shoka_gakushucho/grade_5/14_ichigatsu_ichijitsu/index.md) ／ [《標準唱歌學習帖》第六學年 兒童用（昭和2年／1927，國臺圖 0729 47）](hyojun_shoka_gakushucho/grade_6/15_ichigatsu_ichijitsu/index.md) ／ [《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）](kogakko_shokashu_1915/4_08_ichigatsu_ichijitsu/index.md) ／ [《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/0_05_ichigatsu_ichijitsu/index.md) ／ [《新定兒童唱歌》尋常科第一學年用（2020.006.0847.0001）](shintei_jido_shoka/grade_1_2020.006.0847.0001/0_05_ichigatsu_ichijitsu/index.md) ／ [《新編小公學校唱歌教材集》第一、二學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_1_2/60_ichigatsu_ichijitsu/index.md) ／ [楊金土手抄《唱歌帖》第 1 冊（2020.006.0843）](shokacho/vol_01/p123_ichigatsu_ichijitsu/index.md)
 
 ### 中山常雄（2 首，跨冊 4 筆）
@@ -1460,9 +1595,11 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 
 - [遊戲](taisho_yonen_shoka/gappon_987580/12_08_yugi/index.md)
 
-### 伊澤修二（1 首，跨冊 11 筆）
+### 伊澤修二（3 首，跨冊 14 筆）
 
+- **紀元節**（2 冊收錄）：[紀元節](futsu_gakko_shokasho/grade_3_1920/03_kigensetsu/index.md) ／ [紀元節](futsu_gakko_shokasho/grade_4_1920/03_kigensetsu/index.md)
 - **紀元節**（11 冊收錄）：[《標準唱歌學習帖》第一學年 兒童用（昭和2年／1927，國臺圖 0729 47）](hyojun_shoka_gakushucho/grade_1/16_kigensetsu/index.md) ／ [《標準唱歌學習帖》第二學年 兒童用（昭和2年／1927，國臺圖 0729 47）](hyojun_shoka_gakushucho/grade_2/16_kigensetsu/index.md) ／ [《標準唱歌學習帖》第三學年 兒童用（昭和2年／1927，國臺圖 0729 47）](hyojun_shoka_gakushucho/grade_3/16_kigensetsu/index.md) ／ [《標準唱歌學習帖》第四學年 兒童用（昭和2年／1927，國臺圖 0729 47）](hyojun_shoka_gakushucho/grade_4/14_kigensetsu/index.md) ／ [《標準唱歌學習帖》第五學年 兒童用（昭和2年／1927，國臺圖 0729 47）](hyojun_shoka_gakushucho/grade_5/15_kigensetsu/index.md) ／ [《標準唱歌學習帖》第六學年 兒童用（昭和2年／1927，國臺圖 0729 47）](hyojun_shoka_gakushucho/grade_6/16_kigensetsu/index.md) ／ [《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）](kogakko_shokashu_1915/3_06_kigensetsu/index.md) ／ [《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/0_04_kigensetsu/index.md) ／ [《新定兒童唱歌》尋常科第一學年用（2020.006.0847.0001）](shintei_jido_shoka/grade_1_2020.006.0847.0001/0_04_kigensetsu/index.md) ／ [《新編小公學校唱歌教材集》第一、二學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_1_2/31_kigensetsu/index.md) ／ [楊金土手抄《唱歌帖》第 1 冊（2020.006.0843）](shokacho/vol_01/p124_kigensetsu/index.md)
+- [雁](futsu_gakko_shokasho/grade_1_1920/13_gan/index.md)
 
 ### 伝統曲（4 首）
 
@@ -1529,11 +1666,11 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 
 - [蓬萊小唄](taiwan_no_uta/11_horai_kouta/index.md)
 
-### 北村季晴（5 首）
+### 北村季晴（5 首，跨冊 6 筆）
 
 - [つばめ（燕子）](shokacho/vol_07/p245_tsubame/index.md)
 - [天兵無敵](shintei_jido_shoka/koto_boys_2020.006.0848/1_1_04_tenpei_muteki/index.md)
-- [汽車の旅（火車之旅）](shokacho/vol_08/p009_kisha_no_tabi/index.md)
+- **汽車の旅**（2 冊收錄）：[《新編小公學校唱歌教材集》第五、六學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_5_6/32_kisha_no_tabi/index.md) ／ [楊金土手抄《唱歌帖》第 8 冊・VIII（2020.006.0843）](shokacho/vol_08/p009_kisha_no_tabi/index.md)
 - [田舎の夕暮](shokacho/vol_08/p022_inaka_no_yugure/index.md)
 - [集會](kyoyusho_shoka_1935/5_05_shukai/index.md)
 
@@ -1588,9 +1725,13 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 - [とんぼ](kyoyusho_shoka_1935/4_09_tonbo/index.md)
 - [菅公（菅原道真）](shokacho/vol_08/p011_kanko/index.md)
 
-### 大和田愛羅（3 首，跨冊 4 筆）
+### 大中寅二（1 首）
 
-- [汽車](hyojun_shoka_gakushucho/grade_3/07_kisha/index.md)
+- [長榮中學校校歌](koka/19_choei_chugakko_koka/index.md)
+
+### 大和田愛羅（3 首，跨冊 5 筆）
+
+- **きしゃ／汽車**（2 冊收錄）：[《標準唱歌學習帖》第三學年 兒童用（昭和2年／1927，國臺圖 0729 47）](hyojun_shoka_gakushucho/grade_3/07_kisha/index.md) ／ [《新編小公學校唱歌教材集》第三、四學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_3_4/08_kisha/index.md)
 - **荷車／にぐるま**（2 冊收錄）：[《新定兒童唱歌》尋常科第二學年用（2020.006.0847.0002）](shintei_jido_shoka/grade_2_2020.006.0847.0002/4_18_niguruma/index.md) ／ [《新編小公學校唱歌教材集》第三、四學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_3_4/12_niguruma/index.md)
 - [青い小鳥](shintei_jido_shoka/grade_3_2020.006.0847.0003/4_19_aoi_kotori/index.md)
 
@@ -1638,10 +1779,12 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 - [第九回記念祭歌](taihoku_koko_kashu_1940/11_dai_9_kai_kinensaika/index.md)
 - [第六回寮祭歌](taihoku_koko_kashu_1940/07_dai_6_kai_ryosaika/index.md)
 
-### 奧好義（3 首，跨冊 19 筆）
+### 奧好義（5 首，跨冊 23 筆）
 
+- **天長節**（3 冊收錄）：[天長節](futsu_gakko_shokasho/grade_2_1920/02_tenchosetsu/index.md) ／ [天長節](futsu_gakko_shokasho/grade_3_1920/04_tenchosetsu/index.md) ／ [天長節](futsu_gakko_shokasho/grade_4_1920/04_tenchosetsu/index.md)
 - **天長節**（11 冊收錄）：[《標準唱歌學習帖》第一學年 兒童用（昭和2年／1927，國臺圖 0729 47）](hyojun_shoka_gakushucho/grade_1/13_tenchosetsu/index.md) ／ [《標準唱歌學習帖》第二學年 兒童用（昭和2年／1927，國臺圖 0729 47）](hyojun_shoka_gakushucho/grade_2/13_tenchosetsu/index.md) ／ [《標準唱歌學習帖》第三學年 兒童用（昭和2年／1927，國臺圖 0729 47）](hyojun_shoka_gakushucho/grade_3/13_tenchosetsu/index.md) ／ [《標準唱歌學習帖》第四學年 兒童用（昭和2年／1927，國臺圖 0729 47）](hyojun_shoka_gakushucho/grade_4/11_tenchosetsu/index.md) ／ [《標準唱歌學習帖》第五學年 兒童用（昭和2年／1927，國臺圖 0729 47）](hyojun_shoka_gakushucho/grade_5/12_tenchosetsu/index.md) ／ [《標準唱歌學習帖》第六學年 兒童用（昭和2年／1927，國臺圖 0729 47）](hyojun_shoka_gakushucho/grade_6/13_tenchosetsu/index.md) ／ [《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）](kogakko_shokashu_1915/2_01_tenchosetsu/index.md) ／ [《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/0_03_tenchosetsu/index.md) ／ [《新定兒童唱歌》尋常科第一學年用（2020.006.0847.0001）](shintei_jido_shoka/grade_1_2020.006.0847.0001/0_03_tenchosetsu/index.md) ／ [《新編小公學校唱歌教材集》第三、四學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_3_4/03_tenchosetsu/index.md) ／ [楊金土手抄《唱歌帖》第 1 冊（2020.006.0843）](shokacho/vol_01/p126_tenchosetsu/index.md)
 - [婦人從軍歌](kogakko_shoka/grade_6/6_fujin_jugunka/index.md)
+- [金剛石 水は器](futsu_gakko_shokasho/grade_4_1920/21_kongoseki_mizu_wa_utsuwa/index.md)
 - **金剛石・水はうつは／金剛石・水は器／金剛石、水は器／金剛石**（7 冊收錄）：[《臺中州下青年團用 青年唱歌集》](seinen_shokashu_1939/02_kongoseki/index.md) ／ [《新定兒童唱歌》尋常科第一學年用（2020.006.0847.0001）](shintei_jido_shoka/grade_1_2020.006.0847.0001/0_09_kongoseki/index.md) ／ [《新編小公學校唱歌教材集》第五、六學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_5_6/27_kongoseki/index.md) ／ [文部省《尋常小學唱歌》第五學年用（大正2年／1913）](jinjo_shogaku_shoka/grade_5_4100/0b_kongoseki_mizu_wa_utsuwa/index.md) ／ [《公學校唱歌》第五學年用（昭和13年／1938）](kogakko_shoka/grade_5/1_kongoseki_mizu_wa_utsuwa/index.md) ／ [《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）](kogakko_shokashu_1915/6_01_kongoseki_mizu_wa_utsuwa/index.md) ／ [楊金土手抄《唱歌帖》第 3 冊・I（2020.006.0843）](shokacho/vol_03/p051_kongoseki_mizu_wa_utsuwa/index.md)
 
 ### 奧山朝恭（1 首）
@@ -1670,32 +1813,14 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 
 - [夕立](kyoyusho_shoka_1935/3_06_yudachi/index.md)
 
-### 宮島愼三郎（15 首，跨冊 38 筆）
-
-- **かめ／龜**（2 冊收錄）：[《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）](kogakko_shokashu_1915/1_02_kame/index.md) ／ [《新編小公學校唱歌教材集》第一、二學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_1_2/06_kame/index.md)
-- [こだま](kogakko_shokashu_1915/3_03_kodama/index.md)
-- **さあ遊びませう／人形**（3 冊收錄）：[《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）](kogakko_shokashu_1915/2_07_saa_asobimasho/index.md) ／ [《新編小公學校唱歌教材集》第一、二學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_1_2/42_saa_asobimasho/index.md) ／ [《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/1_29_ningyo/index.md)
-- **せんたく**（2 冊收錄）：[《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）](kogakko_shokashu_1915/2_03_sentaku/index.md) ／ [《新編小公學校唱歌教材集》第一、二學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_1_2/36_sentaku/index.md)
-- **なはとび／繩飛び**（2 冊收錄）：[《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）](kogakko_shokashu_1915/1_03_nawatobi/index.md) ／ [《新編小公學校唱歌教材集》第一、二學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_1_2/08_nawatobi/index.md)
-- **六氏先生**（4 冊收錄）：[《標準唱歌學習帖》第四學年 兒童用（昭和2年／1927，國臺圖 0729 47）](hyojun_shoka_gakushucho/grade_4/08_rokushi_sensei/index.md) ／ [《公學校唱歌》第五學年用（昭和13年／1938）](kogakko_shoka/grade_5/18_rokushi_sensei/index.md) ／ [《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）](kogakko_shokashu_1915/4_02_rokushi_sensei/index.md) ／ [《新編小公學校唱歌教材集》第三、四學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_3_4/32_rokushi_sensei/index.md)
-- **勅語奉答／勅語奉答（あな尊しや）**（3 冊收錄）：[《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）](kogakko_shokashu_1915/3_01_chokugo_hoto/index.md) ／ [《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/0_02_chokugo_hoto/index.md) ／ [《新編小公學校唱歌教材集》第三、四學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_3_4/30_chokugo_hoto/index.md)
-- **夕立**（5 冊收錄）：[《公學校唱歌》第四學年用（昭和12年／1937）](kogakko_shoka/grade_4/7_yudachi/index.md) ／ [《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）](kogakko_shokashu_1915/4_04_yudachi/index.md) ／ [《新定兒童唱歌》尋常科第四學年用（2020.006.0847.0004）](shintei_jido_shoka/grade_4_2020.006.0847.0004/1_08_yudachi/index.md) ／ [《新編小公學校唱歌教材集》第三、四學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_3_4/28_yudachi_2/index.md) ／ [楊金土手抄《唱歌帖》第 1 冊（2020.006.0843）](shokacho/vol_01/p128_yudachi/index.md)
-- **始政紀念日／始政記念日**（4 冊收錄）：[《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）](kogakko_shokashu_1915/5_01_shisei_kinenbi/index.md) ／ [《新編小公學校唱歌教材集》第三、四學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_3_4/27_shisei_kinenbi/index.md) ／ [楊金土手抄《唱歌帖》第 3 冊・I（2020.006.0843）](shokacho/vol_03/p047_shisei_kinembi/index.md) ／ [《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/0_09_shisei_kinenbi/index.md)
-- **猫と蛙／ネコトカヘル**（2 冊收錄）：[《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）](kogakko_shokashu_1915/1_05_neko_to_kaeru/index.md) ／ [《新編小公學校唱歌教材集》第一、二學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_1_2/11_neko_to_kaeru/index.md)
-- **臺灣の風景**（2 冊收錄）：[《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）](kogakko_shokashu_1915/6_07_taiwan_no_fukei/index.md) ／ [《新編小公學校唱歌教材集》第五、六學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_5_6/34_taiwan_no_fukei/index.md)
-- [菊の花](kogakko_shokashu_1915/4_05_kiku_no_hana/index.md)
-- **蘭の花**（2 冊收錄）：[《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）](kogakko_shokashu_1915/1_06_ran_no_hana/index.md) ／ [《新編小公學校唱歌教材集》第一、二學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_1_2/13_ran_no_hana/index.md)
-- **農商工**（3 冊收錄）：[《公學校唱歌》第五學年用（昭和13年／1938）](kogakko_shoka/grade_5/9_no_sho_ko/index.md) ／ [《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）](kogakko_shokashu_1915/6_03_no_sho_ko/index.md) ／ [《新編小公學校唱歌教材集》第五、六學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_5_6/30_no_sho_ko/index.md)
-- **運動會**（2 冊收錄）：[《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）](kogakko_shokashu_1915/3_05_undokai/index.md) ／ [《新編小公學校唱歌教材集》第三、四學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_3_4/05_undokai/index.md)
-
 ### 宮良長包（1 首）
 
 - [茶摘歌](kyoyusho_shoka_1935/7_15_chatsumi_uta/index.md)
 
-### 小山作之助（11 首，跨冊 12 筆）
+### 小山作之助（11 首，跨冊 15 筆）
 
 - [八洲の民](shintei_jido_shoka/koto_boys_2020.006.0848/2_3_07_yashima_no_tami/index.md)
-- [勅語奉答](shokacho/vol_01/p121_chokugo_hoto/index.md)
+- **勅語奉答**（3 冊收錄）：[勅語奉答](futsu_gakko_shokasho/grade_3_1920/05_chokugo_hoto/index.md) ／ [勅語奉答](futsu_gakko_shokasho/grade_4_1920/05_chokugo_hoto/index.md) ／ [勅語奉答](shokacho/vol_01/p121_chokugo_hoto/index.md)
 - [千引の岩](shintei_jido_shoka/grade_4_2020.006.0847.0004/1_10_chibiki_no_iwa/index.md)
 - [吉田松陰](shintei_jido_shoka/koto_boys_2020.006.0848/1_1_08_yoshida_shoin/index.md)
 - [夏は來ぬ](shintei_jido_shoka/grade_5_2020.006.0847.0005/1_04_natsu_wa_kinu/index.md)
@@ -1703,8 +1828,12 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 - [敵は幾萬](kogakko_shoka/grade_5/16_teki_wa_ikuman/index.md)
 - [日本男兒](shintei_jido_shoka/grade_4_2020.006.0847.0004/4_18_nihon_danji/index.md)
 - [觀兵式](shintei_jido_shoka/grade_4_2020.006.0847.0004/2_05_kanpeishiki/index.md)
-- [進軍（進軍）](shokacho/vol_10/p195b_shingun/index.md)
+- **進軍**（2 冊收錄）：[《新編小公學校唱歌教材集》第三、四學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_3_4/25_shingun/index.md) ／ [楊金土手抄《唱歌帖》第 10 冊・X（2020.006.0843）](shokacho/vol_10/p195b_shingun/index.md)
 - [馬上の少年](shintei_jido_shoka/koto_boys_2020.006.0848/1_1_05_bajo_no_shonen/index.md)
+
+### 小川研一（1 首）
+
+- [臺北第一高等女學校寮歌](koka/18_taihoku_daiichi_koto_jogakko_ryoka/index.md)
 
 ### 小松耕輔（62 首，跨冊 78 筆）
 
@@ -1807,10 +1936,10 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 - [瀧鶴臺の妻](shintei_jido_shoka/grade_5_2020.006.0847.0005/1_06_taki_kakudai_no_tsuma/index.md)
 - [行く春](shokacho/vol_01/p165_yuku_haru/index.md)
 
-### 山田源一郎（4 首，跨冊 8 筆）
+### 山田源一郎（4 首，跨冊 10 筆）
 
 - **ヲーターロー**（2 冊收錄）：[《新定兒童唱歌》高等科男子用（2020.006.0848）](shintei_jido_shoka/koto_boys_2020.006.0848/1_3_03_waterloo/index.md) ／ [《新定兒童唱歌》高等科女子用（2020.006.0849）](shintei_jido_shoka/koto_girls_2020.006.0849/1_3_03_waterloo/index.md)
-- [卒業式歌](shintei_jido_shoka/grade_1_2020.006.0847.0001/0_08_sotsugyoshiki_uta/index.md)
+- **卒業式／卒業式歌**（3 冊收錄）：[《新編小公學校唱歌教材集》第一、二學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_1_2/59_sotsugyoshiki/index.md) ／ [《新編小公學校唱歌教材集》第五、六學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_5_6/49_sotsugyoshiki/index.md) ／ [《新定兒童唱歌》尋常科第一學年用（2020.006.0847.0001）](shintei_jido_shoka/grade_1_2020.006.0847.0001/0_08_sotsugyoshiki_uta/index.md)
 - **案山子／かかし／カカシ**（3 冊收錄）：[《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/4_16_kakashi/index.md) ／ [《公學校唱歌》第二學年用（昭和11年／1936）](kogakko_shoka/grade_2/9_kakashi/index.md) ／ [《新編小公學校唱歌教材集》第一、二學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_1_2/46_kakashi/index.md)
 - **軍艦**（2 冊收錄）：[軍艦](kogakko_shoka/grade_6/9_gunkan/index.md) ／ [軍艦](seinen_shokashu_1939/19_gunkan/index.md)
 
@@ -1844,15 +1973,18 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 - [花蓮港小唄](kayocho_taiwan_angya/05_karenko_kouta/index.md)
 - [花蓮港音頭](kayocho_taiwan_angya/04_karenko_ondo/index.md)
 
-### 岡野貞一（7 首，跨冊 14 筆）
+### 岡野貞一（10 首，跨冊 17 筆）
 
 - **はる が きた／春が來た**（4 冊收錄）：[文部省《尋常小學唱歌》第三學年用（明治45年／1912）](jinjo_shogaku_shoka/grade_3_4079/1_haru_ga_kita/index.md) ／ [《公學校唱歌》第二學年用（昭和11年／1936）](kogakko_shoka/grade_2/15_haru_ga_kita/index.md) ／ [《標準唱歌學習帖》第三學年 兒童用（昭和2年／1927，國臺圖 0729 47）](hyojun_shoka_gakushucho/grade_3/01_haru_ga_kita/index.md) ／ [《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/3_01_haru_ga_kita/index.md)
 - [初夏の夜](hyojun_shoka_gakushucho/grade_4/03_shoka_no_yoru/index.md)
 - [故郷](jinjo_shogaku_shoka/grade_6_4078/5_furusato/index.md)
 - [新高山](shoka_kyozai_shu_1923/koto_1_2/17_niitakayama/index.md)
+- [春が來た](futsu_gakko_shokasho/grade_3_1920/07_haru_ga_kita/index.md)
 - **朧月夜**（2 冊收錄）：[《新編小公學校唱歌教材集》高等一、二學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/koto_1_2/01_oborozukiyo/index.md) ／ [楊金土手抄《唱歌帖》第 10 冊・X（2020.006.0843）](shokacho/vol_10/p195a_oborozukiyo/index.md)
 - **桃太郎／モモタラウ**（3 冊收錄）：[《公學校唱歌》第一學年用（昭和10年／1935）](kogakko_shoka/grade_1/15_momotaro/index.md) ／ [《標準唱歌學習帖》第一學年 兒童用（昭和2年／1927，國臺圖 0729 47）](hyojun_shoka_gakushucho/grade_1/06_momotarau/index.md) ／ [文部省《尋常小學唱歌》第一學年用（明治44年／1911）](jinjo_shogaku_shoka/grade_1_4103/9_momotaro/index.md)
+- [水師營の會見](futsu_gakko_shokasho/grade_4_1920/12_suishiei_no_kaiken/index.md)
 - **水師營の會見**（2 冊收錄）：[文部省《尋常小學唱歌》第五學年用（大正2年／1913）](jinjo_shogaku_shoka/grade_5_4100/15_suishiei_no_kaiken/index.md) ／ [《公學校唱歌》第六學年用（昭和15年／1940，國臺圖 523.37 4322-4）](kogakko_shoka/grade_6/12_suishiei_no_kaiken/index.md)
+- [臺北第二師範學校校歌](koka/16_taihoku_daini_shihan_koka/index.md)
 
 ### 岩田泉（3 首，跨冊 4 筆）
 
@@ -1869,11 +2001,19 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 - [さよなら](kyoyusho_shoka_1935/1_25_sayonara/index.md)
 - **大禮奉祝歌／文部省選定 大禮奉祝唱歌**（2 冊收錄）：[楊金土手抄《唱歌帖》第 1 冊（2020.006.0843）](shokacho/vol_01/p181_tairei_hoshukuka/index.md) ／ [楊金土手抄《唱歌帖》第 1 冊（2020.006.0843）](shokacho/vol_01/p184_tairei_hoshuku_shoka/index.md)
 
+### 庄野敏包（1 首）
+
+- [大竹公學校校歌](koka/10_otake_kogakko_koka/index.md)
+
 ### 弘田龍太郎（3 首，跨冊 4 筆）
 
 - **こひのぼり**（2 冊收錄）：[文部省《尋常小學唱歌》第五學年用（大正2年／1913）](jinjo_shogaku_shoka/grade_5_4100/3_koinobori/index.md) ／ [《公學校唱歌》第五學年用（昭和13年／1938）](kogakko_shoka/grade_5/3_koinobori/index.md)
 - [雀の學校](kyoyusho_shoka_1935/1_26_suzume_no_gakko/index.md)
 - [靴が鳴る](kyoyusho_shoka_1935/1_21_kutsu_ga_naru/index.md)
+
+### 張福興（1 首）
+
+- [臺北第一高等女學校校歌](koka/17_taihoku_daiichi_koto_jogakko_koka/index.md)
 
 ### 德國曲（1 首）
 
@@ -1905,9 +2045,11 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 
 - [花園](shokacho/vol_02/p076_hanazono/index.md)
 
-### 文部省（74 首，跨冊 139 筆）
+### 文部省（112 首，跨冊 182 筆）
 
+- [あさがお](futsu_gakko_shokasho/grade_3_1920/12_asagao/index.md)
 - [おきやがりこぼし](jinjo_shogaku_shoka/grade_1_4103/3_okiyagarikoboshi/index.md)
+- [かくれんぼ](shoka_kyozai_shu_1923/grade_3_4/10_kakurenbo/index.md)
 - **かたつむり／カタツムリ**（5 冊收錄）：[文部省《尋常小學唱歌》第一學年用（明治44年／1911）](jinjo_shogaku_shoka/grade_1_4103/6_katatsumuri/index.md) ／ [《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/1_15_katatsumuri/index.md) ／ [《新編小公學校唱歌教材集》第一、二學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_1_2/09_katatsumuri/index.md) ／ [《公學校唱歌》第一學年用（昭和10年／1935）](kogakko_shoka/grade_1/6_katatsumuri/index.md) ／ [《新定兒童唱歌》尋常科第一學年用（2020.006.0847.0001）](shintei_jido_shoka/grade_1_2020.006.0847.0001/1_06_katatsumuri/index.md)
 - [汽車（火車）](shintei_jido_shoka/grade_3_2020.006.0847.0003/2_10_kisha/index.md)
 - [たけがり](jinjo_shogaku_shoka/grade_4_4080/13_takegari/index.md)
@@ -1915,33 +2057,54 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 - [ヨク學ビヨク遊ベ](hyojun_shoka_gakushucho/grade_2/06_yoku_manabi_yoku_asobe/index.md)
 - [ゐなかの四季](jinjo_shogaku_shoka/grade_4_4080/3_inaka_no_shiki/index.md)
 - [親牛子牛](hyojun_shoka_gakushucho/grade_1/10_oyausi_kousi/index.md)
+- [カタツムリ](futsu_gakko_shokasho/grade_2_1920/07_katatsumuri/index.md)
 - [樂隊遊](hyojun_shoka_gakushucho/grade_1/11_gakutai_asobi/index.md)
+- [コロンブス](shoka_kyozai_shu_1923/koto_1_2/11_koronbusu/index.md)
+- [タコ](futsu_gakko_shokasho/grade_1_1920/19_tako/index.md)
+- [ヒヨコ](futsu_gakko_shokasho/grade_2_1920/09_hiyoko/index.md)
 - **ヒヨコ／ひよこ**（4 冊收錄）：[《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/1_16_hiyoko/index.md) ／ [文部省《尋常小學唱歌》第一學年用（明治44年／1911）](jinjo_shogaku_shoka/grade_1_4103/5_hiyoko/index.md) ／ [《公學校唱歌》第一學年用（昭和10年／1935）](kogakko_shoka/grade_1/5_hiyoko/index.md) ／ [《新定兒童唱歌》尋常科第一學年用（2020.006.0847.0001）](shintei_jido_shoka/grade_1_2020.006.0847.0001/1_03_hiyoko/index.md)
 - **人形／ニンギヤウ**（5 冊收錄）：[《公學校唱歌》第一學年用（昭和10年／1935）](kogakko_shoka/grade_1/10_ningyo/index.md) ／ [《新定兒童唱歌》尋常科第一學年用（2020.006.0847.0001）](shintei_jido_shoka/grade_1_2020.006.0847.0001/3_02_ningyo/index.md) ／ [文部省《尋常小學唱歌》第一學年用（明治44年／1911）](jinjo_shogaku_shoka/grade_1_4103/4_ningyo/index.md) ／ [《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）](kogakko_shokashu_1915/1_07_ningyo/index.md) ／ [《新編小公學校唱歌教材集》第一、二學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_1_2/14_ningyo/index.md)
+- [仁田四郎](shoka_kyozai_shu_1923/grade_1_2/47_nitan_shiro/index.md)
 - [何事も精神](jinjo_shogaku_shoka/grade_4_4080/11_nanigoto_mo_seishin/index.md)
+- [兄弟（二部輪唱）](shoka_kyozai_shu_1923/koto_1_2/13_kyodai/index.md)
+- [兎](futsu_gakko_shokasho/grade_2_1920/17_usagi/index.md)
 - **兎**（2 冊收錄）：[文部省《尋常小學唱歌》第一學年用（明治44年／1911）](jinjo_shogaku_shoka/grade_1_4103/17_usagi/index.md) ／ [《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/2_25_usagi/index.md)
 - [兒島高德](jinjo_shogaku_shoka/grade_6_4078/2_kojima_takanori/index.md)
 - [八幡太郎](jinjo_shogaku_shoka/grade_4_4080/15_hachimantaro/index.md)
+- [冬景色](futsu_gakko_shokasho/grade_4_1920/20_fuyugeshiki/index.md)
 - [出征兵士](jinjo_shogaku_shoka/grade_6_4078/6_shussei_heishi/index.md)
 - **別れ**（3 冊收錄）：[《公學校唱歌》第六學年用（昭和15年／1940，國臺圖 523.37 4322-4）](kogakko_shoka/grade_6/20_wakare/index.md) ／ [《新定兒童唱歌》尋常科第六學年用（2020.006.0847.0006）](shintei_jido_shoka/grade_6_2020.006.0847.0006/4_19_wakare/index.md) ／ [《新編小公學校唱歌教材集》第五、六學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_5_6/46_wakare/index.md)
 - [卒業の歌](jinjo_shogaku_shoka/grade_6_4078/19_sotsugyo_no_uta/index.md)
+- [取入れ](futsu_gakko_shokasho/grade_3_1920/15_toriire/index.md)
+- [取入れ](shoka_kyozai_shu_1923/grade_3_4/31_toriire/index.md)
+- [同窓會（二部）](shoka_kyozai_shu_1923/koto_1_2/20_dosokai/index.md)
 - [同胞すべて六千萬](jinjo_shogaku_shoka/grade_6_4078/11_doho_subete_rokusenman/index.md)
 - [四季の雨](jinjo_shogaku_shoka/grade_6_4078/12_shiki_no_ame/index.md)
 - [國産の歌](jinjo_shogaku_shoka/grade_6_4078/16_kokusan_no_uta/index.md)
+- [夏休](shoka_kyozai_shu_1923/grade_3_4/19_natsuyasumi/index.md)
 - [夕立](jinjo_shogaku_shoka/grade_1_4103/8_yudachi/index.md)
 - [夜の梅](jinjo_shogaku_shoka/grade_6_4078/17_yoru_no_ume/index.md)
 - **天照大神**（2 冊收錄）：[文部省《尋常小學唱歌》第六學年用（大正3年／1914）](jinjo_shogaku_shoka/grade_6_4078/18_amaterasu_omikami/index.md) ／ [《公學校唱歌》第六學年用（昭和15年／1940，國臺圖 523.37 4322-4）](kogakko_shoka/grade_6/16_amaterasu_omikami/index.md)
 - [妙義山](shoka_kyozai_shu_1923/grade_5_6/11_myogisan/index.md)
 - [家の紋](jinjo_shogaku_shoka/grade_4_4080/8_ie_no_mon/index.md)
+- [富士山](futsu_gakko_shokasho/grade_2_1920/18_fujisan/index.md)
+- [富士山](shoka_kyozai_shu_1923/grade_3_4/07_fujisan/index.md)
+- [小馬](futsu_gakko_shokasho/grade_2_1920/10_kouma/index.md)
+- [小馬](shoka_kyozai_shu_1923/grade_1_2/50_kouma/index.md)
 - **廣瀨中佐**（3 冊收錄）：[文部省《尋常小學唱歌》第四學年用（大正元年／1912）](jinjo_shogaku_shoka/grade_4_4080/12_hirose_chusa/index.md) ／ [《公學校唱歌》第五學年用（昭和13年／1938）](kogakko_shoka/grade_5/19_hirose_chusa/index.md) ／ [《新定兒童唱歌》尋常科第五學年用（2020.006.0847.0005）](shintei_jido_shoka/grade_5_2020.006.0847.0005/3_07_hirose_chusa/index.md)
 - **忍耐**（3 冊收錄）：[《公學校唱歌》第五學年用（昭和13年／1938）](kogakko_shoka/grade_5/20_nintai/index.md) ／ [《新定兒童唱歌》尋常科第四學年用（2020.006.0847.0004）](shintei_jido_shoka/grade_4_2020.006.0847.0004/3_05_nintai/index.md) ／ [《新編小公學校唱歌教材集》第五、六學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_5_6/03_nintai/index.md)
 - [我は海の子](jinjo_shogaku_shoka/grade_6_4078/4_ware_wa_umi_no_ko/index.md)
 - [我等の村](kogakko_shoka/grade_6/19_warera_no_mura/index.md)
+- [數へ歌](shoka_kyozai_shu_1923/grade_3_4/33_kazoeuta/index.md)
 - [新年](jinjo_shogaku_shoka/grade_6_4078/15_shinnen/index.md)
 - **日の丸の旗／ヒノマルノハタ／ヒノマル ノ ハタ**（6 冊收錄）：[《公學校唱歌》第一學年用（昭和10年／1935）](kogakko_shoka/grade_1/1_hinomaru_no_hata/index.md) ／ [《新定兒童唱歌》尋常科第一學年用（2020.006.0847.0001）](shintei_jido_shoka/grade_1_2020.006.0847.0001/1_01_hinomaru_no_hata/index.md) ／ [文部省《尋常小學唱歌》第一學年用（明治44年／1911）](jinjo_shogaku_shoka/grade_1_4103/1_hinomaru_no_hata/index.md) ／ [《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）](kogakko_shokashu_1915/3_02_hinomaru_no_hata/index.md) ／ [《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/1_01_hinomaru_no_hata/index.md) ／ [《新編小公學校唱歌教材集》第一、二學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_1_2/01_hinomaru_no_hata/index.md)
+- [日ノマルノハタ](futsu_gakko_shokasho/grade_1_1920/18_hinomaru_no_hata/index.md)
 - [日本の國](shoka_kyozai_shu_1923/grade_5_6/07_nihon_koku/index.md)
+- [日本海海戰](futsu_gakko_shokasho/grade_4_1920/19_nihonkai_kaisen/index.md)
 - [日本海海戰](kogakko_shoka/grade_6/4_nihonkai_kaisen/index.md)
+- [明治天皇御製](futsu_gakko_shokasho/grade_4_1920/07_meiji_tenno_gyosei/index.md)
 - [明治天皇御製](jinjo_shogaku_shoka/grade_6_4078/1_meiji_tenno_gyosei/index.md)
+- **時計**（2 冊收錄）：[時計](futsu_gakko_shokasho/grade_2_1920/13_tokei/index.md) ／ [時計](shoka_kyozai_shu_1923/grade_3_4/22_tokei/index.md)
 - **時計の歌／時計／とけいのうた**（2 冊收錄）：[《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）](kogakko_shokashu_1915/2_06_tokei/index.md) ／ [《新編小公學校唱歌教材集》第一、二學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_1_2/39_tokei_no_uta/index.md)
 - [曾我兄弟](jinjo_shogaku_shoka/grade_4_4080/7_soga_kyodai/index.md)
 - **月／ツキ／つき**（5 冊收錄）：[《公學校唱歌》第一學年用（昭和10年／1935）](kogakko_shoka/grade_1/7_tsuki/index.md) ／ [《新定兒童唱歌》尋常科第一學年用（2020.006.0847.0001）](shintei_jido_shoka/grade_1_2020.006.0847.0001/2_08_tsuki/index.md) ／ [文部省《尋常小學唱歌》第一學年用（明治44年／1911）](jinjo_shogaku_shoka/grade_1_4103/15_tsuki/index.md) ／ [《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）](kogakko_shokashu_1915/2_04_tsuki/index.md) ／ [《新編小公學校唱歌教材集》第一、二學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_1_2/37_tsuki/index.md)
@@ -1949,11 +2112,15 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 - **朝顏／朝顔／アサガホ／あさがほ**（5 冊收錄）：[《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/1_12_asagao/index.md) ／ [《新定兒童唱歌》尋常科第一學年用（2020.006.0847.0001）](shintei_jido_shoka/grade_1_2020.006.0847.0001/1_07_asagao/index.md) ／ [《標準唱歌學習帖》第一學年 兒童用（昭和2年／1927，國臺圖 0729 47）](hyojun_shoka_gakushucho/grade_1/03_asagaho/index.md) ／ [文部省《尋常小學唱歌》第一學年用（明治44年／1911）](jinjo_shogaku_shoka/grade_1_4103/10_asagao/index.md) ／ [《新編小公學校唱歌教材集》第一、二學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_1_2/24_asagao/index.md)
 - **木の葉／木のは／キ ノ ハ**（4 冊收錄）：[《公學校唱歌》第一學年用（昭和10年／1935）](kogakko_shoka/grade_1/8_ki_no_ha/index.md) ／ [文部省《尋常小學唱歌》第一學年用（明治44年／1911）](jinjo_shogaku_shoka/grade_1_4103/16_ko_no_ha/index.md) ／ [《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/2_27_ki_no_ha/index.md) ／ [《新編小公學校唱歌教材集》第一、二學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_1_2/40_ki_no_ha/index.md)
 - [村の鍛冶屋](jinjo_shogaku_shoka/grade_4_4080/16_mura_no_kajiya/index.md)
+- [村祭（二部）](shoka_kyozai_shu_1923/koto_1_2/07_muramatsuri/index.md)
 - [橘中佐](jinjo_shogaku_shoka/grade_4_4080/20_tachibana_chusa/index.md)
 - **櫻井のわかれ**（2 冊收錄）：[文部省《尋常小學唱歌》第四學年用（大正元年／1912）](jinjo_shogaku_shoka/grade_4_4080/2_sakurai_no_wakare/index.md) ／ [《新編小公學校唱歌教材集》第五、六學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_5_6/06_sakurai_no_wakare/index.md)
 - **池の鯉／イケノコヒ**（2 冊收錄）：[《新定兒童唱歌》尋常科第一學年用（2020.006.0847.0001）](shintei_jido_shoka/grade_1_2020.006.0847.0001/1_05_ike_no_koi/index.md) ／ [文部省《尋常小學唱歌》第一學年用（明治44年／1911）](jinjo_shogaku_shoka/grade_1_4103/11_ike_no_koi/index.md)
+- [池ノ鯉](futsu_gakko_shokasho/grade_2_1920/08_ike_no_koi/index.md)
+- [汽車](futsu_gakko_shokasho/grade_2_1920/15_kisha/index.md)
+- [浦島太郎](shoka_kyozai_shu_1923/grade_1_2/51_urashima_taro/index.md)
 - **海／海（其二）**（3 冊收錄）：[《公學校唱歌》第五學年用（昭和13年／1938）](kogakko_shoka/grade_5/7_umi/index.md) ／ [《新定兒童唱歌》尋常科第五學年用（2020.006.0847.0005）](shintei_jido_shoka/grade_5_2020.006.0847.0005/1_08_umi/index.md) ／ [《新編小公學校唱歌教材集》第五、六學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_5_6/08_umi/index.md)
-- **漁船**（3 冊收錄）：[文部省《尋常小學唱歌》第四學年用（大正元年／1912）](jinjo_shogaku_shoka/grade_4_4080/10_gyosen/index.md) ／ [《公學校唱歌》第四學年用（昭和12年／1937）](kogakko_shoka/grade_4/8_gyosen/index.md) ／ [《新定兒童唱歌》尋常科第四學年用（2020.006.0847.0004）](shintei_jido_shoka/grade_4_2020.006.0847.0004/2_02_gyosen/index.md)
+- **漁船**（4 冊收錄）：[文部省《尋常小學唱歌》第四學年用（大正元年／1912）](jinjo_shogaku_shoka/grade_4_4080/10_gyosen/index.md) ／ [《公學校唱歌》第四學年用（昭和12年／1937）](kogakko_shoka/grade_4/8_gyosen/index.md) ／ [《新定兒童唱歌》尋常科第四學年用（2020.006.0847.0004）](shintei_jido_shoka/grade_4_2020.006.0847.0004/2_02_gyosen/index.md) ／ [《新編小公學校唱歌教材集》第三、四學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_3_4/29_gyosen/index.md)
 - [瀨戶內海](kogakko_shoka/grade_6/2_seto_naikai/index.md)
 - **烏／カラス／からす**（3 冊收錄）：[《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/1_18_karasu/index.md) ／ [《新定兒童唱歌》尋常科第一學年用（2020.006.0847.0001）](shintei_jido_shoka/grade_1_2020.006.0847.0001/2_03_karasu/index.md) ／ [文部省《尋常小學唱歌》第一學年用（明治44年／1911）](jinjo_shogaku_shoka/grade_1_4103/13_karasu/index.md)
 - **燈臺**（2 冊收錄）：[文部省《尋常小學唱歌》第六學年用（大正3年／1914）](jinjo_shogaku_shoka/grade_6_4078/8_todai/index.md) ／ [《公學校唱歌》第四學年用（昭和12年／1937）](kogakko_shoka/grade_4/13_todai/index.md)
@@ -1962,25 +2129,40 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 - [皇太子殿下御成婚奉祝歌](shokacho/vol_03/p049_kotaishi_denka_goseikon_hoshukuka/index.md)
 - **納涼**（2 冊收錄）：[文部省《尋常小學唱歌》第五學年用（大正2年／1913）](jinjo_shogaku_shoka/grade_5_4100/7_noryo/index.md) ／ [《新定兒童唱歌》尋常科第五學年用（2020.006.0847.0005）](shintei_jido_shoka/grade_5_2020.006.0847.0005/1_10_noryo/index.md)
 - **紙鳶の歌／紙鳶／たこのうた**（2 冊收錄）：[《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）](kogakko_shokashu_1915/2_05_tako/index.md) ／ [文部省《尋常小學唱歌》第一學年用（明治44年／1911）](jinjo_shogaku_shoka/grade_1_4103/18_tako_no_uta/index.md)
-- [花咲爺](jinjo_shogaku_shoka/grade_1_4103/20_hanasakajii/index.md)
+- [花サカセジジイ](futsu_gakko_shokasho/grade_2_1920/06_hanasakase_jijii/index.md)
+- **花咲爺**（2 冊收錄）：[文部省《尋常小學唱歌》第一學年用（明治44年／1911）](jinjo_shogaku_shoka/grade_1_4103/20_hanasakajii/index.md) ／ [《新編小公學校唱歌教材集》第三、四學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_3_4/09_hanasaka_jijii/index.md)
 - **花／ハナ**（2 冊收錄）：[《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）](kogakko_shokashu_1915/2_02_hana/index.md) ／ [《新編小公學校唱歌教材集》第一、二學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_1_2/33_hana/index.md)
 - [菊の花](jinjo_shogaku_shoka/grade_1_4103/14_kiku_no_hana/index.md)
 - **蓮池**（2 冊收錄）：[文部省《尋常小學唱歌》第六學年用（大正3年／1914）](jinjo_shogaku_shoka/grade_6_4078/7_hasuike/index.md) ／ [《新編小公學校唱歌教材集》第五、六學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_5_6/48_hasuike/index.md)
 - [藤の花](jinjo_shogaku_shoka/grade_4_4080/6_fuji_no_hana/index.md)
+- [蛙とくも](shoka_kyozai_shu_1923/grade_1_2/57_kaeru_to_kumo/index.md)
+- [螢狩](shoka_kyozai_shu_1923/koto_1_2/03_hotarugari/index.md)
+- [蟲の聲](shoka_kyozai_shu_1923/grade_3_4/04_mushi_no_koe/index.md)
 - [蠶](jinjo_shogaku_shoka/grade_4_4080/5_kaiko/index.md)
 - **親の恩**（3 冊收錄）：[文部省《尋常小學唱歌》第一學年用（明治44年／1911）](jinjo_shogaku_shoka/grade_1_4103/12_oya_no_on/index.md) ／ [《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）](kogakko_shokashu_1915/3_04_oya_no_on/index.md) ／ [《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/3_30_oya_no_on/index.md)
+- [親ノ恩](futsu_gakko_shokasho/grade_1_1920/17_oya_no_on/index.md)
 - [觀兵式](kogakko_shoka/grade_4/16_kanpeishiki/index.md)
 - [近江八景](jinjo_shogaku_shoka/grade_4_4080/18_omi_hakkei/index.md)
 - **遠足**（2 冊收錄）：[《公學校唱歌》第四學年用（昭和12年／1937）](kogakko_shoka/grade_4/10_ensoku/index.md) ／ [《新定兒童唱歌》尋常科第四學年用（2020.006.0847.0004）](shintei_jido_shoka/grade_4_2020.006.0847.0004/2_04_ensoku/index.md)
+- [那須與一](shoka_kyozai_shu_1923/grade_1_2/49_nasu_no_yoichi/index.md)
 - [鎌倉](jinjo_shogaku_shoka/grade_6_4078/14_kamakura/index.md)
-- [開校記念日](jinjo_shogaku_shoka/grade_6_4078/10_kaiko_kinenbi/index.md)
+- [開校記念日](futsu_gakko_shokasho/grade_4_1920/11_kaiko_kinenbi/index.md)
+- **開校記念日**（2 冊收錄）：[文部省《尋常小學唱歌》第六學年用（大正3年／1914）](jinjo_shogaku_shoka/grade_6_4078/10_kaiko_kinenbi/index.md) ／ [《新編小公學校唱歌教材集》第五、六學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_5_6/23_kaiko_kinenbi/index.md)
 - [雀](shoka_kyozai_shu_1923/grade_1_2/02_suzume/index.md)
-- [雨](hyojun_shoka_gakushucho/grade_2/01_ame/index.md)
+- [雁](shoka_kyozai_shu_1923/grade_3_4/21_kari/index.md)
+- **雨**（2 冊收錄）：[雨](futsu_gakko_shokasho/grade_2_1920/12_ame/index.md) ／ [雨](hyojun_shoka_gakushucho/grade_2/01_ame/index.md)
+- [雨](shoka_kyozai_shu_1923/grade_1_2/44_ame/index.md)
 - [雪合戰](jinjo_shogaku_shoka/grade_4_4080/17_yukigassen/index.md)
 - [雲](jinjo_shogaku_shoka/grade_4_4080/9_kumo/index.md)
+- [雲雀](shoka_kyozai_shu_1923/grade_1_2/32_hibari/index.md)
 - [霜](jinjo_shogaku_shoka/grade_4_4080/14_shimo/index.md)
 - **靖國神社**（2 冊收錄）：[文部省《尋常小學唱歌》第四學年用（大正元年／1912）](jinjo_shogaku_shoka/grade_4_4080/4_yasukuni_jinja/index.md) ／ [《公學校唱歌》第四學年用（昭和12年／1937）](kogakko_shoka/grade_4/1_yasukuni_jinja/index.md)
+- [鳩](futsu_gakko_shokasho/grade_1_1920/12_hato/index.md)
 - **鳩／ハト／はと**（5 冊收錄）：[《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/1_03_hato/index.md) ／ [《公學校唱歌》第一學年用（昭和10年／1935）](kogakko_shoka/grade_1/2_hato/index.md) ／ [《新定兒童唱歌》尋常科第一學年用（2020.006.0847.0001）](shintei_jido_shoka/grade_1_2020.006.0847.0001/1_02_hato/index.md) ／ [《標準唱歌學習帖》第一學年 兒童用（昭和2年／1927，國臺圖 0729 47）](hyojun_shoka_gakushucho/grade_1/01_hato/index.md) ／ [文部省《尋常小學唱歌》第一學年用（明治44年／1911）](jinjo_shogaku_shoka/grade_1_4103/2_hato/index.md)
+
+### 文部省《高等小學唱歌》（1 首）
+
+- [秋の山](futsu_gakko_shokasho/grade_3_1920/18_aki_no_yama/index.md)
 
 ### 日本教育音樂會（1 首）
 
@@ -2032,8 +2214,9 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 - [紀元二千六百年頌歌](seinen_shokashu_1939/38_kigen_nisen_roppyakunen_shoka/index.md)
 - [臺中州歌](seinen_shokashu_1939/04_taichu_shuka/index.md)
 
-### 東儀季芳（1 首，跨冊 2 筆）
+### 東儀季芳（2 首，跨冊 3 筆）
 
+- [みがかずば](futsu_gakko_shokasho/grade_4_1920/08_migakazuba/index.md)
 - **みがかずば**（2 冊收錄）：[文部省《尋常小學唱歌》第五學年用（大正2年／1913）](jinjo_shogaku_shoka/grade_5_4100/0a_migakazuba/index.md) ／ [《新編小公學校唱歌教材集》第五、六學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_5_6/28_migakazuba/index.md)
 
 ### 東辰三（1 首）
@@ -2044,15 +2227,17 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 
 - [第五回寮祭歌（春月賦）](taihoku_koko_kashu_1940/06_dai_5_kai_ryosaika_shungetsu_fu/index.md)
 
-### 林廣守（1 首，跨冊 12 筆）
+### 林廣守（3 首，跨冊 16 筆）
 
+- **君がよ**（2 冊收錄）：[君がよ](futsu_gakko_shokasho/grade_3_1920/01_kimigayo/index.md) ／ [君がよ](futsu_gakko_shokasho/grade_4_1920/01_kimigayo/index.md)
 - **君が代**（12 冊收錄）：[《標準唱歌學習帖》第一學年 兒童用（昭和2年／1927，國臺圖 0729 47）](hyojun_shoka_gakushucho/grade_1/12_kimigayo/index.md) ／ [《標準唱歌學習帖》第二學年 兒童用（昭和2年／1927，國臺圖 0729 47）](hyojun_shoka_gakushucho/grade_2/12_kimigayo/index.md) ／ [《標準唱歌學習帖》第三學年 兒童用（昭和2年／1927，國臺圖 0729 47）](hyojun_shoka_gakushucho/grade_3/12_kimigayo/index.md) ／ [《標準唱歌學習帖》第四學年 兒童用（昭和2年／1927，國臺圖 0729 47）](hyojun_shoka_gakushucho/grade_4/10_kimigayo/index.md) ／ [《標準唱歌學習帖》第五學年 兒童用（昭和2年／1927，國臺圖 0729 47）](hyojun_shoka_gakushucho/grade_5/11_kimigayo/index.md) ／ [《標準唱歌學習帖》第六學年 兒童用（昭和2年／1927，國臺圖 0729 47）](hyojun_shoka_gakushucho/grade_6/12_kimigayo/index.md) ／ [《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）](kogakko_shokashu_1915/1_01_kimigayo/index.md) ／ [《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/0_01_kimigayo/index.md) ／ [《臺中州下青年團用 青年唱歌集》](seinen_shokashu_1939/01_kimigayo/index.md) ／ [《新定兒童唱歌》尋常科第一學年用（2020.006.0847.0001）](shintei_jido_shoka/grade_1_2020.006.0847.0001/0_01_kimigayo/index.md) ／ [《新編小公學校唱歌教材集》第一、二學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_1_2/05_kimigayo/index.md) ／ [楊金土手抄《唱歌帖》第 1 冊（2020.006.0843）](shokacho/vol_01/p120_kimigayo/index.md)
+- **君ガヨ**（2 冊收錄）：[君ガヨ](futsu_gakko_shokasho/grade_1_1920/01_kimigayo/index.md) ／ [君ガヨ](futsu_gakko_shokasho/grade_2_1920/01_kimigayo/index.md)
 
 ### 柚木厚司（1 首，跨冊 3 筆）
 
 - **常夏の島**（3 冊收錄）：[《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/6_12_tokonatsu_no_shima/index.md) ／ [《新定兒童唱歌》尋常科第三學年用（2020.006.0847.0003）](shintei_jido_shoka/grade_3_2020.006.0847.0003/3_07_tokonatsu_no_shima/index.md) ／ [《臺灣の歌》（昭和4年／1929，國臺圖 0786 8）](taiwan_no_uta/5_tokonatsu_no_shima/index.md)
 
-### 梁田貞（67 首，跨冊 79 筆）
+### 梁田貞（67 首，跨冊 81 筆）
 
 - [あられ](taisho_yonen_shoka/gappon_987580/8_06_arare/index.md)
 - [おべんたう](taisho_yonen_shoka/gappon_987580/5_05_obento/index.md)
@@ -2095,7 +2280,7 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 - [白熊](taisho_yonen_shoka/gappon_987580/8_08_kuma/index.md)
 - [私の先生](taisho_yonen_shoka/gappon_987580/1_05_watashi_no_sensei/index.md)
 - [積木](taisho_yonen_shoka/gappon_987580/4_09_tsumiki/index.md)
-- [羽衣](shintei_jido_shoka/grade_4_2020.006.0847.0004/4_04_hagoromo/index.md)
+- **羽衣**（2 冊收錄）：[《新定兒童唱歌》尋常科第四學年用（2020.006.0847.0004）](shintei_jido_shoka/grade_4_2020.006.0847.0004/4_04_hagoromo/index.md) ／ [《新編小公學校唱歌教材集》第五、六學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_5_6/47_hagoromo/index.md)
 - [腰掛](taisho_yonen_shoka/gappon_987580/3_08_koshikake/index.md)
 - [舌切雀](taisho_yonen_shoka/gappon_987580/9_01_shitakiri_suzume/index.md)
 - [花ざかり](shintei_jido_shoka/grade_4_2020.006.0847.0004/4_01_hanazakari/index.md)
@@ -2117,7 +2302,7 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 - [雛まつり](taisho_yonen_shoka/gappon_987580/9_10_hinamatsuri/index.md)
 - [雲雀](taisho_yonen_shoka/gappon_987580/9_03_kumogari/index.md)
 - [風車](taisho_yonen_shoka/gappon_987580/9_02_kazaguruma/index.md)
-- [飛行機](taisho_yonen_shoka/gappon_987580/1_03_hikoki/index.md)
+- **飛行機**（2 冊收錄）：[《新編小公學校唱歌教材集》第三、四學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_3_4/50_hikoki/index.md) ／ [《大正幼年唱歌》 合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580）](taisho_yonen_shoka/gappon_987580/1_03_hikoki/index.md)
 - [飛行船](taisho_yonen_shoka/gappon_987580/3_03_hikosen/index.md)
 - [鬼が島](taisho_yonen_shoka/gappon_987580/5_10_onigashima/index.md)
 - [鸚鵡](taisho_yonen_shoka/gappon_987580/4_07_omu/index.md)
@@ -2152,6 +2337,10 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 ### 水谷武夫（1 首）
 
 - [さつき踊](kyoyusho_shoka_1935/7_16_satsuki_odori/index.md)
+
+### 永井健子（1 首）
+
+- [拓殖大學校歌](koka/13_takushoku_daigaku_koka/index.md)
 
 ### 永井幸次（17 首，跨冊 18 筆）
 
@@ -2249,12 +2438,12 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 - [子守唄](shintei_jido_shoka/grade_6_2020.006.0847.0006/4_14_komoriuta/index.md)
 - **我が駒**（2 冊收錄）：[《公學校高等科唱歌》第二學年用（昭和11年／1936，國臺圖 0729 74）](kogakko_shoka/koto_2/11_waga_koma/index.md) ／ [《新定兒童唱歌》高等科女子用（2020.006.0849）](shintei_jido_shoka/koto_girls_2020.006.0849/2_1_07_waga_koma/index.md)
 
-### 田村虎藏（31 首，跨冊 41 筆）
+### 田村虎藏（32 首，跨冊 43 筆）
 
 - [おほさむ こさむ](kyoyusho_shoka_1935/3_26_ohosamu_kosamu/index.md)
 - [お友達](kyoyusho_shoka_1935/4_11_otomodachi/index.md)
 - [がん（雁）](shintei_jido_shoka/grade_2_2020.006.0847.0002/4_13_gan/index.md)
-- [ポチ ト タマ](hyojun_shoka_gakushucho/grade_1/02_pochi_to_tama/index.md)
+- **ぽちとたま／ポチ ト タマ**（2 冊收錄）：[《新編小公學校唱歌教材集》第一、二學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_1_2/43_pochi_to_tama/index.md) ／ [《標準唱歌學習帖》第一學年 兒童用（昭和2年／1927，國臺圖 0729 47）](hyojun_shoka_gakushucho/grade_1/02_pochi_to_tama/index.md)
 - **ももたらう／桃太郎**（2 冊收錄）：[《新定兒童唱歌》尋常科第二學年用（2020.006.0847.0002）](shintei_jido_shoka/grade_2_2020.006.0847.0002/2_04_momotaro/index.md) ／ [《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/3_21_momotaro/index.md)
 - [ガクカウ（學校）](shintei_jido_shoka/grade_1_2020.006.0847.0001/4_01_gakko/index.md)
 - [キンタラウ（金太郎）](shintei_jido_shoka/grade_1_2020.006.0847.0001/4_04_kintaro/index.md)
@@ -2272,6 +2461,7 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 - [新井白石](shintei_jido_shoka/grade_4_2020.006.0847.0004/2_07_arai_hakuseki/index.md)
 - [星の界](shintei_jido_shoka/grade_5_2020.006.0847.0005/1_09_hoshi_no_yo/index.md)
 - **村の鍛冶屋／村のかぢや**（2 冊收錄）：[《新定兒童唱歌》尋常科第三學年用（2020.006.0847.0003）](shintei_jido_shoka/grade_3_2020.006.0847.0003/1_04_mura_no_kajiya/index.md) ／ [《新編小公學校唱歌教材集》第三、四學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_3_4/34_mura_no_kajiya/index.md)
+- [桃太郎](futsu_gakko_shokasho/grade_1_1920/20_momotaro/index.md)
 - **森の樂隊**（2 冊收錄）：[《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/4_07_mori_no_gakutai/index.md) ／ [《新定兒童唱歌》尋常科第三學年用（2020.006.0847.0003）](shintei_jido_shoka/grade_3_2020.006.0847.0003/1_01_mori_no_gakutai/index.md)
 - **浦島太郎／うらしま太郎／うらしまたらう**（2 冊收錄）：[《公學校唱歌》第二學年用（昭和11年／1936）](kogakko_shoka/grade_2/12_urashimataro/index.md) ／ [《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/3_09_urashima_taro/index.md)
 - [漁火](shintei_jido_shoka/koto_girls_2020.006.0849/1_1_02_isaribi/index.md)
@@ -2303,7 +2493,7 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 
 - [才池ノヒゴヒ](hyojun_shoka_gakushucho/grade_2/03_oike_no_higohi/index.md)
 
-### 納所辨次郎（11 首，跨冊 17 筆）
+### 納所辨次郎（12 首，跨冊 18 筆）
 
 - [お正月](hyojun_shoka_gakushucho/grade_1/08_oshaugatsu/index.md)
 - **さるかに／サル・カニ**（3 冊收錄）：[《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/3_24_sarukani/index.md) ／ [《新編小公學校唱歌教材集》第一、二學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_1_2/21_sarukani/index.md) ／ [《新定兒童唱歌》尋常科第一學年用（2020.006.0847.0001）](shintei_jido_shoka/grade_1_2020.006.0847.0001/3_06_sarukani/index.md)
@@ -2314,6 +2504,7 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 - [ナイチンゲール](shintei_jido_shoka/grade_6_2020.006.0847.0006/2_06_naichingeru/index.md)
 - [フエトタイコ（笛與太鼓）](shintei_jido_shoka/grade_1_2020.006.0847.0001/1_11_fue_to_taiko/index.md)
 - **兎と龜／ウサギトカメ**（3 冊收錄）：[《新定兒童唱歌》尋常科第一學年用（2020.006.0847.0001）](shintei_jido_shoka/grade_1_2020.006.0847.0001/2_01_usagi_to_kame/index.md) ／ [《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/1_22_usagi_to_kame/index.md) ／ [《新編小公學校唱歌教材集》第一、二學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_1_2/34_usagi_to_kame/index.md)
+- [兎ト龜](futsu_gakko_shokasho/grade_1_1920/16_usagi_to_kame/index.md)
 - [凱旋](seinen_shokashu_1939/25_gaisen/index.md)
 - [能久親王](shintei_jido_shoka/grade_4_2020.006.0847.0004/1_07_yoshihisa_shinno/index.md)
 
@@ -2410,7 +2601,7 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 
 - [稼げ朗らに](seinen_shokashu_1939/88_kasege_hogaraka_ni/index.md)
 
-### 赤尾寅吉（15 首）
+### 赤尾寅吉（18 首）
 
 - [エンヤラヤ節](kyoyusho_shoka_1935/7_20_enyaraya_bushi/index.md)
 - [凱旋歌](taihoku_koko_kashu_1940/28_gaisenka/index.md)
@@ -2419,7 +2610,9 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 - [双溪小唄](kayocho_taiwan_angya/09_sokei_kouta/index.md)
 - [國語夜學會の歌](kyoyusho_shoka_1935/8_07_kokugo_yagakukai_no_uta/index.md)
 - [山岳部々歌](taihoku_koko_kashu_1940/27_sangaku_buka/index.md)
+- [松山公學校校歌](koka/14_matsuyama_kogakko_koka/index.md)
 - [水泳部々歌（第一）](taihoku_koko_kashu_1940/23_suiei_buka_kyoku_1/index.md)
+- [淡水公學校校歌](koka/04_tansui_kogakko_koka/index.md)
 - [臺車のをぢさん](kyoyusho_shoka_1935/3_25_daisha_no_ojisan/index.md)
 - [蓬萊小唄](taiwan_no_uta_1930/03_horai_kouta/index.md)
 - [蕃山の唄](taiwan_no_uta_1930/01_banzan_no_uta/index.md)
@@ -2427,6 +2620,7 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 - [農村の歌](kyoyusho_shoka_1935/5_08_noson_no_uta/index.md)
 - [野球部應援歌](taihoku_koko_kashu_1940/29_yakyu_buka_oenka/index.md)
 - [食前の反省](kyoyusho_shoka_1935/7_07_shokuzen_no_hansei/index.md)
+- [龍山公學校校歌](koka/20_ryuzan_kogakko_koka/index.md)
 
 ### 近藤義次（1 首，跨冊 2 筆）
 
@@ -2443,6 +2637,10 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 ### 郭水返（1 首）
 
 - [水グルマ（水車）](shokacho/vol_07/p231_mizuguruma/index.md)
+
+### 鈴木保羅（1 首）
+
+- [士林公學校校歌](koka/09_shirin_kogakko_koka/index.md)
 
 ### 鈴木茂雄（1 首）
 
