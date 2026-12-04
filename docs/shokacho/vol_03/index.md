@@ -25,7 +25,7 @@ image: "0_book_info/P031.jpg"
 | P043 | [**行けども**](p043_yukedomo/index.md) | 曲：蘇格蘭民謠（Comin' Thro' the Rye / 故郷の空） | `?=C` `<4/4>` `!=96` | P043.jpg |
 | P044 | [**皇太子殿下奉迎の歌**](p044_kotaishi_denka_hogei_no_uta/index.md) | — | `?=G` `<2/4>` `!=100` | P044.jpg |
 | P045 | [**屋島合戰**](p045_yashima_gassen/index.md) | — | `?=F` `<4/4>` `!=96` | P045.jpg |
-| P046 | [**雨天晴天**](p046_uten_seiten/index.md) | — | `?=A` `<2/4>` `!=108` | P046.jpg |
+| P046 | [**雨天晴天**](p046_uten_seiten/index.md) | — | `?=E` `<4/4>` `!=108` | P046.jpg |
 | P047 | [**始政紀念日**](p047_shisei_kinembi/index.md) | 曲：宮島慎三郎 | `?=C` `<4/4>` `!=100` | P047.jpg |
 | P048A | [**君が代**](p048a_kimi_ga_yo/index.md) | — | `?=C` `<4/4>` `!=69` | P048.jpg |
 | P048B | [**軍隊行進**](p048b_guntai_koshin/index.md) | — | `?=C` `<2/4>` `!=116` | P048.jpg |
@@ -33,7 +33,7 @@ image: "0_book_info/P031.jpg"
 | P051 | [**金剛石・水は器**](p051_kongoseki_mizu_wa_utsuwa/index.md) | 詞：昭憲皇太后（御歌） / 曲：奥好義 | `?=C` `<4/4>` `!=92` | P050.jpg, P051.jpg, P052.jpg |
 | P053 | [**陸軍記念日行進歌**](p053_rikugun_kinembi_koshinka/index.md) | 曲：不詳 | `?=C` `<2/4>` `!=112` | P053.jpg, P054.jpg |
 | P056 | [**銀婚式奉祝行進歌**](p056_ginkonshiki_hoshuku_koshinka/index.md) | 曲：一條氏 / 詞：古山氏 | `?=G` `<2/4>` `!=112` | P055.jpg, P056.jpg |
-| P057 | [**秩父宮殿下奉迎行進歌**](p057_chichibunomiya_denka_hogei_koshinka/index.md) | 曲：不詳 (大正十四年五月) / 詞：松井實 | `?=F` `<2/4>` `!=112` | P057.jpg, P058.jpg |
+| P057 | [**秩父宮殿下奉迎行進歌**](p057_chichibunomiya_denka_hogei_koshinka/index.md) | 曲：不詳 (大正十四年五月) / 詞：松井實 | `?=C` `<2/4>` `!=112` | P057.jpg, P058.jpg |
 | P061 | [**皇太子殿下御成婚奉祝提燈行列進行歌**](p061_kotaishi_denka_chochin_gyoretsu_shinkoka/index.md) | 曲：不詳 (大正十三年) | `?=G` `<2/4>` `!=112` | P061.jpg |
 | P062 | [**亡友**](p062_boyu/index.md) | 曲：不詳 | `?=E,` `<2/4>` `!=76` | P062.jpg |
-| P063 | [**れんげさう**](p063_rengeso/index.md) | 詞：三木露風 / 曲：山田耕筰 | `?=F` `<4/4>` `!=96` | P063.jpg |
+| P063 | [**れんげさう**](p063_rengeso/index.md) | 曲：不詳 | `?=C` `<4/4>` `!=96` | P063.jpg |

@@ -6,11 +6,35 @@ Q:1/4=100
 K:G
 V:V1 name="Piano" snm="Pia"
 [V:V1]
-!f! d3 B G2 E2 | D2 G2 B2 d2 | e2 c2 A3 d | B6 z2 |
-A2 A2 B2 ^c2 | d2 B2 A2 F2 | E2 A2 G3 F | A6 z2 |
-A2 F2 D2 A2 | B2 d2 G2 B2 | A3 G F2 E2 | D6 z2 |
-G3 A B2 G2 | A2 B2 c2 A2 | B3 c d2 B2 | e6 z2 |
-d3 e d2 B2 | c2 B2 A3 G | F3 G B2 A2 | G6 z2 ||
-!f! B3 c A3 B | G3 A F3 G | E3 F G3 A | B4 A2 z2 ||
-!f! d3 B G3 E | d3 B G3 E | d8 | e8 |
-B8 | G4 z4 |]
+!f! d3 d d3 d | B3 B B3 B | A3 G D3 G | A6 z2 |
+w: シ ン リョ ク | カ ヲ ル _ | ハ ル シ グヮ | ツ
+G3 G G3 A | B3 B e4 | d3 d d3 B | d6 z2 |
+w: コ コ ノ ヘ | タ カ キ | ク モ ヰ ヨ | リ
+B3 B B3 d | B3 A G3 G | E3 G A3 A | A6 z2 |
+w: ヤ _ ヘ ノ | シ ホ ヂ ヲ | ハ ル バ ル | ト
+e3 e e3 e | d3 d B3 d | e3 d B3 e | d6 z2 |
+w: ヒ ツ ギ ノ | ミ コ ノ _ | コ ノ シ マ | ニ
+e3 e e3 d | B3 B A3 G | A3 A d3 d | G6 z2 ||
+w: イ デ マ シ | タ マ フ _ | カ シ コ サ | ヨ
+|:!f! D3 D G3 G | B3 A G3 G | B3 B A3 A | d6 z2 ||
+w: 1.~バ ン ザ イ | バ ン ザ イ | バ ン バ ン | ザーイ
+w: 2.~ば ん ざ い | ば ん ざ い | ば ん ば ん | ざーい
+!f! d3 d d3 d | B3 B B3 B | A3 G D3 G | A6 z2 |
+w: 1.~あ ふ げ ば | た か き _ | み ひ か り | に
+w: 3.~シ マ ノ _ | レ キ シ ニ | タ メ シ ナ | キ
+G3 G G3 A | B3 B e4 | d3 d d3 B | d6 z2 |
+w: 1.~ち ぐ さ の | は な も | も も と り | も
+w: 3.~ハ エ ア ル | ケ フ ノ | ウ レ シ サ | ヲ
+B3 B B3 d | B3 A G3 G | E3 G A3 A | A6 z2 |
+w: 1.~ま _ ひ つ | う た ひ つ | と り ど り | に
+w: 3.~サ ン ビャ ク | ヨ マ ン _ | シ マ ビ ト | ハ
+e3 e e3 e | d3 d B3 d | e3 d B3 e | d6 z2 |
+w: 1.~ひ つ ぎ の | み こ の _ | み さ か え | を
+w: 3.~コ コ ロ ニ | メ イ シ _ | カ タ リ ツ | ギ
+e3 e e3 d | B3 B A3 G | A3 A d3 d | G6 z2 :|
+w: 1.~こ と ほ ぎ | ま つ る _ | こ こ ち し | て
+w: 3.~イ ヒ ツ ギ | ユ カ ム _ | ヨ ロ ヅ ヨ | ニ
+!f! d3 d d3 d | d3 d d3 d | e8 | e8 |
+w: バ ン ザ イ | バ ン ザ イ | バン | バン
+d8 | d4 z4 |]
+w: ザー | イ

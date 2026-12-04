@@ -6,8 +6,8 @@ Q:1/4=120
 K:F
 V:V1 name="Piano" snm="Pia"
 [V:V1]
-!mf! F4 C C C C F2 F2 | A2 F F F2 F2 A2 A2 | c2 A A A2 A2 c2 c2 | f6 A G F G A G |
-G4 z4 C3 F | A8 G3 F | c8 A3 F | F4 E8- |
+!mf! F2 C C C2 C2 F2 F2 | A2 F F F2 F2 A2 A2 | c2 A A A2 A2 c2 c2 | f2 A G F2 G2 A2 G2 |
+G4 c4 C3 F | A8 G3 F | c8 A3 F | F4 E8- |
 E4 z4 G3 A | B8 A3 G | c8 B3 G | F12- |
 F4 z4 C3 F | A8 G3 F | c8 A3 F | F4 E8- |
 E4 z4 G3 A | B8 A3 G | c8 B3 G | F12- |

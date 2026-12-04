@@ -1,6 +1,6 @@
 {
   "total_corpus_songs": 1981,
-  "same_lyrics_different_melody_group_count": 30,
+  "same_lyrics_different_melody_group_count": 31,
   "groups": [
     {
       "lyrics": "あさかぜさつとふいてきておおはたひらひらこはたひらひろうんどうかいがいまはじまつたあかほうしろぼうみどりのぼうしならぶせいとはけんきにみちてかけだすあしなみいさ",
@@ -337,6 +337,40 @@
               "md_file": "hyojun_shoka_gakushucho/grade_3/07_kisha/index.md",
               "book_label": "《標準唱歌學習帖》第三學年 兒童用（昭和2年／1927，國臺圖 0729 47）",
               "raw_title": "汽車",
+              "year": 1927
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lyrics": "いまはれんげのはなざかりたにもはたにもいちめんにはなもうせんおしきつめてべにやむらさきゅうっくしい",
+      "titles": [
+        "れんげさう"
+      ],
+      "versions": [
+        {
+          "id": "shokacho/vol_03/p063_rengeso",
+          "year": 1923,
+          "occurrences": [
+            {
+              "rel_dir": "shokacho/vol_03/p063_rengeso",
+              "md_file": "shokacho/vol_03/p063_rengeso/index.md",
+              "book_label": "楊金土手抄《唱歌帖》第 3 冊・I（2020.006.0843）",
+              "raw_title": "れんげさう",
+              "year": 1923
+            }
+          ]
+        },
+        {
+          "id": "hyojun_shoka_gakushucho/grade_4/02_renge_so",
+          "year": 1927,
+          "occurrences": [
+            {
+              "rel_dir": "hyojun_shoka_gakushucho/grade_4/02_renge_so",
+              "md_file": "hyojun_shoka_gakushucho/grade_4/02_renge_so/index.md",
+              "book_label": "《標準唱歌學習帖》第四學年 兒童用（昭和2年／1927，國臺圖 0729 47）",
+              "raw_title": "れんげさう",
               "year": 1927
             }
           ]

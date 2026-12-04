@@ -1,6 +1,6 @@
 {
   "total_corpus_songs": 1981,
-  "same_melody_different_lyrics_group_count": 14,
+  "same_melody_different_lyrics_group_count": 16,
   "groups": [
     {
       "versions": [
@@ -548,6 +548,84 @@
     {
       "versions": [
         {
+          "id": "shokacho/vol_03/p044_kotaishi_denka_hogei_no_uta",
+          "lyrics": "しんりょくかおるはるしぐゎつここのへたかきくもいよりやへのしほじおはるばるとひつぎのみこのこのしまにいでましたまふかしこさよばんざいばんざいばんばんざあいばんざ",
+          "titles": [
+            "皇太子殿下奉迎の歌"
+          ],
+          "year": 1923,
+          "occurrences": [
+            {
+              "rel_dir": "shokacho/vol_03/p044_kotaishi_denka_hogei_no_uta",
+              "md_file": "shokacho/vol_03/p044_kotaishi_denka_hogei_no_uta/index.md",
+              "book_label": "楊金土手抄《唱歌帖》第 3 冊・I（2020.006.0843）",
+              "raw_title": "皇太子殿下奉迎の歌",
+              "year": 1923
+            }
+          ]
+        },
+        {
+          "id": "shokacho/vol_03/p061_kotaishi_denka_chochin_gyoretsu_shinkoka",
+          "lyrics": "しんりょくかおるこぞのはるあおぎまつりしみひかりおおもへばいよよみにしみてきょうのみのりのかしこさよきょうのみのりのかしこさよ",
+          "titles": [
+            "皇太子殿下御成婚奉祝提燈行列進行歌"
+          ],
+          "year": 1923,
+          "occurrences": [
+            {
+              "rel_dir": "shokacho/vol_03/p061_kotaishi_denka_chochin_gyoretsu_shinkoka",
+              "md_file": "shokacho/vol_03/p061_kotaishi_denka_chochin_gyoretsu_shinkoka/index.md",
+              "book_label": "楊金土手抄《唱歌帖》第 3 冊・I（2020.006.0843）",
+              "raw_title": "皇太子殿下御成婚奉祝提燈行列進行歌",
+              "year": 1923
+            }
+          ]
+        }
+      ],
+      "id": "012_p044_kotaishi_denka_hogei_no_uta"
+    },
+    {
+      "versions": [
+        {
+          "id": "shokacho/vol_03/p053_rikugun_kinembi_koshinka",
+          "lyrics": "めいじさんじふはちねんのはるなほさむききのふきょうさつきとあのそらおおひひきゅうひやくまんまんしゅうのやにたいじせしそのかみおおもへばちわきにくおどる",
+          "titles": [
+            "陸軍記念日行進歌"
+          ],
+          "year": 1923,
+          "occurrences": [
+            {
+              "rel_dir": "shokacho/vol_03/p053_rikugun_kinembi_koshinka",
+              "md_file": "shokacho/vol_03/p053_rikugun_kinembi_koshinka/index.md",
+              "book_label": "楊金土手抄《唱歌帖》第 3 冊・I（2020.006.0843）",
+              "raw_title": "陸軍記念日行進歌",
+              "year": 1923
+            }
+          ]
+        },
+        {
+          "id": "seinen_shokashu_1939/20_tachibana_chusa",
+          "lyrics": "りようようじようとうよはふけてありあけつきのかげすごくきりたちこむるこうりようのなかなるざんごうこえたえてめざめがちなるてきへいのきもおどろかすあきのかぜ",
+          "titles": [
+            "橘中佐"
+          ],
+          "year": 9999,
+          "occurrences": [
+            {
+              "rel_dir": "seinen_shokashu_1939/20_tachibana_chusa",
+              "md_file": "seinen_shokashu_1939/20_tachibana_chusa/index.md",
+              "book_label": "《臺中州下青年團用 青年唱歌集》",
+              "raw_title": "橘中佐",
+              "year": 9999
+            }
+          ]
+        }
+      ],
+      "id": "013_p053_rikugun_kinembi_koshinka"
+    },
+    {
+      "versions": [
+        {
           "id": "kyoyusho_shoka_1935/3_03_kabin_no_hana",
           "lyrics": "これごらんなさいきれいないろよおうちのおにはにそだてたおはな",
           "titles": [
@@ -596,7 +674,7 @@
           ]
         }
       ],
-      "id": "012_11_04_kabin_no_hana"
+      "id": "014_11_04_kabin_no_hana"
     },
     {
       "versions": [
@@ -642,7 +720,7 @@
           ]
         }
       ],
-      "id": "013_1_2_05_yamato_damashii"
+      "id": "015_1_2_05_yamato_damashii"
     },
     {
       "versions": [
@@ -681,7 +759,7 @@
           ]
         }
       ],
-      "id": "014_1_3_05_sakuradamon_gai"
+      "id": "016_1_3_05_sakuradamon_gai"
     }
   ]
 }

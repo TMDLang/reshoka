@@ -67,8 +67,8 @@ tmd_source:
 
 ## TMD 檔案連結
 
-- [主旋律 TMD 檔案](umi.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqzsjPTkzOyFeCS5bl55TmploBqXgDY4RwcX5pUXJqfEFieqpVgIGxJboM3KT4vPyS1KT8_GyEioKi_LLUvMQ8oKrcxLzS4uSizIKS-OT8gkqEmtSyzJRUkIrUlMyS_KLMxBwkJ6UWFYMdC3FDSVFiHsQMoCBCVUlGKtDdeYklpUWp6KLliSWpRQhBoPnpmXlWufl5SaVAdyNLlGTkpxclFmRUWmVkFoMckpyYE5-dmJeoxKWlpfBs6_b3ezqetm57sqvn_Z5OBS0tLkVbBQsTLntbBTcuG2N9EzuQWU_bd72YOfX9nlmPG7qeTtn4bG3P0x3THjd0A_UaGRgZ6BkYmOkZWJgYA40AhaVeVkE6UMpUD8hX4uLS11KwpRbgUlBQeNo3_9nsHS82t79Y0fWiox3omhcr5z1tXfFsWjvIMxt6n7V3KiDc0Ql0N0jbi1X7nzUsB2no7n0xcz7IN80zgIIKQF8qAMWAet0Uni5ZjiIE1NzzaOZKW2CQgIxYsfvFihlAnSCvdTxfs-bJrikvFvYAGQomCk839D9f36CQUKNgqKCrYKBQkwBy6fMV-591Tn7a3_m0Y9XLmUuAxj3ZsexZ31Kgnqeta4GaFRJy0xIUnm-d8HTDPqB9XCB7nuxoeNzQCGI9bp73uLnlcfOEx80rgZyOx82zHzetV3jctPZx87LHzavBYk2bHzevBatu2g5UB1QDFO4D8lY_btoEZPYDmctAvOZpEDOBZmx_3LTocfN8kCzQDiDVDVS0H6wFZDzQnDaIiUBdQIULIcY0TwJKg1U0d0F0A7WBXAU1eP7j5hVgVWCXgZwAdOR8vHJg_-7qgfm3cfrjxn2Pm1qAJJCz6nHjfiAF1AAUb-p93NgLZDU9bpz_uKkLohyocCqQ87hxM5Cz6XFjN5ADUbMeqAfiBWAIAZ0JMwxoynSImU1tQInHjUB_gWxdBjEQKNYJMqZxDpADNA2oHKQAbE_jFCBrK1AAohQYXB0I49eBNTfuJyRHeSaAAgUtfS6u0NxMv0yrgMzEvHyHGoOaapANCjYWWnZgRnVBLZgGpUkjBWNgugThGgVTIDQCp1IQDyZnAuYZAyFcDqobJgZK2SD15vEgpKtgBiKAxsHZYFFIDgBBhBnVuWkwp4AsNwVKgHAN0FKQ4bpg4xFOMYM6E8MYuIeMgTpB8jCVZmAexHsgM0DmQXiYjkGYDFMBUQ9xEUgMp-NB1oEgTKkJTotqubh07RTA8aMAZChzAQA)]
-- [鋼琴伴奏 TMD 檔案](umi_piano.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSyC8qychPL0osyKi0ysgsLskvykxOzInPTsxLVIIrKs4vLUpOjS9ITE-1CjAwtkTIlGSk5qZapaaUJieWZObnKXFpaSk827r9_Z6Op63bnuzqeb-nE8h-2b3n-YQtT_Zsebq0_3lnB1BQQUuLS9FWwcKEy95WwY3LxljfxA5k6NP2XS9mTn2_Z9bjhq6nUzY-W9vzdMe0xw3dQEOMDIwM9AwMzPQMLEyMgUaAHKKXVZAOlDLVA_KVuLhCczP9Mq0CMhPz8oM8HGoMaqq5FIDAxkLLDsyoLqgF0zUKhgpGCobaxgq6UBIoom2qYKpgHq9tBOQaQISQFJlAFRkrGKMogpmHLGEar20INcA8HsQDkroKJvHaZiC6BigCpMBsmBxIDKwHBBHmVuemwR0Mdh6IBLkGRNaArDMB2gpxItRuVFebwdQZgbWgmQ4PDWMFE7jREC2mCmZwEUj4GCH8B6QgYlgdDXErRBQeuCiaIa6HyOHxsAnYLVBjoJpALgUHGiygUdyCZmItSorwQU4RJvAUgUgSoKiKB1Egw-IVjCB8uIQJmIMsg6rRDCxvDCRRVYNYKAaBbID6FqflUD5YwhhkBiTZoNiM6naYKkLegNuOqhTkehCHoEtB3gGKI5mPoQmkCxj2unYK4OBXQGYocwEA)]
+- [主旋律 TMD 檔案](umi.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqzsjPTkzOyFeCS5bl55TmploBqXgDY4RwcX5pUXJqfEFieqpVgIGxJboM3KT4vPyS1KT8_GyEioKi_LLUvMQ8oKrcxLzS4uSizIKS-OT8gkqEmtSyzJRUkIri5MS8-LLUosy0zNQUJGelFhWDHQxxR0lRYh7EHKAgQlVJRirQ7XmJJaVFqeii5YklqUUIwfyizPTMPKvc_LykUqDbkSVKMvLTixILMiqtMjKLS4AKkxNz4rMT8xKVuLS0FJ5t3f5-T8fT1m1PdvW839OpoKXFpWirYGHCZW-r4MZlY6xvYgcy62n7rhczp77fM-txQ9fTKRufre15umPa44ZuoF4jAyMDPQMDMz0DCxNjoBGg8NTLKkgHSpnqAflKXFz6Wgq21AJcCgoKT_vmP5u948Xm9hcrul50tANd82LlvKetK55Nawd5ZkPvs_ZOBYQ7OoHuBml7sWr_s4blIA3dvS9mzgf5pnkGUFAB6EsFoBhQr5vC0yXLUYSAmnsezVxpCwwSkBErdr9YMQOoE-S1judr1jzZNeXFwh4gQ8FE4emG_ufrGxQSahQMFXQVDBRqEkAufb5i_7POyU_7O592rHo5cwnQuCc7lj3rWwrU87R1LVCzQkJuWoLC860Tnm7YB7SPC2TPkx0NjxsaQazHzfMeN7c8bp7wuHklkNPxuHn246b1Co-b1j5uXva4eTVYrGnz4-a1YNVN24HqgGqAwn1A3urHTZuAzH4gcxmI1zwNYibQjO2PmxY9bp4PkgXaAaS6gYr2g7WAjAea0wYxEagLqHAhxJjmSUBpsIrmLohuoDaQq6AGz3_cvAKsCuwykBOAjpyPVw7s3109MP82Tn_cuO9xUwuQBHJWPW7cD6SAGoDiTb2PG3uBrKbHjfMfN3VBlAMVTgVyHjduBnI2PW7sBnIgatYD9UC8AAwhoDNhhgFNmQ4xs6kNKPG4EegvkK3LIAYCxTpBxjTOAXKApgGVgxSA7WmcAmRtBQpAlAKDqwNh_Dqw5sb9hOQozwRQoKClz8UVmpvpl2kVkJmYl-9QY1BTDbJBwcZCyw7MqC6oBdOgNGmkYAxMlyBco2AKhEbgVAriweRMwDxjIITLgXX7GNaAEiIQtwDxBKA4KDWC1ALjHpScgB5dDzcNmDbBKpaBydUIdU3AKGoGySGZbASUA0cHMLabWkA6gCywjsZVoFAERxTcZKBKoIqmXrA6EAkSawJiYEoERjuyyQh_gHIjyI_m8SCkq2AGIoBBAGeDRSG5FgTR_N20HexbkC9B_umD-hHkKlDuAon1Q8VAPgZBiCzI19MwzQT7GBiOjVOhbgYlXYhPwKY1doNNAMlAfAc1sxEUwrAwQDWzOjcNFs2giDUFSoBwDTBCQYGgCw4GRDSbQfyP3bvgyAR6uWkR2GvzoR4BeRGUBEAkyIEg7wIjB-hRSNSD9EBUtmH3Mjg3gHMh2DP7oZ6BRCU4WsERDVLZBlUJthMsB1IJC1wkb8MTtzHQpyD_wHxmBuZBkjrIzyD_Q3i4IhlUJC0C4oVgH0IjtHkS2GcQ_0GDvxlYukALPpDKDqgorogG-aUTFqnAIgXiF0gUQ_wOtQuWJIBFDEh0K1QUJItqLiLmYD6C-A8S4yAxbLEKikdwMgKWwTC_wQpikFtAoYusDt0foPiCJG2oj-HxuQ7sXlCsI6vDmjhB0QOCMKeaEI6YAXJ4LReXrp0CuGyN9jGMVUBwjMAcZS4A)]
+- [鋼琴伴奏 TMD 檔案](umi_piano.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSyC8qychPL0osyKi0ysgsLskvykxOzInPTsxLVIIrKs4vLUpOjS9ITE-1CjAwtkTIlGSk5qZapaaUJieWZObnKXFpaSk827r9_Z6Op63bnuzqeb-nE8h-2b3n-YQtT_Zsebq0_3lnB1BQQUuLS9FWwcKEy95WwY3LxljfxA5k6NP2XS9mTn2_Z9bjhq6nUzY-W9vzdMe0xw3dQEOMDIwM9AwMzPQMLEyMgUaAHKKXVZAOlDLVA_KVuLhCczP9Mq0CMhPz8oM8HGoMaqq5FIDAxkLLDsyoLqgF0zUKhgpGCsYKumBco2AKhEZAlgGYB5MzAfOMgRAuB9btY1ij8Lh5HhC3APEEoPjj5pVgtY-bOxQeN60C4vVw0x43rQWrWAYmVyOp2wykQXJIJhsB5RqnA_E-oHwLSAeQBdbRCDS1cT8Qg0yAmgxUCVTR1AtWByJBYk1APB8o2oViMsIfhlA_mseDkK6CGYgABgGcDRYFqdAFQzR_N20H-_Zx82ywf_qgfgS56nHTJrAYyO8gMZCPQRAiC_L1NEwzwT4GhmPjVKibHzduhvoEbFpjN9gEkAzEdzAz-5HCANXM6tw0WDSDItYUKAHCNcAIBQWCLjgYENFsBvE_du8CvQn2ctMisNfmQz0CshyUBEAkyIEg7wIjB-hRSNSD9EBUtmH3chMoAXSDoxXkyf1Qz0CiEhyt4IgGqWyDqgTbCZYDqYQFLpK34YnbGOhTkH9gPjMD8yBJHeRnkP8hPFyRDPRH8yIgXgj2ITRCmyeBfQbxH0ysCxwqkFAAJWv8EQ3ySycsUhvnQP0CiWKI32HRCk0SjVPAoluhoiBZVHMRMQfzEcR_kBgHiWGLVVA8gpNR8wq430CZE5KgIUkXWR26P0DxBUmGUB_D43Md2L2gWEdWhzVxgqIHBGFONSEcMQPk8FqUotUHuWg1gRetiLI1HliaxIMoULESr2AE4cMlTMAcZBlUjWZgeWMgiaoaxEIxCGQDNFBxWg7lgyWMQWZAyjoUm1HdDlNFyBtw21GVglwP4hB0Kcg7QHEk8zE0gXQBw17XTgEc_NE-hrEKCI4RmKPMBQA)]
 
 ## 分析
 
@@ -76,14 +76,14 @@ tmd_source:
 ================================================================================
 📊 TMD Song Profile: [ 海（其二） ]
 ================================================================================
-⏱  Duration:       0:47 (47.1s), 22 measures total
+⏱  Duration:       1:34 (94.3s), 44 measures total
 🎼 Key & Tempo:    首調基準 F, != 84.0 BPM, <3/4>
    - 分析範圍：      由實際發聲的音符與和弦推測調性；播放脈絡另行呈現
 🎤 人聲音域:    C4 (MIDI 60) – D5 (MIDI 74) [跨度: 14 個半音 / 1.2 個八度, 難度: moderate]
-   - 最低音:  C4 in [UmiNi #1 @ m.7, 0:12]
-   - 最高音: D5 in [UmiNi #1 @ m.11, 0:22]
+   - 最低音:  C4 in [UmiNi[L1] #1 @ m.7, 0:12]
+   - 最高音: D5 in [UmiNi[L1] #1 @ m.11, 0:22]
    - 適合: soprano, mezzo-soprano, contralto, tenor, baritone, bass
-🏛  結構:      UmiNi (47.1s)
+🏛  結構:      UmiNi[L1] (47.1s) -> UmiNi[L2] (47.1s)
 ⚡ 編曲密度:        Peak 1 軌道同時演奏
 🗝  調性診斷：       A 調性不明確（純淨自然大調，未偵測到可信轉調）
    - 風格氣質:    純淨自然大調（陽光明朗、易唱易記，無明顯調外色彩）
@@ -91,9 +91,10 @@ tmd_source:
    - 核心骨幹音:  A, C, F, G, D
    - 調性數值:    A 調性不明確 [相關度: 0.81, 穩定度: Ambiguous, 自然音純度: 95.8%]
    - 候選調性 (K-S): A 小調 (0.81), F 大調 (0.79), C 大調 (0.75)
-   - 五度圈歷程:   +3
+   - 五度圈歷程:   +3 -> +3
    - 各段落調性細節:
-     • [UmiNi #1]: A 調性不明確 (r: 0.81, 自然音純度: 95.8%, 調外音: A#)
+     • [UmiNi[L1] #1]: A 調性不明確 (r: 0.81, 自然音純度: 95.8%, 調外音: A#)
+     • [UmiNi[L2] #1]: A 調性不明確 (r: 0.81, 自然音純度: 95.8%, 調外音: A#)
 
   [ 五度圈游移軌跡 ]
                C  
@@ -120,7 +121,7 @@ tmd_source:
      B  :                            0.0%
 --------------------------------------------------------------------------------
 Assignment 軌道音域：
-  - Piano         : C4 – D5 (14 個半音 / 1.2 個八度, 66 個音符)
+  - Piano         : C4 – D5 (14 個半音 / 1.2 個八度, 132 個音符)
 ================================================================================
 ```
 

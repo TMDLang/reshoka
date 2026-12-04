@@ -4,7 +4,7 @@
 ~ "tag: source_page:P048b"
 ~ "tag: source:shokacho_notebook"
 ~ "tag: provenance:manuscript_copy"
-~ "tag: evidence:editorial"
+~ "tag: evidence:scan_verified"
 ~ "tag: version:source_transcription"
 ~ "tag: theme:military"
 ~ "tag: origin:unidentified"
@@ -20,31 +20,31 @@
    != 116
    <2/4>
    來源：『唱歌帖』(2020.006.0843) 第一冊 p.13 下半頁貼紙 (掃描頁 P048.jpg)
-   記譜：手抄簡譜（器樂行進曲，共4段各8小節）
+   記譜：手抄簡譜（器樂號角行進曲，共 4 段各 8 小節，每段皆附反覆記號 :||）
    ========================================================================= */
 
-GuntaiKoshin_A:Melody@|0|{
+GuntaiKoshin_A:Piano@|0|{
     <16*>
-    | 5 - 1^ - - 3^ 1^ - | 3^ - 1^ - 3^ - - - | 5^ - 5^ 5^ 3^ - 5^ - | 3^ - - - 1^ - - - |
-    | 5 - 1^ - - 3^ 1^ - | 3^ - 1^ - 3^ - - - | 5^ - 5^ 5^ 3^ - 3^ - | 1^ - - - 0 - - - |
+    | 5 - 1^ - 3^ - 1^ - | 3^ - - - 1^ - 3^ - | 5^ - 5^ 5^ 3^ - 5^ - | 3^ - - - 1^ - - - |
+    | 5 - 1^ - 3^ - 1^ - | 3^ - - - 1^ - 3^ - | 5^ - 5^ 5^ 3^ - 3^ - | 1^ - - - 0 - - - |
 }
 
-GuntaiKoshin_B:Melody@|0|{
+GuntaiKoshin_B:Piano@|0|{
     <16*>
-    | 5^ - 3^ - - 5^ 3^ - | 1^ - 5 - 1^ - - - | 3^ - 3^ 3^ 1^ - 3^ - | 1^ - - - 5 - - - |
-    | 5^ - 3^ - - 5^ 3^ - | 1^ - 5 - 1^ - - - | 3^ - 3^ 3^ 1^ - 3^ - | 1^ - - - 0 - - - |
+    | 5^ - 3^ - 5^ - 3^ - | 1^ - - - 5 - 1^ - | 3^ - 3^ 3^ 1^ - 3^ - | 1^ - - - 5 - - - |
+    | 5^ - 3^ - 5^ - 3^ - | 1^ - - - 5 - 1^ - | 3^ - 3^ 3^ 1^ - 3^ - | 1^ - - - 0 - - - |
 }
 
-GuntaiKoshin_C:Melody@|0|{
+GuntaiKoshin_C:Piano@|0|{
     <16*>
     | 1^ - - - 1^ - - 1^ | 3^ - - 1^ 5 - - - | 1^ - 1^ - 3^ - 1^ - | 5^ - - - 5 - - - |
     | 1^ - - - 1^ - - 1^ | 3^ - - 1^ 5 - - - | 1^ - 1^ - 1^ - 3^ - | 1^ - - - 0 - - - |
 }
 
-GuntaiKoshin_D:Melody@|0|{
+GuntaiKoshin_D:Piano@|0|{
     <16*>
     | 5 - - - 5 - - 1^ | 3^ - - 1^ 5 - - - | 5^ - 5^ - 5^ - 5^ - | 3^ - - - 1^ - - - |
     | 5 - - - 5 - - 1^ | 3^ - - 1^ 5 - - - | 5^ - 5^ - 5^ - 3^ - | 1^ - - - 0 - - - |
 }
 
--> GuntaiKoshin_A -> GuntaiKoshin_B -> GuntaiKoshin_C -> GuntaiKoshin_D -> #
+-> GuntaiKoshin_A -> GuntaiKoshin_A -> GuntaiKoshin_B -> GuntaiKoshin_B -> GuntaiKoshin_C -> GuntaiKoshin_C -> GuntaiKoshin_D -> GuntaiKoshin_D -> #
