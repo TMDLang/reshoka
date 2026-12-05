@@ -1,6 +1,6 @@
 # 人工校對進度紀錄（Proofreading Checklist）
 
-本頁追蹤全站 **75 冊、2,124 首**歷史曲目之校對進度（目前已校對 **2,033 / 2,124** 首，完成率 **95.7%**；由 `scripts/generate_proofreading.py` 同步 `.tmd` `evidence:scan_verified` 與既有人工紀錄產生）。
+本頁追蹤全站 **77 冊、2,126 首**歷史曲目之校對進度（目前已校對 **2,035 / 2,126** 首，完成率 **95.7%**；由 `scripts/generate_proofreading.py` 同步 `.tmd` `evidence:scan_verified` 與既有人工紀錄產生）。
 
 ## 校對檢核要點
 
@@ -56,6 +56,7 @@
 | 《蕃人ノ音樂》 | [第三集：パイワン・ブヌン・タイヤル族蕃謠歌曲](#banjin_no_ongaku_vol_03_paiwan_bunun_tayal) | 16 | 16 | 100% |
 | 《臺灣教育》〈皇太子殿下臺灣行啓奉迎歌〉 | [togu_gyokei_1923](#togu_gyokei_1923) | 5 | 5 | 100% |
 | 《大正幼年唱歌》 | [合本（第一～十二集）](#taisho_yonen_shoka_gappon_987580) | 120 | 120 | 100% |
+| 〈北白川宮大妃殿下奉迎歌〉 | [kitashirakawanomiya_hogei_1926](#kitashirakawanomiya_hogei_1926) | 1 | 1 | 100% |
 | 《標準唱歌學習帖》 | [第一學年 兒童用](#hyojun_shoka_gakushucho_grade_1) | 16 | 16 | 100% |
 | 《標準唱歌學習帖》 | [第二學年 兒童用](#hyojun_shoka_gakushucho_grade_2) | 16 | 16 | 100% |
 | 《標準唱歌學習帖》 | [第三學年 兒童用](#hyojun_shoka_gakushucho_grade_3) | 16 | 16 | 100% |
@@ -89,9 +90,10 @@
 | 〈臺北市民歌〉 | [taipei_shiminka](#taipei_shiminka) | 1 | 1 | 100% |
 | 《臺中州下青年團用 青年唱歌集》 | [昭和十四年（全一冊）](#seinen_shokashu_1939) | 89 | 89 | 100% |
 | 《臺北高等學校 歌曲集》 | [昭和十五年（全一冊）](#taihoku_koko_kashu_1940) | 27 | 27 | 100% |
+| 《皇國の道》〈サヨンの鐘〉 | [sayon_no_kane_1942](#sayon_no_kane_1942) | 1 | 1 | 100% |
 | 《うたのほん》（唱歌課本） | [下卷（初等科第二學年）](#utanohon_ge_2006.006.0878) | 20 | 20 | 100% |
 | 《校歌》 | [koka](#koka) | 20 | 20 | 100% |
-| **合計** | **全 75 冊** | **2,033** | **2,124** | **95.7%** |
+| **合計** | **全 77 冊** | **2,035** | **2,126** | **95.7%** |
 
 ---
 
@@ -1261,6 +1263,12 @@
 - [x] **12-08 遊戲**（`D` / `2/4`）— [單曲頁](taisho_yonen_shoka/gappon_987580/12_08_yugi/index.md) · [主譜 TMD](taisho_yonen_shoka/gappon_987580/12_08_yugi/yugi.tmd) · [伴奏 TMD](taisho_yonen_shoka/gappon_987580/12_08_yugi/yugi_piano.tmd) — scan_verified
 - [x] **12-09 森の唱歌**（`F` / `3/8`）— [單曲頁](taisho_yonen_shoka/gappon_987580/12_09_mori_no_shoka/index.md) · [主譜 TMD](taisho_yonen_shoka/gappon_987580/12_09_mori_no_shoka/mori_no_shoka.tmd) · [伴奏 TMD](taisho_yonen_shoka/gappon_987580/12_09_mori_no_shoka/mori_no_shoka_piano.tmd) — scan_verified
 - [x] **12-10 木馬**（`G` / `2/4`）— [單曲頁](taisho_yonen_shoka/gappon_987580/12_10_mokuba/index.md) · [主譜 TMD](taisho_yonen_shoka/gappon_987580/12_10_mokuba/mokuba.tmd) · [伴奏 TMD](taisho_yonen_shoka/gappon_987580/12_10_mokuba/mokuba_piano.tmd) — scan_verified
+
+## 〈北白川宮大妃殿下奉迎歌〉
+
+### 臺北市役所寄贈本・大正十五年十月版（國臺圖 0786 5）（1 / 1 首） {#kitashirakawanomiya_hogei_1926}
+
+- [x] **01 北白川宮大妃殿下奉迎歌**（`G` / `2/4`）— [單曲頁](kitashirakawanomiya_hogei_1926/01_kitashirakawanomiya_hogei_ka/index.md) · [主譜 TMD](kitashirakawanomiya_hogei_1926/01_kitashirakawanomiya_hogei_ka/kitashirakawanomiya_hogei_ka.tmd) · [伴奏 TMD](kitashirakawanomiya_hogei_1926/01_kitashirakawanomiya_hogei_ka/kitashirakawanomiya_hogei_ka_piano.tmd) — scan_verified
 
 ## 《標準唱歌學習帖》
 
@@ -2451,6 +2459,12 @@
 - [x] **27 山岳部々歌**（`C` / `2/4`）— [單曲頁](taihoku_koko_kashu_1940/27_sangaku_buka/index.md) · [主譜 TMD](taihoku_koko_kashu_1940/27_sangaku_buka/sangaku_buka.tmd) · [伴奏 TMD](taihoku_koko_kashu_1940/27_sangaku_buka/sangaku_buka_piano.tmd) — scan_verified
 - [x] **28 凱旋歌**（`F` / `2/4`）— [單曲頁](taihoku_koko_kashu_1940/28_gaisenka/index.md) · [主譜 TMD](taihoku_koko_kashu_1940/28_gaisenka/gaisenka.tmd) · [伴奏 TMD](taihoku_koko_kashu_1940/28_gaisenka/gaisenka_piano.tmd) — scan_verified
 - [x] **29 野球部應援歌**（`F` / `4/4`）— [單曲頁](taihoku_koko_kashu_1940/29_yakyu_buka_oenka/index.md) · [主譜 TMD](taihoku_koko_kashu_1940/29_yakyu_buka_oenka/yakyu_buka_oenka.tmd) · [伴奏 TMD](taihoku_koko_kashu_1940/29_yakyu_buka_oenka/yakyu_buka_oenka_piano.tmd) — scan_verified
+
+## 《皇國の道》〈サヨンの鐘〉
+
+### 《皇國の道》七月號・昭和十七年版（國臺圖 0718_23）（1 / 1 首） {#sayon_no_kane_1942}
+
+- [x] **01 サヨンの鐘**（`F` / `6/8`）— [單曲頁](sayon_no_kane_1942/01_sayon_no_kane/index.md) · [主譜 TMD](sayon_no_kane_1942/01_sayon_no_kane/sayon_no_kane.tmd) · [伴奏 TMD](sayon_no_kane_1942/01_sayon_no_kane/sayon_no_kane_piano.tmd) — scan_verified
 
 ## 《うたのほん》（唱歌課本）
 
