@@ -1,17 +1,17 @@
 ---
 title: 資料來源與各冊導覽
-description: Re:shōka 收錄的日治時期臺灣與日本唱歌教材、手抄筆記本、原住民族音樂文獻及相關典藏來源。
+description: Re:shōka 收錄的日治時期臺灣、日本與朝鮮唱歌教材、手抄筆記本、原住民族音樂文獻、單曲樂譜及期刊史料。
 ---
 
 # 資料來源與各冊導覽
 
-本專案目前已收錄日治時期臺灣、日本與朝鮮唱歌教材、公學校與小學校教科書、手抄筆記本、原住民族音樂文獻、校歌及民間出版歌集，共計 **28 套書目、74 冊、2,119 首（次）曲目**。
+本專案目前已收錄日治時期臺灣、日本與朝鮮唱歌教材、公學校與小學校教科書、手抄筆記本、原住民族音樂文獻、校歌、民間出版歌集及期刊所載歌曲，共計 **31 套書目、77 冊、2,126 首（次）曲目**。
 
 ## 資料索引與延伸閱讀
 
 - 🧭 [日治時期臺灣公學校唱歌教材的流動與變化](shoka_genealogy.md)
-- 🔍 [全站歌曲去重統計（1,499 首不重複歌曲、329 組重複歌曲）](duplicate_songs.md)
-- 🔍 [同一歌名的多個版本（190 組）](same_title_songs.md)
+- 🔍 [全站歌曲去重統計（1,505 首不重複歌曲、330 組重複歌曲）](duplicate_songs.md)
+- 🔍 [同一歌名的多個版本（191 組）](same_title_songs.md)
 - 🔍 [同詞異曲歌曲（33 組）](same_lyrics_songs.md)
 - 🔍 [同曲異詞歌曲（29 組）](same_melody_songs.md)
 - ✍️ [全站作詞者、作曲者與採譜者人名索引](credits_index.md)
@@ -35,7 +35,7 @@ description: Re:shōka 收錄的日治時期臺灣與日本唱歌教材、手抄
 - 🕊️ [《蓬萊唱歌集》與大正新童謠運動](shokacho/horai_taisho_doyo.md)
 - 🏛️ [延伸館藏與日本國會圖書館（NDL）數位影像調查筆記](archives/index.md)
 
-## 教材與抄本叢書
+## 教材、抄本與其他出版史料
 
 | 教材／抄本叢書 | 冊別與線上總覽 | 發行／公認／抄錄資訊與年代 | 典藏號 | 收錄曲數 | 書訊與掃描頁 |
 | :--- | :--- | :--- | :--- | ---: | :--- |
@@ -64,6 +64,7 @@ description: Re:shōka 收錄的日治時期臺灣與日本唱歌教材、手抄
 | 《蕃人ノ音樂》 | [第二集・アミ族蕃謠歌曲](banjin_no_ongaku/vol_02_ami/index.md) | 一條愼三郎採譜、臺灣教育會出版（1925） | 國臺圖 `0786 6` | 14 首 | [書訊與掃描頁](banjin_no_ongaku/vol_02_ami/0_book_info/index.md) |
 | 《蕃人ノ音樂》 | [第三集・パイワン・ブヌン・タイヤル族蕃謠歌曲](banjin_no_ongaku/vol_03_paiwan_bunun_tayal/index.md) | 一條愼三郎採譜、臺灣教育會出版（1925） | 國臺圖 `0786 7` | 16 首 | [書訊與掃描頁](banjin_no_ongaku/vol_03_paiwan_bunun_tayal/0_book_info/index.md) |
 | 《新編 小學校・公學校 唱歌教材集》 | [全四卷合訂／分冊（大正十二年版）](shoka_kyozai_shu_1923/index.md) | 一條慎三郎編、臺北杉田書店發行（1923） | 國臺圖 `0725-41` | 201 首 | [書訊與各卷總覽](shoka_kyozai_shu_1923/index.md) |
+| 《臺灣教育》〈皇太子殿下臺灣行啓奉迎歌〉 | [第 252 號（大正十二年版）](togu_gyokei_1923/index.md) | 臺灣教育會發行（1923），頁 179–189 | 國臺圖 `0705_6` | 5 首（附五線譜）＋1 首無譜 | [考證與無譜歌詞](togu_gyokei_1923/history.md)、[原刊掃描](togu_gyokei_1923/01_kotaishi_denka_hogei_no_uta/P179.jpg) |
 | 《楊金土筆記本》 | [原編第 1 冊](shokacho/vol_01/index.md) | 楊金土手抄（1923–1927） | 臺史博 `2020.006.0843` `P113–P187` | 53 首 | [書訊與掃描頁](shokacho/vol_01/0_book_info/index.md) |
 | 《楊金土筆記本》 | [原編第 2 冊](shokacho/vol_02/index.md) | 楊金土手抄（1923–1927） | 臺史博 `2020.006.0843` `P065–P112` | 35 首 | [書訊與掃描頁](shokacho/vol_02/0_book_info/index.md) |
 | 《楊金土筆記本》 | [原編第 3 冊](shokacho/vol_03/index.md) | 楊金土手抄（1923–1927） | 臺史博 `2020.006.0843` `P031–P064` | 22 首 | [書訊與掃描頁](shokacho/vol_03/0_book_info/index.md) |
@@ -72,6 +73,7 @@ description: Re:shōka 收錄的日治時期臺灣與日本唱歌教材、手抄
 | 《楊金土筆記本》 | [原編第 9 冊・支那曲](shokacho/vol_09/index.md) | 楊金土手抄（1923–1927） | 臺史博 `2020.006.0844` `P001–P014` | 4 首 | [書訊與掃描頁](shokacho/vol_09/0_book_info/index.md) |
 | 《楊金土筆記本》 | [原編第 10 冊](shokacho/vol_10/index.md) | 楊金土手抄（1923–1927） | 臺史博 `2020.006.0843` `P188–P223` | 31 首 | [書訊與掃描頁](shokacho/vol_10/0_book_info/index.md) |
 | 《大正幼年唱歌》 | [合本（第一集至第十二集）](taisho_yonen_shoka/gappon_987580/index.md) | 小松耕輔・梁田貞・葛原𦱳共編、東京目黑書店發行（1925） | NDL `987580` | 120 首 | [書訊與掃描頁](taisho_yonen_shoka/gappon_987580/0_book_info/index.md) |
+| 〈北白川宮大妃殿下奉迎歌〉 | [單曲（大正十五年十月版）](kitashirakawanomiya_hogei_1926/index.md) | 古山榮三郎作歌、一條愼三郎作曲、臺北市役所寄贈（1926） | 國臺圖 `0786 5` | 1 首 | [原譜掃描](kitashirakawanomiya_hogei_1926/01_kitashirakawanomiya_hogei_ka/P002_score.jpg) |
 | 《標準唱歌學習帖》 | [第一至第六學年 兒童用（全六冊）](hyojun_shoka_gakushucho/index.md) | 臺北師範學校附屬小學校內正榕會編、臺灣子供世界社發行（1927） | 國臺圖 `0729 47` | 93 首（目次） | [專題導覽與各冊目錄](hyojun_shoka_gakushucho/index.md) |
 | 《臺灣の歌》 | [全一冊（御大典記念事業・昭和四年版）](taiwan_no_uta/index.md) | 臺灣教育會編（1929） | 國臺圖 `0786 8` | 12 首 | [書訊與各曲試聽](taiwan_no_uta/index.md) |
 | 《臺灣教育》〈臺灣の歌 審査員の作曲發表〉 | [第 337 號（昭和五年版）](taiwan_no_uta_1930/index.md) | 赤尾寅吉、一條愼三郎作曲（1930） | 國臺圖 `0705-6` | 3 首 | [書訊與各曲試聽](taiwan_no_uta_1930/index.md) |
@@ -99,6 +101,7 @@ description: Re:shōka 收錄的日治時期臺灣與日本唱歌教材、手抄
 | 《臺灣鐵道》〈歌謠調臺灣行腳〉 | [全三回（昭和十三年 3–5 月號）](kayocho_taiwan_angya/index.md) | 西川榮一編、臺灣鐵道會發行（1938） | 國臺圖 `0705-12` | 10 首（附簡譜）＋4 首無譜 | [期刊考錄與掃描頁](kayocho_taiwan_angya/journal_notes.md) |
 | 《臺中州下青年團用 青年唱歌集》 | [全一冊（昭和十四年版）](seinen_shokashu_1939/index.md) | 臺中州・臺中州教化聯合會・臺中州聯合青年團編、臺中州教化聯合會發行（1939） | 國臺圖 `0728 117` | 89 首 | [書訊與掃描頁](seinen_shokashu_1939/0_book_info/index.md) |
 | 《臺北高等學校 歌曲集》 | [全一冊（昭和十五年版）](taihoku_koko_kashu_1940/index.md) | 臺北高等學校七星寮編纂發行（1940） | 國臺圖 `0726-53` | 27 首（附簡譜）＋2 筆無譜／總頁 | [各曲總覽與試聽](taihoku_koko_kashu_1940/index.md) |
+| 《皇國の道》〈サヨンの鐘〉 | [七月號（昭和十七年版）](sayon_no_kane_1942/index.md) | 田淵武吉作歌、鷲山文吾作曲、臺灣總督府文教局學務課編印（1942），頁 86–87 | 國臺圖 `0718_23` | 1 首 | [原刊歌詞](sayon_no_kane_1942/01_sayon_no_kane/P086_lyrics.jpg)、[原譜掃描](sayon_no_kane_1942/01_sayon_no_kane/P087_score.jpg) |
 | 《うたのほん》 | [下卷](utanohon/ge_2006.006.0878/index.md) | 臺灣總督府編（1943） | 臺史博 `2006.006.0878` | 20 首 | [書訊與掃描頁](utanohon/ge_2006.006.0878/0_book_info/index.md) |
 | 《日治時期臺灣各校校歌》 | [校歌總覽](koka/index.md) | 臺灣各地小學校・公學校・中學校（1910–1945） | 各校校史典藏 | 20 首 | [校歌目錄與試聽](koka/index.md) |
 
