@@ -1,8 +1,8 @@
 {
   "total_corpus_songs": 2086,
-  "unique_song_count": 1479,
-  "duplicate_group_count": 319,
-  "duplicate_occurrence_count": 926,
+  "unique_song_count": 1477,
+  "duplicate_group_count": 321,
+  "duplicate_occurrence_count": 930,
   "theme_categories": [
     {
       "id": "ritual_and_commemoration",
@@ -52,7 +52,7 @@
     {
       "id": "other",
       "label": "其他",
-      "duplicate_group_count": 176
+      "duplicate_group_count": 178
     }
   ],
   "duplicate_groups": [
@@ -2173,6 +2173,26 @@
           "md_file": "shokacho/vol_01/p151_teishaba_no_suzu/index.md",
           "book_label": "楊金土手抄《唱歌帖》第 1 冊（2020.006.0843）",
           "raw_title": "停車場の鈴"
+        }
+      ]
+    },
+    {
+      "id": "bokurawashonenda",
+      "title": "僕等は少年だ",
+      "theme_category": "other",
+      "theme_category_label": "其他",
+      "entries": [
+        {
+          "rel_dir": "shintei_jido_shoka/grade_3_2020.006.0847.0003/4_06_bokura_wa_shonen_da",
+          "md_file": "shintei_jido_shoka/grade_3_2020.006.0847.0003/4_06_bokura_wa_shonen_da/index.md",
+          "book_label": "《新定兒童唱歌》尋常科第三學年用（2020.006.0847.0003）",
+          "raw_title": "僕等は少年だ"
+        },
+        {
+          "rel_dir": "hyojun_shoka_gakushucho/grade_3/06_bokura_wa_shonen_da",
+          "md_file": "hyojun_shoka_gakushucho/grade_3/06_bokura_wa_shonen_da/index.md",
+          "book_label": "《標準唱歌學習帖》第三學年 兒童用（昭和2年／1927，國臺圖 0729 47）",
+          "raw_title": "僕等は少年だ"
         }
       ]
     },
@@ -6165,6 +6185,26 @@
           "md_file": "kogakko_shoka/grade_5/4_shinboku/index.md",
           "book_label": "《公學校唱歌》第五學年用（昭和13年／1938）",
           "raw_title": "神木"
+        }
+      ]
+    },
+    {
+      "id": "kamikaze",
+      "title": "神風",
+      "theme_category": "other",
+      "theme_category_label": "其他",
+      "entries": [
+        {
+          "rel_dir": "shintei_jido_shoka/grade_3_2020.006.0847.0003/3_05_kamikaze",
+          "md_file": "shintei_jido_shoka/grade_3_2020.006.0847.0003/3_05_kamikaze/index.md",
+          "book_label": "《新定兒童唱歌》尋常科第三學年用（2020.006.0847.0003）",
+          "raw_title": "神風"
+        },
+        {
+          "rel_dir": "hyojun_shoka_gakushucho/grade_4/09_kamikaze",
+          "md_file": "hyojun_shoka_gakushucho/grade_4/09_kamikaze/index.md",
+          "book_label": "《標準唱歌學習帖》第四學年 兒童用（昭和2年／1927，國臺圖 0729 47）",
+          "raw_title": "神風"
         }
       ]
     },

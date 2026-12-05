@@ -16,7 +16,7 @@ image: "0_book_info/cp_01.jpg"
 | 第 2 課 | [**瀨戶內海**](02_setonaikai/index.md) | — | `?=D` `<6/8>` `!=84` | P008.jpg, P009.jpg |
 | 第 3 課 | [**雨上り**](03_ameagari/index.md) | — | `?=F` `<3/4>` `!=100` | P010.jpg, P011.jpg |
 | 第 4 課 | [**水邊の夏**](04_mizube_no_natsu/index.md) | — | `?=B,` `<6/8>` `!=60` | P012.jpg, P013.jpg |
-| 第 5 課 | [**夏の森**](05_natsu_no_mori/index.md) | — | `?=E,` `<3/4>` `!=104` | P014.jpg, P015.jpg |
+| 第 5 課 | [**夏の森**](05_natsu_no_mori/index.md) | — | `?=A,` `<3/4>` `!=104` | P014.jpg, P015.jpg |
 | 第 6 課 | [**樂しき農夫**](06_tanoshiki_nofu/index.md) | 作曲：舒曼（Robert Schumann, Op. 68 No. 10） | `?=F` `<4/4>` `!=108` | P016.jpg, P017.jpg |
 | 第 7 課 | [**秋の散歩**](07_aki_no_sampo/index.md) | 作歌：塚本哲三 | `?=F` `<6/8>` `!=88` | P018.jpg, P019.jpg |
 | 第 8 課 | [**山居の美**](08_sankyo_no_bi/index.md) | — | `?=B,` `<4/4>` `!=92` | P020.jpg, P021.jpg |

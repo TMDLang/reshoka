@@ -1,6 +1,6 @@
 {
   "total_corpus_songs": 2086,
-  "same_lyrics_different_melody_group_count": 33,
+  "same_lyrics_different_melody_group_count": 30,
   "groups": [
     {
       "lyrics": "あさかぜさつとふいてきておおはたひらひらこはたひらひろうんどうかいがいまはじまつたあかほうしろぼうみどりのぼうしならぶせいとはけんきにみちてかけだすあしなみいさ",
@@ -421,40 +421,6 @@
               "book_label": "《標準唱歌學習帖》第二學年 兒童用（昭和2年／1927，國臺圖 0729 47）",
               "raw_title": "才池ノヒゴヒ",
               "year": 1927
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "lyrics": "うれしいうれしいうれしいなぼくらはいまこそせうねんだべんきゃうしだいでべんきゃうしだいでどんなえらいひとにもなれるのだ",
-      "titles": [
-        "僕等は少年だ"
-      ],
-      "versions": [
-        {
-          "id": "hyojun_shoka_gakushucho/grade_3/06_bokura_wa_shonen_da",
-          "year": 1927,
-          "occurrences": [
-            {
-              "rel_dir": "hyojun_shoka_gakushucho/grade_3/06_bokura_wa_shonen_da",
-              "md_file": "hyojun_shoka_gakushucho/grade_3/06_bokura_wa_shonen_da/index.md",
-              "book_label": "《標準唱歌學習帖》第三學年 兒童用（昭和2年／1927，國臺圖 0729 47）",
-              "raw_title": "僕等は少年だ",
-              "year": 1927
-            }
-          ]
-        },
-        {
-          "id": "shintei_jido_shoka/grade_3_2020.006.0847.0003/4_06_bokura_wa_shonen_da",
-          "year": 1934,
-          "occurrences": [
-            {
-              "rel_dir": "shintei_jido_shoka/grade_3_2020.006.0847.0003/4_06_bokura_wa_shonen_da",
-              "md_file": "shintei_jido_shoka/grade_3_2020.006.0847.0003/4_06_bokura_wa_shonen_da/index.md",
-              "book_label": "《新定兒童唱歌》尋常科第三學年用（2020.006.0847.0003）",
-              "raw_title": "僕等は少年だ",
-              "year": 1934
             }
           ]
         }
@@ -1182,81 +1148,6 @@
               "book_label": "《普通學校唱歌書》 第四學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
               "raw_title": "つとめてやまず",
               "year": 1920
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "lyrics": "ひとひのあせおゆあみにながしゆうがほだなのしたかげしめておやこはらからひとつむしろにこころおおかぬむつびがたりむつびがたりたのしや",
-      "titles": [
-        "納涼"
-      ],
-      "versions": [
-        {
-          "id": "jinjo_shogaku_shoka/grade_5_4100/7_noryo",
-          "year": 1913,
-          "occurrences": [
-            {
-              "rel_dir": "jinjo_shogaku_shoka/grade_5_4100/7_noryo",
-              "md_file": "jinjo_shogaku_shoka/grade_5_4100/7_noryo/index.md",
-              "book_label": "文部省《尋常小學唱歌》第五學年用（大正2年／1913）",
-              "raw_title": "納涼",
-              "year": 1913
-            },
-            {
-              "rel_dir": "shintei_jido_shoka/grade_5_2020.006.0847.0005/1_10_noryo",
-              "md_file": "shintei_jido_shoka/grade_5_2020.006.0847.0005/1_10_noryo/index.md",
-              "book_label": "《新定兒童唱歌》尋常科第五學年用（2020.006.0847.0005）",
-              "raw_title": "納涼",
-              "year": 1934
-            }
-          ]
-        },
-        {
-          "id": "hyojun_shoka_gakushucho/grade_5/04_noryo",
-          "year": 1927,
-          "occurrences": [
-            {
-              "rel_dir": "hyojun_shoka_gakushucho/grade_5/04_noryo",
-              "md_file": "hyojun_shoka_gakushucho/grade_5/04_noryo/index.md",
-              "book_label": "《標準唱歌學習帖》第五學年 兒童用（昭和2年／1927，國臺圖 0729 47）",
-              "raw_title": "納涼",
-              "year": 1927
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "lyrics": "ふけやかみかぜはかたのおきにげんのたいぐんじふよまんそこのもくずとなしはてよ",
-      "titles": [
-        "神風"
-      ],
-      "versions": [
-        {
-          "id": "hyojun_shoka_gakushucho/grade_4/09_kamikaze",
-          "year": 1927,
-          "occurrences": [
-            {
-              "rel_dir": "hyojun_shoka_gakushucho/grade_4/09_kamikaze",
-              "md_file": "hyojun_shoka_gakushucho/grade_4/09_kamikaze/index.md",
-              "book_label": "《標準唱歌學習帖》第四學年 兒童用（昭和2年／1927，國臺圖 0729 47）",
-              "raw_title": "神風",
-              "year": 1927
-            }
-          ]
-        },
-        {
-          "id": "shintei_jido_shoka/grade_3_2020.006.0847.0003/3_05_kamikaze",
-          "year": 1934,
-          "occurrences": [
-            {
-              "rel_dir": "shintei_jido_shoka/grade_3_2020.006.0847.0003/3_05_kamikaze",
-              "md_file": "shintei_jido_shoka/grade_3_2020.006.0847.0003/3_05_kamikaze/index.md",
-              "book_label": "《新定兒童唱歌》尋常科第三學年用（2020.006.0847.0003）",
-              "raw_title": "神風",
-              "year": 1934
             }
           ]
         }
