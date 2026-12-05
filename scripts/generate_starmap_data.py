@@ -441,6 +441,14 @@ GALAXY_CONFIG: dict[str, dict] = {
         "cx": 1760,
         "cy": 1110,
     },
+    "sayon_no_kane_1942": {
+        "short": "サヨンの鐘",
+        "year": 1942,
+        "year_label": "1942",
+        "region": "taiwan",
+        "cx": 3240,
+        "cy": 1620,
+    },
     "shintei_jido_shoka": {
         "short": "新定兒童唱歌",
         "year": 1930,

@@ -40,6 +40,7 @@ COLLECTIONS_ORDER: list[tuple[str, str]] = [
     ("taipei_shiminka", "臺北市民歌（臺北市役所／1920 制定・1938–1940 刊本）"),
     ("seinen_shokashu_1939", "臺中州下青年團用 青年唱歌集（昭和十四年／1939）"),
     ("taihoku_koko_kashu_1940", "臺北高等學校 歌曲集（昭和十五年／1940）"),
+    ("sayon_no_kane_1942", "サヨンの鐘（《皇國の道》昭和十七年／1942）"),
     ("utanohon", "うたのほん（唱歌課本）（昭和十八年／1943）"),
     ("koka", "校歌"),
 ]
@@ -60,6 +61,7 @@ COLLECTION_TITLES: dict[str, str] = {
     "taipei_shiminka": "〈臺北市民歌〉",
     "togu_gyokei_1923": "《臺灣教育》〈皇太子殿下臺灣行啓奉迎歌〉",
     "kitashirakawanomiya_hogei_1926": "〈北白川宮大妃殿下奉迎歌〉",
+    "sayon_no_kane_1942": "《皇國の道》〈サヨンの鐘〉",
     "kogakko_shoka": "《公學校唱歌》",
     "kyoyusho_shoka_1935": "《教育所用 唱歌教材集》",
     "taiwan_banzoku_no_uta_1935": "《台灣蕃族の歌》",
@@ -98,6 +100,7 @@ VOLUME_TITLES: dict[str, str] = {
     "taipei_shiminka": "臺北市役所《臺北市政二十年史》・昭和十五年版（國臺圖 0747_123）",
     "togu_gyokei_1923": "《臺灣教育》第252號・大正十二年版（國臺圖 0705_6）",
     "kitashirakawanomiya_hogei_1926": "臺北市役所寄贈本・大正十五年十月版（國臺圖 0786 5）",
+    "sayon_no_kane_1942": "《皇國の道》七月號・昭和十七年版（國臺圖 0718_23）",
     "kyoyusho_shoka_1935": "昭和十年版・蕃地教育所用（國臺圖 0725 148）",
     "taiwan_banzoku_no_uta_1935": "第一集・ツウオ族（阿里山鄒族）（昭和10年／1935，竹中重雄著，國臺圖 0786-13）",
     "kayocho_taiwan_angya": "西川榮一編・《臺灣鐵道》第309–311號（昭和13年／1938，國臺圖 0705-12）",
@@ -1103,6 +1106,9 @@ VOLUME_BLOCKQUOTES: dict[tuple[str, str], str] = {
     ("kitashirakawanomiya_hogei_1926", "kitashirakawanomiya_hogei_1926"): (
         "國立臺灣圖書館典藏單冊樂譜**《北白川宮大妃殿下奉迎歌》**（大正 15 年／1926 年 10 月 27 日，臺北市役所寄贈，索書號 **`0786 5`**），由**古山榮三郎作歌、一條愼三郎作曲**。本曲係為北白川宮能久親王妃（富子大妃殿下）來臺參拜臺灣神社鎮座 25 週年及臺南神社所作，**曲調與大正 12 年（1923）同由古山榮三郎作歌・一條愼三郎作曲之〈皇太子殿下奉迎の歌〉完全相同**，為一組跨 1923–1926 年的同曲異詞奉迎歌系列。"
     ),
+    ("sayon_no_kane_1942", "sayon_no_kane_1942"): (
+        "國立臺灣圖書館典藏臺灣總督府文教局學務課編印**《皇國の道》七月號**（昭和 17 年／1942 年 7 月，系統編號 `jpli2008-bk-sxt_0718_23_1942_0001`，pp. 86–87）刊載之**〈サヨンの鐘〉**（**田淵武吉作歌、鷲山文吾作曲**）。此為鮮為人知之總督府文教局學校唱歌版本（F 大調、6/8 拍、全 3 段），與昭和 16 年（1941）西條八十詞・古賀政男曲之流行歌版完全不同。"
+    ),
     ("banjin_no_ongaku", "vol_01_suisha"): BANJIN_NO_ONGAKU_VOL_01_NOTE,
     ("banjin_no_ongaku", "vol_02_ami"): BANJIN_NO_ONGAKU_VOL_02_NOTE,
     ("banjin_no_ongaku", "vol_03_paiwan_bunun_tayal"): BANJIN_NO_ONGAKU_VOL_03_NOTE,
@@ -1313,6 +1319,7 @@ FLAT_TABLE_FIRST_COL: dict[str, str] = {
     "taipei_shiminka": "曲次",
     "togu_gyokei_1923": "曲次",
     "kitashirakawanomiya_hogei_1926": "曲次",
+    "sayon_no_kane_1942": "曲次",
     "taiwan_banzoku_no_uta_1935": "曲次",
     "koto_shogaku_shoka": "曲次",
     "koka": "曲次",
@@ -1434,6 +1441,9 @@ FLAT_NUMBER_FORMATTERS: dict[str, Callable[[str, list[str]], str]] = {
         f"第 {int(parts[0])} 曲" if parts[0].isdigit() else parts[0]
     ),
     "kitashirakawanomiya_hogei_1926": lambda _, parts: (
+        f"第 {int(parts[0])} 曲" if parts[0].isdigit() else parts[0]
+    ),
+    "sayon_no_kane_1942": lambda _, parts: (
         f"第 {int(parts[0])} 曲" if parts[0].isdigit() else parts[0]
     ),
     "taiwan_banzoku_no_uta_1935": lambda _, parts: (

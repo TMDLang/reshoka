@@ -1,5 +1,5 @@
 {
-  "total_corpus_songs": 2124,
+  "total_corpus_songs": 2126,
   "same_melody_different_lyrics_group_count": 29,
   "groups": [
     {
@@ -1209,6 +1209,23 @@
               "book_label": "楊金土手抄《唱歌帖》第 3 冊・I（2020.006.0843）",
               "raw_title": "皇太子殿下御成婚奉祝提燈行列進行歌",
               "year": 1923
+            }
+          ]
+        },
+        {
+          "id": "kitashirakawanomiya_hogei_1926/01_kitashirakawanomiya_hogei_ka",
+          "lyrics": "きたけんたんのみやしろにならびてみなみたいなんのちにいみやのたちしきょうゆかりもふかきひのみやおむかへまつるぞありがたきばんざいばんざいばんばんざいばんざいばん",
+          "titles": [
+            "北白川宮大妃殿下奉迎歌"
+          ],
+          "year": 9999,
+          "occurrences": [
+            {
+              "rel_dir": "kitashirakawanomiya_hogei_1926/01_kitashirakawanomiya_hogei_ka",
+              "md_file": "kitashirakawanomiya_hogei_1926/01_kitashirakawanomiya_hogei_ka/index.md",
+              "book_label": "〈北白川宮大妃殿下奉迎歌〉",
+              "raw_title": "北白川宮大妃殿下奉迎歌",
+              "year": 9999
             }
           ]
         }

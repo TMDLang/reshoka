@@ -500,6 +500,7 @@ def update_site_indexes_and_mkdocs(docs_dir: Path, mkdocs_path: Path) -> None:
             "taipei_shiminka",
             "togu_gyokei_1923",
             "kitashirakawanomiya_hogei_1926",
+            "sayon_no_kane_1942",
             "kyoyusho_shoka_1935",
             "taiwan_banzoku_no_uta_1935",
             "kayocho_taiwan_angya",

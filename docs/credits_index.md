@@ -4,7 +4,7 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 ---
 # 詞曲作者索引
 
-> 本頁由 `scripts/generate_credits_index.py` 產生；目前掃描 2126 首歌曲、整理 2117 筆作者標註，並自動合併同作者異體字／敬稱（如 `氏`、`君`、括號註記）與跨冊重複收錄曲目。
+> 本頁由 `scripts/generate_credits_index.py` 產生；目前掃描 2127 首歌曲、整理 2119 筆作者標註，並自動合併同作者異體字／敬稱（如 `氏`、`君`、括號註記）與跨冊重複收錄曲目。
 
 ## 作詞者
 
@@ -917,6 +917,10 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 ### 田村富士雄（1 首，跨冊 4 筆）
 
 - **お祭日／おまつり日**（4 冊收錄）：[《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/3_20_omatsuribi/index.md) ／ [《公學校唱歌》第三學年（昭和10年／1935）](kogakko_shoka/grade_3/8_omatsuribi/index.md) ／ [《臺灣の歌》（昭和4年／1929，國臺圖 0786 8）](taiwan_no_uta/2_omatsuribi/index.md) ／ [《新定兒童唱歌》尋常科第三學年用（2020.006.0847.0003）](shintei_jido_shoka/grade_3_2020.006.0847.0003/2_04_omatsuribi/index.md)
+
+### 田淵武吉（1 首）
+
+- [サヨンの鐘](sayon_no_kane_1942/01_sayon_no_kane/index.md)
 
 ### 田澤義鋪（1 首，跨冊 2 筆）
 
@@ -2823,6 +2827,10 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 ### 鳥居忱（1 首，跨冊 2 筆）
 
 - **軍艦**（2 冊收錄）：[《新編小公學校唱歌教材集》高等一、二學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/koto_1_2/37_gunkan/index.md) ／ [楊金土手抄《唱歌帖》第 8 冊・VIII（2020.006.0843）](shokacho/vol_08/p012_gunkan/index.md)
+
+### 鷲山文吾（1 首）
+
+- [サヨンの鐘](sayon_no_kane_1942/01_sayon_no_kane/index.md)
 
 ### 黑澤隆朝（2 首）
 
