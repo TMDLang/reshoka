@@ -433,6 +433,14 @@ GALAXY_CONFIG: dict[str, dict] = {
         "cx": 1560,
         "cy": 1110,
     },
+    "kitashirakawanomiya_hogei_1926": {
+        "short": "北白川宮大妃奉迎歌",
+        "year": 1926,
+        "year_label": "1926",
+        "region": "taiwan",
+        "cx": 1760,
+        "cy": 1110,
+    },
     "shintei_jido_shoka": {
         "short": "新定兒童唱歌",
         "year": 1930,

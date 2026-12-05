@@ -4,7 +4,7 @@ song_title: "皇太子殿下奉迎唱歌（臺中第一小學校）"
 song_id: "togu_gyokei_1923_togu_gyokei_1923_03_taichu_daiichi_hogei_shoka"
 collection: "togu_gyokei_1923"
 volume: "togu_gyokei_1923"
-description: "〈皇太子殿下奉迎唱歌（臺中第一小學校）〉收錄於日治時期臺灣《臺灣教育》〈皇太子殿下臺灣行啓奉迎歌〉（《臺灣教育》第252號・大正十二年版（國臺圖 0705_6））（作詞：大木俊九郎、作曲：吉田亟雄），調號拍號：D 4/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：九重深き雲居より 八重の潮路を凌がせて…"
+description: "〈皇太子殿下奉迎唱歌（臺中第一小學校）〉收錄於日治時期臺灣《臺灣教育》〈皇太子殿下臺灣行啓奉迎歌〉（《臺灣教育》第252號・大正十二年版（國臺圖 0705_6））（作詞：大木俊九郎、作曲：吉田亟雄），調號拍號：D 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：九重深き雲居より 八重の潮路を凌がせて…"
 keywords: "皇太子殿下奉迎唱歌（臺中第一小學校）, 臺灣教育》〈皇太子殿下臺灣行啓奉迎歌〉, togu_gyokei_1923, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 大木俊九郎, 吉田亟雄"
 schema_type: "MusicComposition"
 is_part_of: "《臺灣教育》〈皇太子殿下臺灣行啓奉迎歌〉 《臺灣教育》第252號・大正十二年版（國臺圖 0705_6）"
@@ -23,6 +23,9 @@ audio:
   - id: "taichu_daiichi_hogei_shoka"
     label: "鋼琴伴奏版"
     file: "taichu_daiichi_hogei_shoka.mp3"
+  - id: "taichu_daiichi_hogei_shoka_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "taichu_daiichi_hogei_shoka_neutrino.mp3"
 tmd_source:
   - "taichu_daiichi_hogei_shoka.tmd"
   - "taichu_daiichi_hogei_shoka_piano.tmd"
@@ -33,6 +36,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="taichu_daiichi_hogei_shoka.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="taichu_daiichi_hogei_shoka_neutrino.mp3"></audio>
 
 - 作詞：大木俊九郎
 - 作曲：吉田亟雄

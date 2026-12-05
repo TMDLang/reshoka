@@ -4,7 +4,7 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 ---
 # 詞曲作者索引
 
-> 本頁由 `scripts/generate_credits_index.py` 產生；目前掃描 2125 首歌曲、整理 2115 筆作者標註，並自動合併同作者異體字／敬稱（如 `氏`、`君`、括號註記）與跨冊重複收錄曲目。
+> 本頁由 `scripts/generate_credits_index.py` 產生；目前掃描 2126 首歌曲、整理 2117 筆作者標註，並自動合併同作者異體字／敬稱（如 `氏`、`君`、括號註記）與跨冊重複收錄曲目。
 
 ## 作詞者
 
@@ -218,8 +218,9 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 
 - [銀婚式奉祝行進歌](shokacho/vol_03/p056_ginkonshiki_hoshuku_koshinka/index.md)
 
-### 古山榮三郎（1 首，跨冊 2 筆）
+### 古山榮三郎（2 首，跨冊 3 筆）
 
+- [北白川宮大妃殿下奉迎歌](kitashirakawanomiya_hogei_1926/01_kitashirakawanomiya_hogei_ka/index.md)
 - **皇太子殿下奉迎の歌**（2 冊收錄）：[楊金土手抄《唱歌帖》第 3 冊・I（2020.006.0843）](shokacho/vol_03/p044_kotaishi_denka_hogei_no_uta/index.md) ／ [《臺灣教育》〈皇太子殿下臺灣行啓奉迎歌〉](togu_gyokei_1923/01_kotaishi_denka_hogei_no_uta/index.md)
 
 ### 吉丸一昌（9 首，跨冊 12 筆）
@@ -1614,7 +1615,7 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 
 - [夏の夜半](hyojun_shoka_gakushucho/grade_5/03_natsu_no_yowa/index.md)
 
-### 一條愼三郎（舊姓宮島）（28 首，跨冊 53 筆）
+### 一條愼三郎（舊姓宮島）（29 首，跨冊 54 筆）
 
 - **かめ／龜**（2 冊收錄）：[《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）](kogakko_shokashu_1915/1_02_kame/index.md) ／ [《新編小公學校唱歌教材集》第一、二學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_1_2/06_kame/index.md)
 - [こだま](kogakko_shokashu_1915/3_03_kodama/index.md)
@@ -1624,6 +1625,7 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 - **六氏先生**（4 冊收錄）：[《標準唱歌學習帖》第四學年 兒童用（昭和2年／1927，國臺圖 0729 47）](hyojun_shoka_gakushucho/grade_4/08_rokushi_sensei/index.md) ／ [《公學校唱歌》第五學年用（昭和13年／1938）](kogakko_shoka/grade_5/18_rokushi_sensei/index.md) ／ [《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）](kogakko_shokashu_1915/4_02_rokushi_sensei/index.md) ／ [《新編小公學校唱歌教材集》第三、四學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_3_4/32_rokushi_sensei/index.md)
 - **勅語奉答／勅語奉答（あな尊しや）**（3 冊收錄）：[《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）](kogakko_shokashu_1915/3_01_chokugo_hoto/index.md) ／ [《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/0_02_chokugo_hoto/index.md) ／ [《新編小公學校唱歌教材集》第三、四學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_3_4/30_chokugo_hoto/index.md)
 - [北投公學校校歌](koka/02_hokuto_kogakko_koka/index.md)
+- [北白川宮大妃殿下奉迎歌](kitashirakawanomiya_hogei_1926/01_kitashirakawanomiya_hogei_ka/index.md)
 - [南の島](taiwan_no_uta_1930/02_minami_no_shima/index.md)
 - [南の風](kyoyusho_shoka_1935/5_16_minami_no_kaze/index.md)
 - [嘉義中學校校歌](koka/08_kagi_chugakko_koka/index.md)

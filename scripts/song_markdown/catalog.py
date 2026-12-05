@@ -25,6 +25,7 @@ COLLECTIONS_ORDER: list[tuple[str, str]] = [
     ("banjin_no_ongaku", "蕃人ノ音樂（大正十一年至十四年／1922–1925）"),
     ("togu_gyokei_1923", "皇太子殿下臺灣行啓奉迎歌（《臺灣教育》大正十二年／1923）"),
     ("taisho_yonen_shoka", "大正幼年唱歌（大正十四年合本／1925）"),
+    ("kitashirakawanomiya_hogei_1926", "北白川宮大妃殿下奉迎歌（臺北市役所／大正十五年／1926）"),
     ("hyojun_shoka_gakushucho", "標準唱歌學習帖（昭和二年／1927）"),
     ("taiwan_keisatsuka", "臺灣警察歌（《臺灣警察協會雜誌》昭和四年／1929）"),
     ("taiwan_no_uta", "臺灣の歌（昭和四年／1929）"),
@@ -58,6 +59,7 @@ COLLECTION_TITLES: dict[str, str] = {
     "taiwan_keisatsuka": "《臺灣警察協會雜誌》〈臺灣警察歌〉",
     "taipei_shiminka": "〈臺北市民歌〉",
     "togu_gyokei_1923": "《臺灣教育》〈皇太子殿下臺灣行啓奉迎歌〉",
+    "kitashirakawanomiya_hogei_1926": "〈北白川宮大妃殿下奉迎歌〉",
     "kogakko_shoka": "《公學校唱歌》",
     "kyoyusho_shoka_1935": "《教育所用 唱歌教材集》",
     "taiwan_banzoku_no_uta_1935": "《台灣蕃族の歌》",
@@ -95,6 +97,7 @@ VOLUME_TITLES: dict[str, str] = {
     "taiwan_keisatsuka": "《臺灣警察協會雜誌》第139號・昭和四年版（國臺圖 0705_28）",
     "taipei_shiminka": "臺北市役所《臺北市政二十年史》・昭和十五年版（國臺圖 0747_123）",
     "togu_gyokei_1923": "《臺灣教育》第252號・大正十二年版（國臺圖 0705_6）",
+    "kitashirakawanomiya_hogei_1926": "臺北市役所寄贈本・大正十五年十月版（國臺圖 0786 5）",
     "kyoyusho_shoka_1935": "昭和十年版・蕃地教育所用（國臺圖 0725 148）",
     "taiwan_banzoku_no_uta_1935": "第一集・ツウオ族（阿里山鄒族）（昭和10年／1935，竹中重雄著，國臺圖 0786-13）",
     "kayocho_taiwan_angya": "西川榮一編・《臺灣鐵道》第309–311號（昭和13年／1938，國臺圖 0705-12）",
@@ -1097,6 +1100,9 @@ VOLUME_BLOCKQUOTES: dict[tuple[str, str], str] = {
     ("togu_gyokei_1923", "togu_gyokei_1923"): (
         "國立臺灣圖書館典藏財團法人臺灣教育會機關誌**《臺灣教育》第 252 號**（大正 12 年／1923 年 6 月 1 日，索書號 **`0705_6`**，pp. 179–189）刊載之皇太子裕仁臺灣行啓（東宮行啓）奉迎歌特集。收錄各所提燈行列奉唱之**古山榮三郎作歌・一條愼三郎作曲〈皇太子殿下奉迎の歌〉**，以及臺南第一公學校（三屋靜／南能衛）、臺中第一小學校（大木俊九郎／吉田亟雄）、附屬小學校（松井實／赤尾寅吉）、臺北第三高等女學校（赤尾寅吉）共 5 首附五線譜作品；另於考證頁翻刻臺灣總督府高等商業學校無譜歌詞。"
     ),
+    ("kitashirakawanomiya_hogei_1926", "kitashirakawanomiya_hogei_1926"): (
+        "國立臺灣圖書館典藏單冊樂譜**《北白川宮大妃殿下奉迎歌》**（大正 15 年／1926 年 10 月 27 日，臺北市役所寄贈，索書號 **`0786 5`**），由**古山榮三郎作歌、一條愼三郎作曲**。本曲係為北白川宮能久親王妃（富子大妃殿下）來臺參拜臺灣神社鎮座 25 週年及臺南神社所作，**曲調與大正 12 年（1923）同由古山榮三郎作歌・一條愼三郎作曲之〈皇太子殿下奉迎の歌〉完全相同**，為一組跨 1923–1926 年的同曲異詞奉迎歌系列。"
+    ),
     ("banjin_no_ongaku", "vol_01_suisha"): BANJIN_NO_ONGAKU_VOL_01_NOTE,
     ("banjin_no_ongaku", "vol_02_ami"): BANJIN_NO_ONGAKU_VOL_02_NOTE,
     ("banjin_no_ongaku", "vol_03_paiwan_bunun_tayal"): BANJIN_NO_ONGAKU_VOL_03_NOTE,
@@ -1306,6 +1312,7 @@ FLAT_TABLE_FIRST_COL: dict[str, str] = {
     "taiwan_keisatsuka": "曲次",
     "taipei_shiminka": "曲次",
     "togu_gyokei_1923": "曲次",
+    "kitashirakawanomiya_hogei_1926": "曲次",
     "taiwan_banzoku_no_uta_1935": "曲次",
     "koto_shogaku_shoka": "曲次",
     "koka": "曲次",
@@ -1424,6 +1431,9 @@ FLAT_NUMBER_FORMATTERS: dict[str, Callable[[str, list[str]], str]] = {
         f"第 {int(parts[0])} 曲" if parts[0].isdigit() else parts[0]
     ),
     "togu_gyokei_1923": lambda _, parts: (
+        f"第 {int(parts[0])} 曲" if parts[0].isdigit() else parts[0]
+    ),
+    "kitashirakawanomiya_hogei_1926": lambda _, parts: (
         f"第 {int(parts[0])} 曲" if parts[0].isdigit() else parts[0]
     ),
     "taiwan_banzoku_no_uta_1935": lambda _, parts: (

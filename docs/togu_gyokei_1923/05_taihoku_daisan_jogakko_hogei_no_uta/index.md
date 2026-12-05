@@ -4,7 +4,7 @@ song_title: "皇太子殿下奉迎の歌（臺北第三高等女學校）"
 song_id: "togu_gyokei_1923_togu_gyokei_1923_05_taihoku_daisan_jogakko_hogei_no_uta"
 collection: "togu_gyokei_1923"
 volume: "togu_gyokei_1923"
-description: "〈皇太子殿下奉迎の歌（臺北第三高等女學校）〉收錄於日治時期臺灣《臺灣教育》〈皇太子殿下臺灣行啓奉迎歌〉（《臺灣教育》第252號・大正十二年版（國臺圖 0705_6））（作詞：臺北第三高等女學校、作曲：赤尾寅吉），調號拍號：C 4/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：三百餘萬の民草われら 日嗣の皇子の出ましむかふ…"
+description: "〈皇太子殿下奉迎の歌（臺北第三高等女學校）〉收錄於日治時期臺灣《臺灣教育》〈皇太子殿下臺灣行啓奉迎歌〉（《臺灣教育》第252號・大正十二年版（國臺圖 0705_6））（作詞：臺北第三高等女學校、作曲：赤尾寅吉），調號拍號：C 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：三百餘萬の民草われら 日嗣の皇子の出ましむかふ…"
 keywords: "皇太子殿下奉迎の歌（臺北第三高等女學校）, 臺灣教育》〈皇太子殿下臺灣行啓奉迎歌〉, togu_gyokei_1923, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 臺北第三高等女學校, 赤尾寅吉"
 schema_type: "MusicComposition"
 is_part_of: "《臺灣教育》〈皇太子殿下臺灣行啓奉迎歌〉 《臺灣教育》第252號・大正十二年版（國臺圖 0705_6）"
@@ -23,6 +23,9 @@ audio:
   - id: "taihoku_daisan_jogakko_hogei_no_uta"
     label: "鋼琴伴奏版"
     file: "taihoku_daisan_jogakko_hogei_no_uta.mp3"
+  - id: "taihoku_daisan_jogakko_hogei_no_uta_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "taihoku_daisan_jogakko_hogei_no_uta_neutrino.mp3"
 tmd_source:
   - "taihoku_daisan_jogakko_hogei_no_uta.tmd"
   - "taihoku_daisan_jogakko_hogei_no_uta_piano.tmd"
@@ -33,6 +36,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="taihoku_daisan_jogakko_hogei_no_uta.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="taihoku_daisan_jogakko_hogei_no_uta_neutrino.mp3"></audio>
 
 - 作詞：臺北第三高等女學校
 - 作曲：赤尾寅吉
