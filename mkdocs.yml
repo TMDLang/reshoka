@@ -97,28 +97,31 @@ nav:
           - 002 かり／雁: same_melody_songs/002_3_kari.md
           - 003 靖國神社／歲暮歌: same_melody_songs/003_11_yasukuni_jinja.md
           - 004 三都／靖國神社: same_melody_songs/004_16_santo.md
-          - 005 菊の花／花／ハナ: same_melody_songs/005_14_kiku_no_hana.md
-          - 006 明治天皇御製: same_melody_songs/006_1_meiji_tenno_gyosei.md
-          - 007 卒業の歌: same_melody_songs/007_19_sotsugyo_no_uta.md
-          - 008 なはとび／繩飛び／トモダチ: same_melody_songs/008_1_03_nawatobi.md
-          - 009 紀元節: same_melody_songs/009_3_06_kigensetsu.md
-          - 010 ガッコウ／ガクカウ: same_melody_songs/010_10_gakko.md
-          - 011 牡丹臺／舊友: same_melody_songs/011_19_botandai.md
-          - 012 鴨綠江／揚子江: same_melody_songs/012_08_oryokko.md
-          - 013 京城／漁船: same_melody_songs/013_14_keijo.md
-          - 014 秋の山／故郷の空: same_melody_songs/014_18_aki_no_yama.md
-          - 015 釜山港／港: same_melody_songs/015_19_fusanko.md
-          - 016 雪の朝／雲雀の歌／夏の海: same_melody_songs/016_22_yuki_no_ashita.md
-          - 017 金剛山／松島: same_melody_songs/017_18_kongosan.md
-          - 018 螢の光／送別の歌／告別: same_melody_songs/018_p042_hotaru_no_hikari.md
-          - 019 オサル／おさる: same_melody_songs/019_p069_osaru.md
-          - 020 同窓會／同窓會（二部合唱）／誠實: same_melody_songs/020_20_dosokai.md
-          - 021 行けども／樂シキ我家: same_melody_songs/021_p043_yukedomo.md
-          - 022 皇太子殿下奉迎の歌／皇太子殿下御成婚奉祝提燈行列進行歌: same_melody_songs/022_p044_kotaishi_denka_hogei_no_uta.md
-          - 023 陸軍記念日行進歌／橘中佐: same_melody_songs/023_p053_rikugun_kinembi_koshinka.md
-          - 024 花瓶の花／一日の終: same_melody_songs/024_11_04_kabin_no_hana.md
-          - 025 大和魂／殖民の歌: same_melody_songs/025_1_2_05_yamato_damashii.md
-          - 026 櫻田門外／進軍: same_melody_songs/026_1_3_05_sakuradamon_gai.md
+          - 005 我國兵士／我が國兵士: same_melody_songs/005_05_wagakuni_heishi.md
+          - 006 進軍／御國の民: same_melody_songs/006_10_shingun.md
+          - 007 野營の月／陣營の月: same_melody_songs/007_10_yaei_no_tsuki.md
+          - 008 菊の花／花／ハナ: same_melody_songs/008_14_kiku_no_hana.md
+          - 009 明治天皇御製: same_melody_songs/009_1_meiji_tenno_gyosei.md
+          - 010 卒業の歌: same_melody_songs/010_19_sotsugyo_no_uta.md
+          - 011 なはとび／繩飛び／トモダチ: same_melody_songs/011_1_03_nawatobi.md
+          - 012 紀元節: same_melody_songs/012_3_06_kigensetsu.md
+          - 013 ガッコウ／ガクカウ: same_melody_songs/013_10_gakko.md
+          - 014 牡丹臺／舊友: same_melody_songs/014_19_botandai.md
+          - 015 鴨綠江／揚子江: same_melody_songs/015_08_oryokko.md
+          - 016 京城／漁船: same_melody_songs/016_14_keijo.md
+          - 017 秋の山／故郷の空: same_melody_songs/017_18_aki_no_yama.md
+          - 018 釜山港／港: same_melody_songs/018_19_fusanko.md
+          - 019 雪の朝／雲雀の歌／夏の海: same_melody_songs/019_22_yuki_no_ashita.md
+          - 020 金剛山／松島: same_melody_songs/020_18_kongosan.md
+          - 021 螢の光／送別の歌／告別: same_melody_songs/021_p042_hotaru_no_hikari.md
+          - 022 オサル／おさる: same_melody_songs/022_p069_osaru.md
+          - 023 同窓會／同窓會（二部合唱）／誠實: same_melody_songs/023_20_dosokai.md
+          - 024 行けども／樂シキ我家: same_melody_songs/024_p043_yukedomo.md
+          - 025 皇太子殿下奉迎の歌／皇太子殿下御成婚奉祝提燈行列進行歌: same_melody_songs/025_p044_kotaishi_denka_hogei_no_uta.md
+          - 026 陸軍記念日行進歌／橘中佐: same_melody_songs/026_p053_rikugun_kinembi_koshinka.md
+          - 027 花瓶の花／一日の終: same_melody_songs/027_11_04_kabin_no_hana.md
+          - 028 大和魂／殖民の歌: same_melody_songs/028_1_2_05_yamato_damashii.md
+          - 029 櫻田門外／進軍: same_melody_songs/029_1_3_05_sakuradamon_gai.md
       - 《小學校唱歌教授書》: archives/kogakko_shoka_kyoju/index.md
       - 赤尾寅吉編《拔萃兒童唱歌集》（1933）: archives/akao_torakichi_1933/index.md
       - 延伸館藏與日本國會圖書館調查筆記: archives/index.md
@@ -315,6 +318,11 @@ nav:
           - "17 赤十字": kyoeki_shoka/kan_4_854865/17_sekijuji/index.md
           - "18 亡き友": kyoeki_shoka/kan_4_854865/18_naki_tomo/index.md
           - "19 水鳥": kyoeki_shoka/kan_4_854865/19_mizutori/index.md
+  - 滿韓鐵道唱歌（大和田建樹作・天谷秀曲／明治三十九年／1906）:
+      - 總覽: mankan_tetsudo_shoka/index.md
+      - 書訊與掃描頁: mankan_tetsudo_shoka/0_book_info/index.md
+      - "1 滿韓鐵道唱歌": mankan_tetsudo_shoka/1_mankan_tetsudo_shoka/index.md
+      - "2 滿韓鐵道唱歌（完整版・全六〇節）": mankan_tetsudo_shoka/2_mankan_tetsudo_shoka_full/index.md
   - 臺灣周遊唱歌（明治四十三年／1910）:
       - 總覽: taiwan_shuyu_shoka/index.md
       - 書訊與掃描頁: taiwan_shuyu_shoka/0_book_info/index.md
@@ -1156,6 +1164,14 @@ nav:
           - "14 喜びの歌（卓溪社）": banjin_no_ongaku/vol_03_paiwan_bunun_tayal/14_yorokobi_no_uta/index.md
           - "15 悲しみの歌（卓溪社）": banjin_no_ongaku/vol_03_paiwan_bunun_tayal/15_kanashimi_no_uta/index.md
           - "16 耕作、酒宴の歌（太魯閣蕃）": banjin_no_ongaku/vol_03_paiwan_bunun_tayal/16_kosaku_shuen_no_uta/index.md
+  - 皇太子殿下臺灣行啓奉迎歌（《臺灣教育》大正十二年／1923）:
+      - 《臺灣教育》第252號奉迎歌特集考證與無譜歌詞: togu_gyokei_1923/history.md
+      - 總覽: togu_gyokei_1923/index.md
+      - "01 皇太子殿下奉迎の歌": togu_gyokei_1923/01_kotaishi_denka_hogei_no_uta/index.md
+      - "02 皇太子殿下奉迎歌（臺南第一公學校）": togu_gyokei_1923/02_tainan_daiichi_hogei_ka/index.md
+      - "03 皇太子殿下奉迎唱歌（臺中第一小學校）": togu_gyokei_1923/03_taichu_daiichi_hogei_shoka/index.md
+      - "04 皇太子殿下奉迎の歌（附屬小學校）": togu_gyokei_1923/04_fuzoku_shogakko_hogei_no_uta/index.md
+      - "05 皇太子殿下奉迎の歌（臺北第三高等女學校）": togu_gyokei_1923/05_taihoku_daisan_jogakko_hogei_no_uta/index.md
   - 大正幼年唱歌（大正十四年合本／1925）:
       - 合本（第一～十二集）:
           - 總覽: taisho_yonen_shoka/gappon_987580/index.md
@@ -1405,6 +1421,10 @@ nav:
           - "14 始政紀念日": hyojun_shoka_gakushucho/grade_6/14_shisei_kinenbi/index.md
           - "15 一月一日": hyojun_shoka_gakushucho/grade_6/15_ichigatsu_ichijitsu/index.md
           - "16 紀元節": hyojun_shoka_gakushucho/grade_6/16_kigensetsu/index.md
+  - 臺灣警察歌（《臺灣警察協會雜誌》昭和四年／1929）:
+      - 〈臺灣警察歌〉懸賞募集與制定史料考證: taiwan_keisatsuka/history.md
+      - 總覽: taiwan_keisatsuka/index.md
+      - "01 臺灣警察歌": taiwan_keisatsuka/01_taiwan_keisatsuka/index.md
   - 臺灣の歌（昭和四年／1929）:
       - 《臺灣教育》第 319 號〈臺灣の歌 入選歌〉（1929年2月）: taiwan_no_uta/nyusen_1929/index.md
       - 總覽: taiwan_no_uta/index.md
@@ -2365,6 +2385,10 @@ nav:
       - "08 三十一里の旅（東海バスの歌）": kayocho_taiwan_angya/08_sanjuichiri_no_tabi/index.md
       - "09 双溪小唄": kayocho_taiwan_angya/09_sokei_kouta/index.md
       - "10 瑞芳小唄": kayocho_taiwan_angya/10_zuiho_kouta/index.md
+  - 臺北市民歌（臺北市役所／1920 制定・1938–1940 刊本）:
+      - 《臺北市民歌》史料考證與版本比較: taipei_shiminka/history.md
+      - 總覽: taipei_shiminka/index.md
+      - "01 臺北市民歌": taipei_shiminka/01_taipei_shiminka/index.md
   - 臺中州下青年團用 青年唱歌集（昭和十四年／1939）:
       - 總覽: seinen_shokashu_1939/index.md
       - 書訊與掃描頁: seinen_shokashu_1939/0_book_info/index.md

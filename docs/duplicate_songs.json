@@ -1,8 +1,8 @@
 {
-  "total_corpus_songs": 2115,
-  "unique_song_count": 1495,
-  "duplicate_group_count": 329,
-  "duplicate_occurrence_count": 949,
+  "total_corpus_songs": 2124,
+  "unique_song_count": 1503,
+  "duplicate_group_count": 330,
+  "duplicate_occurrence_count": 951,
   "theme_categories": [
     {
       "id": "ritual_and_commemoration",
@@ -52,7 +52,7 @@
     {
       "id": "other",
       "label": "其他",
-      "duplicate_group_count": 186
+      "duplicate_group_count": 187
     }
   ],
   "duplicate_groups": [
@@ -6237,6 +6237,26 @@
           "md_file": "kyoyusho_shoka_1935/4_23_shirasagi/index.md",
           "book_label": "《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）",
           "raw_title": "白さぎ"
+        }
+      ]
+    },
+    {
+      "id": "kotaishidenkahogeinouta",
+      "title": "皇太子殿下奉迎の歌",
+      "theme_category": "other",
+      "theme_category_label": "其他",
+      "entries": [
+        {
+          "rel_dir": "shokacho/vol_03/p044_kotaishi_denka_hogei_no_uta",
+          "md_file": "shokacho/vol_03/p044_kotaishi_denka_hogei_no_uta/index.md",
+          "book_label": "楊金土手抄《唱歌帖》第 3 冊・I（2020.006.0843）",
+          "raw_title": "皇太子殿下奉迎の歌"
+        },
+        {
+          "rel_dir": "togu_gyokei_1923/01_kotaishi_denka_hogei_no_uta",
+          "md_file": "togu_gyokei_1923/01_kotaishi_denka_hogei_no_uta/index.md",
+          "book_label": "《臺灣教育》〈皇太子殿下臺灣行啓奉迎歌〉",
+          "raw_title": "皇太子殿下奉迎の歌"
         }
       ]
     },

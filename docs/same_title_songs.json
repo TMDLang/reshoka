@@ -1,6 +1,6 @@
 {
-  "total_corpus_songs": 2086,
-  "same_title_group_count": 184,
+  "total_corpus_songs": 2124,
+  "same_title_group_count": 191,
   "groups": [
     {
       "title_key": "あさがお",
@@ -2567,6 +2567,38 @@
       ]
     },
     {
+      "title_key": "なつのきょう",
+      "title": "夏の興",
+      "versions": [
+        {
+          "id": "single:kyoka_togo_chugaku_shoka/kan_2_855555/05_natsu_no_kyo",
+          "year": 1910,
+          "occurrences": [
+            {
+              "rel_dir": "kyoka_togo_chugaku_shoka/kan_2_855555/05_natsu_no_kyo",
+              "md_file": "kyoka_togo_chugaku_shoka/kan_2_855555/05_natsu_no_kyo/index.md",
+              "book_label": "《教科統合 中學唱歌》 第貳卷・第二學年用（NDL PID 855555，明治43年／1910）",
+              "raw_title": "夏の興",
+              "year": 1910
+            }
+          ]
+        },
+        {
+          "id": "single:shintei_jido_shoka/grade_5_2020.006.0847.0005/1_05_natsu_no_kyo",
+          "year": 1934,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jido_shoka/grade_5_2020.006.0847.0005/1_05_natsu_no_kyo",
+              "md_file": "shintei_jido_shoka/grade_5_2020.006.0847.0005/1_05_natsu_no_kyo/index.md",
+              "book_label": "《新定兒童唱歌》尋常科第五學年用（2020.006.0847.0005）",
+              "raw_title": "夏の興",
+              "year": 1934
+            }
+          ]
+        }
+      ]
+    },
+    {
       "title_key": "なつやすみ",
       "title": "夏休／夏休み",
       "versions": [
@@ -3371,7 +3403,7 @@
           ]
         },
         {
-          "id": "single:shintei_jido_shoka/koto_boys_2020.006.0848/1_1_10_kokyo",
+          "id": "same-song:kokyo:shintei_jido_shoka/koto_boys_2020.006.0848/1_1_10_kokyo",
           "year": 1934,
           "occurrences": [
             {
@@ -3665,6 +3697,26 @@
           ]
         },
         {
+          "id": "same-song:nihondanji:shintei_jido_shoka/koto_boys_2020.006.0848/1_2_08_nihon_danji",
+          "year": 1910,
+          "occurrences": [
+            {
+              "rel_dir": "kyoka_togo_chugaku_shoka/kan_2_855555/13_nihon_danji",
+              "md_file": "kyoka_togo_chugaku_shoka/kan_2_855555/13_nihon_danji/index.md",
+              "book_label": "《教科統合 中學唱歌》 第貳卷・第二學年用（NDL PID 855555，明治43年／1910）",
+              "raw_title": "日本男兒",
+              "year": 1910
+            },
+            {
+              "rel_dir": "shintei_jido_shoka/koto_boys_2020.006.0848/1_2_08_nihon_danji",
+              "md_file": "shintei_jido_shoka/koto_boys_2020.006.0848/1_2_08_nihon_danji/index.md",
+              "book_label": "《新定兒童唱歌》高等科男子用（2020.006.0848）",
+              "raw_title": "日本男兒",
+              "year": 1934
+            }
+          ]
+        },
+        {
           "id": "single:shintei_jido_shoka/grade_4_2020.006.0847.0004/4_18_nihon_danji",
           "year": 1934,
           "occurrences": [
@@ -3672,19 +3724,6 @@
               "rel_dir": "shintei_jido_shoka/grade_4_2020.006.0847.0004/4_18_nihon_danji",
               "md_file": "shintei_jido_shoka/grade_4_2020.006.0847.0004/4_18_nihon_danji/index.md",
               "book_label": "《新定兒童唱歌》尋常科第四學年用（2020.006.0847.0004）",
-              "raw_title": "日本男兒",
-              "year": 1934
-            }
-          ]
-        },
-        {
-          "id": "single:shintei_jido_shoka/koto_boys_2020.006.0848/1_2_08_nihon_danji",
-          "year": 1934,
-          "occurrences": [
-            {
-              "rel_dir": "shintei_jido_shoka/koto_boys_2020.006.0848/1_2_08_nihon_danji",
-              "md_file": "shintei_jido_shoka/koto_boys_2020.006.0848/1_2_08_nihon_danji/index.md",
-              "book_label": "《新定兒童唱歌》高等科男子用（2020.006.0848）",
               "raw_title": "日本男兒",
               "year": 1934
             }
@@ -5139,6 +5178,38 @@
       ]
     },
     {
+      "title_key": "まんかんてつどうしょうか",
+      "title": "滿韓鐵道唱歌",
+      "versions": [
+        {
+          "id": "single:mankan_tetsudo_shoka/1_mankan_tetsudo_shoka",
+          "year": 9999,
+          "occurrences": [
+            {
+              "rel_dir": "mankan_tetsudo_shoka/1_mankan_tetsudo_shoka",
+              "md_file": "mankan_tetsudo_shoka/1_mankan_tetsudo_shoka/index.md",
+              "book_label": "《滿韓鐵道唱歌》",
+              "raw_title": "滿韓鐵道唱歌",
+              "year": 9999
+            }
+          ]
+        },
+        {
+          "id": "single:mankan_tetsudo_shoka/2_mankan_tetsudo_shoka_full",
+          "year": 9999,
+          "occurrences": [
+            {
+              "rel_dir": "mankan_tetsudo_shoka/2_mankan_tetsudo_shoka_full",
+              "md_file": "mankan_tetsudo_shoka/2_mankan_tetsudo_shoka_full/index.md",
+              "book_label": "《滿韓鐵道唱歌》",
+              "raw_title": "滿韓鐵道唱歌（完整版・全六〇節）",
+              "year": 9999
+            }
+          ]
+        }
+      ]
+    },
+    {
       "title_key": "ぎょせん",
       "title": "漁船",
       "versions": [
@@ -5633,6 +5704,58 @@
       ]
     },
     {
+      "title_key": "こうたいしでんかほうげいのうた",
+      "title": "皇太子殿下奉迎の歌",
+      "versions": [
+        {
+          "id": "same-song:kotaishidenkahogeinouta:shokacho/vol_03/p044_kotaishi_denka_hogei_no_uta",
+          "year": 1923,
+          "occurrences": [
+            {
+              "rel_dir": "shokacho/vol_03/p044_kotaishi_denka_hogei_no_uta",
+              "md_file": "shokacho/vol_03/p044_kotaishi_denka_hogei_no_uta/index.md",
+              "book_label": "楊金土手抄《唱歌帖》第 3 冊・I（2020.006.0843）",
+              "raw_title": "皇太子殿下奉迎の歌",
+              "year": 1923
+            },
+            {
+              "rel_dir": "togu_gyokei_1923/01_kotaishi_denka_hogei_no_uta",
+              "md_file": "togu_gyokei_1923/01_kotaishi_denka_hogei_no_uta/index.md",
+              "book_label": "《臺灣教育》〈皇太子殿下臺灣行啓奉迎歌〉",
+              "raw_title": "皇太子殿下奉迎の歌",
+              "year": 9999
+            }
+          ]
+        },
+        {
+          "id": "single:togu_gyokei_1923/04_fuzoku_shogakko_hogei_no_uta",
+          "year": 9999,
+          "occurrences": [
+            {
+              "rel_dir": "togu_gyokei_1923/04_fuzoku_shogakko_hogei_no_uta",
+              "md_file": "togu_gyokei_1923/04_fuzoku_shogakko_hogei_no_uta/index.md",
+              "book_label": "《臺灣教育》〈皇太子殿下臺灣行啓奉迎歌〉",
+              "raw_title": "皇太子殿下奉迎の歌（附屬小學校）",
+              "year": 9999
+            }
+          ]
+        },
+        {
+          "id": "single:togu_gyokei_1923/05_taihoku_daisan_jogakko_hogei_no_uta",
+          "year": 9999,
+          "occurrences": [
+            {
+              "rel_dir": "togu_gyokei_1923/05_taihoku_daisan_jogakko_hogei_no_uta",
+              "md_file": "togu_gyokei_1923/05_taihoku_daisan_jogakko_hogei_no_uta/index.md",
+              "book_label": "《臺灣教育》〈皇太子殿下臺灣行啓奉迎歌〉",
+              "raw_title": "皇太子殿下奉迎の歌（臺北第三高等女學校）",
+              "year": 9999
+            }
+          ]
+        }
+      ]
+    },
+    {
       "title_key": "こうとう",
       "title": "皇統",
       "versions": [
@@ -5666,6 +5789,38 @@
               "book_label": "《共益商社唱歌教科書》卷二・教師用（明治33年／1900）",
               "raw_title": "皇統",
               "year": 1900
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title_key": "しゅくか",
+      "title": "祝歌",
+      "versions": [
+        {
+          "id": "single:kyoka_togo_chugaku_shoka/kan_1_855554/15_shukuka",
+          "year": 1910,
+          "occurrences": [
+            {
+              "rel_dir": "kyoka_togo_chugaku_shoka/kan_1_855554/15_shukuka",
+              "md_file": "kyoka_togo_chugaku_shoka/kan_1_855554/15_shukuka/index.md",
+              "book_label": "《教科統合 中學唱歌》 第壹卷・第一學年用（NDL PID 855554，明治43年／1910）",
+              "raw_title": "祝歌",
+              "year": 1910
+            }
+          ]
+        },
+        {
+          "id": "single:shintei_jido_shoka/koto_girls_2020.006.0849/1_3_07_shukuka",
+          "year": 1934,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jido_shoka/koto_girls_2020.006.0849/1_3_07_shukuka",
+              "md_file": "shintei_jido_shoka/koto_girls_2020.006.0849/1_3_07_shukuka/index.md",
+              "book_label": "《新定兒童唱歌》高等科女子用（2020.006.0849）",
+              "raw_title": "祝歌",
+              "year": 1934
             }
           ]
         }
@@ -5718,6 +5873,38 @@
               "book_label": "《新編小公學校唱歌教材集》第三、四學年（大正12年／1923，國臺圖 0725-41）",
               "raw_title": "秋",
               "year": 1923
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title_key": "あきのやまじ",
+      "title": "秋の山路",
+      "versions": [
+        {
+          "id": "single:kyoka_togo_chugaku_shoka/kan_1_855554/09_aki_no_yamaji",
+          "year": 1910,
+          "occurrences": [
+            {
+              "rel_dir": "kyoka_togo_chugaku_shoka/kan_1_855554/09_aki_no_yamaji",
+              "md_file": "kyoka_togo_chugaku_shoka/kan_1_855554/09_aki_no_yamaji/index.md",
+              "book_label": "《教科統合 中學唱歌》 第壹卷・第一學年用（NDL PID 855554，明治43年／1910）",
+              "raw_title": "秋の山路",
+              "year": 1910
+            }
+          ]
+        },
+        {
+          "id": "single:shintei_jido_shoka/grade_5_2020.006.0847.0005/4_10_aki_no_yamaji",
+          "year": 1934,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jido_shoka/grade_5_2020.006.0847.0005/4_10_aki_no_yamaji",
+              "md_file": "shintei_jido_shoka/grade_5_2020.006.0847.0005/4_10_aki_no_yamaji/index.md",
+              "book_label": "《新定兒童唱歌》尋常科第五學年用（2020.006.0847.0005）",
+              "raw_title": "秋の山路",
+              "year": 1934
             }
           ]
         }
@@ -7470,9 +7657,16 @@
       "title": "豐太閤",
       "versions": [
         {
-          "id": "single:shintei_jido_shoka/koto_boys_2020.006.0848/2_2_08_ho_taiko",
-          "year": 1934,
+          "id": "same-song:hotaiko:shintei_jido_shoka/koto_boys_2020.006.0848/2_2_08_ho_taiko",
+          "year": 1910,
           "occurrences": [
+            {
+              "rel_dir": "kyoka_togo_chugaku_shoka/kan_2_855555/07_hotaiko",
+              "md_file": "kyoka_togo_chugaku_shoka/kan_2_855555/07_hotaiko/index.md",
+              "book_label": "《教科統合 中學唱歌》 第貳卷・第二學年用（NDL PID 855555，明治43年／1910）",
+              "raw_title": "豐太閤",
+              "year": 1910
+            },
             {
               "rel_dir": "shintei_jido_shoka/koto_boys_2020.006.0848/2_2_08_ho_taiko",
               "md_file": "shintei_jido_shoka/koto_boys_2020.006.0848/2_2_08_ho_taiko/index.md",
@@ -7859,6 +8053,19 @@
           ]
         },
         {
+          "id": "single:kyoka_togo_chugaku_shoka/kan_1_855554/10_shingun",
+          "year": 1910,
+          "occurrences": [
+            {
+              "rel_dir": "kyoka_togo_chugaku_shoka/kan_1_855554/10_shingun",
+              "md_file": "kyoka_togo_chugaku_shoka/kan_1_855554/10_shingun/index.md",
+              "book_label": "《教科統合 中學唱歌》 第壹卷・第一學年用（NDL PID 855554，明治43年／1910）",
+              "raw_title": "進軍",
+              "year": 1910
+            }
+          ]
+        },
+        {
           "id": "single:taisho_yonen_shoka/gappon_987580/10_09_shingun",
           "year": 1925,
           "occurrences": [
@@ -7926,6 +8133,19 @@
               "book_label": "《共益商社唱歌教科書》卷一・生徒用（明治38年／1905）",
               "raw_title": "運動會",
               "year": 1905
+            }
+          ]
+        },
+        {
+          "id": "single:kyoka_togo_chugaku_shoka/kan_1_855554/08_undokai",
+          "year": 1910,
+          "occurrences": [
+            {
+              "rel_dir": "kyoka_togo_chugaku_shoka/kan_1_855554/08_undokai",
+              "md_file": "kyoka_togo_chugaku_shoka/kan_1_855554/08_undokai/index.md",
+              "book_label": "《教科統合 中學唱歌》 第壹卷・第一學年用（NDL PID 855554，明治43年／1910）",
+              "raw_title": "運動會",
+              "year": 1910
             }
           ]
         },
@@ -8012,6 +8232,45 @@
               "book_label": "《新定兒童唱歌》高等科男子用（2020.006.0848）",
               "raw_title": "運動會",
               "year": 1934
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title_key": "えんそく",
+      "title": "遠足",
+      "versions": [
+        {
+          "id": "single:kyoka_togo_chugaku_shoka/kan_1_855554/02_ensoku",
+          "year": 1910,
+          "occurrences": [
+            {
+              "rel_dir": "kyoka_togo_chugaku_shoka/kan_1_855554/02_ensoku",
+              "md_file": "kyoka_togo_chugaku_shoka/kan_1_855554/02_ensoku/index.md",
+              "book_label": "《教科統合 中學唱歌》 第壹卷・第一學年用（NDL PID 855554，明治43年／1910）",
+              "raw_title": "遠足",
+              "year": 1910
+            }
+          ]
+        },
+        {
+          "id": "same-song:ensoku:shintei_jido_shoka/grade_4_2020.006.0847.0004/2_04_ensoku",
+          "year": 1934,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jido_shoka/grade_4_2020.006.0847.0004/2_04_ensoku",
+              "md_file": "shintei_jido_shoka/grade_4_2020.006.0847.0004/2_04_ensoku/index.md",
+              "book_label": "《新定兒童唱歌》尋常科第四學年用（2020.006.0847.0004）",
+              "raw_title": "遠足",
+              "year": 1934
+            },
+            {
+              "rel_dir": "kogakko_shoka/grade_4/10_ensoku",
+              "md_file": "kogakko_shoka/grade_4/10_ensoku/index.md",
+              "book_label": "《公學校唱歌》第四學年用（昭和12年／1937）",
+              "raw_title": "遠足",
+              "year": 1937
             }
           ]
         }
@@ -8465,6 +8724,38 @@
       ]
     },
     {
+      "title_key": "ゆきあいせん",
+      "title": "雪合戰",
+      "versions": [
+        {
+          "id": "single:kyoka_togo_chugaku_shoka/kan_1_855554/13_yukigassen",
+          "year": 1910,
+          "occurrences": [
+            {
+              "rel_dir": "kyoka_togo_chugaku_shoka/kan_1_855554/13_yukigassen",
+              "md_file": "kyoka_togo_chugaku_shoka/kan_1_855554/13_yukigassen/index.md",
+              "book_label": "《教科統合 中學唱歌》 第壹卷・第一學年用（NDL PID 855554，明治43年／1910）",
+              "raw_title": "雪合戰",
+              "year": 1910
+            }
+          ]
+        },
+        {
+          "id": "single:jinjo_shogaku_shoka/grade_4_4080/17_yukigassen",
+          "year": 1912,
+          "occurrences": [
+            {
+              "rel_dir": "jinjo_shogaku_shoka/grade_4_4080/17_yukigassen",
+              "md_file": "jinjo_shogaku_shoka/grade_4_4080/17_yukigassen/index.md",
+              "book_label": "文部省《尋常小學唱歌》第四學年用（大正元年／1912）",
+              "raw_title": "雪合戰",
+              "year": 1912
+            }
+          ]
+        }
+      ]
+    },
+    {
       "title_key": "ひばり",
       "title": "雲雀／ヒバリ",
       "versions": [
@@ -8478,6 +8769,19 @@
               "book_label": "《共益商社唱歌教科書》卷一・生徒用（明治38年／1905）",
               "raw_title": "雲雀",
               "year": 1905
+            }
+          ]
+        },
+        {
+          "id": "single:kyoka_togo_chugaku_shoka/kan_1_855554/03_hibari",
+          "year": 1910,
+          "occurrences": [
+            {
+              "rel_dir": "kyoka_togo_chugaku_shoka/kan_1_855554/03_hibari",
+              "md_file": "kyoka_togo_chugaku_shoka/kan_1_855554/03_hibari/index.md",
+              "book_label": "《教科統合 中學唱歌》 第壹卷・第一學年用（NDL PID 855554，明治43年／1910）",
+              "raw_title": "雲雀",
+              "year": 1910
             }
           ]
         },

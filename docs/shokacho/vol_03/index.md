@@ -23,7 +23,7 @@ image: "0_book_info/P031.jpg"
 | P041 | [**起床喇叭・點呼喇叭・消燈喇叭**](p041_kisho_rappa/index.md) | — | `?=C` `<2/4>` `!=112` | P041.jpg |
 | P042 | [**螢の光**](p042_hotaru_no_hikari/index.md) | 詞：稲垣千穎 / 曲：蘇格蘭民謠（Auld Lang Syne） | `?=F` `<4/4>` `!=84` | P042.jpg |
 | P043 | [**行けども**](p043_yukedomo/index.md) | 曲：蘇格蘭民謠（Comin' Thro' the Rye / 故郷の空） | `?=C` `<4/4>` `!=96` | P043.jpg |
-| P044 | [**皇太子殿下奉迎の歌**](p044_kotaishi_denka_hogei_no_uta/index.md) | — | `?=G` `<2/4>` `!=100` | P044.jpg |
+| P044 | [**皇太子殿下奉迎の歌**](p044_kotaishi_denka_hogei_no_uta/index.md) | 作詞：古山榮三郎 / 作曲：一條愼三郎 | `?=G` `<2/4>` `!=100` | P044.jpg |
 | P045 | [**屋島合戰**](p045_yashima_gassen/index.md) | — | `?=F` `<4/4>` `!=96` | P045.jpg |
 | P046 | [**雨天晴天**](p046_uten_seiten/index.md) | — | `?=E` `<4/4>` `!=108` | P046.jpg |
 | P047 | [**始政紀念日**](p047_shisei_kinembi/index.md) | 曲：宮島慎三郎 | `?=C` `<4/4>` `!=100` | P047.jpg |

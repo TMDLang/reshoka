@@ -1,0 +1,647 @@
+---
+title: "滿韓鐵道唱歌（完整版・全六〇節） — 《滿韓鐵道唱歌》 明治三十九年（全一冊）"
+song_title: "滿韓鐵道唱歌（完整版・全六〇節）"
+song_id: "mankan_tetsudo_shoka_mankan_tetsudo_shoka_2_mankan_tetsudo_shoka_full"
+collection: "mankan_tetsudo_shoka"
+volume: "mankan_tetsudo_shoka"
+description: "〈滿韓鐵道唱歌（完整版・全六〇節）〉收錄於日治時期臺灣《滿韓鐵道唱歌》（明治三十九年初版／十二月六版（金港堂，韓國國立中央圖書館 CNTS-00048003906））（詞：大和田建樹、曲：天谷秀），調號拍號：G 2/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：大和田建樹作《滿韓鐵道唱歌》全六十節完整歌詞（對應 P004.jpg–P038.jpg） ・書名：《滿韓鐵道唱歌》（明治…"
+keywords: "滿韓鐵道唱歌（完整版・全六〇節）, 滿韓鐵道唱歌, 明治三十九年（全一冊）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 大和田建樹, 天谷秀"
+schema_type: "MusicComposition"
+is_part_of: "《滿韓鐵道唱歌》 明治三十九年初版／十二月六版（金港堂，韓國國立中央圖書館 CNTS-00048003906）"
+credits:
+  - "詞：大和田建樹"
+  - "曲：天谷秀"
+sources:
+  - "大和田建樹作《滿韓鐵道唱歌》（明治三十九年八月初版／十二月六版，東京金港堂書籍株式會社，韓國國立中央圖書館 CNTS-00048003906）"
+musical_key: "G"
+meter: "2/4"
+tempo: "112"
+image:
+  - file: "P004.jpg"
+  - file: "P005.jpg"
+  - file: "P006.jpg"
+  - file: "P007.jpg"
+  - file: "P008.jpg"
+  - file: "P009.jpg"
+  - file: "P010.jpg"
+  - file: "P011.jpg"
+  - file: "P012.jpg"
+  - file: "P013.jpg"
+  - file: "P014.jpg"
+  - file: "P015.jpg"
+  - file: "P016.jpg"
+  - file: "P017.jpg"
+  - file: "P018.jpg"
+  - file: "P019.jpg"
+  - file: "P020.jpg"
+  - file: "P021.jpg"
+  - file: "P022.jpg"
+  - file: "P023.jpg"
+  - file: "P024.jpg"
+  - file: "P025.jpg"
+  - file: "P026.jpg"
+  - file: "P027.jpg"
+  - file: "P028.jpg"
+  - file: "P029.jpg"
+  - file: "P030.jpg"
+  - file: "P031.jpg"
+  - file: "P032.jpg"
+  - file: "P033.jpg"
+  - file: "P034.jpg"
+  - file: "P035.jpg"
+  - file: "P036.jpg"
+  - file: "P037.jpg"
+  - file: "P038.jpg"
+audio:
+  - id: "mankan_tetsudo_shoka_full"
+    label: "鋼琴伴奏版"
+    file: "mankan_tetsudo_shoka_full.mp3"
+tmd_source:
+  - "mankan_tetsudo_shoka_full.tmd"
+  - "mankan_tetsudo_shoka_full_piano.tmd"
+---
+
+# 滿韓鐵道唱歌（完整版・全六〇節）
+
+> Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
+
+- **鋼琴伴奏版**：<br><audio controls src="mankan_tetsudo_shoka_full.mp3"></audio>
+
+- 詞：大和田建樹
+- 曲：天谷秀
+- 大和田建樹作《滿韓鐵道唱歌》（明治三十九年八月初版／十二月六版，東京金港堂書籍株式會社，韓國國立中央圖書館 CNTS-00048003906）
+
+## 說明
+
+
+- 出處：大和田建樹作《滿韓鐵道唱歌》（明治三十九年八月初版／十二月六版，東京金港堂書籍株式會社，韓國國立中央圖書館 CNTS-00048003906）
+- 調性與拍號：調號 ?= G，拍號 <2/4>，速度 != 112
+
+
+## 歌詞
+
+```text
+大和田建樹作《滿韓鐵道唱歌》全六十節完整歌詞（對應 P004.jpg–P038.jpg）
+・書名：《滿韓鐵道唱歌》（明治 39 年 8 月初版／12 月 4 日文部省檢定濟／12 月 20 日六版，東京金港堂）
+・作詞：大和田建樹 ／ 作曲：天谷秀（ト調四分の二拍子，G 大調 2/4 拍，♩= 112）
+・路線：馬關 → 釜山 → 草梁 → 東萊 → 密陽 → 大邱 → 倭館 → 金泉 → 秋風嶺 → 永洞 → 深川 → 太田 → 芙江 → 天安 → 成歡 → 牙山 → 烏山 → 水原 → 永登浦 → 仁川 → 漢江 → 龍山 → 京城 → 大同江 → 平壤（牡丹臺）→ 新義州 → 鴨綠江 → 安東縣・九連城・蛤蟆塘 → 鳳凰城 → 摩天嶺 → 連山關・本溪湖 → 撫順 → 奉天府 → 沙河 → 煙臺 → 遼陽 → 海城 → 大石橋 → 營口 → 錦州・山海關 → 蓋平・熊岳城 → 得利寺 → 普蘭店 → 南山・金州灣 → 大連灣（青泥窪）→ 二〇三高地・旅順 → 大連港
+
+1、（P005.jpg，附圖：日本海大海戰）
+汽(き)笛(てき)の響(ひびき)いさましく
+馬(ば)關(かん)を跡(あと)に漕(こ)ぎ出(い)でて
+蹴(け)破(やぶ)る荒(あら)波(なみ)百(ひゃく)海(かい)里(り)
+鷄(けい)林(りん)八(はち)道(どー)いづかたぞ
+
+2、（P006.jpg，附圖：釜山港）
+日(にっ)本(ぽん)海(かい)の海(かい)戰(せん)に
+大(たい)捷(しょー)得(え)たりし對(つし)馬(ま)沖(おき)
+あれよと指(ゆび)さす程(ほど)もなく
+船(ふね)は釜(ふ)山(さん)に着(つ)きにけり
+
+3、（P006.jpg）
+釜(ふ)山(さん)は名(な)たたる港(みなと)にて
+韓(かん)國(こく)屈(くっ)指(し)の貿(ぼー)易(えき)場(ば)
+出(で)船(ふね)入(いり)船(ふね)絶(たえ)間(ま)なく
+竝(なら)ぶ市(し)街(がい)の賑(にぎは)しさ
+
+4、（P007.jpg，附圖：草梁停車場・釜山鎭永嘉臺）
+船(ふね)よりあがりて汽(き)車(しゃ)に乘(の)る
+京(けい)釜(ふ)線(せん)路(ろ)の初(はつ)旅(たび)路(ぢ)
+ものめづらしき草(そー)梁(りょー)を
+出(い)づれば間(ま)もなく釜(ふ)山(ざん)鎭(ちん)
+
+5、（P007.jpg）
+三(さん)百(びゃく)尺(しゃく)の山(さん)上(じょー)に
+築(きづ)き捨(す)てたる殘(ざん)壘(るい)は
+小(こ)西(にし)行(ゆき)長(なが)千(せん)載(ざい)の
+雄(ゆー)圖(と)を示(しめ)す好(こー)紀(き)念(ねん)
+
+6、（P008.jpg，附圖：梵魚寺）
+古(いにし)へ韓(かん)國(こく)水(すい)軍(ぐん)の
+牙(が)營(えい)おかれし東(とー)萊(らい)府(ふ)
+東(とー)萊(らい)溫(おん)泉(せん)梵(ぼん)魚(ぎょ)寺(じ)に
+遊(あそ)ぶ旅(りょ)客(かく)も多(おほ)からん
+
+7、（P008.jpg）
+勿(ぶつ)禁(きん)驛(えき)の甑(そー)城(じょー)は
+威(い)風(ふー)草(くさ)木(き)を靡(なび)かせて
+鬼(おに)と呼(よ)ばれし淸(きよ)正(まさ)が
+敵(てき)を防(ふせ)ぎし蹟(あと)とかや
+
+8、（P009.jpg，附圖：密陽・馬山浦）
+院(いん)洞(どー)すぎて三(さん)浪(ろー)津(しん)
+馬(ば)山(さん)浦(ぽ)ゆきの分(ぶん)岐(ぎ)點(てん)
+早(はや)くも來(き)ぬる密(みつ)陽(よー)は
+人(じん)口(こー)四(し)千(せん)の小(しょー)都(と)會(かい)
+
+9、（P009.jpg）
+春(しゅん)秋(じゅー)二(に)季(き)に開(ひら)かるる
+名(な)も大(たい)邱(きゅー)の大(おほ)市(いち)場(ば)
+集(あつ)まる商(しょー)人(にん)一(いち)萬(まん)餘(よ)
+土(と)地(ち)の潤(うるほひ)いくばくぞ
+
+10、（P010.jpg，附圖：大邱市場・韓國風俗（其一））
+豐(ほー)太(たい)閤(こー)の征(せん)韓(かん)軍(ぐん)
+暫(しばら)くここに留(とど)まりて
+其(その)名(な)を殘(のこ)す倭(わ)館(かん)驛(えき)
+偉(い)志(し)千(せん)年(ねん)に朽(く)ちもせず
+
+11、（P011.jpg，附圖：韓國風俗（其二））
+黃(こ)金(がね)の泉(いづみ)湧(わ)くといふ
+商(しょー)業(ぎょー)繁(はん)華(か)の金(きん)泉(せん)に
+つぎたる驛(えき)は秋(しゅー)風(ふー)嶺(れい)
+秋(あき)風(かぜ)さむく土(と)地(ち)高(たか)し
+
+12、（P011.jpg）
+京(けい)釜(ふ)線(せん)路(ろ)の央(なかば)なる
+永(えい)洞(どー)驛(えき)の近(ちか)くには
+春(はる)は花(はな)ちる落(らく)花(か)臺(だい)
+秋(あき)は紅(もみ)葉(ぢ)の錦(きん)城(じょー)山(さん)
+
+13、（P012.jpg，附圖：深川驛附近より錦江を臨む）
+深(しん)川(せん)驛(えき)に名(な)も響(ひび)く
+夏(なつ)なほ寒(さむ)き瀧(たき)の水(みづ)
+太(たい)田(でん)驛(えき)の西(せい)方(ほー)に
+冬(ふゆ)は雪(ゆき)見(み)る鷄(けい)籠(ろー)山(さん)
+
+14、（P012.jpg）
+水(みづ)美(うつく)しき錦(きん)江(こー)の
+岸(きし)に沿(そ)ひたる芙(ふ)江(こー)驛(えき)
+米(こめ)と鹽(しほ)との商(しょー)業(ぎょー)に
+旅(たび)人(びと)つどひ市(いち)榮(さか)ゆ
+
+15、（P013.jpg，附圖：成歡府古戰場）
+葛(かっ)巨(きょ)里(り)全(ぜん)義(ぎ)小(しょー)井(せい)里(り)
+天(てん)安(あん)驛(えき)の南(みなみ)には
+溫(おん)陽(よー)溫(おん)泉(せん)名(な)も高(たか)し
+浴(あ)みても見(み)ばや急(いそ)がずは
+
+16、（P013.jpg）
+昔(むかし)は黑(くろ)田(だ)長(なが)政(まさ)の
+明(みん)軍(ぐん)破(やぶ)りし稷(しょく)山(さん)を
+過(すぐ)ればここぞ成(せい)歡(かん)府(ふ)
+安(あん)城(じょー)川(がは)も遠(とほ)からず
+
+17、（P014.jpg，附圖：韓國風俗（其三）・京釜線列車）
+かしこに見(み)ゆる牙山(がさん)まで
+過(す)ぎし日清(につしん)戰役(せんえき)の
+面影(おもかげ)みゆる苦戰(くせん)の地(ち)
+思(おも)へば夢(ゆめ)か夢(ゆめ)ならず
+
+18、（P014.jpg）
+米(こめ)の市場(いちば)の開(ひら)かるる
+烏山(うさん)をすぎて餅店(べいてん)の
+北(きた)に眺(なが)むる松原(まつばら)は
+韓廷廟(かんていびょー)の大皇橋(たいこーきょー)
+
+19、（P015.jpg，附圖：西湖（水原驛））
+西湖(せいこ)の風景(ふーけい)おもしろき
+水原(すいげん)過(す)ぎて富谷驛(ふこくえき)
+京仁線(けいじんせん)に分(わか)るるは
+始興(しこー)の次(つぎ)の永登浦(えいとーほ)
+
+20、（P015.jpg）
+仁川港(じんせんこー)に在留(ざいりゅー)の
+邦人(ほーじん)一萬(いちまん)三千餘(さんぜんよ)
+日露(にちろ)の役(えき)の手始(てはじめ)に
+敵艦(てきかん)沈(しづ)めし浦(うら)なるぞ
+
+21、（P016.jpg，附圖：仁川港（前面は月尾島））
+港(みなと)の賑(にぎは)ひ見物(けんぶつ)し
+要務(よーむ)終(をは)りて餘暇(よか)あらば
+日本公園(にほんこーえん)月尾島(げつびとー)
+ついでにそれも行(ゆ)きて見(み)ん
+
+22、（P016.jpg）
+また本線(ほんせん)に立(た)ちかへり
+間(ま)もなく渡(わた)る漢江(かんこー)は
+韓國五江(かんこくごこー)の其(そ)の一(ひと)つ
+水利(すいり)に富(と)めど冬(ふゆ)氷(こほ)る
+
+23、（P017.jpg，附圖：漢江の鐵橋）
+それより京義(けいぎ)鐵道(てつどー)の
+基點(きてん)に名(な)ある龍山(りゅーさん)を
+過(す)ぐれば來(きた)る南大門(なんだいもん)
+嬉(うれ)しやここは京城(けいじょー)よ
+
+24、（P017.jpg）
+さすがに名高(なたか)き韓國(かんこく)の
+首府(しゅふ)の地(ち)なれば盛(さかん)にて
+東西(とーさい)長(なが)さ三十町(さんじっちょー)
+壁(へき)には八(や)つの門高(もんたか)し
+
+25、（P018.jpg，附圖：韓國京城 景福宮門前・京城市街）
+京城(けいじょー)隈(くま)なく一覽(いちらん)し
+重(かさ)ねて乘(の)り込(こ)む京義線(けいぎせん)
+驛驛(えきえき)過(す)ぎて大同江(だいどーこー)
+渡(わた)ればかなたは平壤府(へいじょーふ)
+
+26、（P019.jpg，附圖：平壤府 仙華堂）
+あれ見(み)よ二十(にじゅー)七年(しちねん)の
+役(えき)に立見(たつみ)の一隊(いったい)が
+打ち破(やぶ)りたる牡丹臺(ぼたんだい)
+今(いま)なほ虚空(こくー)に聳(そび)えたり
+
+27、（P019.jpg）
+定州(ていしゅー)宣川(せんせん)新義州(しんぎしゅー)
+前(まへ)は岸(きし)うつ波高(なみたか)き
+滿韓境(まんかんさかひ)の鴨綠江(おーりょくこー)
+アリナレ川(がは)は是(これ)かとよ
+
+28、（P020.jpg，附圖：鴨綠江・鴨綠江架橋の進軍（日露戰爭））
+黑木軍隊(くろきぐんたい)此川(このかは)を
+裂風破竹(れっぷーはちく)の勢(いきほ)ひに
+渡(わた)して揚(あ)げたる鬨(とき)の聲(こゑ)
+まじるか今(いま)も水音(みづおと)に
+
+29、（P021.jpg，附圖：九連城の戰利砲・蛤蟆塘に於ける日露の激戰）
+水(みづ)を後(うしろ)に乘(の)りうつる
+名(な)も輕便(けいべん)の假鐵道(かりてつどー)
+起點(きてん)の驛(えき)は安東縣(あんとーけん)
+近(ちか)くの名所(めいしょ)は九連城(きゅーれんじょー)
+
+30、（P021.jpg）
+數十(すじゅー)の敵砲(てきほー)分捕(ぶんど)りて
+殆(ほとん)ど全滅(ぜんめつ)せしめたる
+血戰著名(けっせんちょめい)の蛤蟆塘(こーもとー)
+それもここより遠(とほ)からず
+
+31、（P022.jpg，附圖：摩天嶺山下黒木軍の進軍（日露戰爭））
+高(こー)麗(らい)門(もん)の舊(きゅー)蹟(せき)も
+見(み)はてて過(す)ぐる鳳(ほー)凰(おー)城(じょー)
+町(まち)には孔(こー)子(し)の靈(たま)屋(や)あり
+山(やま)には四(し)季(き)のながめあり
+
+32、（P022.jpg）
+乾(いぬゐ)の方(かた)に天(てん)を摩(ま)し
+聳(そび)ゆる峯(みね)は摩(ま)天(てん)嶺(れい)
+その頂(いただき)に立(た)ちたるは
+日(にっ)清(しん)戰(せん)爭(そー)紀(き)念(ねん)碑(ひ)よ
+
+33、（P023.jpg，附圖：沙河進軍）
+連(れん)山(さん)關(かん)を打(う)ち過(す)ぎて
+下(げ)馬(ば)塔(とー)・楡(ゆ)樹(じゅ)林(りん)・本(ほん)溪(けい)湖(こ)
+ここもかしこも我(わが)軍(ぐん)の
+血(ち)を流(なが)さざる方(かた)もなし
+
+34、（P023.jpg）
+百(ひゃく)萬(まん)斤(ぎん)の石(せき)炭(たん)を
+日(ひ)毎(ごと)に掘(ほ)りて出(だ)すと聞(き)く
+撫(ぶ)順(じゅん)炭(たん)礦(こー)右(みぎ)に見(み)て
+今(いま)ぞ着(つ)きぬる奉(ほー)天(てん)府(ふ)
+
+35、（P024.jpg，附圖：奉天府北陵正門内の中庭）
+三(さん)百(びゃく)年(ねん)來(らい)おかれたる
+帝(てい)都(と)の昔(むかし)忍(しの)ばれて
+城(じょー)壁(へき)たかく町(まち)榮(さか)え
+人(じん)口(こー)およそ三(さん)十(じゅー)萬(まん)
+
+36、（P024.jpg）
+北(きた)に進(すす)まば黑(こく)龍(りゅー)江(こー)
+かなたの岸(きし)も近(ちか)けれど
+まづ此(この)たびは見(み)合(あ)はせて
+南(みなみ)に歸(かへ)りの道(みち)取(と)らん
+
+37、（P025.jpg，附圖：奉天城外の市場・滿洲の風俗（其一））
+東(とー)清(しん)鐵(てつ)道(どー)名(な)をかへて
+今(いま)は南(なん)滿(まん)鐵(てつ)道(どー)の
+驛(えき)また驛(えき)を尋(たづ)ぬれば
+渾(こん)河(か)堡(ほ)・沙(しゃ)河(か)堡(ほー)・煙(えん)臺(だい)驛(えき)
+
+38、（P026.jpg，附圖：南滿洲鐵道の鐵橋）
+沙(さ)河(か)は露(ろ)軍(ぐん)を我(わが)軍(ぐん)の
+大(たい)敗(はい)せしめし古(こ)戰(せん)場(じょー)
+歪(わい)頭(とー)山(さん)の峰(みね)高(たか)く
+あげしは武(ぶ)勳(くん)の譽(ほまれ)なり
+
+39、（P026.jpg）
+煙(えん)臺(だい)炭(たん)山(ざん)名(な)も高(たか)く
+敵(てき)に砲(ほー)擊(げき)加(くは)へたる
+三(さん)塊(かい)石(せき)山(ざん)・萬(ばん)寶(ぽー)山(さん)
+みな此(この)附(ふ)近(きん)の著(ちょ)名(めい)の地(ち)
+
+40、（P027.jpg，附圖：遼陽攻撃（日露戰役））
+岡(をか)崎(さき)旅(りょ)團(だん)が苦(く)戰(せん)せし
+其(その)名(な)を殘(のこ)す岡(をか)崎(さき)山(さん)
+見(み)ながら渡(わた)る太(たい)子(し)河(か)の
+水(みづ)も凱(がい)歌(か)や歌(うた)ふらん
+
+41、（P027.jpg）
+奥(おく)、野(の)津(つ)、黒(くろ)木(き)の三(さん)軍(ぐん)が
+力(ちから)あはせて乗(の)り取(と)りし
+遼(りょー)陽(よー)市(し)街(がい)の遠(をち)近(こち)に
+殘(のこ)るは敵(てき)の角(かく)面(めん)堡(ほー)
+
+42、（P028.jpg，附圖：遼陽の高塔・海城市街）
+關(せき)谷(や)、橘(たちばな)二(に)勇(ゆー)士(し)が
+天(あつ)晴(ぱれ)名(めい)譽(よ)の戰(せん)死(し)せし
+首(しゅ)山(さん)堡(ほ)すぎて海(かい)城(じょー)の
+右(みぎ)には牛(にゅー)莊(ちゃん)紅(こー)瓦(が)塞(さい)
+
+43、（P029.jpg，附圖：大石橋停車場）
+海(かい)城(じょー)すぎて大(たい)石(せき)橋(きょー)
+石(いし)より堅(かた)き敵(てき)壘(るい)も
+攻(せ)め碎(くだ)きたる奥(おく)軍(ぐん)の
+苦(く)戰(せん)何(なに)にか譬(たと)ふべき
+
+44、（P029.jpg）
+右(みぎ)に分(わか)れて營(えい)口(こー)を
+過(す)ぐれば遼(りょー)河(が)の渡(わたし)あり
+北(ぺ)京(きん)に赴(おもむ)く旅(たび)人(びと)は
+是(これ)に乗(の)るこそ便(べん)利(り)なれ
+
+45、（P030.jpg，附圖：營口支那人街）
+それより錦(きん)州(しゅー)山(さん)海(かい)關(かん)
+山(さん)海(かい)關(かん)を中(なか)にして
+こなたを關(かん)外(がい)かなたをば
+關(かん)内(ない)線(せん)と名(な)づけたり
+
+46、（P030.jpg）
+又(また)立(た)ち戻(もど)る大(たい)石(せき)橋(きょー)
+東(ひがし)に行(ゆ)けば柝(たく)木(ぼく)城(じょー)
+續(つづ)きて岫(しゅー)巖(がん)大(たい)孤(こ)山(ざん)
+下(げ)車(しゃ)して地(ち)理(り)や探(さぐ)らまし
+
+47、（P031.jpg，附圖：滿洲の秋）
+生糸(きいと)の市場(いちば)と聞(きこ)えたる
+蓋平(がいへい)すぎて熊岳城(ゆーがくじょー)
+城外四面(じょーがいしめん)に波立(なみた)てて
+起(お)き伏(ふ)す岡(おか)ぞ望(のぞ)まるる
+
+48、（P031.jpg）
+十六門(じゅーろくもん)の速射砲(そくしゃほー)
+得(え)たりし戰利(せんり)の得利寺(とくりじ)は
+左右(さゆー)に高(たか)く聳(そび)えたる
+山(やま)の間(あひだ)を行(ゆ)く處(ところ)
+
+49、（P032.jpg，附圖：滿洲の風俗（其二））
+貔子窩(ひしか)を上(のぼ)りし我軍(わがぐん)の
+魂(たましひ)こめたる彈丸(だんがん)を
+始(はじ)めて敵(てき)に贈(おく)りたる
+紀念(きねん)の土地(とち)は普蘭店(ふらんてん)
+
+50、（P032.jpg）
+鐵條網(てつじょーもー)の激戰(げきせん)に
+其名(そのな)も高(たか)き南山(なんさん)の
+麓(ふもと)にそひて行(ゆ)く道(みち)の
+右(みぎ)に見(み)ゆるは金州灣(きんしゅーわん)
+
+51、（P033.jpg，附圖：鐵條網・金州城より南山を望む）
+進(すゝ)みも早(はや)く行(ゆ)く汽車(きしゃ)の
+窓(まど)より左(ひだり)にながめやる
+風景佳絶(ふーけいかぜつ)の和尙島(おしょーとー)
+貿易繁華(ぼーえきはんくわ)の大連灣(たいれんわん)
+
+52、（P034.jpg，附圖：大連市）
+大連灣(たいれんわん)の灣頭(わんとー)に
+露國(ろこく)の手(て)にて作(つく)られし
+規模壮大(きぼそーだい)の青泥窪(だるにー)は
+今(いま)の大連(たいれん)市街(しがい)なり
+
+53、（P034.jpg）
+双溝臺(そーこーだい)も土城子(どじょーし)も
+過(す)ぎて左(ひだり)にながめゆく
+松樹(しょーじゅ)・二龍(にりゅー)の二砲臺(にほーだい)
+あれかや二百三高地(にひゃくさんこーち)
+
+54、（P035.jpg，附圖：松樹山の砲臺・二〇三高地）
+朝日(あさひ)にきらめく日(ひ)の御旗(みはた)
+山又山(やままたやま)にさし立(たて)て
+凱歌(がいか)うたひし我軍(わがぐん)の
+當時(とーじ)の心(こゝろ)ぞ思(おも)はるる
+
+55、（P036.jpg，附圖：封鎖中の我聯合艦隊（日露戰爭））
+乃木將軍(のぎしょーぐん)が苦戰(くせん)せし
+名譽(めいよ)の陸(りく)はここなるぞ
+廣瀬中佐(ひろせちゅーさ)が戰死(せんし)せし
+名譽(めいよ)の海(うみ)はここなるぞ
+
+56、（P036.jpg）
+港(みなと)の口(くち)を封鎖(ふーさ)して
+功(いさを)をたてし決死(けっし)の士(し)
+朽(く)ちぬ譽(ほまれ)は千代八千代(ちよやちよ)
+老鐵山(ろーてつさん)と諸共(もろとも)に
+
+57、（P037.jpg，附圖：旅順・旅順停車場（日露戰爭當時））
+苦戰(くせん)の旅順(りょじゅん)も我(われ)は見(み)つ
+平和(へいわ)の旅順(りょじゅん)も我(われ)は見(み)つ
+之(これ)を旅路(たびぢ)の土産(みやげ)にて
+行(ゆ)きて語(かた)らん見(み)ぬ人(ひと)に
+
+58、（P037.jpg）
+大連灣(たいれんわん)を出港(しゅっこー)の
+定期(ていき)の船(ふね)は何丸(なにまる)ぞ
+名殘(なごり)は殘(のこ)る滿洲(まんしゅー)の
+地(ち)を踏(ふ)む事(こと)も今日(けふ)ばかり
+
+59、（P038.jpg，附圖：大連港）
+別(わか)れて久(ひさ)しき故郷(ふるさと)の
+空(そら)を何(いづ)くとながむれば
+煙水萬里(えんすいばんり)の海(うみ)の上(うへ)
+日(ひ)は暮(く)れそめて月高(つきたか)し
+
+60、（P038.jpg）
+ああ清國(しんこく)も韓國(かんこく)も
+共(とも)に親(した)しき隣國(りんこく)ぞ
+互(たがひ)に近(ちか)く行(ゆ)きかひて
+研(みが)かん問題(もんだい)數多(かずおほ)し
+```
+
+## ABC
+
+<div class="abc-score" data-abc-src="mankan_tetsudo_shoka_full.abc" aria-label="五線譜載入中"></div>
+
+[下載 ABC 原始檔](mankan_tetsudo_shoka_full.abc)
+
+## TMD 檔案連結
+
+- [主旋律 TMD 檔案](mankan_tetsudo_shoka_full.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7PKTczLTsyLL0ktKS5NyY8vzsjPTlSCKyzLzynNTSWgqDi_tCg51ao4OSM_PweoqKIkKT8_G10-viAxPdUqwMDARDfAwNgCIV1QlF-WmpeYBzSioCgzryQ1BWwGQkFqWWZKKki6OBnoiLLUosy0zNQUJEemFhWDvAK1p6QoMa84uSizAOQ_hKr8opKM_PSixIKMSquMzOKS_KLM5MSceKC_kLwCFEzPBAZKamZWJhaflGSkAkOjICcxORVdEGxrAdASJS4tLYVnu_e_nD_55YStLxsnP52y8dnanvd7Op6u63k2dcvzzo7Hzbuftq542rr2cUP78_UN7_d0KmhpcSnaKhgaGnHZ2yq4c9kY6ZvYgWx4sXLe-z2zni5Z_nRSz_MpG57u3vVsxU6w3c9mbwLLrHyxYfvz5Q1gMTR1T_bOedzQhemWxw3dQOc8m9H3bNPuJzs6n_Y2Ptk59-nOLU9bVz-b0_G0Yy7Qje_39IPEd_WARFrXgkV6ns3d-GTXmpftE5_tWP90QdOz2Tueb-x9tmDV0z39z-Y0P1-yD6gGaNfTOd1A9Hx195Mda58uWfd0zjSgypdLVig4-4UE6xoAk4CFgYGxpYEZ0OdKXFz6Wgq21AJcCgoKxIcCJBaA_gTGAiR2gOLgIO94uqH3WXunAii96mUVpD9qmAxKtSAm0NEgW4CRCPTV0wm9wFggGMoKxpYKwABWsFBADmBDIxBXwUTh2fSlz6a1v2xe8XxO47NVi56um_Vs_3yEAiMDkApcsYBwD9CnWNOLAtAoBaAkWpIBuu5xc8eLVfufzp79tKPtceM6UHR39z5dOwFoizsoHIGSCsCkqAAUBQo9mrkSnEYRNr7Yvv759llAQ18uW_Ny-hyFR22TFF62z3m6cSOY-aK389miRjAT6OgXE7rAzKfr217O3AthLln-sgmi9mnDWlASgZgw8dnmTjDz-fLul4tWPN22C2LIhh3PtsyDMLdvfLp9LtSQVUCvQizsmvls43yo6Mqn6yCGPOuY8GztQoh5nTNhjnve3A9jPtuw5WkfRBvQiuczdz_bugzMe7K7EWbLsz2LYEa_3NcL0wmMiKfz-2B-eTqhB279zs1PFy8BBvHzzoVPdux80b4LGGpgc6ZteL5v5dPtEG-83LLi-bYFcE3rOoHh9HzHYlBk7pz7smEx0HBQMM9e8mJ-29OFMyB6Nm9-2r4BZu2ziStBXoWGEEjLxo3AqAAlzzlrnu1a9WznNIi6SatfLmiDWLO0E6RlFyS-nm2a-WzTZkiQtM4EOhRiUOMeWCQ927odyY_P529-trIborx9_tP-xRDlPcuAXgIVbBs3AtXD0sKLyd3AgAAKP2_rerppM9yYfdOfdqx8uh4aqzPXvZix9umu6RC53ulAM4BagKkAaOTzRogFoJTSsBjIAwbpy7mTnm1e-nzVKmiQApMtsCQFlmQvV894OmcDyOvTW-GeBWsEZhUuUJo1fNzQCDQBmK1NIXm55-XMFmABBUzCoEwIDDGgZ5csB5LPOjZA0_mzjXs1Hjf2aj5fMxtILwMxgXnl5fz9QN6mx42bIQItjxunPm7c97hx-uPGfpA2YJYAKtigCQwLIN39uGmy5uOmSS-2LwTymh43rgDqWf1sz1QgDyjR2Pe0fReQ2QJkLgdaAjLgxc4tQJGJms8XAOkmoPnbgAZ0v-idBDagqVPz2eZFQOaqx437NZ_P3Ad2TVMz0HZNoPPBVgKNe9neA9TcpQl20fYWkIEg4WfzpoOEQY4ClvpA0fWPGxdqAssuIHPl4-Y9EA8tBRsy_3HjPHDgGcEDzww98CCZHhjKsDCbvhRo0urHjYs1gYEKZO4FWYXkLmAIIvGAgQ1kzgaHUeNqaCEOFAFaDZTsBamb_ripHeQwYNoB8jqA6uaDPNA4HVhSAwWWAFmakCDfp_ls0zQgDZTsBfsbHFw9j5s6gKH-rKcd6HFgYbcZaAIwwmY-X9ENVLsb6G1g6ALjBRic4Oh70bETKL71ceNaoML1QP-BeJpATwLpqVCHPp_bALIayOwFe3Yi0EXgkDJGDylwoGA1ZD2wCgHFIthDID91A0MRKLAf7BRwKoGmB2D9AktIwOoVlG5Acf10YweQ2Q8OaZDfgMEADNsXm0Cpcw8owJ7NAGkD-r1X8ykoJQGTJDiAweltuSaSP5-2giKtBZRckESfb90GiYkOzZfTQEbtA1oAC6Xnq-eCkyAwNQLT59MdTWAHvFgIiqMeaDy_2DwRkhb6gL4FCgAzyFRwKJnAQ8kcPT1Bao6njXNe7O4CuhpcHIBS2Mu-tcAS-umMTkiBih5RwCgGpQlgNAKjG8hYBsu7QGMgaagZFKBPds4A8taBshPIBGAhDssXsCgC1mqwBAms44ApBpzngTU3JKss0QSWMJBQ2QxR0LgIktRASWjd46ZGUOZp6gR7thfoGaCCueDIWNQIyXfgtAwsDxBRAQoroB5gqG2AhzMsQaKmnGkgZwFDAshcCGKCA9MUPTDBgQMsFGFJDVJEbIYWEU83gOwEBQiIB_IbIlE-2QEKrBkwR0Iy5PP1IJOA6XwpKLk_610B5M0EMoHlITjRrgMFKdhlTxcDmU3QXL4e7MEN_aDkqvliKShVAlMCKImAyiVgPuzVfDkVlL-B3uzRfNrbDA_2PSD7pkHTEDj9zwYWX0AtoEJgDiiDAzNH06TnS6AeaQSqm_l0KSi-J4PUPN8CypzARL9_K5BeCw8oM3hAQZtzSFXAoq0v184C1kvQ0HvavwScISBOfty4A3sWBDYfQIEBcuqL3aDMPAGStcGuBrY4QHlBE1hZQrIhyD_ApAk0BBjV04H1PcgnIAcD20dA_wHTTIsmsG4Gxze4KMWq4tkuUKkNLsCBbSVYoAE9AM72oPSxFpSC-4CRqAn0ECg-YTH5shEUvcCUNReUZ8EJGZwiNZ-uA9UnwIgDJoimpqdLQAYAXbobqAzo2k6gqeAANEcPQEhYdYPidhsobzxfBkzkwKQCcsVKUJ0J9DU4_zyfAioJwBkB2BRASWOQdLICpBGYCxeBUtdWsJfBeQdYvE0FViQgUaBBTZNezgXVosAkAyrFgQ6eDSsi1-yBuHk1UHzF04lAXhOoqtgADeztOyAO69B8tnYxKIuBzAXGDjicp4LCDlK9A22YsQnshMbZoMoZqPfFTlD8QSvuFeAQaQEHhwU8OCzR0xOkpQsqvJatATeMlsFqgpmgkAaWtMAo2zIPyITWucA0BLRrGVKufbZ1Faj0AZcdW0DFMzClAxMyUvsCKeMCLQAy9wLdD8pY4AKrDRwpoPS6aQIoPWi-3A2ybxnMlGfTVwK564GeAVrfD4z2J_tAWkDRtQaYiYE-APKAddESTaBPQKGJFF1PdoHTFdj0flBwgvMdsDcBciZyXga5BFwEwCrxl82gbLoCGKUgNeCiAhyWluhhCWlMzIB6vBVcji0HZTygra0gk4BtPyBvteZTcHyCnL365TSQAmBbCFQnAaMJhMCpC1bRgtI2vHUB7H9A0gTYOJBLwXLgdA-pz4D5fyFK1flyNihQgEkBVPPvA4XSVJAAzHOQYFkNKUlBZRDYgBcTwG0TcKZYAiogOyDV8BxQsloBLE5ALaCF4HbRXlCp0wYuQoHtkk2QthgwC2wAk5C2mKEBLKgMDTCSHbhXBXQ8tOYE98iBeerJ_umgnm3rNqCzgEELqz83ghLGbnDULQEmNmiwTAM5AhyhoDDZB8qY4LhEKgKRCjtwNM0CFUnACg-Y20BBD3QrsHgEotXPp4LKQGCmAbaxQEEAqpnBnm8FNS3mgqpiRORMglQl6yDt4pnAfiEwsPqBgQbK_WB7kQoVsCmNoNwCLDT3g1odKAkP2OcGMsFlP6i1PQeU6kC1HbDaBEYfsNSYBQlMeLfA0BCjZYsZeruAozmw0Hu5G2QZ0E3toKINWMiAmovrIEUypAW9X_PZTmCKAnoBHCTAUACKbwU7HCXZPFsKqtBBBTa49toJCnFgvgQGcz-ofdENMhdiC7hkRSr1oeU6uBEMLD5A1TFKubsekmXAGQiU-RClK7DbCHQZuKEGrqvA6oAhA6yUwYqAKXAOuJ3c1AB0PHpaBXa3IMkF5LbpkJCE9xFgIQlphhDdwlqyDpQMwDZvALczIXkX2OiD-AdY8yEKTNTa5cV-UOAshDgHGNLAShtcTEGKD2BQgsTXv-gC5XdgGw7U4gamg-4XE0DlGrBS7deEyHVrAhuXQHoBlmABBeYWUIUJ5O3XfDERFAeLwDHTAyp6wTGDWrUhFc-QEIL3DQyNMNof4EENoK-AIkDfQJqzQJOB4wOgrmP7CmA8wMrE7SBjwZUBUAs8cyIHyGqkAg_RWwWFDaSDBSqQgSENKsSA1O6n60EdS1BUgxp4zxugJSQ4aCEtHGA1sBSS4xDlBHDkBchcjlnXQ9p6wCwGjLFpoBY6uISB9e7aQOlhK7CeAoXoy9mgOg7cFnyxDBTU-0Etc6Te6vONC2CVIEZwwjsRsOCEBA_Cwc_3gaIDaDowd4DyIKhFjhRbwLAFZWBoQQd23CZIKwHc5Fv9DNyTAjWVgKEHylrAMSZwAkbSiFYgPd-4GSwDbpKueLkTVOoAbQW1o1aA0jiebA8NH6TeBaQ2AQ4ygNodQC-sBDoEqV56tgyUYYAdWWDibmqDBAm8K2BojJHCwENhwOYlsGkL7HQDKwhYLTAR5AVgrlsMTE_gdhaoRQgbPQAOlAKF5oCr332gBkMfsAOBXKE_2QUayADHNvKIA3CYCSgMbmwAx7bAmQgjoQAHfCBRBR7IQMq2iBYuUtMDe7sXOaWjFkogg7aC0kITkAu0BOiWJngiA9VULc8aIL1ecBwDi8JZIPvB4QjvKcDCEdoamQJ0DLA8BAYWKIWsf7kbVO4A207AISJwbliA3KV5NgWUfqANTXD6Ag4Jgz2MWoOijPKAxjWer4APe4C7-YgxA0iv8WUjyBhgi3ECUATUa4RVt_OAkQzPemtBDWVIhwWpT4EUGWilFbgsAZoG7KgDw7IRmO9AaRbeBYBVmPA-gCF4eJxAhbkDVFuCxjRBw9ZzgCX_047pwB45bBwZHJKQlgIi_4PaP5DRWoiDoMMlwIBcjuR7aOMcNHa3A5RlgIkHNBIETh7A5L0XVPCAUggiuYE1z130dC_IXGA6AhbkQOsngVMH2NIX3csgw1HAKgTeeoXWeODoawAFEUgnUGYHMNyfLgE25kFaQdm9G4UHGhiBhxm8owALM7DvUQqLdZBGGzRzQ6rAdbjas5ABbKAUsGyDJQx4F-LlklbgiCpQcifYLHAWhJVvPSBxYPk2H5Tbns8BlS_gpApK1cCe_Nx9wMFwSJoFhiW0MQfOkqCo3b396W6QLChNgbtLQNOBgwrQ0gvUen4-qx04QgzJhEBJUAkJKU5ASiBBAW_nG2IMwwLrDeCQNWjmBDwoDywrkJqqYDlo2oa0D9cBE9qzmaAGEqhBA60vYBELTAdAb_ZCKwSIr0DddGB8g4sV5DS07On6HuC8CKRsAvb7QD17pDIdmHSBkwGQRgvIDki_B9EAA_e0moA6QOUwOJKgXdrl3S86QCN04AQOCaNna0CZEtRYg9St0BkHSJkINBnU1wflOcigK6KhDw0rSIsKPDMBGSpEuARux-qnc1ZAWt2gERRw_x7WvwFHZNMySL0CqpShXThgpwDSR4EkPXBPBTw72Azur4CTGKQOgPVdgLnu5RxQNxmY64AtKUhpDs5ysMz2rLMbGABAAWA6ATa5gPaAUjmkipu69UUnyM-gHje0iHq2CRpSwDEm0BDadEioADMTKAmC2oLwoWhEix1jLBoeNKDSp7MXmNmBloPm3Tbse7p5GyI1oY-zYgxUbgKWRs87QTUYsCkG9Dt4cANaqbxY1vi0Gxi-4FoJ1GZ6vhVYJ4MyIKjkBHVwgKH2bBZosBkYGKC6CDRkD8xO0IADjoo_bV3zdA6ozQW0cTc88kCBBwoKmHuB8kBDgYkF1AQA5yBYUx8YT8CpAqDmueDR7SbokBqo9Qa0HlGSQkZtjBAtc-QxaXA2nw90DSRpQ9wBS9TAKVxQNgYyQa1qUGkHHN8GJR_08clnO4ApGpT6gWqBJQh4qgxeRkCTJLwEmdP9ZNcUVAWgrDYFqbsJ6ReCmJAeNLDpBW7-wHJyByhSwDkZ2NAApfb1oFEA0HggMNWsRGpdPtsAqkSBFgBrMGCpCQ4IRAMcY9gZ4nJQqTJhK7AMg4cRJIRBrXFgOQBpAUEKAeB4CnjKF5KOwc0zpIbk_F2Q0RZQfMDKCfhoPzA9dENmEiHjb6D8ibWGB6oFthBANTx0bAYazKCZMmBPfxoogIB5A-hJUI8FFCfQDvnTNaBaHph7gEU7qCwEF8YgtB4ybYlclEHHozsgQYRoVCMPJkMmTMC1McgfkJYWMPqhja1eSOSiRCu8wFk2DdL-AHdCga0QpEoV7HqQ956DR45AbVloYEGHCUBzx-DeBKRgBCoAtjIRLSygCGQVw_MpoCINUk7NALZkwaUSpNYBhcZiUI8aWGGD-0agiRfQxBd43AsYb8BatgHsIXDwofVqjRAtaowxY1iKBs8DA2ui58v6n64DmQYseiBNHqAEsFoHzokgOsPYAv_lLOhEDmx-BVQgLwP1HcAFMnj8FVb6vGwHpSJgjgQ1KteCRgzhMxpdL_aBxkBBiagBkliRKy1gyQbO3GBDgP1MeEscWmajVYmwKW2gGDhtgZM3NJ9CilCkfA9pgwIdBUkS6yFT4JBoBwY7wqvgVig4XBEtbMyxU5huYFU3EzgEgrTSATydhyjfOoADMsDYhxSk8HHBHc2QwR9gbQIsvKBDQJBsiVxFgco4iFFAJwPTAahXACp0Xs4CDZID3QxMReCOLmyUuBOYOBaiN9ZB_UL4RD9QH9CLQCFojoS0H8ATUEAd0Njd_WLmrOcrQWrBpR-k0n7RCGoLAsfDQL10oANBM5yQgEK0t5EHRoELRYBT5JCyB2g0bIDn6brFiDEB2MwAbNkBJA8ChUHtZqgGsFmdoCQFrAx2gMpqlD4wqO8MnGuG53dglQnL8uAgAS99eboINBAGajXA8j84I4OHL9fBlzkAlXSBK0zwFBhkiBBWpzUtety86nEzUH4NcjcEWHfPAFXUwGYHKK8DjQQOg0DLKXiT2ghjEBRuJWgEFMZ-Nm8bsFgHOahhE7DvBWplgtswwAb_8461yKN6E4GzDUAVkGQA6tuBQwPUU4PNSq9dAnElUAA4Vglq78HK7ReLm4CtUmAaeb4amNJA-QKYiLaDEz5omh024dYNmQMAmQvqXwHrOEjDCClPgVLvsmf9oPwL6m0AGwLgwb01oN74CthASyOoCQYMnYnQpgEwDoG5AOigbuRE19QErDhfzgclMNCwCHiEGzy7DAlJeIvcCGMEFLESBdigA3aqOlY-X7AJeVUKaJRkGrjtDaz7weEJUrm_AWkJBWI4BhhGT_eBamtgqgK1z0FOQCq9oCM1GCP2L_ZMfbIPVAdAyrGdsI5ZYzu8AgamOlC7C1ENg-MCuBgFrQ5ehzo4Cl90AwpkcPxCqhlQmw9iBNq44jqgs551AmtdUGMDku3aQQbBwwlsG6Q-BzUbwLURUu_HGN6ih4U1JIym7oCUYsAaFlaKgcJx6lZgcEPyOCilgDN4R9uzXtCAC2hmB7JyATak_mwdqIkAnDYAZhKQZ1cCh26e7QZ1jSEtd6CTQW1YYAcKNGUKSU9gTy4ERdeLidMhYQ4MZWCahZQf4EoU7FdwcoPFOjjRgbwImhNDNEyhjVFoUwMygolrGMEY3oo3whwLha1rAjaQnuzofrl7EiRHEpF5weUUZGAO1AWGTJiC20mQthHIFx2gnAGb9YHM7QHDBDT11wRp3sOGiIA5Fhjyy1DaYt3AJVjgUAbFRTuoFQMq1NCGUkDGQFokwAwJauWA2xxrgYNH0HmytaBRGvBqjZdzQVU_sFjZBxznAVoMbpQAnQpubEMaiNCaA2wGbIINPuUFLH9ALSFwJIG1gQMX3uCHBS6k9bETtAwAaBxweg84cgRMYODRWdA6H3D7FDFiB5qKmQjigSyGdHqQ6ifwWMnTzdAuFHiRDEw18qgf6gQDZLLn5QLo8CXQx8AKElYNg4IAyARmNFCihI0CIi0kAo_wwMZ2wBEGGjfrAI2fgueUscz4P18EyrvAOghaYxjDG_9GmGOj4IVwsMQFSUoNwCAG52HkATjUFV3AFgGoNAO5HLX1BA7tHSBvTYKuTAJO1i4ExT84u4CWqS0FFfXAXsoKUBSAMj3ywizIEj5wOgN5eRdozB2yeAs8BgIpnGD5DDKMBR5kAJb0HUBfg6qQHiwLEoA5HVScgZ2-FVTewBrR4OUb3cjJAdq9gzSCjeGdAljQQcavUFaeIc1yPgPPIAIHtsE2A5cNwrLY8yZQjIHaR7AKExLJmzSfrQeFH7AjCFkc1wfKx6COG6hwgyySWQCUAJaPK140gst0UIEMNmASaFR4myZw0R80IMGRj7Do-RLQQAIk3_VD60DQ6AtiwBEaX8jNtHko67vA0-FLQT0q6FwpIpHDRlbBwQTvKxhhDI3CF14Ch-BeztwKXIMA6ie0ATtEwCYncAUkqBCDpBpcq3YQ85ngviCkaENaTwIrzp_uADVNQM1C-Fw7KKujDF0_3Q9KGsAkA6x4oSskILOyqCPCyN0mULMP6A6kYg15_qGxA9K9wbYqADwk1wHMqEh-g1R3sLoOKelAAhLeOYAFJKTNizJ6CcytoBwHyXRAB22ADMaDu57AzjWiZ408XQPJN_COyjrkxi6wpYFc3QMbAcBgWQlvWC0FNvsg5oMCDTRBA5pShKahpxNAxTiooQasNGBLUjCmN56tBdkGGk2BpOx1kNYLUAVwlUE_bF0TfLWNMbzpb4QxVgpNT8D-5RLgMB908BhUbOze_2wLqBGGc9IfaVERUrEKbEpBUg1wtQdiKSjS1Dx0FAhLXlkP8SdoHEITaD0sJrGbCBsUQG6HgYahkAWAzcQN0G4ZaMUZMPeB-peQBjIoSwDLOdCAISgvdwNXZ4BGVIFFBdDvm0CjnuCVfmiy0EIXuMgZbAlo-gUxz4s8hQcOdkTXAmOAEehVSAhDmp7ow0UQFwDXK0GtB00RgYZJgW1d5NIYWPziK6aRF8BOBQUtME2Bsjq85TYdsjoNpTKEzB0gt0CerQXNrQLtAHpxAag4BMc5ygrUdU83gwwA1-Ios2fgohU88Q2MeGA5sf7ZWlApuk3zaTfIZ8BeEaQttRZUwACbnMAYB1UkwDQAbYEgOhXIQ47YIwCpsEZa5YhrYg9S6iOt2AK2IMCtZHAsP5sMSplARwPbAl2gtifQ_6CeJDDlwgpI5GJoIUg1eBESUi2F5AhQXwdcOAELSaDy9aDBSeCqLtTJaHBQgbI5UgkBTDFA5lZNSJECnm4GhddEUHSCWtUQ78Gb1vBZJpBhJoheAsYwJWRx_rMpu59NakZuBgNHNhBZ_OkmUOMClGU1n24BlejAQroXsm4VutxvDihAF0Bc1QOc9gIFFOpSbFBiA5tFzEIdrPahBRGiuoU0WDtRR46RFhbAmseIXASZPEXuSTY9bYfODoL646BOJWj2pQXCBPYjQVUEcBgYXpaaIPobyOOaT5eCmh_AohjYL29ofNkOcvw66HI7YOUPFNoNGqYHz_DCFyGCqmx4EkLJvuBxoqddoPIEPGwOnrwAZiJopfBkJyj6wZ1dRHEPmvAFF4mNoCWLsPXBSPPe2JdWg3tWoDAHri8DpzFQdw2UGSBdQUT0gNvTKPll3YvlIE-BV3sCp0jAyRBcgsDLSkiQIXoRmEOf4GQIcgZw38XCKaDCF7xVBGW0E9JYBmcp4PQapG_T0PhsJTQzgyY5QckJvo6vG7I-H9zyAK8ng4couMEFXnX3bCYoEWwEFTdIOQhcDoGXe4KGKWCJ-Nna3VBTYIkZOBYNEgG1tpFSJ7wKgc2gIm1PQF-sCimgUdqRoIVBnaAoB677gzRn-kClCjCXN4ObcaBFQ9B1yZNBGQ3o8oWgJix4MBsS0oiuCeZgKGzfDXxFPKyuwe1IqDeQ6hGk0g0yQQuflAWVymBJ0HAGqLMESpwLQE6G9gt7kdIO8vpuSG8ZWBKBDAZNvzxfBHIFMD-DWuqgVhq41QzPX1i6I5jlzpO9oLENYAEBWsULDNnuF2tBpS_QD6BWLHBuFjin3QsJM0SfBGVcFCVqUKZmQY1cpKXYyC1UHJMuqFkSUhyBqrl1iKILkr7gHXZwC3UXMEmDXA0t9Ve_AK9CAc9Lg1dY9eNa4wNds4Y05AkcH4MVGcBQB2bxuZChMPAgGHguDDwLBppFgYQKvAtijDEsCtmz9WzK-pdNi4HWIvIp8iQX8mI22IgxZGQZea0xYo8Roj8M9j8hRcCQBnZ3IFEMKthBq-uhbUqw98DNcuASbIQOYPsWFOqQUg_WcAeVe-AGIbLCNlCgAqWBqR2xwBC0Fhw-7wYc-gT2ouFD6ybwbgYssKBJCNSWBzVKNZGGJp51ABM6qFcMGnID1lbEZS1IYxvYHgetQQenBfhMLdAlG57NB_XVgMYAMwG4dgEOPgK7epiDSeAiEji4Cd6BAcramyALbqFxsx0SRuDggjvsKaQ1gtycgTR_IOMSKPtiQJEAa4M8nwDKNMBkBaxO-0AD1cCCCrTQqBOyxw0SdPCuiTHGoDG8CwJcPAlr902Z_3wztKcFWuUAbvJgrneB9e0hzQpgLoUPUYI3E0LTAWRKCVHMwTcYQmsPsCpg3kQOQEhHCTh8Bq7vELNREPPArWpIXgVOdkAiHTrZARQDjQGCHQFO0aDs1vtkD2gFHGgqE9L2AffCgbx5z-aAKgJgxTsPyAOtD4dNPZvAOxWwAIOktd5G4OZeyEQutDcMnnAALceHlpQvG-Y_3dACaeICm2FAj0G27kAqapAZ6NviICP10BwAKSCAy7ih-y6BwivA5gNVgvaFQJaqbF8GKTiBWRdcAYP61yiNbizzU5DRBuQhSuDcJ6ijB8wkwOgH1gLAhavw5N7_YiaoaAfaDXQStKdlAu8lGGMOAmPtyCKvv36xaQqwpfh8FcinQIXAJAwq5YHlCyhdA6MAVK5DgmMiuO4Bd7dQa6CXa0FNK9DoK1g_aMIKMlAOrrv2djzZAUq0oHYyNHvBtm2BV7aAlrVA1h0sQ-2PvNgCKkEgrUrYHCE4G2xpgAxQAmMYNi0JXFkNyXjAkAG139bD98SCUhikBQvbtAEywxTeOYCFGaStBeyGLpr7fBt0ugBYVMDSODAhQacTwNMyoLwPdgDKlsvWbZBSEtTOx9bp6oXszQXnC8gEH1Ig7gJFOtCpsK2tYGOAMbIMKfaRRjqwNqJQV_-Bt11C9wBDSlSgndDSDhSP8MCAt-qNMcZ04SEC31AMmseCtG8gG42B3Zg5wFCArauGDSg1gVafAFcENqFukEHyDHBrIaT0BA0cQQpQyIavVeDFMZA6AmzRdlBtCsoM0NUqiNF6YJ6BJArIKrYnezdDdlsi1rKBq7s5kEHIdcBN_U83zIQsCgIlalgBBp9-AW77BG73BO4dgOwZAO3_hE3vg7YSgLM8ZPIRtp0aWk9AJ6qQQxXe8DfGHMcE6waW3bACDJ9poDqgcTF48AEsABv-hm5Gm7MJvGYEVN7BFowAV42BEjAkqJYBDy4A8iCLt0EZAVSJQrqS_c9WLHy6GLphB6gf6FfQPAB0QAE8rwLdKA7Jv8CQXA2xGrJ9CXn8ChoiKB4Adbog_S1gsQBtfMAHN0zhzXVY-EDbDT3Pds2FjGtAHANZ1AVxErDHCszpwGoI3LldiVQHgYceUduf4NY7nrQD7OBChkHm7oNMIMDTA3gmAbz4pAc8CArqlCCtAAQKA2sSiBvBa8_gDoQ0wcC7pcEb3EAqZ-6D76yHqIeO9cNW2kD8Bx21MIU3yI0xN9iD3QnKc8AUAbYf4kTkvfuwbs2cuZA5AWBpAmx4gIpkoMXAEgAY_8CSFth2hkwYgOu0hc-mQ4dYgWXxfFgTFNiAQ1RLkJYc8iwa0NTp0IYdJKlBBmvbQSd3AAUhTQJQoQcaRoBULXiqkOdTtz2bCapFIFPHoCp13dP94J1BwJIEMss9D2XhMGg7CqxZYIpor2OONW5ofNk3DdhcBvdqJ74A7RfvAC6cBC5MwDkB-mRnM7Ah-XRDO6S3BSzLIWs9IIkDNkqBZZ0zfLhnQi-kMw2e4IZ0qV_OBNaCoHoMlEWBAQ1Z4AVbkwnStHvx84Y1QJc-2QtK3MBUAq5fQF1g6NI2kK1AKyE9csjcMnK_HJutkA4EMA6gU7GotoIDD9F-Rx5kxFjcCenpAf0KnvmCBCu8pAU5DdYFedoF6h0CYx-YvIHLwkG9DFASASWAjbsgbofMjoOnbmGDFJBUi9hf1rgGfVgUOELe_GT3YuCqMwgDKAkMGmAFAVneBVlS-wI42DRhKyThgva7wOpxaFW74sXqHU9bQZLAPAoMXuAkPygxQdZwmCKa45gLG8EHYsBPxkAaRkBJQ5B0jNS6wrIWHmICrEsMn2xDmnaEeBcx1AdetglazzUJlLXAS8EgtRCZRj3ZCdl6DZIEVt_TWyE78CGzMeDdWMBS9vkUUAgDa3DQam9oVQL2Euoq2VWgvgZ0thPUykJYtQbSK4cuPYUGMaIBjzKAiLf-A6a29l2Q9AhZ_QhMOyj7jYDH_YB31kFWcUEG51BOnwAOiEAaoaAxEUiXAlSgQDMNZJwPKDUFUkesRx34g7ShwU0SpAYU3HLYIkxgM30HtD8DWjgI3dwOGptsAlaUkAIXmO5B3R3wKj9YNYhovWOMD8KPXoEFUwfQEOSBmCc7Qb11YAhD8x9wlKn1ZTMoxwMbkqDVjdC8Cy5iwYvlgGUpcDQV2L4HDxEBQwvUF4bsqoTUi8AdDLB5IuA8A3C0GDhyD96RBJ5wgC3_Bw3kQ_tEKCUMcEwX1CYA8nZAcjS8nln_bBZoohPUBgGaD3QGuME_pwPSQAbmUPBYF9KaUTNEEx3l2ChQldYEnHODrJSFLMWDNHxAu_SwLKCFNAvAuR6e318sAzVpgCEGXSMGXKe2GNKMAq0cgLekwCnkyS7QOC_QbUB3gytS1PVMKPkBtF4Pmk-eLwCtVAAWoJBFd02Tn07tfwlWC1kkBW4vgNYsgY8JAGoE7puCHhYACQDKD_OCAgUtfS6ugMSiEkOrgMzEvHyHGoOaapANCjaGZlp2YFaNgqGCLhAaKhiDaWOgiCmYZQqmQaI1CkZgESOoWiOgCES1roIBlK4Bm-ZjWAOMqF6wCDA4kNjrgHqAuQfK2wTEm8EskDxITwtUZipouhjKng6W6YfaEI9qkxFIbjVU5WIg3gthN01GsakbajbIBRCbuqEyLUA8G1kP1DQMm4xBclsR7gOqhrDXg3WtgvLmgzHINJANIJn9UJlVQLwCyl4NllmG3SYTZJvWAk3qgLqvC6yrCSrTAxaBhDDEJlgog7pTSMECDnSwc7BYZgrSOBUeAJC1ElCN_ShhCDUVFBGIYETWCWqMQ7hAPXhC0gw5pleDYxjC3oEcM2AjQWEMsRIkMxOqDhRnE-CqQDIg52CxyRwktw2qawkihNBSRwdUBuGtuXB_YPHWeuyWWSB5C-z4lci64JbNBOI-MAsWbUhh2AR1INQmUPGG3TJLqHQravhDuWhWgsIY4j9QjIB0boJq60QK7258ycTQAKRtN1KwgBI5JDKQrQK6A8xGBCUicyFHLUgG1JLGsA2lODJCKo4ghY-hghlILUgaTQjEABZaMJOwlUgboI4Elgaw3Ns0CcX5TUAMyqOIkILl8j6kNLscX-4Fl0iIwIH0HODhBpKEZmdQUQHNwKAMAJJZApWZDsSw4g-S6SHpAnuhhJ5h4FkXWmhCCkaQHYhYgXoYHJMw9_SCZSCBhL1QmojkLVgBNRs5AOFpGGETJLdAsh8sWDaDZRZhtwlcIkH8C2yfILFnokQVqFpBLWinIbkBUbzjybHggqgHqhJUCMAiGBzmyJVHE0gVIp6gxTgo9IBZCNkmSKhgL4hgpm9FMhu1iAVVe-DQAyZLiE2wamUzIp4hIY4r-YFLIVhCR66m9qLEUxvMJng8QYtJcCoClU-QMAYVCfiKIKj7mkAZB3uJAFokjFEogJI9iL8bKVgW4kt-kPIHVlFsQAp31BBEVBqwDAyrclcCMTRPQStSzBCEFj6YLR8zsIgZXAbW8jGF0zA12EseaMZpAmUcUEAjEi20NgeXxLDI3g8po5ErYuQGCyhOIAGIvfCBGQlqIIDyNiQMQLraoGaAUhO01oHkKljJDgolYFxC2KuQyhDsJc9yqEpgigY2VCCuA9sET2dd8DwBUoFcNILyG6yMw2sTqOSBu2kdkN0IZi1FswkUgLD0ASnJkCpxcA8ZzgUZCMpgWCwDFz6wLANrm0ACDiVRI8VWD0Y1By2IoEUCjrYJuPBBL0jgAQjLIWDzUNunSEUt-NwLqGUzwJI4mlzg8geW6UDeAldy4NSB7C1QvoKVh5Bmdy_UMuTYmgqWgajDXv5Ay3xwcge3F8Hxhx6Aa6CqwA0PeDMZWE_AGrz421vg8geWLkC1C8h9iIyFUu3CG8PQMESUOYhCASwDtRpH-QNNUaBUCI5-eDkN9xdIBpZ8wDmrCVYHIzU6gGkfEbZYyh9ImWKCVtqAWjugdg9y28cI1uABUrBGE94SCFR1QwsPWFiAghcUEpDsDwkvSBDCQglUCcOKn_lgmXnYQwlc_CD1XOCV_1Z4IEEKHkhQIAppWMMHlCxg3ZaJ-Ao6cPEDq3xAWR_WygcnW6hNkEobtd8HMx3UnoO5DpLUIQUi9oYPUkjAM8gGsC5IogMlQ2iSgPdWYOEwDSniwXUcrgoVVPbAimhwmoWWDkhtVFh5BCkCQf0hpPIKrAeSqKCFLS6bwGUPLOvMRYQepJhEWAaKdLQcjFJ1w1qenfgsA5c9kLoWHMHQohc1UYCKOFi_CNbKgjlwBSIogDaCbIJEB_ayZwbUTUitYVhvCmETNPnBEgVaWYFiGTTusRc_MJWgcgRSzgNHvxDeAhdGkMoV0udCTkugSh3WUIM013HkKkjZA9MG6hugVAjQEFyL5C9YtoKVPUDnwWtQSOtxFoZVXLWQUSIj-o4SwXIGsLEC9gIkWpCLVFAlAqrsIVUEcpEKCkFYDOBtfoPLJXI6L7A6HjR-BIsrcGMFVz8ZXC5BmyGYdTeWEQdYVCE3pKG9c2g3CU-zCF5pgkpoWONuCYpNoDCCJHyQfYhqB1sGwdFSAbeJYOU_qCsJWpwFNQS1pzQHngJBORlLzoKGBv5GLKh0ampACnlYsw480obsM2hsLUANQ3BaQm2s4BsfgvkMlLEQLT9km_ZDy2VE4wJWByB3sPaBZSBNYuxFE2zMoRHuIvTOEqgcAaUzRAokeaQGXC4hwhnhJ3CugqV8cGyAcgRmixOUAmEpGNKQhqQYHOUScnmLPbEjxoRgiR3RQIZMrMPdhD2uaDkmhJZAEQ1qlMYnYvgKETOQUMHWQsfRCAeXQrDBFlDMYB8gxByNBLXNYHkBVvZBRpBxNI2RW0fgpjGMvRvFJlDqBeUzRNkA65z1IqVQSG8UVAJjsQlcCkFDApyDYO2ruSg2gUb6UQdrYCUwLHFAfI4ntYFLIWgzAhzmsG4uobFcWBkJGn-HsfGGHrh1BFUJtgllrBna-AC1mdCH7xBpCVzsIsZ1QdpwdDjBRRBsYBvUKIUVdqhFECgSIU0_UHZGyuJgB6KO4OEo7MBFEKySQCq40IZAMcend0JlQEkWEQF4bAIXQciD9dAWH1pUYdqElCjgCR1vosAclkYURyAZ9H4eIviQJy7mIOvB0gOk2bAQrNsDineU7IGRnEFsyEQTYtAf7F9EeQ5yO2jdDfaQAhc-sMIMVJBAun0gEtk-UCaBFjfQagYxzoaoKhcgBS72wgcxFgipEuEBj9VnkKoJudJCRCmeAhVc-CBXqpChe2h2hNsE6qnAmokQmwgV-jjsAxdBSAMzkNE1eHcZ95ANtlFSSOcCktuxF0GwHDQBFLFgFqhpgOwz5BH_eRhhiDrbgm9kGrnqh1Ry6OMasCYQPF3A8-dspCYQJHQh6Qd7-QOLcdA0KSiUIWGDbBNo1BLa-IPaBGvKgcpAaCMc0uPEOzKE3NwHFQqYKRDZ5eDSFmWsBqWxhcsmSPkDq_NA3SyQB-F1D57EDusQr4c6D5KEsSc-Gg4LwXqFvYj0AiwOYU6HDdZAGgmwgQ3kTi9RqRl5VBpsE6wcakKyCVThQuaEsDexMKZhQWu6sNuHPFUPnumA2YfUNYc2EsC2whslyINkULsJWgYuhGDBABpYB61oALFXIFkGKuiho2sY4wCgYIQNxkOKXEhGw178wIIRmCHhlTFmMIL7EOCWCrJNoJEeWM9lFr5kjTw-hDXwUQbYwDUJfHwIljowxoewjDlgL4F2QE0AD7BBB1Ig3S_IsBc0tuDlEajkRwwF4rEJXAIhz5bCMiGiEwY5jBXqUeSkiFyhofaaoVuVsFsJmaeH6kVu6yLGOGCpA9IUgtmH3E9AzBKAZCBVI46iCGmcDa38hwwCgAdSoOEIa7bCwhFpCgpa6mEOSMFGiYzpO0qE3IZHrcrRx3MR-Qs25waKaMQaEELFFKyyAVVQ0EYIWrMVVm0gurOwtAHKybBCFLyWBe_oNXQyAT5NB2KjDqdMBMc_LG0gRy-oKkTpPeJqioNLJ8RUHyL_Q3pAyKuWIBV_L9Qm3IsK8I0SoVS66AU2rHbdB7UYUaMgFYWw9iZSqsViGUoBBRrugXXXwL0FeACCZrqgq2IQzTRYbgTF1loUy_CNEiGKCrQmOEgSuS-GGF9GsgwyWQc1Aqwd4UzsxRQ0sIDVEKLlMAHZc2AjwZ0G-AgOohmGSIfgTgOuzie4dILlLdDcBmxoHlFRQgoKWLsGluKhYwPg6V2UcUf864dgLVpwnKCVhShFF3jEHB5jyEsToKme0BQ-LcaKkKYlEU1U1M4zsDWHuiYPpgc8doOY6we5HcdKB-RSCFwdwvIoykIHYFMVfUQFS45FGcPCXgrB0tYyaKKFlw0oXULw_BbMJtQhOyLHOcAFESLjgJcMwEaYwLNiyPahdneQWkdobsS1CAZlxBq0qGYt3JfoqRdckoNjE738gmVX8BwB3pk0xPALoj4Cz5OiDN9AWmaw-h1W5IHG0xFtC5AMjol1cCkEq512wGMVOuiDnFfBORLSqkAu40EtRtTmOiTusZY_8FlOkPu2Q9ioI6Lg8hN1MSjMT7AcDGJvQqqlsZc_yJ1jRPgj-2knvMZFW70LjkFEnQiSAR2QhN0ylLEi0KQiPC2tBOtEjALBGkiwEIR1qkHlIEgGHr9YSjuajRXBEhawXQ0NDLT-LDgvwhoSkAoNVpyDkh9mtwRLGIELH_SCBFFPT4GagdGQRVkZAZu-AtsEHePCXvgQHuEAJSVoooW2SWHJBeQ60MQPPLmAF9Zjtwxc-CCttYF0a9EXK4FLOsTMDlLJA-kDQWUWg2WgR2Njtw9c_iCXCpBlWL1o9sEGQEFsSMmE8BB6-w604wW7ZeAiCFYJg1pQkCYjqNJErjBAWQU1JGHOAK1DhWUFvCN7yEUQYkIEfUgVXNXB0gAkdUB7d-CKE7ESC9qexO0zcEEEazWCmqiQPgxstBjWFZ6E4TNYFwEU9LBKBlI7QQoY7AURKHog5qMVN1iHcSCjscidZNRuGuj8W-yWQQoiWFEHKmBR24ygpAU1FtS1hZWqkKBEWusBn9LHlaVpOG4EG7mGje-C2IhmA6Q8gOZp2MgAfPUhKFZghTZ4cglXQIFLI6R5BNjCJRSbICvZIAU2KMuA9CCP_cBSNnjqC--0PawfDOpPwNrtyCMDiFIXPm6Ot8ODay0ZuDSCDXKAAgNWtCPmt2GZGDIyAE2GsPiGt_whmQ1kGo5uEnhFEVIGQlu7BOnxQbpikJ4EzFsw12Htx-EYSUbZ1gHr48FDHqkmgYUnrDMBqztAg2eItfEgp-PoPoPLIVhggMo1WJ0AXoqJOTYF9xZsrgAUw7DmITjz4IoqcFcM1uiaAU8_0GCH2gSJKsRCMJAepE4VfMUUpD7E1xTCNtEL2b0DSd8Qm6CzFwhvgZdYw2IIHsnQNgB0izx2W1GWNYJHImBlCvLSIkgbGVyHgaMEuYglZpgPNmhkMiBLi8BhgrJKH14nApucaA1L1KCEt_zAbWxo2GAvpmAJfw1QHXS-GG0dEyhSIbkMlvCRZrPhPW_IKhIc-RlUTCFFL1rXC9kmiLfg2wiQmgdIk80IN2Avo9BWoKMslIVbBhx4QwtDRKAh6mW8fUOCe9CQxmlwrJOGb9JAFB44inpwMdULV4kofVG3l4DaZuAsDe-FIkbBsCxawd2IARdWyG1PxJAQUhqAj-ghRj1ghRqoeYMyqoh36wdyIww27QFOvXCfgRrbKKkDXkOAikWi9tWBCytEVwOtIY4U6ZClPoimDe6JUByr3MAFFDxzgDwF8yAkSyK1JhfAEyIoHSDMRJ3ogyx_xMxfNBw3glcGoLk-WHyD2_soqQ0U8ojRHOQ1DYjmM8ECHVwWIVWoqJO2cPtAYwFroW6C2Aer5JDGgSDVKd5pfljEADcOoDZ_4Y09yFAfZFAMngwQA-toXX5oJsNRHEFVTkFYhjZUBeobo26JhSVMUAAjegV4EhzyMiPkyRfUwhw4YARrPsEX_8DVIWapIQGII7uCCyJYxgZ1PWEZArXa6IWajWhbILcSYJMcEJsgXUbsRRByyww2hANeygr3Eyg2UBfJkDzdAC6CEMNZCJsgsYs-kIIIPUT2RGRVcMMT4UDspRDyqDFiiATJW-AcBEqniLkNWLkAyo-wli7eOgP77g9QSKEO_8J2f8CX5uMuubDPKNNs9AiWvUENAMi6C7Q2MXLVBO1qwuIRmGLgi97AU814d58hhxKkvQoyBzmUgAU1vAKGDOPCbEJaUYB_3QW48IGlE1CjALIBA331FNKSXsgkOelVHbjkgU0fQgszSBSjeQvLuDus3AfNTcLSJmQ1Jb5xa5T-FiSBYg4dwSbsQGxIEwk5hlGWE0ArauzlD0wXqJ-CfcwDZBNs7BAy5gHzFqgSh-VvvHtSweUP8nAYpGGFni6QRlcg-QqeLkCug-0Wg5R0OCZPUEaMYKU3vEkFtwl52TYkrcP8tBbJVrwNE3Dhg9xmhdQGsGYpchsYsS8Z4XKIHuhhFdDkgnuNCaT8gbkRNkwJaQojJ0HYpBAi_yCXxbDcDZHBucyaBsNF8OIDVPlgGe1A2qGAufcC1CuFjboTLn5gpsO2vCMCHnnjD3h4Ct7ShiY68FkbsGQBnrfANSwALn5gyyRB7XOUvaBQP0HGmCHtX7Q5OvBYDOo2Wxw9PpTdZ6DQgyzJQN7lAQs3UAbB3n5EXbSLY_gGUvbAVaKVZVCbIM04yGg2KAzRMwH6ERTgQ5Ow24e8yhrL2mxIdgIXftAmHfp6blBBB9shR3gDGqwaQDqGAjowBT7XBJIvIILISQN3J6cD7_wZyuA0yv4VyP5v6KY61I4zbG4KVOHC-rKQ3UY4UjzK_D0oDFELNVBMQ1MHmk14h5hxrN9ELYRAqwUQJ9EgUgikyodMDMAKQ1hfAFSVwIZmccUYbKzIlL5jRbBhBFAJCpsxgEwooi_EQAQicsJHbUvgmMIFF1BINQO8WESdLEZsAoKujYVvXgaOZyO1bfDYhHwuCNZBXJSeJ-oifOQqA2X8C_9KN5T9aEgtHmClhGwf4jANmH3IK91Qyhy8w0U4V0-hLBqFLjhA5Gf0GhuRn0FndGG3D6WhBDvfCRJRSD4Dj2mAR3DgZTCZIQkur6C-wOyCoqwbhSQT6PEOcD3IW0Lw9msgG2ZRR49hhqAuN8EcKYW188EbDBHjdch9L-zlFawbD2qcw0aOIc09WMYDOQNlZw3pzXbU1ZCg_iuuHADyGrTsgnkN1mkDZXlCO7toOW6E1NGHD2Aj1vqCeKAeLGTrNCw3Ia9tgdWOkHxBzOJsUKtpI1QXuFSHt7xA02-Qeh9tmBeSz6CqcI2uIQolpG3MOFY9IsbJQUkRORqB8YF6sA-uEXlwWYS-uADEBs97oR4GApspgk2yoc83wwMdVyWMMXqN4kSUgg91UB55czGs2Qop1fGNGMGyD9IsJeooGHjWE7K1EzZ0DSuIQHkV5h5IrxHvYCK4IIIFHaggQkwL4q1CUA4xgOknwj5wcYR-OhYiVJASHFqTEFZAgofmoWzIeSj4dojAQgXUrIaFJGS5EqyxCGobgZMivEiHtgHB8Ywyz4arssI9dISakzFX4CIvdEGZ58HddaP6uBFaVkHb8AQLNFBSRGlCwoe9QHUUrE0KOd8Jx_QnuBRCWh4I66FDGsXYUhskvYG04Wvn4KofwGURLEGBohmykg26kxxl8BW1Q43cUCR-AGkXwjyot2BzgEgbH-B73iFZBZY8MfaU4ErUKGcXwQaUEcUN8rIuRKZGDkCkQWhojYxjmAVcEMGWgMCOaEPUQWhbFFHno5EbRTDHTgMnGnzdN7RBMcTJLkjpEBSP8P476vp25LWPkERDxBwavLkNjy08w2-4FzHgaHuBiyDY8BloaQFkQBwahnCblkFDF-EnpBQIL-yIGL2GdbwwjjiEWwXaHgSrXSAnv8E6bqDEjuh24y2CaDB6hLSEC1H_I48egcIMvXOGiB14GwaaAEHn9WMPKHAhhKULA-24g64mA3GhtoLuJoMaC7ESeSQddRkhvik0bJOUiHkZ2Gg9hETvWIBOxoHtmd4JloEkFeyFEGJaD-EzpG1I0MNqEANkID3Qvd_wOhfuOmiTCnshhFzUwLIg8koq5KE4WOcFpg5UnMDmBPGuAgIXQrCKBno4LaxGQsyuQk-2gk5AwkoM2AA5qG0Ia1njXXmBcoBaL1KwI1YNQEfHoLU4aJwOOe3OA9sACRa853eAh7CRR_xgJiDv8gNlU0hthZjFR86ssAYRpGmCI1GgLHpci5T8kPemQYoKyOlgsCkjxBgOQg_eoyJRh44wpkOg6Q9xxArS0iaoVUideUgWA9kGOh8ew0LYAJIZfQeQYL0NUPME6lG0Fh5obwhkdAy6nBolxmDxAE7I2EtYRBmFVIeirvZCnglA7a_D-jXgkERdqYqjSYa8SQ1cpmEOCEMSIXTQDz4_DZ0phtTZaANWeHtssF4oaMcGrCKC1HmwZABKcZB6ErYkHbHQGHmdBSKQsBdQsDwFPnAD19AYfKEMWQtKEGUUzFkYmxfhNoESAKSYgjXWkI_pgRVWePuG4AIK55585HUyyJOY8LW5sNQBqhtgjRLIVCWO9fvoM_2E0iHcZ0iNfNBoA-qMKZ71Riib82HVK6QtB0sDoHSDetYVrKRCnn6HtKHxjhvBEiLyUUgYZxqhnYuHXOfBwh7cNMSS5Gk5aAQbqASd5Io6MAoLJtBCKUhVBeuEYJlqg6x8xlVJgUoh-Egh8mktqOka1HiFtFxgXQNYpwGULmA7PSEzuvgGjZDPx4ENBoF76silEBF-Am9rxHvOLHLFixjyRU7RoH4LZP4aZhMifxLZyQAvy0YfWMMIPfAQHqRbirZWAxzihHZqI8ofmJ9AfWrYSTyo61ZA3RlIIxq2Hgd5dwLqqhB8DSSkZePw7ErL8gd5nRYsNaKmQMTJxLAwhKUL0N5glAYZrjAEN5Ng0w2gCgjW5kQdBQO1WyGxhd6iRT7RBO_qBUjhAxu1BRU-KMOCKNGFUs4hneiKvlsbyxZ-SOFD_TVGyHUW6tFysM7YHHh8ou0MglTCCB8S3qQGi26QZSiz-RgNE4RlsME7pAFXaL2Db5kR2mFBsP3k6N1nyJpghPWoxxMAVyYiOQyRK7E3hJDHXCHtYVBTET0JICZSkHIQ8VMk4IYQ7HjBXiAbMpEAum8M1TKURgjmaddEjf2DCyKYE0GjguDVChiDe8gz35BWHGyVBXBxELxwhpyii2NtBspsPyjrQdb-gQpmZJtA4zSQCwjQlgCBC3hYFse7yxhcBMEyOXBRKrQCghY0SAkB4R6UA42wdmqIXnINqhMROQxpVRG8nw7xFqyTARoCgzV7IfUgpLTGUQrBKjJQcoL0NtGHi5BPu4A0dJA3eMFkIAPqOPfp02K4CDnZop6MB94NBG3TQ1pvwLuvsJzwgtqYxd7PRBRF2DrriDYDrHcEWbEFGyvCNnSOd6kHuChCPvEC1t5EHleBtLWg2zYQfSTkySnU9jaOpR4Y-2Vhe18RexBhu4J6wWzYaAfSaDbSYXMgb-FoSBLRFILtZwflTwqbQkiHOqHtG4faBF6zhTowBd91B0rViLoZUbhjLYGwbnZE3jQGSm3QvSzwRAHrKAL3EKFtosZhE7gEQl6HBuvvNCDZhPANorMCa96BmkeIW3HwJD-UmXvQrDOiwYawCbLpE2UcG-Vkd1gOw7tnEXWsCDmlQzIj5CgKiKfAA2AYrYxZiIQIW-KFYRVolEjXTgF8LVq0j2GsAoJjhMwxRuaYIHNMkTlmyBxzZI4FMscSmWNoAOcZITsByEE4AchBOAHIQTgByEE4AchBOAHIQTgByEE4AchBOAFkKcIJxshOAHIQTgByEE4AchBOAHIQTgByEE4AchBOAHIQTgByEE4AWYpwggmyE4AchBOAHIQTgByEE4AchBOAHIQTgByEE4AchBOAHIQTQJYinGCK7AQgB-EEIAfhBCAH4QQgB-EEIAfhBCAH4QQgB-EEIAfhBJClCCeYITsByEE4AchBOAHIQTgByEE4AchBOAHIQTgByEE4AchBOAFkKcQJylwA)]
+- [鋼琴伴奏 TMD 檔案](mankan_tetsudo_shoka_full_piano.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7PKTczLTsyLL0ktKS5NyY8vzsjPTlSCKyzLzynNTSWgqDi_tCg51ao4OSM_PweoqKIkKT8_G10-viAxPdUqwMDARDfAwNgCIV1QlF-WmpeYBzQiNSWzJL8oMzEnPrGoKDEvPTU3Na8EoTK1LDMlFaQuMTk5P7cgMS8TVb4stagY5KeCzMS8_HgcivKLSjLy04sSCzIqrXLzU1KL8uKBfkPyDtAB6ZnAgEnNzMrE4puSDKCrrApyEpNT0QVLgG4uLgBaoMSlpaXwbPf-l_Mnv5yw9WXj5KdTNj5b2_N-T8fTdT3Ppm553tnxuHn309YVT1vXPm5of76-QeFl957nE7Y82bPl6dL-93s6FbS0uBRtFQwNjbjsbRXcuWyM9E3sQNa9WDnv_Z5ZT5csfzqp5_mUDU9373q2YifYIc9mbwLLrHyxYfvz5Q1gMTR1T_bOedzQhemwxw3dQLc9m9H3bNPuJzs6n_Y2Ptk59-nOLU9bVz-b0_G0Yy7Qwe_39IPEd_WARFrXgkV6ns3d-GTXmpftE5_tWP90QdOz2Tueb-x9tmDV0z39z-Y0P1-yD6gGaNfTOd1A9Hx195Mda58uWfd0zjSgypdLVig4-4UE6xoA04SFgYGxpYEZ0OdKXFyeeSVF-VYBoFh0qDGoqeZSAAIbQzMtOzCrRqE6N61WwVBBFwgNFYzBtDFQ2BTMMgXTINEaBSOwiJGCaTxEKh4oBtGnq2AApWu4alGs9PFAstQCbqdhvEK0YSyMwuSbxgNZpvGxCAayGgOINQGJRSWG-HxGiqcgao2AIhDVyF4CmeZjWKPwuLEXLPK4cRkSex1Qz-PmPVDeJiDeDGaB5EF6WqAyU4F4H5Q9HSzTD7UBEp5wm4xAcquhKhcD8V4Iu2kyik3dULNBLoDY1A2VaQHi2ch6oKZh2GQMktuKcB9QNURXP1jXKqjMfDAGiYNsAMnsh8qsAuIVUPZqsMwy7DaZINu0FmhSB9SmLrCuJqhMD1gEEsIQm2ChPP1xUzNSsIADHewcLJaZgjROhQcAMEJAmiEawT6DhyHUVFBEIIIRWeeMx03tULVt-ELSDDmmV4NjGMLuQI4ZsJGgMIZYCZKZCVUHirMJcFUgGZBzsNhkDpLbBtW1BBFCaKmjAyqD8NZcuD8wvQWMcKyWWSB5C-z4lci64JbNBOI-MAsWbUhh2ASLQkgAAoMcksowLLOESreihj-Ui2YlKIwh_gPFCEjnJqi2TqTw7saXTAwNQNp2IwULKJFDIgPZKpA72lCCEpq5wJGGiFqQzARsvkMpjoyQiiNI4WOoYAZSC5JGEwIxQIUh1CRsJdIGqFOApQEs9zaC8xTc-U1ADMqjiJCCqetDSrPL8eVecImECBxwLKFmC2h2BhUV0AwMygAgmSVQmelADCv-IJkeki6wF0roGQaedaGFJqRgBNmBiBWYh0ExCXNPL1gGEkjYC6WJSN6CFVCzkQMQnoYRNq2HqgNlP1iwbAbLzMBuE7hEgvj3ceMsJPZMlKgCVSuoBe00JDcginc8ORZcEPVAVYIKAVgEoyYKUHIBqULEE6wYB4YeMAsh2QQNFewFEcz0rWCdSPEEtwlU7UFCD5QukKuVzYh4hoQ4ruQHLoVgCR2pmgJWjMjxBIp31HiCFpPgVAQqnyBhDAo9fEUQ1H1NoIyDvUToBZVK6IUCyHsQbyKCZSG-5Acpf2AVxQakcEcNQUSlAcvAsLhaCcTQPAWtSDFDEFr4YLZ8zMAiZnAZWMvHFE7D1GAveaAZpwmUcUABjUi00NocXBLDIns_pIxGroiRGyygOIEEIPbCB2YkqIEAytuQMADpgqU6UGqC1jqQXAUv2YGhBIxLCHsVUhmCveRZDlUJStFroa4D2wRPZ6AIRjRlkItGUH6DlXF4bQKVPHA3rQOyG8GsWWg2gQIQlj4gJRlSJd7UhV4I4whAcOEDyzKwtgkk4FASNVJs9SBXc-DsAy2IoEUCjrYJuPBBL0jgAQjLIWDzUNunSEVtYx_CWzPAkjiaXODyB5bpQN4CV3Lg1IHsLVC-gpWHkGZ3L9Qy5NiaCpaBqMNe_kDLfHByB7cXwfGHHoBroKrADQ94MxlYT8AavPjbW-DyB5YuQLULyH2IjIVS7cIbw9AwRJQ5iEIBLAO1Gkf5A0tRwFQIjn54OQ33F0gGlnzAOQvqetRGB6ShCwlbLOUPpEwxQSttQK0dULsHue1DqIOJUQKBqm5o4QELC1BkgUICkv0h4QUJQlgogSphWPEzHywzD3sogYsf5J4LzPNb4YEEKXggQYEopGENH1CygHVbJuIr6MDFD6zyAWV9WCsfnGyhNkEqbdR-H8x0YHsO7jpIUocUiNgbPkghAc8gG8C6IIkOlAxhSQLWW4GFwzSkiAfXcbgqVFDZAy-iQWkWVjogmiOw8ghSBIL6Q8jlFaxSh4Q-HpvAZQ8s68xFhB6kmERYBop0tByMUnXDWp6d-CwDlz2QuhYSwTATkBMFqIiD9YtgrSyYA1cgBQWkkwKJDuxlD6RVidoahvamEDZBkx8sUaCVFSiWQeMee_EDUwkqRyDlPHLfC1IYQTyMKNlhaQlUqcMaapDmOo5cBSl7YNpAfQOUCgEagmuR_AXLVrAEDnQevAaFtB5BtSeqVWijRBQMRoEwUABEoY9EYTfECMgwyo0F9uOADLN4IAu7GMpIF27jTEDKTIDKcLoSrgLEQDEIJICsDeoXEkfajOg70gZL5sAGHzgZQJI2crUEqohBUQ6pZpGrJVAqhKViSHsFUgJhL9vJ6QDC2kmgMThYegc3-HCNNYDLdmhTDrP9g2XUBpbckTsj0BEOaFcTT9MS3vAA1XKw0ncJik2gMIIUHiD7EFU3tkIGR2sP3K6E1aGg7jiwWwQtciC9Ebhlc-C5GFQaYimdEAMqeOpHUAnf1IAU8rDwRO0uAX0Gja0FqGEITkuoDT58Y2wwn4EKJ0TrGdmm_dC6DdFAg9WjyJ3UfWAZSLcCe_EOG3VthLsIvcMJKotB6QyRAkke7QKX7cgDVzD3gXMVPOWDYgOUIzBb7aAUCAtxSGcEkmJwlO3IdRb2xI4YV4MldkQnA1xto4z8YYkrWo6roSVQpE4JxDWw7gDIE5AaERYzkFDB1svB0ZEBl0Kw7gEoZrAPsmKO6ILat7C8ACv7wCkUV_cCuYUJ7l7A2KjZFZR6QfkMUTbAOri9SCkU0qPHrHQRpRA0JMA5CNZGnYtRhqMOeMHSISxxQHyOJ7WBSyFoUwwc5rChAkLj4bAyEjSHAWPjDT1wCxOqEmwTyng9tAEHaneiD4EipSVQsYsYG0dkL-xFEGxyADRQCxsHQC2C4KOg4OIGKYuDHYg6CoqjsAMXQbCgRi64UBMF5hj_TqgMKBIREYDHJnARhDzhMQlZFx6bkBMFLKHjTRSYQ_uI4ggkg95XRgQf8uTPHGQ9WHrRNBtag3UdQfGOkj0wkjNIDtLQRkycgP2LKM9Bbu_B2eQHFz6wwgzUn4fMhYFEkO0DZRJocQOtZhBjlYiqcgFS4GIvfBDjqZAqER7w2HwGrZqQKy1ElOIpUMGFD3KlCpn-gGZHuE2g3h6smQixiVChj8M-cBGENLgFHaGEDTngHvbCNtIM6aBBcjv2IgiWgyaAIhbMAjUN0GtWWC6ehxGGqDNW-Eb3kat-SCUHyrHINsGaQPB0Ac-fs5FKEkjoQtIP9vIHFuOgqWZQKEPCBtkm0MgvtPEHtQnWlANVZNBGOLTXjm90Dbm5DyoUMFMgssuRKwTIeBdqYwuHTZDyB1bngbqqIA_C6x48iR02qLAe6jxIEsae-Gg4tAbrWfci0guwOIQ5HTbgBWkkwAaHkAcOiErNyCP7IJtg4QxMbwibQBUuNKawNrEwZuin4hy1QV7uAJotgtuHNLwBbSSAbYU3SpAHGmHRRcgycCEECwbQ5ARoVQiIvQLJMlBBDxuhRB9LAQUjbEIDkthw9GLBxQ8sGIEZEl4ZYwYjuA8Bbqkg2wQaLYP1XGbhS9bIY2xYAx95kBJSk8DH2BADf2hjbLiakBglEKw1Ax6khA5GQbpfkKFDaGzByyNQyY8YTsVjE7gEQp5xhmVCRCcMvIYE5FX0WT_kCg211wzqDeMceYCsdYCqR27rIsY4YKkD0hSC2YfcT0DMtIBkIFUjjqIIeawStfyHDAKAB1Kg4QhrtsLCEWkaD1ryYg7qoY0SjY60UTDSZkzfkTbkfhBqcwh9XgFRRsHmfkEpF7EWiVBRD6uwQZU8tCGH1vSHVb2IIQFY_gKVhrCKCNz0xzuLAp3Ugk8Xg9io3ZmJUN8ghqRgWQTUnEDpgePqzoBLeMSUM6IMhayEg_WtF0BdjuhN417cgm-kDaXhgl7pwVoo-6AWI2plpOoE1mZHyvlYLEMp5EFDZrAuLzjYURZgQVdnIZq6sBINFFtrUSzDN9KGKG7RujEgSeT-LGKeA8kyyKQxVA9YO6Lwwl7Uw6p9UGEIihOQxgnIngMbCe54wVM8oimLiD9InOFIh-ASHpa3QOOwsCki1FEd4NgItG0IS_HQ8RXwMgOUsVv869hgvQJwnKDVJyjFPyjnIWIMeYkMNNUTWkpCi_E2pOlxxBgvSo4Fhjba2lC4HtD4F2LNCcjtOFbcIJdC4CYFLI-ijCCDbEIblcKWY_FO5INLIVjaWgZNtPCyAaVbDZ5nhdmEOuxJ5FgRuCBCyjigpSuwUTrw7CyyfahdRqQWJpobcS3GQhn1By3uWgv3JXrqBZfk4NhEL79g2RU8z4J3RhcxhIWoj8Dz9XA_gcprSOsW1kaCFXmgwTFE-wwkg2OBB7gUgtVOwD4ZvMPXi55Xoa0_UMsMuYwHtbpRuzyQuMda_sBn20Hu2w5lo4wqg8tP1EXJMD-BwgFWkkD8hGNQAmMpGyL8kf20E17joq0iB8cgok4EyazEWayijrcBJ7fhaWklWCdiJA3WyISFIGxgAlQOgmTg8YultKPZeBssYe2GBwb6mAAoL8IaEpC8CB27BCc_lK4d3slG9IIEUU9PgZqB0RlAWaEDmwKE2AQZJ8Re-BAeJQIlJWiihbbrYckF5AbQ5Bk8uTQ14e_nIq35Ak_iYCyaA5d0iNkxpJIH0o-EyiwGyyzE13MClz_IpQJksK0XzT7YIDKIDSmZEB5Cb99NxmkZuAiCxQaoBQVpMoIqTeQKA5RVUEMS5gzQemhYVsA7OopcBCEmldCHpeGbPhCpA9GsQFkRCGmb4PYZuCCCFXOgBjmkHwgbcYcNJ0zC8BksqkFBD6tkIDkCxzIzcEEEih6I-WjFDZ4RbeSBBtSu7kScqRFSEMGKOlABi9pmBCUtqLGg4QHUoERacwRfWoIrS9Nw7A02-g8bIwexEc0GSHkAzdOw0RX4EitQrMAKbfAEHa6AApdGSHMxsAV0KDZBVlRCCmxQlgHpQRo_gwcYuKGGd-kDbCwB1J-AtduRR1cQpS4kVSLHIrYOD641jeDSaAdSYMDWSCJaeLBMDBldgSZDWHzDW_6QzAYyDUc3CbyyDSkDoa2hg_T4IF0xSFsS5i2Y67D243CMxqNsL4L18eAhj1SToM-ow-oO0AAkYo8GyOn45h1hgQEq12B1AnhJMJbxPZi3YPMtoBiGNQ_BmQdXVIG7YrBG1wx4-oEGO9QmSFQhFiSC9GDrVEGyKb6mELbJcsguMkj6htgEnQFCeAu81B8WQ_BIhrYBQNFHoE2EPBIBK1OQl7hBkjy4DgNHCXIRS8xQKdqg0ejAGwUDbyYDs8QNlK5QdtzA2xXAZjta4xw1OcJbz-B-CjR9YS_qYYXHGiQ26no6UMaAjHnACg_kVRWwjAZZzYSjTAQV9UhZBK37imwT1FuwFI_UxEJa9IBwA_ZyHm03Ccqid7hloMFL1DBEBBqibYO3f01wPynSWBeOPQ_wDVeIAhhHdQku6nvhKhGdE9StYqD2LbhYhPfkESOJWBZP4W4Iggt85PY7YlgNKQ3AR0URI0eIKghtZBbvNi7k8QbEOByyz0AdFpTUAa9lQVULUXtkwQU-oruG1plBinRobwXePMQ9IY93ohcpkuEehGRJpBY5cBwY6i9QOkCYiTrhDFnKjJm_aDj2Bq9QQXPOsPgG95lQUhso5BEjYshra1BGNvFXiuCyCKlRgrp4AHlZAXTxN6wehjUUkMbSIE0SvMtNYJ104CYg1C4EvMEMGS6FDCzCkwFicgJt2ASayXAUR1CVU5AsQx3uA40voAxhwhMmKIARPSs8CQ55uRvKJCBKYQ4cdIM1QeGL0ODqEKslIAGII7uCCyJYxgZ132EZArXa6IWajWifIbe0YBNFEJsg3W7sRRBS6xae4cFLqlEG5VEXa5E8ZQMughBDgogBN0jsog9GIUIPkT0RWRXceEfUXthLIeSRd8QwE3IAgnIQKJ0i5odg5SKoUkNttOOdAUDfyQVio056wXZyIbbZ4Cy5sK9soNkIHCx7gxoA4PU_6P0K5KoJ2l2HxSMoxcBSD3jJA96dpMihBGnzg8xBDiXQhB0oKuD5F2USEmU0BO_wP8zloEYBZDMV-io-pKXlkMUapFd14JIHNgULLcwgUYzmLcy5C3i5D1pmCEubkFW9-Mb-UfqskO4s5vAbqOECKzsgTSTkGEZZ1oJr3Ahc_sB0gfp62MeNQDZBx1-h40Ywb4Faz4gqFo-3wOUP8pAipGGFni6QF2tB-t2wdAFyHWznJ6SkwzEBhTLqBiu94U0quE3Iq3AhaR3mp7VItuJtmIALH-Q2K6Q2gDVLkdvAiDMGEC6H6IEePENwrROk_IG5ETbUC2kKIydB2MQaPP-gHiqB4i-cy_1pMOQGLz5AQytYRoyQdspg7gEC9exhMxeEix9YPoMt3EYEPPImPvAQH7ylDUt0wMiHJ4tNYJtwZB1w8QOrhpEGcSD7upGX8EHbv2jznODxLNQt8zh6fCg7SUGhB1kahLzbCBZuoAyCvf2IungcxxAYpOyBq0Qry6A2QZpxkBkBUBiiZwL042Qa9-GffURO0jA2pEqAZCfEuA3mvgJQQQdtnBGxmRRWDcCyKsgEcDsBckYRJF9ABJGTBu5OTgfeOUiUAX6UfVSQsxygG2RRO86wOANVuLC-LGTXGzFrIEBhiFqogWIamjrQbMI7TI9jHTFqIQTa1Yw4VQqRQiBVPmRyBVYYwvoCoKoEsegNe4yhjRWNjrdRMN5mSt_xNlhbF1QLwWauIBPb6AuCEAkRufBAbY_hWEoALuSRald41YK6aAGxoQ-6zh1e7YAKRFiChGzix2ET8jlJWCcTMOZCEd1O5GoXZQwR_6pVlL2lSK1GtB2YiMOFYPYhr1pFbYPiG3LDuYoPZQE4dOELokxEb_UgysRu_KU98vpERJMfuQEDGhcCj4LB6zEyQxJc5kN9gdmNR1kDDkkm0ONu4HqQt3fh7RtCDhBAncWAGYK67AlztBnWVwJvFkaMeULqJXy9XthQCKiDA4sCSMzBMt4eeL0J7WKT3vVBXdkMGgPAlQPA8QaZGIN5DTYyBMryhHZp0nLsDWmwBD4JgFi3D8lbsKMkYLkJeY0VrIUBCV1iNlqAWp4bobrANSO89QqaBoa0ndCGyiH5DKoK1wglolBCOtYBx-pbxFwDKCkiRyMwPtAOOsMxqwEui9AXuYDY4PlX1MORYMemwCZ70dc9wAMdV0MGYwYAxYl4JjaQDwqANf0hpTq-UTdY9kGaLUcdSQTXEpBt2rDhf1hBBEouMPdAGnR4B2TBBREs6EAFEWJ6Gm8VgnKoC0w_EfaBiyNEwYVYdwAJFaQEh9ashhWQsGWgIDb4fCi8u71goQLqmsBCEnkkF9K-BCdFeJEObUeD4xl1vhdH6sA5_Ia0AweW3FBXgiMvuEJd6omz-0v1sTe0rIK2eREWaKCkiH3hEaiOgtXpkPPucEzDg0shpGWqsFEOSMcCW2qDpDeQNnztHFz1A7gsgiUoUDRDFkhAT4XAswwOuaFI_CDcLoR5UG_B5lGRNjHB1zZDsgoseWLsD8OVqFHOcoMNyiOKG-TlhYhMjRyAyAP5kDoDx1AVuCCCLUWCHVmJqIPQthuj5hPkRhHMsdPA3sLXBUYbWEScdIWUDkHxCB8DQd1ngbwGF5JoiJiHhDe34bGFZwgT92IaHG0vcBEEm2IALXGBTCpAwxBuE3BOC23AGSkFwgs7ImYAYGuzMI58hVsF2uoHy8aQkzBh5TgosSOGLvAWQTQYgUNaSojYYos8AgcKM_TOGSJ24G0YaALcjX8CEmcXpnE1cmcCPA4BHnuBzzghz0agLmfFNw2JbaIXMbcF2_EMIdE7FqCTwmBxtBMsA0kq2AshxNQoor2BtKUQengXYpARpAd6jgO8zoW7Dtqkwl4IIRc1sCyIvKIPeTgT1nmBqQMVJ7B5Vbyr0cCFEKypDj2sG1YjIWaooSf9QSdxYSUGbJIB1DaEtazxrl5BOVCyF4hhZyggVl7Azj2DBCNorBM57c4D2wAJFrxn8YCnAZBHTWEmIO_YhYxUgWorxEoI5MwKaxBBTqfAkShQFt-uRUp-yPtMIUUFJAzRTvoDbf6E68F7dC7q8BvGlBI0_YGzFSQVIpbYQa1C6sxDshi4HsQ3CAcdQBodhKNgEM6MvoNwsB4bqIkHTSxorWTgKhToCl1oAkFJ9bC0DC4MsNdSiHIeqR2CunITuXONOuYBX5SEueocR7MWecMpuF7AnJiAZGRoloavk4CtWAC3e9AG_fD2emE9edDuK1hXEdJugGUlUK6FtDVgmQymDtQ7gWXS9UgVDfZCHlYugQ8gwjW8iFiwRc7CJkQ5D3MWxkZkuE2gBAA51BXW4EU-tgxW4OPtX4MLeZxnlCD3hZAn0-Hr7GGpAzQkCTMFMmWOYy8O-ooTgukQ5jOkkhA0YoM6aopn3RvKYSWwJgqkPQxLA6B0g3r2H6y0R14GAllSjXfsDZYQkY-GwzzjDfUcCOR2A8xT4LYXliRPy4E32GAv6HRw1MFlWDCBFuxBqntYRw7LlC9kFwOuih5UCsFHW5FPr0JN16AOAKT1B-tewTpeoHQB27UNWVmAb-AN-bww2IAaeKIYuRQiwk_Ie8qxFkEojRfEsDlyigb1_SDrKGA2IfInkR018BYL9MFJjNADD4Ni3YsADnHYEAuukysQ5Q_MT6DsAWsGog5bgrqEkI4IbF0Y8k4j1NVJ-BqZSFtA4NmVluUP8npBWGpETYHw0-7hYQhLF6B9_iiNWlxhCG5qwqZsQGeGwMIQdSQR1PaHDMSg9wqQT3jCu4oGUvjARr5BhQ_K0CpKdKGUc0inhKOfvIDlSBNI4UP9tW7IdRbqUZuwDu0ceHyiD7aBK2FEW4HwhlNYdO-BRg7mYiNYwwRhGWwAFGnQGqgakfywFz5oh6fBz4ZAG4KArE1HeAH1qBHgClm4DN79kuCGEPK4NaRLhu45UBJATEcgV49ETzOBG0Kw41Z7gWzIZAxwaADkP2TLkBshmDcoEDV_Ai6IYE4EjayCV81gDJAircCADlzADucD7V5HzB6CPIxjjRDKqhNQYECqBVDBjGwTaKwLtjsXZSkauICHdc3xnhgALoJgmRy4OBraT4cWNBiLUxEFDfJ2WIxzQYhd-g-qExE5DGl1G3ysA-ItWKoDDSPCmr3IdxvhKIVgFRlsfBxzyA355BpIQwdmFSgxoU5QY4YgDYfckJMtYvUjSAY0ZAlrj0LyFZbjrlBbstg76ohyCNtoB6LBAOsaQZYNwgbbsM094F1vBC6HkI-ugTU2kQemIA0t6N4hRAcJeXYPtbGNY70RxsZ31GwCCT1I7d0LZsOGi5CnA2D1Od7hIiLaQbABS1DmpLAdhHTCHdoBEMgLB1FH9uDbZ0FJGlExI0p2rMUP1l3LyLs_QakNuqEKnihgvUTQRjbU0xBw2AQufpAXQ8I6Ow1INiF8g-ipII4zBwcF4qY1PCkQefUDeOYe0WBDWAbZwI0yF4ByWwgsk-Hdf4w63oac2CH5EXKsDMRfkEFE9FYG8v5ZXMsH0EaJRkfayBxp07VTAN-KqgBkgG-kiPYByiM4RsgcY2SOCTLHFJljhswxR-ZYIHMskTmGBnCeEbITgByEE4AchBOAHIQTgByEE4AchBOAHIQTgByEE4AchBNAliKcYIzsBCAH4QQgB-EEIAfhBCAH4QQgB-EEIAfhBCAH4QQgB-EEkKUIJ5ggOwHIQTgByEE4AchBOAHIQTgByEE4AchBOAHIQTgByEE4AWQpwgmmyE4AchBOAHIQTgByEE4AchBOAHIQTgByEE4AchBOAHIQTgBZinCCGbITgByEE4AchBOAHIQTgByEE4AchBOAHIQTgByEE4AchBNAlkKcoMwFAA)]
+
+## 分析
+
+```text
+================================================================================
+📊 TMD Song Profile: [ 滿韓鐵道唱歌（完整版・全六〇節） ]
+================================================================================
+⏱  Duration:       17:08 (1028.6s), 960 measures total
+🎼 Key & Tempo:    首調基準 G, != 112.0 BPM, <2/4>
+   - 分析範圍：      由實際發聲的音符與和弦推測調性；播放脈絡另行呈現
+🎤 人聲音域:    D4 (MIDI 62) – E5 (MIDI 76) [跨度: 14 個半音 / 1.2 個八度, 難度: moderate]
+   - 最低音:  D4 in [Part1[L1] #1 @ m.8, 0:07]
+   - 最高音: E5 in [Part1[L1] #1 @ m.10, 0:09]
+   - 適合: soprano, mezzo-soprano, contralto, tenor, baritone, bass
+🏛  結構:      Part1[L1] (17.1s) -> Part1[L2] (17.1s) -> Part1[L3] (17.1s) -> Part1[L4] (17.1s) -> Part1[L5] (17.1s) -> Part1[L6] (17.1s) -> Part1[L7] (17.1s) -> Part1[L8] (17.1s) -> Part1[L9] (17.1s) -> Part1[L10] (17.1s) -> Part2[L1] (17.1s) -> Part2[L2] (17.1s) -> Part2[L3] (17.1s) -> Part2[L4] (17.1s) -> Part2[L5] (17.1s) -> Part2[L6] (17.1s) -> Part2[L7] (17.1s) -> Part2[L8] (17.1s) -> Part2[L9] (17.1s) -> Part2[L10] (17.1s) -> Part3[L1] (17.1s) -> Part3[L2] (17.1s) -> Part3[L3] (17.1s) -> Part3[L4] (17.1s) -> Part3[L5] (17.1s) -> Part3[L6] (17.1s) -> Part3[L7] (17.1s) -> Part3[L8] (17.1s) -> Part3[L9] (17.1s) -> Part3[L10] (17.1s) -> Part4[L1] (17.1s) -> Part4[L2] (17.1s) -> Part4[L3] (17.1s) -> Part4[L4] (17.1s) -> Part4[L5] (17.1s) -> Part4[L6] (17.1s) -> Part4[L7] (17.1s) -> Part4[L8] (17.1s) -> Part4[L9] (17.1s) -> Part4[L10] (17.1s) -> Part5[L1] (17.1s) -> Part5[L2] (17.1s) -> Part5[L3] (17.1s) -> Part5[L4] (17.1s) -> Part5[L5] (17.1s) -> Part5[L6] (17.1s) -> Part5[L7] (17.1s) -> Part5[L8] (17.1s) -> Part5[L9] (17.1s) -> Part5[L10] (17.1s) -> Part6[L1] (17.1s) -> Part6[L2] (17.1s) -> Part6[L3] (17.1s) -> Part6[L4] (17.1s) -> Part6[L5] (17.1s) -> Part6[L6] (17.1s) -> Part6[L7] (17.1s) -> Part6[L8] (17.1s) -> Part6[L9] (17.1s) -> Part6[L10] (17.1s)
+⚡ 編曲密度:        Peak 1 軌道同時演奏
+🗝  調性診斷：       G 大調（純淨自然大調，未偵測到可信轉調）
+   - 風格氣質:    純淨自然大調（陽光明朗、易唱易記，無明顯調外色彩）
+   - 轉調歷程:    全曲維持單一推測調性（未偵測到可信轉調）
+   - 核心骨幹音:  D, B, G, A, E
+   - 調性數值:    G 大調 [相關度: 0.82, 穩定度: Moderate, 自然音純度: 100.0%]
+   - 候選調性 (K-S): G 大調 (0.82), D 大調 (0.77), B 小調 (0.73)
+   - 五度圈歷程:   +1 -> +1 -> +1 -> +1 -> +1 -> +1 -> +1 -> +1 -> +1 -> +1 -> +1 -> +1 -> +1 -> +1 -> +1 -> +1 -> +1 -> +1 -> +1 -> +1 -> +1 -> +1 -> +1 -> +1 -> +1 -> +1 -> +1 -> +1 -> +1 -> +1 -> +1 -> +1 -> +1 -> +1 -> +1 -> +1 -> +1 -> +1 -> +1 -> +1 -> +1 -> +1 -> +1 -> +1 -> +1 -> +1 -> +1 -> +1 -> +1 -> +1 -> +1 -> +1 -> +1 -> +1 -> +1 -> +1 -> +1 -> +1 -> +1 -> +1
+   - 各段落調性細節:
+     • [Part1[L1] #1]: G 大調 (r: 0.82, 自然音純度: 100.0%)
+     • [Part1[L2] #1]: G 大調 (r: 0.82, 自然音純度: 100.0%)
+     • [Part1[L3] #1]: G 大調 (r: 0.82, 自然音純度: 100.0%)
+     • [Part1[L4] #1]: G 大調 (r: 0.82, 自然音純度: 100.0%)
+     • [Part1[L5] #1]: G 大調 (r: 0.82, 自然音純度: 100.0%)
+     • [Part1[L6] #1]: G 大調 (r: 0.82, 自然音純度: 100.0%)
+     • [Part1[L7] #1]: G 大調 (r: 0.82, 自然音純度: 100.0%)
+     • [Part1[L8] #1]: G 大調 (r: 0.82, 自然音純度: 100.0%)
+     • [Part1[L9] #1]: G 大調 (r: 0.82, 自然音純度: 100.0%)
+     • [Part1[L10] #1]: G 大調 (r: 0.82, 自然音純度: 100.0%)
+     • [Part2[L1] #1]: G 大調 (r: 0.82, 自然音純度: 100.0%)
+     • [Part2[L2] #1]: G 大調 (r: 0.82, 自然音純度: 100.0%)
+     • [Part2[L3] #1]: G 大調 (r: 0.82, 自然音純度: 100.0%)
+     • [Part2[L4] #1]: G 大調 (r: 0.82, 自然音純度: 100.0%)
+     • [Part2[L5] #1]: G 大調 (r: 0.82, 自然音純度: 100.0%)
+     • [Part2[L6] #1]: G 大調 (r: 0.82, 自然音純度: 100.0%)
+     • [Part2[L7] #1]: G 大調 (r: 0.82, 自然音純度: 100.0%)
+     • [Part2[L8] #1]: G 大調 (r: 0.82, 自然音純度: 100.0%)
+     • [Part2[L9] #1]: G 大調 (r: 0.82, 自然音純度: 100.0%)
+     • [Part2[L10] #1]: G 大調 (r: 0.82, 自然音純度: 100.0%)
+     • [Part3[L1] #1]: G 大調 (r: 0.82, 自然音純度: 100.0%)
+     • [Part3[L2] #1]: G 大調 (r: 0.82, 自然音純度: 100.0%)
+     • [Part3[L3] #1]: G 大調 (r: 0.82, 自然音純度: 100.0%)
+     • [Part3[L4] #1]: G 大調 (r: 0.82, 自然音純度: 100.0%)
+     • [Part3[L5] #1]: G 大調 (r: 0.82, 自然音純度: 100.0%)
+     • [Part3[L6] #1]: G 大調 (r: 0.82, 自然音純度: 100.0%)
+     • [Part3[L7] #1]: G 大調 (r: 0.82, 自然音純度: 100.0%)
+     • [Part3[L8] #1]: G 大調 (r: 0.82, 自然音純度: 100.0%)
+     • [Part3[L9] #1]: G 大調 (r: 0.82, 自然音純度: 100.0%)
+     • [Part3[L10] #1]: G 大調 (r: 0.82, 自然音純度: 100.0%)
+     • [Part4[L1] #1]: G 大調 (r: 0.82, 自然音純度: 100.0%)
+     • [Part4[L2] #1]: G 大調 (r: 0.82, 自然音純度: 100.0%)
+     • [Part4[L3] #1]: G 大調 (r: 0.82, 自然音純度: 100.0%)
+     • [Part4[L4] #1]: G 大調 (r: 0.82, 自然音純度: 100.0%)
+     • [Part4[L5] #1]: G 大調 (r: 0.82, 自然音純度: 100.0%)
+     • [Part4[L6] #1]: G 大調 (r: 0.82, 自然音純度: 100.0%)
+     • [Part4[L7] #1]: G 大調 (r: 0.82, 自然音純度: 100.0%)
+     • [Part4[L8] #1]: G 大調 (r: 0.82, 自然音純度: 100.0%)
+     • [Part4[L9] #1]: G 大調 (r: 0.82, 自然音純度: 100.0%)
+     • [Part4[L10] #1]: G 大調 (r: 0.82, 自然音純度: 100.0%)
+     • [Part5[L1] #1]: G 大調 (r: 0.82, 自然音純度: 100.0%)
+     • [Part5[L2] #1]: G 大調 (r: 0.82, 自然音純度: 100.0%)
+     • [Part5[L3] #1]: G 大調 (r: 0.82, 自然音純度: 100.0%)
+     • [Part5[L4] #1]: G 大調 (r: 0.82, 自然音純度: 100.0%)
+     • [Part5[L5] #1]: G 大調 (r: 0.82, 自然音純度: 100.0%)
+     • [Part5[L6] #1]: G 大調 (r: 0.82, 自然音純度: 100.0%)
+     • [Part5[L7] #1]: G 大調 (r: 0.82, 自然音純度: 100.0%)
+     • [Part5[L8] #1]: G 大調 (r: 0.82, 自然音純度: 100.0%)
+     • [Part5[L9] #1]: G 大調 (r: 0.82, 自然音純度: 100.0%)
+     • [Part5[L10] #1]: G 大調 (r: 0.82, 自然音純度: 100.0%)
+     • [Part6[L1] #1]: G 大調 (r: 0.82, 自然音純度: 100.0%)
+     • [Part6[L2] #1]: G 大調 (r: 0.82, 自然音純度: 100.0%)
+     • [Part6[L3] #1]: G 大調 (r: 0.82, 自然音純度: 100.0%)
+     • [Part6[L4] #1]: G 大調 (r: 0.82, 自然音純度: 100.0%)
+     • [Part6[L5] #1]: G 大調 (r: 0.82, 自然音純度: 100.0%)
+     • [Part6[L6] #1]: G 大調 (r: 0.82, 自然音純度: 100.0%)
+     • [Part6[L7] #1]: G 大調 (r: 0.82, 自然音純度: 100.0%)
+     • [Part6[L8] #1]: G 大調 (r: 0.82, 自然音純度: 100.0%)
+     • [Part6[L9] #1]: G 大調 (r: 0.82, 自然音純度: 100.0%)
+     • [Part6[L10] #1]: G 大調 (r: 0.82, 自然音純度: 100.0%)
+
+  [ 五度圈游移軌跡 ]
+               C  
+         F           [G ]*
+      Bb               D  
+      Eb               A  
+         Ab           E  
+            Db       B  
+               F# 
+     (* = active key center)
+
+  [ 十二半音累積音高分佈 ]
+     C  : █                          0.9%
+     C# :                            0.0%
+     D  : ████████████████████████  26.8%
+     D# :                            0.0%
+     E  : ██████████                11.6%
+     F  :                            0.0%
+     F# :                            0.0%
+     G  : ██████████████████        20.5%
+     G# :                            0.0%
+     A  : ██████████████            16.1%
+     A# :                            0.0%
+     B  : ██████████████████████    24.1%
+--------------------------------------------------------------------------------
+Assignment 軌道音域：
+  - Piano         : D4 – E5 (14 個半音 / 1.2 個八度, 3120 個音符)
+================================================================================
+```
+
+
+## 原書掃描頁
+
+![滿韓鐵道唱歌（完整版・全六〇節） — 《滿韓鐵道唱歌》 明治三十九年（全一冊） 原書掃描頁 P004.jpg](P004.jpg)
+
+![滿韓鐵道唱歌（完整版・全六〇節） — 《滿韓鐵道唱歌》 明治三十九年（全一冊） 原書掃描頁 P005.jpg](P005.jpg)
+
+![滿韓鐵道唱歌（完整版・全六〇節） — 《滿韓鐵道唱歌》 明治三十九年（全一冊） 原書掃描頁 P006.jpg](P006.jpg)
+
+![滿韓鐵道唱歌（完整版・全六〇節） — 《滿韓鐵道唱歌》 明治三十九年（全一冊） 原書掃描頁 P007.jpg](P007.jpg)
+
+![滿韓鐵道唱歌（完整版・全六〇節） — 《滿韓鐵道唱歌》 明治三十九年（全一冊） 原書掃描頁 P008.jpg](P008.jpg)
+
+![滿韓鐵道唱歌（完整版・全六〇節） — 《滿韓鐵道唱歌》 明治三十九年（全一冊） 原書掃描頁 P009.jpg](P009.jpg)
+
+![滿韓鐵道唱歌（完整版・全六〇節） — 《滿韓鐵道唱歌》 明治三十九年（全一冊） 原書掃描頁 P010.jpg](P010.jpg)
+
+![滿韓鐵道唱歌（完整版・全六〇節） — 《滿韓鐵道唱歌》 明治三十九年（全一冊） 原書掃描頁 P011.jpg](P011.jpg)
+
+![滿韓鐵道唱歌（完整版・全六〇節） — 《滿韓鐵道唱歌》 明治三十九年（全一冊） 原書掃描頁 P012.jpg](P012.jpg)
+
+![滿韓鐵道唱歌（完整版・全六〇節） — 《滿韓鐵道唱歌》 明治三十九年（全一冊） 原書掃描頁 P013.jpg](P013.jpg)
+
+![滿韓鐵道唱歌（完整版・全六〇節） — 《滿韓鐵道唱歌》 明治三十九年（全一冊） 原書掃描頁 P014.jpg](P014.jpg)
+
+![滿韓鐵道唱歌（完整版・全六〇節） — 《滿韓鐵道唱歌》 明治三十九年（全一冊） 原書掃描頁 P015.jpg](P015.jpg)
+
+![滿韓鐵道唱歌（完整版・全六〇節） — 《滿韓鐵道唱歌》 明治三十九年（全一冊） 原書掃描頁 P016.jpg](P016.jpg)
+
+![滿韓鐵道唱歌（完整版・全六〇節） — 《滿韓鐵道唱歌》 明治三十九年（全一冊） 原書掃描頁 P017.jpg](P017.jpg)
+
+![滿韓鐵道唱歌（完整版・全六〇節） — 《滿韓鐵道唱歌》 明治三十九年（全一冊） 原書掃描頁 P018.jpg](P018.jpg)
+
+![滿韓鐵道唱歌（完整版・全六〇節） — 《滿韓鐵道唱歌》 明治三十九年（全一冊） 原書掃描頁 P019.jpg](P019.jpg)
+
+![滿韓鐵道唱歌（完整版・全六〇節） — 《滿韓鐵道唱歌》 明治三十九年（全一冊） 原書掃描頁 P020.jpg](P020.jpg)
+
+![滿韓鐵道唱歌（完整版・全六〇節） — 《滿韓鐵道唱歌》 明治三十九年（全一冊） 原書掃描頁 P021.jpg](P021.jpg)
+
+![滿韓鐵道唱歌（完整版・全六〇節） — 《滿韓鐵道唱歌》 明治三十九年（全一冊） 原書掃描頁 P022.jpg](P022.jpg)
+
+![滿韓鐵道唱歌（完整版・全六〇節） — 《滿韓鐵道唱歌》 明治三十九年（全一冊） 原書掃描頁 P023.jpg](P023.jpg)
+
+![滿韓鐵道唱歌（完整版・全六〇節） — 《滿韓鐵道唱歌》 明治三十九年（全一冊） 原書掃描頁 P024.jpg](P024.jpg)
+
+![滿韓鐵道唱歌（完整版・全六〇節） — 《滿韓鐵道唱歌》 明治三十九年（全一冊） 原書掃描頁 P025.jpg](P025.jpg)
+
+![滿韓鐵道唱歌（完整版・全六〇節） — 《滿韓鐵道唱歌》 明治三十九年（全一冊） 原書掃描頁 P026.jpg](P026.jpg)
+
+![滿韓鐵道唱歌（完整版・全六〇節） — 《滿韓鐵道唱歌》 明治三十九年（全一冊） 原書掃描頁 P027.jpg](P027.jpg)
+
+![滿韓鐵道唱歌（完整版・全六〇節） — 《滿韓鐵道唱歌》 明治三十九年（全一冊） 原書掃描頁 P028.jpg](P028.jpg)
+
+![滿韓鐵道唱歌（完整版・全六〇節） — 《滿韓鐵道唱歌》 明治三十九年（全一冊） 原書掃描頁 P029.jpg](P029.jpg)
+
+![滿韓鐵道唱歌（完整版・全六〇節） — 《滿韓鐵道唱歌》 明治三十九年（全一冊） 原書掃描頁 P030.jpg](P030.jpg)
+
+![滿韓鐵道唱歌（完整版・全六〇節） — 《滿韓鐵道唱歌》 明治三十九年（全一冊） 原書掃描頁 P031.jpg](P031.jpg)
+
+![滿韓鐵道唱歌（完整版・全六〇節） — 《滿韓鐵道唱歌》 明治三十九年（全一冊） 原書掃描頁 P032.jpg](P032.jpg)
+
+![滿韓鐵道唱歌（完整版・全六〇節） — 《滿韓鐵道唱歌》 明治三十九年（全一冊） 原書掃描頁 P033.jpg](P033.jpg)
+
+![滿韓鐵道唱歌（完整版・全六〇節） — 《滿韓鐵道唱歌》 明治三十九年（全一冊） 原書掃描頁 P034.jpg](P034.jpg)
+
+![滿韓鐵道唱歌（完整版・全六〇節） — 《滿韓鐵道唱歌》 明治三十九年（全一冊） 原書掃描頁 P035.jpg](P035.jpg)
+
+![滿韓鐵道唱歌（完整版・全六〇節） — 《滿韓鐵道唱歌》 明治三十九年（全一冊） 原書掃描頁 P036.jpg](P036.jpg)
+
+![滿韓鐵道唱歌（完整版・全六〇節） — 《滿韓鐵道唱歌》 明治三十九年（全一冊） 原書掃描頁 P037.jpg](P037.jpg)
+
+![滿韓鐵道唱歌（完整版・全六〇節） — 《滿韓鐵道唱歌》 明治三十九年（全一冊） 原書掃描頁 P038.jpg](P038.jpg)
+
+

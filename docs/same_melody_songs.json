@@ -1,5 +1,5 @@
 {
-  "total_corpus_songs": 2115,
+  "total_corpus_songs": 2124,
   "same_melody_different_lyrics_group_count": 29,
   "groups": [
     {
@@ -1185,6 +1185,13 @@
               "book_label": "楊金土手抄《唱歌帖》第 3 冊・I（2020.006.0843）",
               "raw_title": "皇太子殿下奉迎の歌",
               "year": 1923
+            },
+            {
+              "rel_dir": "togu_gyokei_1923/01_kotaishi_denka_hogei_no_uta",
+              "md_file": "togu_gyokei_1923/01_kotaishi_denka_hogei_no_uta/index.md",
+              "book_label": "《臺灣教育》〈皇太子殿下臺灣行啓奉迎歌〉",
+              "raw_title": "皇太子殿下奉迎の歌",
+              "year": 9999
             }
           ]
         },

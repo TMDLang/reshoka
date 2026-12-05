@@ -1,6 +1,6 @@
 # 人工校對進度紀錄（Proofreading Checklist）
 
-本頁追蹤全站 **69 冊、2,086 首**歷史曲目之校對進度（目前已校對 **1,995 / 2,086** 首，完成率 **95.6%**；由 `scripts/generate_proofreading.py` 同步 `.tmd` `evidence:scan_verified` 與既有人工紀錄產生）。
+本頁追蹤全站 **75 冊、2,124 首**歷史曲目之校對進度（目前已校對 **2,033 / 2,124** 首，完成率 **95.7%**；由 `scripts/generate_proofreading.py` 同步 `.tmd` `evidence:scan_verified` 與既有人工紀錄產生）。
 
 ## 校對檢核要點
 
@@ -24,7 +24,10 @@
 | 《共益商社唱歌教科書》 | [巻二（教師用）](#kyoeki_shoka_kan_2_854863) | 18 | 18 | 100% |
 | 《共益商社唱歌教科書》 | [巻三（教師用）](#kyoeki_shoka_kan_3_854864) | 19 | 19 | 100% |
 | 《共益商社唱歌教科書》 | [巻四（教師用）](#kyoeki_shoka_kan_4_854865) | 19 | 19 | 100% |
+| 《滿韓鐵道唱歌》 | [明治三十九年（全一冊）](#mankan_tetsudo_shoka) | 2 | 2 | 100% |
 | 《臺灣周遊唱歌》 | [明治四十三年／大正元年（全一冊）](#taiwan_shuyu_shoka) | 2 | 2 | 100% |
+| 《教科統合 中學唱歌》 | [第壹卷（第一學年用）](#kyoka_togo_chugaku_shoka_kan_1_855554) | 14 | 14 | 100% |
+| 《教科統合 中學唱歌》 | [第貳卷（第二學年用）](#kyoka_togo_chugaku_shoka_kan_2_855555) | 15 | 15 | 100% |
 | 《尋常小學唱歌》 | [第一學年用](#jinjo_shogaku_shoka_grade_1_4103) | 20 | 20 | 100% |
 | 《尋常小學唱歌》 | [第二學年用](#jinjo_shogaku_shoka_grade_2_4102) | 19 | 20 | 95% |
 | 《尋常小學唱歌》 | [第三學年用](#jinjo_shogaku_shoka_grade_3_4079) | 17 | 20 | 85% |
@@ -51,6 +54,7 @@
 | 《蕃人ノ音樂》 | [第一集：水社化蕃杵の音と歌謠（張福興採譜）](#banjin_no_ongaku_vol_01_suisha) | 15 | 15 | 100% |
 | 《蕃人ノ音樂》 | [第二集：アミ族蕃謠歌曲](#banjin_no_ongaku_vol_02_ami) | 14 | 14 | 100% |
 | 《蕃人ノ音樂》 | [第三集：パイワン・ブヌン・タイヤル族蕃謠歌曲](#banjin_no_ongaku_vol_03_paiwan_bunun_tayal) | 16 | 16 | 100% |
+| 《臺灣教育》〈皇太子殿下臺灣行啓奉迎歌〉 | [togu_gyokei_1923](#togu_gyokei_1923) | 5 | 5 | 100% |
 | 《大正幼年唱歌》 | [合本（第一～十二集）](#taisho_yonen_shoka_gappon_987580) | 120 | 120 | 100% |
 | 《標準唱歌學習帖》 | [第一學年 兒童用](#hyojun_shoka_gakushucho_grade_1) | 16 | 16 | 100% |
 | 《標準唱歌學習帖》 | [第二學年 兒童用](#hyojun_shoka_gakushucho_grade_2) | 16 | 16 | 100% |
@@ -58,6 +62,7 @@
 | 《標準唱歌學習帖》 | [第四學年 兒童用](#hyojun_shoka_gakushucho_grade_4) | 14 | 14 | 100% |
 | 《標準唱歌學習帖》 | [第五學年 兒童用](#hyojun_shoka_gakushucho_grade_5) | 15 | 15 | 100% |
 | 《標準唱歌學習帖》 | [第六學年 兒童用](#hyojun_shoka_gakushucho_grade_6) | 16 | 16 | 100% |
+| 《臺灣警察協會雜誌》〈臺灣警察歌〉 | [taiwan_keisatsuka](#taiwan_keisatsuka) | 1 | 1 | 100% |
 | 《臺灣の歌》 | [昭和四年（全一冊）](#taiwan_no_uta) | 12 | 12 | 100% |
 | 《臺灣教育》〈臺灣の歌 審査員の作曲發表〉 | [昭和五年（第337號）](#taiwan_no_uta_1930) | 3 | 3 | 100% |
 | 《社會教育》〈新作臺灣青年歌〉 | [taiwan_seinen_ka_1930](#taiwan_seinen_ka_1930) | 1 | 1 | 100% |
@@ -81,11 +86,12 @@
 | 《教育所用 唱歌教材集》 | [昭和十年（全一冊）](#kyoyusho_shoka_1935) | 173 | 206 | 84% |
 | 《台灣蕃族の歌》 | [第一集・ツウオ族（昭和十年）](#taiwan_banzoku_no_uta_1935) | 12 | 12 | 100% |
 | 《臺灣鐵道》〈歌謠調臺灣行腳〉 | [昭和十三年（全三回）](#kayocho_taiwan_angya) | 10 | 10 | 100% |
+| 〈臺北市民歌〉 | [taipei_shiminka](#taipei_shiminka) | 1 | 1 | 100% |
 | 《臺中州下青年團用 青年唱歌集》 | [昭和十四年（全一冊）](#seinen_shokashu_1939) | 89 | 89 | 100% |
 | 《臺北高等學校 歌曲集》 | [昭和十五年（全一冊）](#taihoku_koko_kashu_1940) | 27 | 27 | 100% |
 | 《うたのほん》（唱歌課本） | [下卷（初等科第二學年）](#utanohon_ge_2006.006.0878) | 20 | 20 | 100% |
 | 《校歌》 | [koka](#koka) | 20 | 20 | 100% |
-| **合計** | **全 69 冊** | **1,995** | **2,086** | **95.6%** |
+| **合計** | **全 75 冊** | **2,033** | **2,124** | **95.7%** |
 
 ---
 
@@ -283,12 +289,56 @@
 - [x] **18 亡き友**（`G` / `4/4`）— [單曲頁](kyoeki_shoka/kan_4_854865/18_naki_tomo/index.md) · [主譜 TMD](kyoeki_shoka/kan_4_854865/18_naki_tomo/naki_tomo.tmd) · [伴奏 TMD](kyoeki_shoka/kan_4_854865/18_naki_tomo/naki_tomo_piano.tmd)
 - [x] **19 水鳥**（`E,` / `4/4`）— [單曲頁](kyoeki_shoka/kan_4_854865/19_mizutori/index.md) · [主譜 TMD](kyoeki_shoka/kan_4_854865/19_mizutori/mizutori.tmd) · [伴奏 TMD](kyoeki_shoka/kan_4_854865/19_mizutori/mizutori_piano.tmd)
 
+## 《滿韓鐵道唱歌》
+
+### 明治三十九年初版／十二月六版（金港堂，韓國國立中央圖書館 CNTS-00048003906）（2 / 2 首） {#mankan_tetsudo_shoka}
+
+- [x] **1 滿韓鐵道唱歌**（`G` / `2/4`）— [單曲頁](mankan_tetsudo_shoka/1_mankan_tetsudo_shoka/index.md) · [主譜 TMD](mankan_tetsudo_shoka/1_mankan_tetsudo_shoka/mankan_tetsudo_shoka.tmd) · [伴奏 TMD](mankan_tetsudo_shoka/1_mankan_tetsudo_shoka/mankan_tetsudo_shoka_piano.tmd) — scan_verified
+- [x] **2 滿韓鐵道唱歌（完整版・全六〇節）**（`G` / `2/4`）— [單曲頁](mankan_tetsudo_shoka/2_mankan_tetsudo_shoka_full/index.md) · [主譜 TMD](mankan_tetsudo_shoka/2_mankan_tetsudo_shoka_full/mankan_tetsudo_shoka_full.tmd) · [伴奏 TMD](mankan_tetsudo_shoka/2_mankan_tetsudo_shoka_full/mankan_tetsudo_shoka_full_piano.tmd) — scan_verified
+
 ## 《臺灣周遊唱歌》
 
 ### 明治四十三年初版／大正元年八版（國臺圖 0786 10）（2 / 2 首） {#taiwan_shuyu_shoka}
 
 - [x] **1 臺灣周遊唱歌（簡單版・第一～四節）**（`F` / `2/4`）— [單曲頁](taiwan_shuyu_shoka/1_taiwan_shuyu_shoka/index.md) · [主譜 TMD](taiwan_shuyu_shoka/1_taiwan_shuyu_shoka/taiwan_shuyu_shoka.tmd) · [伴奏 TMD](taiwan_shuyu_shoka/1_taiwan_shuyu_shoka/taiwan_shuyu_shoka_piano.tmd) — scan_verified
 - [x] **2 臺灣周遊唱歌（完整版・全九〇節）**（`F` / `2/4`）— [單曲頁](taiwan_shuyu_shoka/2_taiwan_shuyu_shoka_full/index.md) · [主譜 TMD](taiwan_shuyu_shoka/2_taiwan_shuyu_shoka_full/taiwan_shuyu_shoka_full.tmd) · [伴奏 TMD](taiwan_shuyu_shoka/2_taiwan_shuyu_shoka_full/taiwan_shuyu_shoka_full_piano.tmd) — scan_verified
+
+## 《教科統合 中學唱歌》
+
+### 第壹卷・第一學年用（NDL PID 855554，明治43年／1910）（14 / 14 首） {#kyoka_togo_chugaku_shoka_kan_1_855554}
+
+- [x] **01 學友**（`C` / `4/4`）— [單曲頁](kyoka_togo_chugaku_shoka/kan_1_855554/01_gakuyu/index.md) · [主譜 TMD](kyoka_togo_chugaku_shoka/kan_1_855554/01_gakuyu/gakuyu.tmd) · [伴奏 TMD](kyoka_togo_chugaku_shoka/kan_1_855554/01_gakuyu/gakuyu_piano.tmd) — scan_verified
+- [x] **02 遠足**（`C` / `4/4`）— [單曲頁](kyoka_togo_chugaku_shoka/kan_1_855554/02_ensoku/index.md) · [主譜 TMD](kyoka_togo_chugaku_shoka/kan_1_855554/02_ensoku/ensoku.tmd) · [伴奏 TMD](kyoka_togo_chugaku_shoka/kan_1_855554/02_ensoku/ensoku_piano.tmd) — scan_verified
+- [x] **03 雲雀**（`C` / `3/4`）— [單曲頁](kyoka_togo_chugaku_shoka/kan_1_855554/03_hibari/index.md) · [主譜 TMD](kyoka_togo_chugaku_shoka/kan_1_855554/03_hibari/hibari.tmd) · [伴奏 TMD](kyoka_togo_chugaku_shoka/kan_1_855554/03_hibari/hibari_piano.tmd) — scan_verified
+- [x] **05 我國兵士**（`C` / `2/4`）— [單曲頁](kyoka_togo_chugaku_shoka/kan_1_855554/05_wagakuni_heishi/index.md) · [主譜 TMD](kyoka_togo_chugaku_shoka/kan_1_855554/05_wagakuni_heishi/wagakuni_heishi.tmd) · [伴奏 TMD](kyoka_togo_chugaku_shoka/kan_1_855554/05_wagakuni_heishi/wagakuni_heishi_piano.tmd) — scan_verified
+- [x] **06 漁火**（`C` / `2/4`）— [單曲頁](kyoka_togo_chugaku_shoka/kan_1_855554/06_isaribi/index.md) · [主譜 TMD](kyoka_togo_chugaku_shoka/kan_1_855554/06_isaribi/isaribi.tmd) · [伴奏 TMD](kyoka_togo_chugaku_shoka/kan_1_855554/06_isaribi/isaribi_piano.tmd) — scan_verified
+- [x] **07 兎狩**（`C` / `2/4`）— [單曲頁](kyoka_togo_chugaku_shoka/kan_1_855554/07_usagigari/index.md) · [主譜 TMD](kyoka_togo_chugaku_shoka/kan_1_855554/07_usagigari/usagigari.tmd) · [伴奏 TMD](kyoka_togo_chugaku_shoka/kan_1_855554/07_usagigari/usagigari_piano.tmd) — scan_verified
+- [x] **08 運動會**（`G` / `2/4`）— [單曲頁](kyoka_togo_chugaku_shoka/kan_1_855554/08_undokai/index.md) · [主譜 TMD](kyoka_togo_chugaku_shoka/kan_1_855554/08_undokai/undokai.tmd) · [伴奏 TMD](kyoka_togo_chugaku_shoka/kan_1_855554/08_undokai/undokai_piano.tmd) — scan_verified
+- [x] **09 秋の山路**（`G` / `4/4`）— [單曲頁](kyoka_togo_chugaku_shoka/kan_1_855554/09_aki_no_yamaji/index.md) · [主譜 TMD](kyoka_togo_chugaku_shoka/kan_1_855554/09_aki_no_yamaji/aki_no_yamaji.tmd) · [伴奏 TMD](kyoka_togo_chugaku_shoka/kan_1_855554/09_aki_no_yamaji/aki_no_yamaji_piano.tmd) — scan_verified
+- [x] **10 進軍**（`G` / `4/4`）— [單曲頁](kyoka_togo_chugaku_shoka/kan_1_855554/10_shingun/index.md) · [主譜 TMD](kyoka_togo_chugaku_shoka/kan_1_855554/10_shingun/shingun.tmd) · [伴奏 TMD](kyoka_togo_chugaku_shoka/kan_1_855554/10_shingun/shingun_piano.tmd) — scan_verified
+- [x] **11 鎌倉懷古**（`D` / `4/4`）— [單曲頁](kyoka_togo_chugaku_shoka/kan_1_855554/11_kamakura_kaiko/index.md) · [主譜 TMD](kyoka_togo_chugaku_shoka/kan_1_855554/11_kamakura_kaiko/kamakura_kaiko.tmd) · [伴奏 TMD](kyoka_togo_chugaku_shoka/kan_1_855554/11_kamakura_kaiko/kamakura_kaiko_piano.tmd) — scan_verified
+- [x] **12 樂しき一月**（`D` / `4/4`）— [單曲頁](kyoka_togo_chugaku_shoka/kan_1_855554/12_tanoshiki_ichigatsu/index.md) · [主譜 TMD](kyoka_togo_chugaku_shoka/kan_1_855554/12_tanoshiki_ichigatsu/tanoshiki_ichigatsu.tmd) · [伴奏 TMD](kyoka_togo_chugaku_shoka/kan_1_855554/12_tanoshiki_ichigatsu/tanoshiki_ichigatsu_piano.tmd) — scan_verified
+- [x] **13 雪合戰**（`D` / `4/4`）— [單曲頁](kyoka_togo_chugaku_shoka/kan_1_855554/13_yukigassen/index.md) · [主譜 TMD](kyoka_togo_chugaku_shoka/kan_1_855554/13_yukigassen/yukigassen.tmd) · [伴奏 TMD](kyoka_togo_chugaku_shoka/kan_1_855554/13_yukigassen/yukigassen_piano.tmd) — scan_verified
+- [x] **14 勇氣**（`F` / `3/4`）— [單曲頁](kyoka_togo_chugaku_shoka/kan_1_855554/14_yuki/index.md) · [主譜 TMD](kyoka_togo_chugaku_shoka/kan_1_855554/14_yuki/yuki.tmd) · [伴奏 TMD](kyoka_togo_chugaku_shoka/kan_1_855554/14_yuki/yuki_piano.tmd) — scan_verified
+- [x] **15 祝歌**（`C` / `4/4`）— [單曲頁](kyoka_togo_chugaku_shoka/kan_1_855554/15_shukuka/index.md) · [主譜 TMD](kyoka_togo_chugaku_shoka/kan_1_855554/15_shukuka/shukuka.tmd) · [伴奏 TMD](kyoka_togo_chugaku_shoka/kan_1_855554/15_shukuka/shukuka_piano.tmd) — scan_verified
+
+### 第貳卷・第二學年用（NDL PID 855555，明治43年／1910）（15 / 15 首） {#kyoka_togo_chugaku_shoka_kan_2_855555}
+
+- [x] **01 春の夕べ**（`C` / `4/4`）— [單曲頁](kyoka_togo_chugaku_shoka/kan_2_855555/01_haru_no_yube/index.md) · [主譜 TMD](kyoka_togo_chugaku_shoka/kan_2_855555/01_haru_no_yube/haru_no_yube.tmd) · [伴奏 TMD](kyoka_togo_chugaku_shoka/kan_2_855555/01_haru_no_yube/haru_no_yube_piano.tmd) — scan_verified
+- [x] **02 織田信長**（`F` / `4/4`）— [單曲頁](kyoka_togo_chugaku_shoka/kan_2_855555/02_oda_nobunaga/index.md) · [主譜 TMD](kyoka_togo_chugaku_shoka/kan_2_855555/02_oda_nobunaga/oda_nobunaga.tmd) · [伴奏 TMD](kyoka_togo_chugaku_shoka/kan_2_855555/02_oda_nobunaga/oda_nobunaga_piano.tmd) — scan_verified
+- [x] **03 郵便車**（`G` / `2/4`）— [單曲頁](kyoka_togo_chugaku_shoka/kan_2_855555/03_yubinsha/index.md) · [主譜 TMD](kyoka_togo_chugaku_shoka/kan_2_855555/03_yubinsha/yubinsha.tmd) · [伴奏 TMD](kyoka_togo_chugaku_shoka/kan_2_855555/03_yubinsha/yubinsha_piano.tmd) — scan_verified
+- [x] **04 故鄉**（`G` / `4/4`）— [單曲頁](kyoka_togo_chugaku_shoka/kan_2_855555/04_kokyo/index.md) · [主譜 TMD](kyoka_togo_chugaku_shoka/kan_2_855555/04_kokyo/kokyo.tmd) · [伴奏 TMD](kyoka_togo_chugaku_shoka/kan_2_855555/04_kokyo/kokyo_piano.tmd) — scan_verified
+- [x] **05 夏の興**（`F` / `6/8`）— [單曲頁](kyoka_togo_chugaku_shoka/kan_2_855555/05_natsu_no_kyo/index.md) · [主譜 TMD](kyoka_togo_chugaku_shoka/kan_2_855555/05_natsu_no_kyo/natsu_no_kyo.tmd) · [伴奏 TMD](kyoka_togo_chugaku_shoka/kan_2_855555/05_natsu_no_kyo/natsu_no_kyo_piano.tmd) — scan_verified
+- [x] **06 星の界**（`F` / `4/4`）— [單曲頁](kyoka_togo_chugaku_shoka/kan_2_855555/06_hoshi_no_yo/index.md) · [主譜 TMD](kyoka_togo_chugaku_shoka/kan_2_855555/06_hoshi_no_yo/hoshi_no_yo.tmd) · [伴奏 TMD](kyoka_togo_chugaku_shoka/kan_2_855555/06_hoshi_no_yo/hoshi_no_yo_piano.tmd) — scan_verified
+- [x] **07 豐太閤**（`F` / `4/4`）— [單曲頁](kyoka_togo_chugaku_shoka/kan_2_855555/07_hotaiko/index.md) · [主譜 TMD](kyoka_togo_chugaku_shoka/kan_2_855555/07_hotaiko/hotaiko.tmd) · [伴奏 TMD](kyoka_togo_chugaku_shoka/kan_2_855555/07_hotaiko/hotaiko_piano.tmd) — scan_verified
+- [x] **08 漁村**（`C` / `4/4`）— [單曲頁](kyoka_togo_chugaku_shoka/kan_2_855555/08_gyoson/index.md) · [主譜 TMD](kyoka_togo_chugaku_shoka/kan_2_855555/08_gyoson/gyoson.tmd) · [伴奏 TMD](kyoka_togo_chugaku_shoka/kan_2_855555/08_gyoson/gyoson_piano.tmd) — scan_verified
+- [x] **09 木枯**（`B,` / `4/4`）— [單曲頁](kyoka_togo_chugaku_shoka/kan_2_855555/09_kogarashi/index.md) · [主譜 TMD](kyoka_togo_chugaku_shoka/kan_2_855555/09_kogarashi/kogarashi.tmd) · [伴奏 TMD](kyoka_togo_chugaku_shoka/kan_2_855555/09_kogarashi/kogarashi_piano.tmd) — scan_verified
+- [x] **10 野營の月**（`F` / `4/4`）— [單曲頁](kyoka_togo_chugaku_shoka/kan_2_855555/10_yaei_no_tsuki/index.md) · [主譜 TMD](kyoka_togo_chugaku_shoka/kan_2_855555/10_yaei_no_tsuki/yaei_no_tsuki.tmd) · [伴奏 TMD](kyoka_togo_chugaku_shoka/kan_2_855555/10_yaei_no_tsuki/yaei_no_tsuki_piano.tmd) — scan_verified
+- [x] **11 海國男兒**（`B,` / `4/4`）— [單曲頁](kyoka_togo_chugaku_shoka/kan_2_855555/11_kaikoku_danji/index.md) · [主譜 TMD](kyoka_togo_chugaku_shoka/kan_2_855555/11_kaikoku_danji/kaikoku_danji.tmd) · [伴奏 TMD](kyoka_togo_chugaku_shoka/kan_2_855555/11_kaikoku_danji/kaikoku_danji_piano.tmd) — scan_verified
+- [x] **12 友情**（`B,` / `6/8`）— [單曲頁](kyoka_togo_chugaku_shoka/kan_2_855555/12_yujo/index.md) · [主譜 TMD](kyoka_togo_chugaku_shoka/kan_2_855555/12_yujo/yujo.tmd) · [伴奏 TMD](kyoka_togo_chugaku_shoka/kan_2_855555/12_yujo/yujo_piano.tmd) — scan_verified
+- [x] **13 日本男兒**（`G` / `4/4`）— [單曲頁](kyoka_togo_chugaku_shoka/kan_2_855555/13_nihon_danji/index.md) · [主譜 TMD](kyoka_togo_chugaku_shoka/kan_2_855555/13_nihon_danji/nihon_danji.tmd) · [伴奏 TMD](kyoka_togo_chugaku_shoka/kan_2_855555/13_nihon_danji/nihon_danji_piano.tmd) — scan_verified
+- [x] **14 寒月**（`D` / `4/4`）— [單曲頁](kyoka_togo_chugaku_shoka/kan_2_855555/14_kangetsu/index.md) · [主譜 TMD](kyoka_togo_chugaku_shoka/kan_2_855555/14_kangetsu/kangetsu.tmd) · [伴奏 TMD](kyoka_togo_chugaku_shoka/kan_2_855555/14_kangetsu/kangetsu_piano.tmd) — scan_verified
+- [x] **15 初春**（`D` / `4/4`）— [單曲頁](kyoka_togo_chugaku_shoka/kan_2_855555/15_hatsuharu/index.md) · [主譜 TMD](kyoka_togo_chugaku_shoka/kan_2_855555/15_hatsuharu/hatsuharu.tmd) · [伴奏 TMD](kyoka_togo_chugaku_shoka/kan_2_855555/15_hatsuharu/hatsuharu_piano.tmd) — scan_verified
 
 ## 《尋常小學唱歌》
 
@@ -1077,6 +1127,16 @@
 - [x] **15 悲しみの歌（卓溪社）**（`D` / `2/4`）— [單曲頁](banjin_no_ongaku/vol_03_paiwan_bunun_tayal/15_kanashimi_no_uta/index.md) · [主譜 TMD](banjin_no_ongaku/vol_03_paiwan_bunun_tayal/15_kanashimi_no_uta/kanashimi_no_uta.tmd) — scan_verified
 - [x] **16 耕作、酒宴の歌（太魯閣蕃）**（`F` / `2/4`）— [單曲頁](banjin_no_ongaku/vol_03_paiwan_bunun_tayal/16_kosaku_shuen_no_uta/index.md) · [主譜 TMD](banjin_no_ongaku/vol_03_paiwan_bunun_tayal/16_kosaku_shuen_no_uta/kosaku_shuen_no_uta.tmd) — scan_verified
 
+## 《臺灣教育》〈皇太子殿下臺灣行啓奉迎歌〉
+
+### 《臺灣教育》第252號・大正十二年版（國臺圖 0705_6）（5 / 5 首） {#togu_gyokei_1923}
+
+- [x] **01 皇太子殿下奉迎の歌**（`G` / `2/4`）— [單曲頁](togu_gyokei_1923/01_kotaishi_denka_hogei_no_uta/index.md) · [主譜 TMD](togu_gyokei_1923/01_kotaishi_denka_hogei_no_uta/kotaishi_denka_hogei_no_uta.tmd) · [伴奏 TMD](togu_gyokei_1923/01_kotaishi_denka_hogei_no_uta/kotaishi_denka_hogei_no_uta_piano.tmd) — scan_verified
+- [x] **02 皇太子殿下奉迎歌（臺南第一公學校）**（`C` / `4/4`）— [單曲頁](togu_gyokei_1923/02_tainan_daiichi_hogei_ka/index.md) · [主譜 TMD](togu_gyokei_1923/02_tainan_daiichi_hogei_ka/tainan_daiichi_hogei_ka.tmd) · [伴奏 TMD](togu_gyokei_1923/02_tainan_daiichi_hogei_ka/tainan_daiichi_hogei_ka_piano.tmd) — scan_verified
+- [x] **03 皇太子殿下奉迎唱歌（臺中第一小學校）**（`D` / `4/4`）— [單曲頁](togu_gyokei_1923/03_taichu_daiichi_hogei_shoka/index.md) · [主譜 TMD](togu_gyokei_1923/03_taichu_daiichi_hogei_shoka/taichu_daiichi_hogei_shoka.tmd) · [伴奏 TMD](togu_gyokei_1923/03_taichu_daiichi_hogei_shoka/taichu_daiichi_hogei_shoka_piano.tmd) — scan_verified
+- [x] **04 皇太子殿下奉迎の歌（附屬小學校）**（`C` / `4/4`）— [單曲頁](togu_gyokei_1923/04_fuzoku_shogakko_hogei_no_uta/index.md) · [主譜 TMD](togu_gyokei_1923/04_fuzoku_shogakko_hogei_no_uta/fuzoku_shogakko_hogei_no_uta.tmd) · [伴奏 TMD](togu_gyokei_1923/04_fuzoku_shogakko_hogei_no_uta/fuzoku_shogakko_hogei_no_uta_piano.tmd) — scan_verified
+- [x] **05 皇太子殿下奉迎の歌（臺北第三高等女學校）**（`C` / `4/4`）— [單曲頁](togu_gyokei_1923/05_taihoku_daisan_jogakko_hogei_no_uta/index.md) · [主譜 TMD](togu_gyokei_1923/05_taihoku_daisan_jogakko_hogei_no_uta/taihoku_daisan_jogakko_hogei_no_uta.tmd) · [伴奏 TMD](togu_gyokei_1923/05_taihoku_daisan_jogakko_hogei_no_uta/taihoku_daisan_jogakko_hogei_no_uta_piano.tmd) — scan_verified
+
 ## 《大正幼年唱歌》
 
 ### 合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580）（120 / 120 首） {#taisho_yonen_shoka_gappon_987580}
@@ -1314,6 +1374,12 @@
 - [x] **14 始政紀念日**（`C` / `4/4`）— [單曲頁](hyojun_shoka_gakushucho/grade_6/14_shisei_kinenbi/index.md) · [主譜 TMD](hyojun_shoka_gakushucho/grade_6/14_shisei_kinenbi/shisei_kinenbi.tmd) · [伴奏 TMD](hyojun_shoka_gakushucho/grade_6/14_shisei_kinenbi/shisei_kinenbi_piano.tmd) — scan_verified
 - [x] **15 一月一日**（`D` / `4/4`）— [單曲頁](hyojun_shoka_gakushucho/grade_6/15_ichigatsu_ichijitsu/index.md) · [主譜 TMD](hyojun_shoka_gakushucho/grade_6/15_ichigatsu_ichijitsu/ichigatsu_ichijitsu.tmd) · [伴奏 TMD](hyojun_shoka_gakushucho/grade_6/15_ichigatsu_ichijitsu/ichigatsu_ichijitsu_piano.tmd) — scan_verified
 - [x] **16 紀元節**（`C` / `4/4`）— [單曲頁](hyojun_shoka_gakushucho/grade_6/16_kigensetsu/index.md) · [主譜 TMD](hyojun_shoka_gakushucho/grade_6/16_kigensetsu/kigensetsu.tmd) · [伴奏 TMD](hyojun_shoka_gakushucho/grade_6/16_kigensetsu/kigensetsu_piano.tmd) — scan_verified
+
+## 《臺灣警察協會雜誌》〈臺灣警察歌〉
+
+### 《臺灣警察協會雜誌》第139號・昭和四年版（國臺圖 0705_28）（1 / 1 首） {#taiwan_keisatsuka}
+
+- [x] **01 臺灣警察歌**（`G` / `4/4`）— [單曲頁](taiwan_keisatsuka/01_taiwan_keisatsuka/index.md) · [主譜 TMD](taiwan_keisatsuka/01_taiwan_keisatsuka/taiwan_keisatsuka.tmd) · [伴奏 TMD](taiwan_keisatsuka/01_taiwan_keisatsuka/taiwan_keisatsuka_piano.tmd) — scan_verified
 
 ## 《臺灣の歌》
 
@@ -2253,6 +2319,12 @@
 - [x] **08 三十一里の旅（東海バスの歌）**（`C` / `4/4`）— [單曲頁](kayocho_taiwan_angya/08_sanjuichiri_no_tabi/index.md) · [主譜 TMD](kayocho_taiwan_angya/08_sanjuichiri_no_tabi/sanjuichiri_no_tabi.tmd) · [伴奏 TMD](kayocho_taiwan_angya/08_sanjuichiri_no_tabi/sanjuichiri_no_tabi_piano.tmd) — scan_verified
 - [x] **09 双溪小唄**（`C` / `4/4`）— [單曲頁](kayocho_taiwan_angya/09_sokei_kouta/index.md) · [主譜 TMD](kayocho_taiwan_angya/09_sokei_kouta/sokei_kouta.tmd) · [伴奏 TMD](kayocho_taiwan_angya/09_sokei_kouta/sokei_kouta_piano.tmd) — scan_verified
 - [x] **10 瑞芳小唄**（`G` / `4/4`）— [單曲頁](kayocho_taiwan_angya/10_zuiho_kouta/index.md) · [主譜 TMD](kayocho_taiwan_angya/10_zuiho_kouta/zuiho_kouta.tmd) · [伴奏 TMD](kayocho_taiwan_angya/10_zuiho_kouta/zuiho_kouta_piano.tmd) — scan_verified
+
+## 〈臺北市民歌〉
+
+### 臺北市役所《臺北市政二十年史》・昭和十五年版（國臺圖 0747_123）（1 / 1 首） {#taipei_shiminka}
+
+- [x] **01 臺北市民歌**（`C` / `4/4`）— [單曲頁](taipei_shiminka/01_taipei_shiminka/index.md) · [主譜 TMD](taipei_shiminka/01_taipei_shiminka/taipei_shiminka.tmd) · [伴奏 TMD](taipei_shiminka/01_taipei_shiminka/taipei_shiminka_piano.tmd) — scan_verified
 
 ## 《臺中州下青年團用 青年唱歌集》
 

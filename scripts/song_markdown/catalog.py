@@ -14,6 +14,7 @@ DUPLICATE_INDEX_MD = DOCS_ROOT / "duplicate_songs.md"
 COLLECTIONS_ORDER: list[tuple[str, str]] = [
     ("izawa_shogaku_shoka", "小學唱歌（伊澤修二編／明治二十五年至二十六年／1892–1893）"),
     ("kyoeki_shoka", "共益商社唱歌教科書（明治三十五年／1902）"),
+    ("mankan_tetsudo_shoka", "滿韓鐵道唱歌（大和田建樹作・天谷秀曲／明治三十九年／1906）"),
     ("taiwan_shuyu_shoka", "臺灣周遊唱歌（明治四十三年／1910）"),
     ("kyoka_togo_chugaku_shoka", "教科統合 中學唱歌（田村虎藏編／明治四十三年／1910）"),
     ("jinjo_shogaku_shoka", "尋常小學唱歌（明治四十四年至大正三年／1911–1914）"),
@@ -22,8 +23,10 @@ COLLECTIONS_ORDER: list[tuple[str, str]] = [
     ("shoka_kyozai_shu_1923", "新編小學校・公學校唱歌教材集（大正十二年／1923）"),
     ("shokacho", "楊金土手抄唱歌帖（大正十二年至昭和二年／1923–1927）"),
     ("banjin_no_ongaku", "蕃人ノ音樂（大正十一年至十四年／1922–1925）"),
+    ("togu_gyokei_1923", "皇太子殿下臺灣行啓奉迎歌（《臺灣教育》大正十二年／1923）"),
     ("taisho_yonen_shoka", "大正幼年唱歌（大正十四年合本／1925）"),
     ("hyojun_shoka_gakushucho", "標準唱歌學習帖（昭和二年／1927）"),
+    ("taiwan_keisatsuka", "臺灣警察歌（《臺灣警察協會雜誌》昭和四年／1929）"),
     ("taiwan_no_uta", "臺灣の歌（昭和四年／1929）"),
     ("taiwan_no_uta_1930", "臺灣の歌 審査員の作曲發表（《臺灣教育》昭和五年／1930）"),
     ("taiwan_seinen_ka_1930", "新作臺灣青年歌（《社會教育》昭和五年／1930）"),
@@ -33,6 +36,7 @@ COLLECTIONS_ORDER: list[tuple[str, str]] = [
     ("kyoyusho_shoka_1935", "教育所用唱歌教材集（昭和十年／1935）"),
     ("taiwan_banzoku_no_uta_1935", "台灣蕃族の歌（竹中重雄著／昭和十年／1935）"),
     ("kayocho_taiwan_angya", "歌謠調臺灣行腳（《臺灣鐵道》昭和十三年／1938）"),
+    ("taipei_shiminka", "臺北市民歌（臺北市役所／1920 制定・1938–1940 刊本）"),
     ("seinen_shokashu_1939", "臺中州下青年團用 青年唱歌集（昭和十四年／1939）"),
     ("taihoku_koko_kashu_1940", "臺北高等學校 歌曲集（昭和十五年／1940）"),
     ("utanohon", "うたのほん（唱歌課本）（昭和十八年／1943）"),
@@ -46,10 +50,14 @@ COLLECTION_TITLES: dict[str, str] = {
     "futsu_gakko_shokasho": "《普通學校唱歌書》",
     "shoka_kyozai_shu_1923": "《新編 小學校・公學校 唱歌教材集》",
     "taiwan_shuyu_shoka": "《臺灣周遊唱歌》",
+    "mankan_tetsudo_shoka": "《滿韓鐵道唱歌》",
     "kyoka_togo_chugaku_shoka": "《教科統合 中學唱歌》",
     "taiwan_no_uta": "《臺灣の歌》",
     "taiwan_no_uta_1930": "《臺灣教育》〈臺灣の歌 審査員の作曲發表〉",
     "taiwan_seinen_ka_1930": "《社會教育》〈新作臺灣青年歌〉",
+    "taiwan_keisatsuka": "《臺灣警察協會雜誌》〈臺灣警察歌〉",
+    "taipei_shiminka": "〈臺北市民歌〉",
+    "togu_gyokei_1923": "《臺灣教育》〈皇太子殿下臺灣行啓奉迎歌〉",
     "kogakko_shoka": "《公學校唱歌》",
     "kyoyusho_shoka_1935": "《教育所用 唱歌教材集》",
     "taiwan_banzoku_no_uta_1935": "《台灣蕃族の歌》",
@@ -80,9 +88,13 @@ VOLUME_TITLES: dict[str, str] = {
     "grade_5_6": "尋常科 第五、六學年（國臺圖 0725-41，pp. 222–335）",
     "koto_1_2": "高等科 第一、二學年（國臺圖 0725-41，pp. 336–423）",
     "taiwan_shuyu_shoka": "明治四十三年初版／大正元年八版（國臺圖 0786 10）",
+    "mankan_tetsudo_shoka": "明治三十九年初版／十二月六版（金港堂，韓國國立中央圖書館 CNTS-00048003906）",
     "taiwan_no_uta": "臺灣教育會御大典記念事業・昭和四年版（國臺圖 0786 8）",
     "taiwan_no_uta_1930": "《臺灣教育》第337號・昭和五年版（國臺圖 0705-6）",
     "taiwan_seinen_ka_1930": "《社會教育》第7號・昭和五年版（國臺圖 0705_93）",
+    "taiwan_keisatsuka": "《臺灣警察協會雜誌》第139號・昭和四年版（國臺圖 0705_28）",
+    "taipei_shiminka": "臺北市役所《臺北市政二十年史》・昭和十五年版（國臺圖 0747_123）",
+    "togu_gyokei_1923": "《臺灣教育》第252號・大正十二年版（國臺圖 0705_6）",
     "kyoyusho_shoka_1935": "昭和十年版・蕃地教育所用（國臺圖 0725 148）",
     "taiwan_banzoku_no_uta_1935": "第一集・ツウオ族（阿里山鄒族）（昭和10年／1935，竹中重雄著，國臺圖 0786-13）",
     "kayocho_taiwan_angya": "西川榮一編・《臺灣鐵道》第309–311號（昭和13年／1938，國臺圖 0705-12）",
@@ -145,6 +157,7 @@ VOLUME_NAV_TITLES: dict[str, str] = {
     "grade_5_6": "尋常科 第五、六學年",
     "koto_1_2": "高等科 第一、二學年",
     "taiwan_shuyu_shoka": "明治四十三年／大正元年（全一冊）",
+    "mankan_tetsudo_shoka": "明治三十九年（全一冊）",
     "taiwan_no_uta": "昭和四年（全一冊）",
     "taiwan_no_uta_1930": "昭和五年（第337號）",
     "kyoyusho_shoka_1935": "昭和十年（全一冊）",
@@ -1075,6 +1088,15 @@ VOLUME_BLOCKQUOTES: dict[tuple[str, str], str] = {
     ("taiwan_seinen_ka_1930", "taiwan_seinen_ka_1930"): (
         "昭和 5 年（1930 年）由臺灣總督府文教局社會課內「恩賜財團 臺灣教化事業獎勵會」懸賞募集並發表於**《社會教育》第 7 號**（昭和 5 年 11 月 1 日，國臺圖索書號 **`0705_93`**，第 8 頁）之初版**〈臺灣青年歌〉**（山口充一作歌、一條愼三郎作曲）。此為 1930 年初版，中段附 4 小節器樂間奏，並非 1934–1935 年北原白秋作詞之同名〈臺灣青年歌〉；昭和 10 年（1935）《教育所用 唱歌教材集》另將本曲改題為〈南の風〉收錄。"
     ),
+    ("taiwan_keisatsuka", "taiwan_keisatsuka"): (
+        "昭和 4 年（1929 年）1 月由臺灣總督府警務局內臺灣警察協會正式制定並發表於**《臺灣警察協會雜誌》第 139 號**（國臺圖索書號 **`0705_28`**，pp. 12–13）之**〈臺灣警察歌〉**（京都帝國大學教授澤村專太郎作歌、臺北第一師範學校一條愼三郎作曲）。全曲為 G 大調四七拔五聲音階、4/4 拍，全 5 段歌詞。"
+    ),
+    ("taipei_shiminka", "taipei_shiminka"): (
+        "大正 9 年（1920 年）7 月配合臺灣「市制」實施公開募集並制定之日治時期臺北市官方市民歌**〈臺北市民歌〉**（山田勇作詞、一條愼三郎作曲；昭和 8 年／1933 年 1 月由帕洛風唱片 Parlophone `E2016` 發行松山時夫演唱版 SP 唱片）。本專案以國立臺灣圖書館典藏**《臺北市政二十年史》**（昭和 15 年／1940 年，索書號 **`0747_123`**，卷頭，五線譜下完整對齊三段歌詞）為轉錄底本，並併錄《昭和十二年度 臺北市社會教育概況》（昭和 13 年／1938 年，索書號 **`0728_49`**）彩色原譜掃描與版本對照。"
+    ),
+    ("togu_gyokei_1923", "togu_gyokei_1923"): (
+        "國立臺灣圖書館典藏財團法人臺灣教育會機關誌**《臺灣教育》第 252 號**（大正 12 年／1923 年 6 月 1 日，索書號 **`0705_6`**，pp. 179–189）刊載之皇太子裕仁臺灣行啓（東宮行啓）奉迎歌特集。收錄各所提燈行列奉唱之**古山榮三郎作歌・一條愼三郎作曲〈皇太子殿下奉迎の歌〉**，以及臺南第一公學校（三屋靜／南能衛）、臺中第一小學校（大木俊九郎／吉田亟雄）、附屬小學校（松井實／赤尾寅吉）、臺北第三高等女學校（赤尾寅吉）共 5 首附五線譜作品；另於考證頁翻刻臺灣總督府高等商業學校無譜歌詞。"
+    ),
     ("banjin_no_ongaku", "vol_01_suisha"): BANJIN_NO_ONGAKU_VOL_01_NOTE,
     ("banjin_no_ongaku", "vol_02_ami"): BANJIN_NO_ONGAKU_VOL_02_NOTE,
     ("banjin_no_ongaku", "vol_03_paiwan_bunun_tayal"): BANJIN_NO_ONGAKU_VOL_03_NOTE,
@@ -1188,6 +1210,24 @@ VOLUME_EXTRA_LINKS: dict[tuple[str, str], list[tuple[str, str]]] = {
             "history.md",
         ),
     ],
+    ("taiwan_keisatsuka", "taiwan_keisatsuka"): [
+        (
+            "- 📜 **[〈臺灣警察歌〉懸賞募集與制定史料考證（含《臺灣警察協會雜誌》第 136、137、139、201 號原刊掃描）](history.md)**",
+            "history.md",
+        ),
+    ],
+    ("taipei_shiminka", "taipei_shiminka"): [
+        (
+            "- 📜 **[《臺北市民歌》史料考證與版本比較（含 1938 彩色版、1940《臺北市政二十年史》版與臺北市徽解說）](history.md)**",
+            "history.md",
+        ),
+    ],
+    ("togu_gyokei_1923", "togu_gyokei_1923"): [
+        (
+            "- 📜 **[《臺灣教育》第252號〈皇太子殿下奉迎歌〉特集考證與無譜歌詞（含年代訂正與高等商業學校奉迎歌）](history.md)**",
+            "history.md",
+        ),
+    ],
     ("kyoyusho_shoka_1935", "kyoyusho_shoka_1935"): [
         _KYOYUSHO_ANALYSIS_LINK,
         _KYOYUSHO_YUGI_LINK,
@@ -1257,11 +1297,15 @@ FLAT_TABLE_FIRST_COL: dict[str, str] = {
     "utanohon": "課次",
     "kyoeki_shoka": "曲次",
     "taiwan_shuyu_shoka": "版本",
+    "mankan_tetsudo_shoka": "編號",
     "shokacho": "原書頁碼",
     "hyojun_shoka_gakushucho": "課次",
     "taihoku_koko_kashu_1940": "曲次",
     "taiwan_no_uta_1930": "曲次",
     "taiwan_seinen_ka_1930": "曲次",
+    "taiwan_keisatsuka": "曲次",
+    "taipei_shiminka": "曲次",
+    "togu_gyokei_1923": "曲次",
     "taiwan_banzoku_no_uta_1935": "曲次",
     "koto_shogaku_shoka": "曲次",
     "koka": "曲次",
@@ -1371,6 +1415,15 @@ FLAT_NUMBER_FORMATTERS: dict[str, Callable[[str, list[str]], str]] = {
         f"第 {int(parts[0])} 曲" if parts[0].isdigit() else parts[0]
     ),
     "taiwan_seinen_ka_1930": lambda _, parts: (
+        f"第 {int(parts[0])} 曲" if parts[0].isdigit() else parts[0]
+    ),
+    "taiwan_keisatsuka": lambda _, parts: (
+        f"第 {int(parts[0])} 曲" if parts[0].isdigit() else parts[0]
+    ),
+    "taipei_shiminka": lambda _, parts: (
+        f"第 {int(parts[0])} 曲" if parts[0].isdigit() else parts[0]
+    ),
+    "togu_gyokei_1923": lambda _, parts: (
         f"第 {int(parts[0])} 曲" if parts[0].isdigit() else parts[0]
     ),
     "taiwan_banzoku_no_uta_1935": lambda _, parts: (

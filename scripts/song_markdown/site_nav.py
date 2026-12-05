@@ -292,6 +292,15 @@ COLLECTION_EXTRA_NAV_ITEMS: dict[str, list[NavItem]] = {
     "taiwan_seinen_ka_1930": [
         ("〈臺灣青年歌募集〉與〈歌曲發表〉史料考證", "taiwan_seinen_ka_1930/history.md"),
     ],
+    "taiwan_keisatsuka": [
+        ("〈臺灣警察歌〉懸賞募集與制定史料考證", "taiwan_keisatsuka/history.md"),
+    ],
+    "taipei_shiminka": [
+        ("《臺北市民歌》史料考證與版本比較", "taipei_shiminka/history.md"),
+    ],
+    "togu_gyokei_1923": [
+        ("《臺灣教育》第252號奉迎歌特集考證與無譜歌詞", "togu_gyokei_1923/history.md"),
+    ],
     "taiwan_no_uta": [
         (
             "《臺灣教育》第 319 號〈臺灣の歌 入選歌〉（1929年2月）",
@@ -483,9 +492,13 @@ def update_site_indexes_and_mkdocs(docs_dir: Path, mkdocs_path: Path) -> None:
         if col_slug in (
             "kogakko_shokashu_1915",
             "taiwan_shuyu_shoka",
+            "mankan_tetsudo_shoka",
             "taiwan_no_uta",
             "taiwan_no_uta_1930",
             "taiwan_seinen_ka_1930",
+            "taiwan_keisatsuka",
+            "taipei_shiminka",
+            "togu_gyokei_1923",
             "kyoyusho_shoka_1935",
             "taiwan_banzoku_no_uta_1935",
             "kayocho_taiwan_angya",

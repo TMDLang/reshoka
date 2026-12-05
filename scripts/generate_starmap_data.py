@@ -320,6 +320,14 @@ GALAXY_CONFIG: dict[str, dict] = {
         "cy": 380,
     },
     # --- Mid Sky: Korean Peninsula ---
+    "mankan_tetsudo_shoka": {
+        "short": "滿韓鐵道唱歌",
+        "year": 1906,
+        "year_label": "1906",
+        "region": "korea",
+        "cx": 860,
+        "cy": 820,
+    },
     "futsu_gakko_shokasho": {
         "short": "普通學校唱歌書（朝鮮）",
         "year": 1920,
@@ -400,6 +408,30 @@ GALAXY_CONFIG: dict[str, dict] = {
         "region": "taiwan",
         "cx": 2490,
         "cy": 1160,
+    },
+    "taiwan_keisatsuka": {
+        "short": "臺灣警察歌",
+        "year": 1929,
+        "year_label": "1929",
+        "region": "taiwan",
+        "cx": 2180,
+        "cy": 1090,
+    },
+    "taipei_shiminka": {
+        "short": "臺北市民歌",
+        "year": 1920,
+        "year_label": "1920（刊本 1938–1940）",
+        "region": "taiwan",
+        "cx": 2920,
+        "cy": 1950,
+    },
+    "togu_gyokei_1923": {
+        "short": "臺灣行啓奉迎歌",
+        "year": 1923,
+        "year_label": "1923",
+        "region": "taiwan",
+        "cx": 1560,
+        "cy": 1110,
     },
     "shintei_jido_shoka": {
         "short": "新定兒童唱歌",
