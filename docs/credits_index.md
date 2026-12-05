@@ -1717,19 +1717,12 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 - **これぞ臺灣**（3 冊收錄）：[《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/5_15_korezo_taiwan/index.md) ／ [《新定兒童唱歌》尋常科第四學年用（2020.006.0847.0004）](shintei_jido_shoka/grade_4_2020.006.0847.0004/2_11_korezo_taiwan/index.md) ／ [《臺灣の歌》（昭和4年／1929，國臺圖 0786 8）](taiwan_no_uta/4_korezo_taiwan/index.md)
 - [南の島](taiwan_no_uta/7_minami_no_shima/index.md)
 
-### 中山晉平（7 首）
+### 中山晋平（19 首，跨冊 23 筆）
 
 - [あの町この町](kyoyusho_shoka_1935/4_14_ano_machi_kono_machi/index.md)
 - [さよなら さよなら](kyoyusho_shoka_1935/2_05_sayonara_sayonara/index.md)
 - [ほたる](kyoyusho_shoka_1935/1_09_hotaru/index.md)
-- [シャボン玉](hyojun_shoka_gakushucho/grade_2/07_shabondama/index.md)
-- [月夜の兎](kyoyusho_shoka_1935/3_23_tsukiyo_no_usagi/index.md)
-- [雀をどり](kyoyusho_shoka_1935/2_20_suzume_odori/index.md)
-- [青年團御大禮奉祝歌](shokacho/vol_01/p186_seinendan_gotairei_hoshukuka/index.md)
-
-### 中山晋平（13 首，跨冊 16 筆）
-
-- **シャボン玉／しやぼん玉／しやぼんだま**（3 冊收錄）：[《標準唱歌學習帖》第三學年 兒童用（昭和2年／1927，國臺圖 0729 47）](hyojun_shoka_gakushucho/grade_3/10_shabondama/index.md) ／ [《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/2_08_shabondama/index.md) ／ [楊金土手抄《唱歌帖》第 7 冊・VII（2020.006.0843）](shokacho/vol_07/p233_shabondama/index.md)
+- **シャボン玉／しやぼん玉／しやぼんだま**（4 冊收錄）：[《標準唱歌學習帖》第三學年 兒童用（昭和2年／1927，國臺圖 0729 47）](hyojun_shoka_gakushucho/grade_3/10_shabondama/index.md) ／ [《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/2_08_shabondama/index.md) ／ [《標準唱歌學習帖》第二學年 兒童用（昭和2年／1927，國臺圖 0729 47）](hyojun_shoka_gakushucho/grade_2/07_shabondama/index.md) ／ [楊金土手抄《唱歌帖》第 7 冊・VII（2020.006.0843）](shokacho/vol_07/p233_shabondama/index.md)
 - [南京玉（琉璃珠／南京玉）](shokacho/vol_07/p238_nankin_dama/index.md)
 - [呼ぶは地平か](seinen_shokashu_1939/75_yobu_wa_chihei_ka/index.md)
 - [圓い小山（顔あそび）](shokacho/vol_01/p142_marui_koyama/index.md)
@@ -1738,10 +1731,13 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 - [新興日本少女の歌](kyoyusho_shoka_1935/7_05_shinko_nihon_shojo_no_uta/index.md)
 - [日の丸の歌](kyoyusho_shoka_1935/5_14_hinomaru_no_uta/index.md)
 - [日章旗の下に](seinen_shokashu_1939/47_nisshoki_no_moto_ni/index.md)
+- [月夜の兎](kyoyusho_shoka_1935/3_23_tsukiyo_no_usagi/index.md)
 - [月夜の畑（月夜的田野）](shokacho/vol_08/p007_tsukiyo_no_hatake/index.md)
 - [機織（手毬唄）](shokacho/vol_01/p143_hataori/index.md)
 - [渡りやんせ](shokacho/vol_01/p139_watariyanse/index.md)
 - **鉾ををさめて**（2 冊收錄）：[鉾ををさめて](kyoyusho_shoka_1935/6_18_hoko_wo_osamete/index.md) ／ [鉾ををさめて](seinen_shokashu_1939/66_hoko_o_osamete/index.md)
+- [雀をどり](kyoyusho_shoka_1935/2_20_suzume_odori/index.md)
+- [青年團御大禮奉祝歌](shokacho/vol_01/p186_seinendan_gotairei_hoshukuka/index.md)
 
 ### 中支派遣軍軍樂隊（1 首）
 
