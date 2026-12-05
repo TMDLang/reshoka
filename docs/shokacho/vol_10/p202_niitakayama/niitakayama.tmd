@@ -6,7 +6,7 @@
 ~ "tag: provenance:manuscript_copy"
 ~ "tag: evidence:editorial"
 ~ "tag: version:source_transcription"
-~ "tag: origin:meiji_textbook"
+~ "tag: origin:western_melody"
 ~ "tag: origin:taiwan_official"
 ~ "tag: orthography:historical_kana"
 ~ "tag: theme:education"
@@ -14,6 +14,8 @@
 != 100
 ?= C
 <3/4>
+~ "詞：藤村作（自他冊反查）"
+~ "曲：ツウィッシッヒ（Alberich Zwyssig，自他冊反查）"
 
 /*
    新高山 (新高山／玉山)

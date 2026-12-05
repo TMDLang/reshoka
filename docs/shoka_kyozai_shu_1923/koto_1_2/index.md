@@ -28,7 +28,7 @@ image: "0_book_info/P344.jpg"
 | (14) | [**陣營の月**](14_jinei_no_tsuki/index.md) | — | `?=F` `<4/4>` `!=88` | P373.jpg, P374.jpg |
 | (15) | [**樂の響（二部）**](15_gaku_no_hibiki/index.md) | — | `?=C` `<2/2>` `!=126` | P375.jpg, P376.jpg |
 | (16) | [**にぎみたま**](16_nigimitama/index.md) | — | `?=G` `<4/4>` `!=104` | P377.jpg, P378.jpg |
-| (17) | [**新高山**](17_niitakayama/index.md) | 詞：加部嚴夫 / 曲：岡野貞一 | `?=C` `<3/4>` `!=100` | P379.jpg, P380.jpg |
+| (17) | [**新高山**](17_niitakayama/index.md) | 詞：藤村作（自他冊反查） / 曲：ツウィッシッヒ（Alberich Zwyssig，自他冊反查） | `?=C` `<3/4>` `!=100` | P379.jpg, P380.jpg |
 | (18) | [**花の曉（二部）**](18_hana_no_akatsuki/index.md) | — | `?=F` `<4/4>` `!=126` | P381.jpg, P382.jpg |
 | (19) | [**乃木大將**](19_nogi_taisho/index.md) | 詞：武島羽衣 / 曲：田中穗積 | `?=B,` `<6/8>` `!=63` | P383.jpg, P384.jpg, P385.jpg, P386.jpg |
 | (20) | [**同窓會（二部）**](20_dosokai/index.md) | 詞：文部省（自他冊反查） / 曲：文部省（自他冊反查） | `?=F` `<4/4>` `!=108` | P387.jpg, P388.jpg |

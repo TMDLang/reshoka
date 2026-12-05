@@ -29,7 +29,7 @@ image: "0_book_info/P188.jpg"
 | P199 | [**遠別離 (遠別離)**](p199_enbetsuri/index.md) | — | `?=A,` `<4/4>` `!=100` | P199.jpg |
 | P200 | [**夜の歸雁（二部） (夜之歸雁（二部合唱）)**](p200_yoru_no_kigan/index.md) | — | `?=G` `<4/4>` `!=116` | P200.jpg |
 | P201 | [**卒業の歌 (畢業之歌)**](p201_sotsugyo_no_uta/index.md) | — | `?=E,` `<4/4>` `!=126` | P201.jpg |
-| P202 | [**新高山 (新高山／玉山)**](p202_niitakayama/index.md) | — | `?=C` `<3/4>` `!=100` | P202.jpg |
+| P202 | [**新高山 (新高山／玉山)**](p202_niitakayama/index.md) | 詞：藤村作（自他冊反查） / 曲：ツウィッシッヒ（Alberich Zwyssig，自他冊反查） | `?=C` `<3/4>` `!=100` | P202.jpg |
 | P203 | [**コロンブス (哥倫布)**](p203_koronbusu/index.md) | — | `?=E,` `<6/8>` `!=104` | P203.jpg |
 | P204 | [**秋の實り。 (秋之豐收)**](p204_aki_no_minori/index.md) | — | `?=C` `<2/4>` `!=80` | P204.jpg |
 | P205 | [**波と磯の石 (波浪與岸邊的石頭)**](p205_nami_to_iso_no_ishi/index.md) | — | `?=B,` `<3/4>` `!=100` | P205.jpg |
