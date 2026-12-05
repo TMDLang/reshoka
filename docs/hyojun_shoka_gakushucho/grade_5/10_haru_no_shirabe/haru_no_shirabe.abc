@@ -7,42 +7,36 @@ K:D
 V:V1 name="Piano1" snm="Pia"
 V:V2 name="Piano2" snm="Pia"
 [V:V1]
-D2 F2 A4 d4 | d12 | C2 D2 E2 F2 G2 A2 | d12 |
-w: ヒ _ リ ハ | ー | ク ー モ ー ノ ー | ハ
-d3 c B4 A4 | G2 F2 E4 D4 | E2 F2 G4 A4 | D12 |
+D2 F2 A4 A4 | A12 | ^G2 A2 B2 A2 G2 A2 | d12 |
+w: ヒ _ バ リ | ハ | ク _ モ _ ノ _ | ヘ
+f2 e2 d4 B4 | A2 A2 F4 D4 | E2 F2 G4 E4 | D12 |
 w: ヲ ガ ハ ハ | シ ラ ブ ル | ネ モ キ ヨ | ク
-A4 ^G2 A2 B4 | B4 ^A2 B2 c4 | d4 F4 G4 | A4 d8 |
-w: コ テ フ ハ | ハ ナ ヨ リ | ハ ナ ニ | マ ヒ
-d3 c B4 A4 | G2 F2 E4 D4 | E2 F2 G4 E4 | D12 ||
+A2 ^G2 A4 A4 | A2 ^G2 A4 B4 | A2 E2 A4 c4 | d12 |
+w: コ テ フ ハ | ハ ナ ヨ リ | ハ ナ ニ マ | ヒ
+f2 e2 d4 B4 | A2 A2 F4 D4 | E2 F2 G4 E4 | D12 ||
 w: ワ レ ラ モ | タ カ ラ ニ | ウ タ ヒ イ | ヅ
-D2 E2 F4 G4 | A2 B2 d4 c4 | B2 A2 G4 E4 | D12 |
+A2 A2 A4 A4 | d2 d2 d4 d4 | e2 d2 c4 B4 | A12 |
 w: ヒ ラ ヒ ラ | ヒ ラ ヒ ラ | ヒ ラ ヒ ラ | ラ
-F2 G2 A4 A4 | B2 c2 d4 d4 | e2 d2 B4 c4 | d12 |
+F2 F2 F4 F4 | A2 A2 A4 A4 | B2 A2 E4 G4 | D12 |
 w: ラ ラ ラ ラ | ラ ラ ラ ラ | ラ ラ ラ ラ | ラ
-F2 G2 A4 A4 | B2 c2 d4 d4 | e2 d2 B4 c4 | D12 |
+D2 D2 D4 D4 | F2 F2 F4 F4 | E2 D2 C4 B,4 | A,12 |
 w: サ ラ サ ラ | サ ラ サ ラ | サ ラ サ ラ | リ
 z12 | z12 | z12 | z12 ||
-D2 F2 A4 d4 | d12 | C2 D2 E2 F2 G2 A2 | d12 |
-w: ヒ _ リ ハ | ー | ク ー モ ー ノ ー | ハ
-d3 c B4 A4 | G2 F2 E4 D4 | E2 F2 G4 A4 | D12 |]
+D2 F2 A4 A4 | A12 | ^G2 A2 B2 A2 G2 A2 | d12 |
+w: ヒ _ バ リ | ハ | ク _ モ _ ノ _ | ヘ
+f2 e2 d4 B4 | A2 A2 F4 D4 | E2 F2 G4 E4 | D12 |]
 w: コ コ ロ モ | ワ カ ヤ グ | ハ ル ノ ノ | ベ
 [V:V2]
-D2 F2 A4 d4 | d12 | C2 D2 E2 F2 G2 A2 | d12 |
-w: ヒ _ リ ハ | ー | ク ー モ ー ノ ー | ハ
-d3 c B4 A4 | G2 F2 E4 D4 | E2 F2 G4 A4 | D12 |
-w: ヲ ガ ハ ハ | シ ラ ブ ル | ネ モ キ ヨ | ク
-A4 ^G2 A2 B4 | B4 ^A2 B2 c4 | d4 F4 G4 | A4 d8 |
-w: コ テ フ ハ | ハ ナ ヨ リ | ハ ナ ニ | マ ヒ
-d3 c B4 A4 | G2 F2 E4 D4 | E2 F2 G4 E4 | D12 ||
-w: ワ レ ラ モ | タ カ ラ ニ | ウ タ ヒ イ | ヅ
+D2 F2 A4 A4 | A12 | ^G2 A2 B2 A2 G2 A2 | d12 |
+f2 e2 d4 B4 | A2 A2 F4 D4 | E2 F2 G4 E4 | D12 |
+A2 ^G2 A4 A4 | A2 ^G2 A4 B4 | A2 E2 A4 c4 | d12 |
+f2 e2 d4 B4 | A2 A2 F4 D4 | E2 F2 G4 E4 | D12 ||
 z12 | z12 | z12 | z12 |
-D2 E2 F4 F4 | G2 A2 B4 B4 | c2 B2 G4 A4 | D12 |
+A2 A2 A4 A4 | d2 d2 d4 d4 | e2 d2 c4 B4 | A12 |
 w: ピ ヨ ピ ヨ | ピ ヨ ピ ヨ | ピ ヨ ピ ヨ | ロ
-D2 E2 F4 G4 | A2 B2 d4 c4 | B2 A2 G4 E4 | D12 |
+F2 F2 F4 F4 | A2 A2 A4 A4 | B2 A2 E4 G4 | D12 |
 w: ヒ ラ ヒ ラ | ヒ ラ ヒ ラ | ヒ ラ ヒ ラ | ラ
-D2 E2 F4 F4 | G2 A2 B4 B4 | c2 B2 G4 A4 | D12 ||
+D2 D2 D4 D4 | F2 F2 F4 F4 | E2 D2 C4 B,4 | A,12 ||
 w: サ ラ サ ラ | サ ラ サ ラ | サ ラ サ ラ | リ
-D2 F2 A4 d4 | d12 | C2 D2 E2 F2 G2 A2 | d12 |
-w: ヒ _ リ ハ | ー | ク ー モ ー ノ ー | ハ
-d3 c B4 A4 | G2 F2 E4 D4 | E2 F2 G4 A4 | D12 |]
-w: コ コ ロ モ | ワ カ ヤ グ | ハ ル ノ ノ | ベ
+D2 F2 A4 A4 | A12 | ^G2 A2 B2 A2 G2 A2 | d12 |
+f2 e2 d4 B4 | A2 A2 F4 D4 | E2 F2 G4 E4 | D12 |]

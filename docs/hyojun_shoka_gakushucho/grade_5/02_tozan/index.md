@@ -4,10 +4,13 @@ song_title: "登山"
 song_id: "hyojun_shoka_gakushucho_grade_5_02_tozan"
 collection: "hyojun_shoka_gakushucho"
 volume: "grade_5"
-description: "〈登山〉收錄於日治時期臺灣《標準唱歌學習帖》（第五學年 兒童用（國臺圖 0729 47）），調號拍號：G 4/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：我等が前に　そばだつ山は、 いかにけはしく　高くとも、…"
-keywords: "登山, 標準唱歌學習帖, 第五學年 兒童用, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD"
+description: "〈登山〉收錄於日治時期臺灣《標準唱歌學習帖》（第五學年 兒童用（國臺圖 0729 47））（詞：安村章一、曲：五十嵐悌三郎），調號拍號：G 4/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：我等が前に　そばだつ山は、 いかにけはしく　高くとも、…"
+keywords: "登山, 標準唱歌學習帖, 第五學年 兒童用, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 安村章一, 五十嵐悌三郎"
 schema_type: "MusicComposition"
 is_part_of: "《標準唱歌學習帖》 第五學年 兒童用（國臺圖 0729 47）"
+credits:
+  - "詞：安村章一"
+  - "曲：五十嵐悌三郎"
 sources:
   - "臺北師範學校附屬小學校內 正榕會編《標準唱歌學習帖 第五學年 兒童用》（昭和二年五月十七日發行，索書號 0729 47）"
 musical_key: "G"
@@ -31,12 +34,14 @@ tmd_source:
 
 - **鋼琴伴奏版**：<br><audio controls src="tozan.mp3"></audio>
 
+- 詞：安村章一
+- 曲：五十嵐悌三郎
 - 臺北師範學校附屬小學校內 正榕會編《標準唱歌學習帖 第五學年 兒童用》（昭和二年五月十七日發行，索書號 0729 47）
 
 ## 說明
 
 原書資訊與歌詞全文（對應 P008.jpg–P009.jpg，原書 pp. 8–9，第五學年第 2 首）：
-調性與拍號：ト長調 4/4 拍子（G 大調 4/4 拍），Allegro
+調性與拍號：ト長調 4/4 拍子（G 大調 4/4 拍，弱起 1 拍），Allegro
 詞曲：安村章一作歌，五十嵐悌三郎作曲（原譜記 T. Igarashi）
 
 
@@ -59,7 +64,7 @@ tmd_source:
 
 備考（P009.jpg）：
 「第五段四小節の最初に三線上の二分音符が落ちてゐます。」
-（原書第五段第 4 小節［即第 19 小節］首兩拍漏印三線上二分音符 B4，依勘誤補上）。
+（原書末行倒數第 2 小節首兩拍漏印三線上二分音符 B4，依勘誤補上）。
 ```
 
 ## ABC
@@ -70,8 +75,8 @@ tmd_source:
 
 ## TMD 檔案連結
 
-- [主旋律 TMD 檔案](tozan.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7PKqMzPKs2LL87Iz06MT0_MLi3OKE3OyFeCqy3LzynNTbVKL0pMSY03RYgX55cWJadaFQMV5-fEl6RWlCTl52ejy8cXJKanWgUYGFjoAglLhHRBUX5Zal5iHtCIgqLMvJLUFLAZCAWpZZkpqSDp4uTEvPiy1KLMtMzUFCR3pRYVgzwAtaekKDGvOLkoswDkK4Sq_KKSjHyg2wsyKq0yMotL8osykxNz4rMT8xIRikoyUoE-zEssKS1KRRfNScxLAbqgAEMC6vGczDSglJaWwvOZu59u3KigpcWlaKtgaGDBZW-r4M5lY6JvYgfS-aJ919Oe6U93rH6-vuXp2h3PFix8ObPl6cY1Tzf0Q7hPW5crPFu7-Nmyqc_mND_fvuJxQ9ezFTOf7Zr2dMrGZ2t7gIqe75_0dMc0hedr1jzZNQXIf7pzi8LT1knPVy99PgWovPv9no5nM9Y-ndTzZFcPUA6o6Nmcjqe9jU92ND-bvvT5zD0vFva839PzfMuiZ7N3vJg5X8HA3MhSwcT8_Z5OJS4ufS0FW2oBLgUFhad980HWbG5_saLrRUc70AsvVs572rri2bR2oEOfbuh91t6pAEoYelkF6Y8aJoOSB4gJdCFEq0JBgZ6CBVDGEuRoJE8D2QpGCi-XTQM6_P2eWSDLXqza_6xhOcia7l6gz4Cij5s7Xk7dDhRXAMaAAlD46doJQHvdFZ4uWY4kCjaixxGYHdKL8sEmrZz3bPYmoAFP13U-mzvx-eoFT3Y0PNk7B-h-oEKQG3obn26d8Kyp58mOzpfNfSApkPoOoKNfrJ3zYsUMhRA9Bc_0xKLE4oxMoPFcIFOBZjxuaASxnnVMfL6283Fjz9PO3seNqx83NDxunPu4ccPjxgWPG5cAU9DjxvVQpY8bWx43doMUNU4EiTZOf9zYD9TwcvUMEKNxxeOmJjRTgVobgHH9bM6a51O2A9PG48Z5j5taHjc0gRQBU-jjpq7HjcteLmh63NgLthrohvWPmxofN01-3LjvceNyhO1Pu9sfN-4HqgZr6wGrBrpn2ovVO562Al0JdHoTxG-7gJKofgNr6QZqeb4N6Kt12H31onsZ3EtArz9uAuokw1ePG7vA5q8DRuzTDe1gw6aCQ2wDFl_BwmA1mq_ADugBR8JCoJ9hfnvaNPNFQzMwdhGpE5bkHjdAE-WzdVufzp4NzMfP1wMNW_dsTsPTDmCMrgamj-fbZz3ZAbRtHShHdrS9nL_5-Rqgp3teTNgLtadpAtiFM4EWPm7oBZkLSUrA9A83HZTeTRQgFrzfs_tpL9CUNQqGlnChvcC88LR1JTA5P9vT_7R3A9xmZGsVnExACXjf3KfdM16sWvJi8RygAqB3oMFIeaaHAgUtfS6ukPyqxDyrgMzEvHyHGoOaapANCjYWWnZgBraiBlys7WgAFlEKGqZQn-nAywdNLBqA9oAMq1Ew1VHQVTAEYl0Fcx0wowZYPuiCsTEQm4BFTMEKjMHyIJkasBwIgkQMIGowTQLb4WNYo_C4eT2Q_7h5DVj6cfNKhcdNIDZIZh5IpHEHWHwPmOyGyDTthaqeAMQNYFYLVM8SqO0Q3fFQ9SDRx02roTJ7YCZBXGEEUtEPVtEDUdHUCbQXxAbKNK4DuwJiP5hsgrqicT9EdSPIzV1gFkgtyDSQayBy-xCuaASJAjMpwhWNIBfVgLME7tjb1UNO7EFiwQgY2kZgNiTu4BEAiRgQywwUOUBRSAxBlCFHIVL0QWLdFDn2mjZCQ2w7EK8H4v3QcAbJgWIW5NMOIF6ECAekGIfF60qoDDgWwHED0dkMFZ8L5m0Gk5D43gw0fwdyDDaC9ILCdzqYDSx5wPEICXmY3BSgWBPCJUixDotbmA6wG8HxA9EJSkEgcVDKAxaAYLEFUPbjxhkEY3FHJzmxCMpjMAjNS-B4AMUCJD4gkQiKY5BaSA4ExzGICY5WcPRBlMGMgQghxSIolcIgLJb6wKEyB5pfViHHEzQ_AeMaLAeOkaa1ULm14Hh83LwQKc5AeRFkZjuSHZDYRo5BkCo0VzSC8xUwP0HyC8id8FzWOB_Mg8kB470JlF4eN7aBZacC8UQg3oAUYyD9ILnlyO4AxzWB-ANWRdQsQyFxCIwIsAgsu4GiBhKnMBF4JKLGHwgiRx8kOraCxR83zwfiNqRIREQjLNvB9MCDoGkbVD0om8IyLYgE8UHisCwJUo1kOzjaEAUkyKQuWLEGlYHIwbIXrFCFFZCQCJgGFYUX3pCs1QhKQiDxZRi213Jx6dopgOvDaB_DWAUExwjMUeYCAA)]
-- [鋼琴伴奏 TMD 檔案](tozan_piano.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7PKqMzPKs2LL87Iz06MT0_MLi3OKE3OyFeCqy3LzynNTbVKL0pMSY03RYgX55cWJadaFQMV5-fEl6RWlCTl52ejy8cXJKanWgUYGFjoAglLhHRBUX5Zal5iHtCI1JTMkvyizMSc-MSiosS89NTc1LwShMrUssyUVJC6xOTk_NyCxLxMVPmy1KJikE8KMhPz8uNxKMovKsnIB_qhIKPSKjc_JbUoL74gIz8vtSQzOT47MS8RobIkA2i_VV5iSWlRKrpobn5pXkliZh66ODQQcjLTgFq0tBSez9z9dOPG93s6nuzZ8nRp__s9nQpaWlyKtgqGBhZc9rYK7lw2JvomdiBTXrTvetoz_emO1c_Xtzxdu-PZgoUvZ7Y83bjm6YZ-CPdp63KFZ2sXP1s29dmc5ufbVzxu6Hq2YuazXdOeTtn4bG0PUNHz_ZOe7pim8HzNmie7pgD5T3duUXjaOun56qXPpwCVdwPd8WzG2qeTep7s6gHKARU9m9PxtLfxyY7mZ9OXPp-558XCnvd7ep5vWfRs9o4XM-crGJgbWSqYmAOdrcTFFZJflZhnFQAK3CAPhxqDmmouBSCwsdCyAzP0tRRs0QHYLTsagOYqaJgqAL3yfH2DjgIoFehlFaRrYtGgpQ82rEbBVEdBV8EQiHUVzHXAjBoFIyAJwsZAbAIWMQUrMAbLg2RqwHIgCBIxgKjBNAlsh49hjcLjpn4g_3FTD1j6cVOnwuNGEBso07gPJNLYASKb94DZq6EycyGqGzcA8QIwawlEpqkFajtEdzxUPUj0cWM3RAZoFtQkiCuM8LtiHVgv2H6IK5pA5oBk9kNtWgkU6wKzQGpJdwX-2NvVQ07sQWLBCBjaRmA2JO7gEQCJGBDLDBQ5QFFIDEGUIUchUvRBYt0UOfYaJ0L9OR2I-4F4PtSHIDlQmILkVgBDpAkRDkhhDQvRTmQZcKhAdC6GmrQXrGoyWAwc30D248YZyDEItw3mkiUIc-FyU8h2CTR94XEJgTzYSU4sgvIYDELzEjgeQLEAiQ9IJILiGKQWkgPBcQxigqMVHH0QZTBjIEJIsTgPyR5YaoWle3BKhabvZVA5SEoGxjU4FUNyYC9Urhcceo-bGpFCCpQLQHLLkeyAhDFyDGJzBdheYH6C2AQpEaC5DGg_iAeTA8Z7UztYpA0sOxWcOkFlBHHuwBt_T2fPpmYZColDYESARWDZDRQ1kDiFicAjETX-QBA5-iDRMRUsDiqWEBEFCipENMISO0wPPAgap0FEwZkDlmlBqkF8kGpYRgCpRrIdHG2IAhKkowtWrJFuOziTQXRAktRCqDjIN6i216JUhz6UVId4I9BQB5KFwPGIxAZGI5g2QxIzgkYUmGOMQxySIkAEtAjGZQFptQLRnoA4G-YJJAdCFCE7CuoFkBxY1ATqSLAUsilYlZNWHuIvBREWm-B2JJiFohgl-JE4YOWYsQUpGYkIfPTCgDYpCOxKkJsgXLwJSxusGLV4AGYRXTsFcC6J9jGMVUBwjMAcZS4A)]
+- [主旋律 TMD 檔案](tozan.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7PKqMzPKs2LL87Iz06MT0_MLi3OKE3OyFeCqy3LzynNTbVKL0pMSY03RYgX55cWJadaFQMV5-fEl6RWlCTl52ejy8cXJKanWgUYGFjoAglLhHRBUX5Zal5iHtCIgqLMvJLUFLAZCAWpZZkpqSDp4uTEvPiy1KLMtMzUFCR3pRYVgzwAtaekKDGvOLkoswDkK4Sq_KKSjHyg2wsyKq0yMotL8osykxNz4rMT8xIRikoyUoE-zEssKS1KRRfNScxLAbqgAEMC6vGczDSglJaWwvOZu59u3KigpcWlaKtgaGDBZW-r4M5lY6JvYgfS-WLlvPd7Zj1d1_ls7sTnqxc82dEANvDZ7E1A4Se7pjztbXy6dcKzpp4nOzpfNveBJV-073raM_3pjtXP17c8Xbvj2YKFL2e2PN245umGfgj3aetyhWdrFz9bNvXZnObn21c8buh6tmLms13Tnk7Z-GxtD1DR8_2Tnu6YpvB8zRqQHWt3PN25ReFp66Tnq5c-nwJU3v1-T8ezGWufTup5sqsHKAdU9GxOB9AtT3Y0P5u-9PnMPS8W9rzf0_N8y6Jns3e8mDlfwcDcyFLBxPz9nk4lLi59LQVbagEuBQWFp33zQdZsbn-xoutFRzvQC8Bge9q64tm0dqBDn27ofdbeqQBKTHpZBemPGiaDkhSICXQhRKtCQYGeggVQxhLkaCRPA9kKRgovl00DOhwY4CDLXqza_6xhOcia7l6gz4Cij5s7Xk7dDhRXAMaaAlD46doJQHvdFZ4uWY4kCrJtz8YXW7crGEK4QBN7HIE5Kr0oH2zwynmQaEWO7Sd75wC9A1SIGdcgKZD6DqAfXqyd82LFDIUQPQXP9MSixOKMTKDxXCBTgWY8bmgEsZ51THy-tvNxY8_Tzt7HjasfNzQ8bpz7uHHD48YFjxuXABPh48b1UKWPG1seN3aDFDVOBIk2Tn_c2A_U8HL1DBCjccXjpiY0U4FaG4BR_2zOmudTtgOTyuPGeY-bWh43NIEUARP546aux43LXi5oetzYC7Ya6Ib1j5saHzdNfty473HjcoTtT7vbHzfuB6oGa-sBqwa6Z9qL1TuetgJdCXR6E8Rvu4CSqH4Da-kGanm-Deirddh99aJ7GdxLQK8_bgLqJMNXjxu7wOavA8bz0w3tYMOmgkNsAxZfwcJgNZqvwA7oAUfCQqCfYX572jTzRUMzMHYRiRWWAh83QNPos3Vbn86eDczWz9cDDVv3bE7D0w5gjK4Gpo_n22c92QG0bR0og3a0vZy_-fkaoKd7XkzYC7WnaQLYhTOBFj5u6AWZC0lKwOzwbM5qYP592jDp2dQdkBwAsQOYD562rgSm3Wd7-p_2boBbg2yHgpMJKLXum_u0e8aLVUteLJ4DVAB0OzTMKM_wUKCgpc_FFZJflZhnFZCZmJfvUKNrWFMNskLBxkLLDszAVs6Ay7QdDUD_KWhAs6O2ginUgzrwUkITi06gjSBTaxQMFHTBEESbxgOJGgilq2AWD2EZggWNwGLGQAhUB1EGFjFVMAGLI9RgM8sc2SywzT6GNQoQOV0w_bh5PVjD4-Y1YLHHzSsVHjeB2I-b50FlZkDVP27uBpFNe6HiE6CiDUDcAmYtgcqAdMJtaIKKNq1GM2cjwlVGaK5q6ofq6YHoaOoEZhUQG5gcITKNe2CmNYFNa9wPFV8JFe2CqgVmNqjMPmQbGmGiIN1gHY0g9wFzMdhV-CN_Vw848s1Ii3NccQmJR12gfA04pmAQFJ8QXYZAEqwLErvAJAJRAWZABUE6gfENUgqUQAQtMMIfN4M8BQqK7UAMivDHTdDgQkQKWBwUOR3gKFyE5BCIBZCkAkkooGQCIqHR1NwNSQEQA-aCyc1QqQY473HTDjAJigdEvEPiDxTy06GhDyzOoI7rhMcN1AONK8DiTZiOA6cYSHqB6AMWmxAZUBUEMhBiACjxAotWqNQCOO9xIyiZAwtnsOMI5P1OcPSTmOVhkY2IWlAsmaFkZWhuhcQ2RAjCMwFrB0cr3CBEfkeKaZhPkeOtDxwFc8DkKjDZBg00kGpIWoBGVNNaqMxacOw-bl4IjjxIln7c3A41ERIdKBkcKUJhSQHJDY1dYJXgYgKcEREZeT6YB5GZDlMCdWDjVCCeCMQbwNEE07ocKgtJsrAcDTYQf9QB6zqyoo6UohkSMRA1kIwNytoQjMjgsAoAKe6atoJFHjfPh8YQJOZA4Q2KO4gcOPfBi9RtyAEAzrMg1aA4hOVlZHFYUQcrPpDiDFqcQopNSEGIWdBCCmBYwTkNJfBhLoIU2CARcN5qXAhVvQzD7louLl07BXD9G-1jGKuA4BiBOcpcAA)]
+- [鋼琴伴奏 TMD 檔案](tozan_piano.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7PKqMzPKs2LL87Iz06MT0_MLi3OKE3OyFeCqy3LzynNTbVKL0pMSY03RYgX55cWJadaFQMV5-fEl6RWlCTl52ejy8cXJKanWgUYGFjoAglLhHRBUX5Zal5iHtCI1JTMkvyizMSc-MSiosS89NTc1LwShMrUssyUVJC6xOTk_NyCxLxMVPmy1KJikE8KMhPz8uNxKMovKsnIB_qhIKPSKjc_JbUoL74gIz8vtSQzOT47MS8RobIkA2i_VV5iSWlRKrpoTmJeSnFyYgGGBDQUcjLTgFJaWgrPZ-5-unHj-z0dT_Zsebq0__2eTgUtLS5FWwVDAwsue1sFdy4bE30TO5ApL1bOe79n1tN1nc_mTny-esGTHQ1gw5_N3gQUfrJrytPexqdbJzxr6nmyo_Nlcx9Y8kX7rqc905_uWP18fcvTtTueLVj4cmbL041rnm7oh3Cfti5XeLZ28bNlU5_NaX6-fcXjhq5nK2Y-2zXt6ZSNz9b2ABU93z_p6Y5pCs_XrAHZsXbH051bFJ62Tnq-eunzKUDl3UC3P5ux9umknie7eoByQEXP5nQA3fJkR_Oz6Uufz9zzYmHP-z09z7csejZ7x4uZ8xUMzI0sFUzMgV5V4uIKya9KzLMKAMVIkIdDja5hTTWXAhDYWGjZgRn6Wgq26ADsmB0NQIMVNJ7u2fhi63YFbQVTBaCnnq9v0FEAJSK9rIJ0TSw6tfTBptYoGCjogiGINo0HEjUQSlfBLB7CMgQLGoHFjIEQqA6iDCxiqmACFkeowWaWObJZYJt9DGsUIHK6YPpxUz9Yw-OmHrDY46ZOhceNIPbjxn0QmcYOqPrHjavB5Fyo-Aao6AIgXgLW2wKVAemE29AIE-1GM2ciwlVGxLtqHdS0PTDTmkDmPm7cDxVfCRXtgqol1VVgm7nwR_6uHnDkm5EW57jiEhKPukD5GnBMwSAoPiG6DIEkWBckdoFJBKICzIAKgnQC4xukFCiBCFpghEOCE-S56VAPPm6cj-F9mJoV4IBvQnIIxAKIKZAoAUUIUjQ1rn7cuBhu0F6w1GSo1AI473HjDDA5D-E4YLxD4g_VcaDUBJIBWTIgjiOQ9zvB0U9ilodFNiJqQbFkhpKVobkVEtsQIQjPBKwdHK1wgxD5HSmmQckaLWgg2QCcYUDZAsReBpUBqYakBWhYNPZCZXrBAfi4qREcPpDM87hxOVJgo2UlpAjF5gawvWAZmFmwjAyxHSIz_XFTO5jRBpWcCi4nQGUNYWeADcQfdU9nzyYr6kgpmiERA1EDydigrA3BiAwOqwCQ4g7oWUga3Q-NIWyFHaQQhBVe05ADAJwtQMECikNYdkESBxdwMNVIdoPiDGoDpNiEFIQk2Q3PspACG5GeFkJVg_yDanctSvXrg1L9miCqX0Rli1R5gqBpfDw4auIVjEDxAiz6kPhAtjGIC6FN0GRxaEa2ElLEI6UALMYCSYg5cK4BilKIJNRyEAVXDVETD0xRaNZCihZ0a0EUyGgko-DeATKQXAVBIAXonkWyBZoLsNmCOwwNIHIQDlQFiKsN5IKSM9B9oCjVtVMAx2q0j2GsAoJjBOYocwEA)]
 
 ## 分析
 
@@ -79,30 +84,30 @@ tmd_source:
 ================================================================================
 📊 TMD Song Profile: [ 登山 ]
 ================================================================================
-⏱  Duration:       1:28 (88.9s), 40 measures total
+⏱  Duration:       1:33 (93.3s), 42 measures total
 🎼 Key & Tempo:    首調基準 G, != 108.0 BPM, <4/4>
    - 分析範圍：      由實際發聲的音符與和弦推測調性；播放脈絡另行呈現
-🎤 人聲音域:    G4 (MIDI 67) – F5 (MIDI 77) [跨度: 10 個半音 / 0.8 個八度, 難度: easy]
-   - 最低音:  G4 in [Tozan[L1] #1 @ m.1, 0:00]
-   - 最高音: F5 in [Tozan[L1] #1 @ m.1, 0:01]
+🎤 人聲音域:    D4 (MIDI 62) – E5 (MIDI 76) [跨度: 14 個半音 / 1.2 個八度, 難度: moderate]
+   - 最低音:  D4 in [Tozan[L1] #1 @ m.1, 0:01]
+   - 最高音: E5 in [Tozan[L1] #1 @ m.12, 0:26]
    - 適合: soprano, mezzo-soprano, contralto, tenor, baritone, bass
-🏛  結構:      Tozan[L1] (44.4s) -> Tozan[L2] (44.4s)
+🏛  結構:      Tozan[L1] (46.7s) -> Tozan[L2] (46.7s)
 ⚡ 編曲密度:        Peak 1 軌道同時演奏
-🗝  調性診斷：       G 大調（流行色彩大調，未偵測到可信轉調）
-   - 風格氣質:    流行大調（略帶和弦色彩音與裝飾副屬和弦）
+🗝  調性診斷：       D 大調（純淨自然大調，未偵測到可信轉調）
+   - 風格氣質:    純淨自然大調（陽光明朗、易唱易記，無明顯調外色彩）
    - 轉調歷程:    全曲維持單一推測調性（未偵測到可信轉調）
-   - 核心骨幹音:  G, B, A, C, C#
-   - 調性數值:    G 大調 [相關度: 0.73, 穩定度: High, 自然音純度: 82.9%]
-   - 候選調性 (K-S): G 大調 (0.73), C 大調 (0.42), E 小調 (0.41)
-   - 五度圈歷程:   +1 -> +1
+   - 核心骨幹音:  D, B, A, G, E
+   - 調性數值:    D 大調 [相關度: 0.86, 穩定度: Moderate, 自然音純度: 96.8%]
+   - 候選調性 (K-S): D 大調 (0.86), G 大調 (0.76), B 小調 (0.67)
+   - 五度圈歷程:   +2 -> +2
    - 各段落調性細節:
-     • [Tozan[L1] #1]: G 大調 (r: 0.73, 自然音純度: 82.9%, 調外音: C#, D#, F)
-     • [Tozan[L2] #1]: G 大調 (r: 0.73, 自然音純度: 82.9%, 調外音: C#, D#, F)
+     • [Tozan[L1] #1]: D 大調 (r: 0.86, 自然音純度: 96.7%, 調外音: C)
+     • [Tozan[L2] #1]: D 大調 (r: 0.86, 自然音純度: 96.8%, 調外音: C)
 
   [ 五度圈游移軌跡 ]
                C  
-         F           [G ]*
-      Bb               D  
+         F            G  
+      Bb              [D ]*
       Eb               A  
          Ab           E  
             Db       B  
@@ -110,21 +115,21 @@ tmd_source:
      (* = active key center)
 
   [ 十二半音累積音高分佈 ]
-     C  : ████████                   9.6%
-     C# : ███████                    8.2%
-     D  : ██████                     6.8%
-     D# : █                          1.4%
-     E  :                            0.0%
-     F  : ██████                     7.5%
-     F# :                            0.0%
-     G  : ████████████████████████  28.1%
+     C  : ██                         3.2%
+     C# :                            0.0%
+     D  : ████████████████████████  37.2%
+     D# :                            0.0%
+     E  : ██████                     9.6%
+     F  :                            0.0%
+     F# : █                          1.3%
+     G  : ██████████                15.4%
      G# :                            0.0%
-     A  : █████████████             15.8%
+     A  : ██████████                16.0%
      A# :                            0.0%
-     B  : ███████████████████       22.6%
+     B  : ███████████               17.3%
 --------------------------------------------------------------------------------
 Assignment 軌道音域：
-  - Piano         : G4 – F5 (10 個半音 / 0.8 個八度, 140 個音符)
+  - Piano         : D4 – E5 (14 個半音 / 1.2 個八度, 146 個音符)
 ================================================================================
 ```
 

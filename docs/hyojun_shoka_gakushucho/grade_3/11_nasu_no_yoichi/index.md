@@ -43,7 +43,7 @@ tmd_source:
 ## 說明
 
 原書資訊與歌詞全文（對應 P026.jpg–P027.jpg，原書 pp. 26–27，第三學年第 11 首）：
-調性與拍號：イ短調（無升降記號）4/4 拍子（A 小調 4/4 拍）
+調性與拍號：ハ長調（無升降記號）4/4 拍子（C 大調 4/4 拍，ヨナ抜き長音階）
 
 
 ## 歌詞
@@ -82,8 +82,8 @@ tmd_source:
 
 ## TMD 檔案連結
 
-- [主旋律 TMD 檔案](nasu_no_yoichi.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7PKqMzPKs2LL87Iz06MT0_MLi3OKE3OyFeCqy3LzynNTbVKL0pMSY03RogX55cWJadaFQMV5-fEl6RWlCTl52ejy8cXJKanWgUYGJnpAglzhHRBUX5Zal5iHtCIgqLMvJLUFLAZCAWpZZkpqSDp4uTEvPiy1KLMtMzUFCR3pRYVgzwAtaekKDGvOLkoswDkK4Sq_KKSjHyg2wsyKq0yMotL8osykxNz4rMT8xIRipLzcwvyi1OLrLLzcxNLikvjs_OLS7NTEQpyKoHagLqtskurSjMSixKB4ZWZnlpUilBSkpEKDCWIFZUYwqlFSCEKdEN6Zp5VSWImMNRBIZ-XCo0AJS4tLYWXTYtfLuh40dH-ZEeDgpYWl6KtgqUZl72tgjOXjYm-iR3InBcr573fM-vFxNlP--Y_bpz-uHHS46ZusA3PZm8Cyjzd0P9s7r4XDVNf7JkCFn7avuvFzKkgmSXLn61d_HTDxKc7tzydsvHZ2h6w_Iv2XU97pj_dsfr5-pana3c8W7Dw5cyWpxvXAA2CcJ-2LlcAany2bOqzOc3Pt6943ND1bMXMZ7umQQwBKnq-f9LTHdMUnq9Z82RHJ5APtEDhaeuk56uXPp8CVN79fk_Hsxlrn07qebKrByj3ZNeUZ3M6nvY2PtnR_Gz60ucz97xY2PN-T8_zLYuezd7xYuZ8BQNzI0sFE_P3ezqVuLj0tRRsqQW4FBQUgAEHsmZz-4sVXcCwBnoBGKZPW1c8m9YOdOjTDb3P2jsVQOlWL6sg_VHDZFDqBTGBLoRoVSgo0FMwMgNKGQGd2IPsbSBbwdBQ4eWyaUC3A8McZN-LVfufNSwH2dTdC_QcUPRx05Ln89cCxYH2PW9Z-LS3_eXM3hcrZoBlO4ExrQBU-nTtBKC0owIwHoAqFaCiQHkukKHAFPK4oRHEetzU9rip83FT1_s9_e_37HncCAzxhmebF72cNvlx47oXHTuBJFTp89X7gZynrR2PG1cBUw1IXWc7UOT5rJbHTR2PG5pAil42Lnjc2P-4cT1YUc_jxmVAdU9bt0HVNa4F2da4FaYaKcmC9ACV7pn8fP4ioOqXjTuedQItaYI4eFcPkoMb56M5-MnO6UARYFp93Djz5bI1CDcDffK4cfWzreseN24GpXeYWx43bgLqfDazCeFymNs2PV0HDOJGiMuhHgHllOlAN4KcBlH9bOsyoMEv5wODpBei9OXi2UBLgGkR7H-gI4H-74K7f0cnzP1AmzEC_OmSqcCkDDTwRcc8sNOABkKsAbl_3ZMdXY8bd0DjBhTm619M2Pu4cQk4FiCOB3oDaG1T04tljY-bJoGM3NDytKMd5ITG1Y8bJ4IZq0gN9qezZ0OdDTQOM9ifTtz8bNpOoK3Ppm4FkjDT5_WCnABUDULQ0AHFOSggNyDEIQa_nAny2LOt20FGAp0KUroS5B1QFAA1g-xEuBzmzhVAr7_YBfQYMKIbwMEDNLv3xdq9UHWU53UoUNDS5-LySywu9cuPzM9Mzsi0CshMzMt3qDGoqQZZpGBjoWUHZmAraCCFWgMwUShomIDy4vP1DTrw0kETiwagdSDDahTMFHSB0BxMGwDpGgXDODhXV8EYCGuA2ASIjRQMgSJGQAwSAWmDQJC6GrBxPoY1Co-bl4FFHzevBOJVQFY8WAwkAxF53NwBFgWp6QLi-WC5eUDcB8RTgbgXzAbJ7wHbBuHBIEgn1D4joFxTG8S-xvlAdhfEPqAYUAYqAoxGmH2N68AiILkFQDwTiNuAeB-x9hmDdG6C2NfUibAPKAZyCUQEyT6gO0A2QHSBbQfbtwMoA1JD0D4TkM4WTP8BxbD7bz8Qd8PkwBgYlmD_9ROwD3_i2tVDeeIC2QxNXKZIQuYIQV2wMEgIZ-pq2goNfVA6AvkC7Hqw-OOmtdAUtRrqU5gcUG3TMiAGhj84jc0DhwUoFYLCAhR6ONJWIyj9QsO1uRthIjgWu4F4MxBPR7WtcS40pkExvgJqD8hteG0DpawmkEqQbf1AdYuQTATZBPJDI1AcaCpOvwH1Afkgv4HSDMi21dhtA6crUIqApmOgqQjbkFMO0GQUvwFDGeSSxg1wdSD39kJtA6kkJVXt6CQnVQGTC8gCozgFYxALzAWlGTNwugGlFxAEpT5zYJoyBqcpkAwsPWIvtaBhDwrfpvVgFih8QDKgFLUGiEHlDMhXENMfN-2FpyaQblCpBSn1ILqmYg95cKoCpQVoyINLE0iqhpZK4FhGs6txPTTcgWkNnN4mge2CpeAl2O0Cl1aw0mMJ0OQmsF2gNAFJ27AUhWpXCyTuwSULMCc1bQTbBUpXkNDAmaLApRM0_YLLJFDKhJgJKpdAeQGWh2B2AWsEYKoHuwNs534CduFNT8BmBDnpCVKXgWo4UKoA1XeglAMroCAuBRZS6vAkBmQSSk3QkGjaCS-lQDkfFEbAeGgGhToodSGFBLCGBNWEoLgEp6qm3eCQ2AyRbdr-uHkp9oAHJyhoFQjOypAghlVJwMQJCliMBAWMDFDhBa6gQMUGKKIgzkZEJPYEBSsSgZUnzGvAKIQlnIWYXgPbAUwATUB5TK8B27xNrditA6cpWO0OKoFB6RzkNUhIgkpFkCisFoB5DSoOzi8gr88GWwcq80G6ejDsquXi0rVTQG58RfsYxipgiBlhETPGImYCFlPmAgA)]
-- [鋼琴伴奏 TMD 檔案](nasu_no_yoichi_piano.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7PKqMzPKs2LL87Iz06MT0_MLi3OKE3OyFeCqy3LzynNTbVKL0pMSY03RogX55cWJadaFQMV5-fEl6RWlCTl52ejy8cXJKanWgUYGJnpAglzhHRBUX5Zal5iHtCI1JTMkvyizMSc-MSiosS89NTc1LwShMrUssyUVJC6xOTk_NyCxLxMVPmy1KJikE8KMhPz8uNxKMovKsnIB_qhIKPSKjc_JbUoL74gIz8vtSQzOT47MS8RoRKkPb84tcgqOz83saS4ND47v7g0OxWhIKeyKDM5s7jEKru0qjQjsSgRGHiZ6alFpQglJRlAP1hlABXlF1ViCKcWIQUv0OPpmXlWJYmZwCgARUNeKjQ2lLi0tBReNi1-uaDjRUf7kx0N7_d0PNmz5enS_vd7OhW0tLgUbRUszbjsbRWcuWxM9E3sQGa-WDnv_Z5ZLybOfto3_3Hj9MeNkx43dYNtezZ7E1Dm6Yb-Z3P3vWiY-mLPFLDw0_ZdL2ZOBcksWf5s7eKnGyY-3bnl6ZSNz9b2gOVftO962jP96Y7Vz9e3PF2749mChS9ntjzduAZoEIT7tHW5AlDjs2VTn81pfr59xeOGrmcrZj7bNQ1iCFDR8_2Tnu6YpvB8zZonOzqBfKAFCk9bJz1fvfT5FKDybqC_ns1Y-3RSz5NdPUC5J7umPJvT8bS38cmO5mfTlz6fuefFwp73e3qeb1n0bPaOFzPnKxiYG1kqmJgDg0GJi8svsbjULz8yPzM5I9MqAJQGgjwcagxqqrkUgMDGQssOzNDXUrBFBxAnNQCNV9AwUQD66Pn6Bh0FUGLVyypI18SiQUsfbFiNgpmCLhCag2kDIF2jYBgH5-oqGANhDRCbALGRgiFQxAiIQSIgbRAIUlcDNs7HsEbhcVMbWPRxUycQdwFZ8WAxkAxE5HHjCrAoUE3jKiDeD5Jr3AfE64B4KxCvBbOB8s17wLZBeDAI0gm1zwjJvsb56PZBRZDtA9oAFAHJLQDimUDcBrebCPuMQXKbMP0HFMPqP6A7QDZAdEH8BxLpAGMi7DMBybVg-g8oht1_-4G4GyYHxr0Q_zX1E7APf-La1UN54gLZDE1cpkhC5ghBXbAwSAhn6mqcCg0NkL9BvgC7HiwO8SswRTV1Q30KkwOpBYV7HzQO9oFNAIUaKNZAMYEjbQFNg9gGCtfVSCaCTAPa0rgZiKej2TYXagsoxldA7QG5Da9toJQFlXvc2A9kNyGZCLIJ5K9GiF9w-Q0YxyA-yIQlUNu6sdsGTlegFAFNx2BdMBORU84yNNtAuROUZzfA1SH5DaySlFS1o5OcVAVMLiALjOIUjEEsMBeUZszA6QaUXkAQlPrMgWnKGJymQDKw9Ig9XYFiCZauwHkFnGMgaeBxUw84LCC-gpiOiGdQ6QGK57XQ0ISlENypCqQSFvKg3A1J1dBSCRzL6Hath4Y7MK2BMagMQqRgSAmBvbSClR5LoGkKlJoQ_oKkKFS7WiBxDy5ZVgPxRLBbQaoQOQJrigKrgaZfaKoHhQJIFyj_gMIIlodgdq0Ep3qIO0DpDZye8NiFNz09nT2bnPQEqctANRwoVYDqO1DKgRVQEJcCCyl1eBIDMgmlJli5AaphIKUUyJ-w0F0ITV1IIQGuKYChBIxLSKqaDQ6JydCQmP64qRV7wIMTFFKVCw1iaJUELqAgGRk14EGRAZQDWwuKLpAJEGcjIhJ7gqKf18BpCla7QwyAeG0FtGyDpCtYLQDzGkwclF9AXt8N1g8q80G6ejDsqsXW9vJBbnuZINpeiJYWopaLRyAYzxiMgGkrXsEkHthuMoKwIcgA6kGocZC6FdM4oDJUDqgxBqo5ISxjdHMgpSlS5QuBSKpBBpkDnQBJ5EhGIxkDzUSI3AFzNdg_GO7BYhYwPHXtFJCDNNrHMFYBQ8wIi5gxFjETsJgyFwA)]
+- [主旋律 TMD 檔案](nasu_no_yoichi.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7PKqMzPKs2LL87Iz06MT0_MLi3OKE3OyFeCqy3LzynNTbVKL0pMSY03RogX55cWJadaFQMV5-fEl6RWlCTl52ejy8cXJKanWgUYGJnpAglzhHRBUX5Zal5iHtCIgqLMvJLUFLAZCAWpZZkpqSDp4uTEvPiy1KLMtMzUFCR3pRYVgzwAtaekKDGvOLkoswDkK4Sq_KKSjHyg2wsyKq0yMotL8osykxNz4rMT8xIRipLzcwvyi1OLrLLzcxNLikvjs_OLS7NTEQpyKoHagLqtskurSjMSixKB4ZWZnlpUilBSkpEKDCWIFZUYwqlFSCEKdEN6Zp5VSWImMNRBIZ-XCo0AJS4tLYWXTYtfLuh40dH-ZEeDgpYWl6KtgqUZl72tgjOXjYm-iR3InBcr573fM-vFxNlP--Y_bpz-uHHS46ZusA3PZm8Cyjzd0P9s7r4XDVNf7JkCFn7avuvFzKkgmSXLn61d_HTDxKc7tzydsvHZ2h6w_Iv2XU97pj_dsfr5-pana3c8W7Dw5cyWpxvXAA2CcJ-2LlcAany2bOqzOc3Pt6943ND1bMXMZ7umQQwBKnq-f9LTHdMUnq9Z82RHJ5APtEDhaeuk56uXPp8CVN79fk_Hsxlrn07qebKrByj3ZNeUZ3M6nvY2PtnR_Gz60ucz97xY2PN-T8_zLYuezd7xYuZ8BQNzI0sFE_P3ezqVuLj0tRRsqQW4FBQUgAEHsmZz-4sVXcCwBnoBGKZPW1c8m9YOdOjTDb3P2jsVQOlWL6sg_VHDZFDqBTGBLoRoVSgo0FMwMgNKGQGd2IPsbSBbwdBQ4eWyaUC3A8McZN-LVfufNSwH2dTdC_QcUPRxc__LqduB4kD7nrcsfNrb_nJm74sVM8CyncCYVgAqfbp2AlDaWQEYbUCVClBRoH2Pm1c8bu561jXncWMv0JiX8ze_nNUH1McFsgyYch43NIJYj5vaHjd1Pm7qer-n__2ePY8bgTHR8GzzopfTJj9uXPeiYyeQhCp9vno_kPO0teNx4ypgagKp62wHijyf1fK4qeNxQxNI0cvGBY8b-x83rgcr6nncuAyo7mnrNqi6xrUg2xq3wlQjJWWQHqDSPZOfz18EVP2yccezTqAlTRAH7-pBcnDjfDQHP9k5HSgCTMOPG2e-XLYG4WagTx43rn62dd3jxs2gfABzy-PGTUCdz2Y2IVwOc9ump-tmPW5qhLgc6hFQDpoOdCPIaRDVz7YuAxr8cj4wSHohSl8ung20BJhGwf4HOhLo_y64-3d0wtwPtBkjwJ8umQpM4kADX3TMAzsNaCDEGpD71z3Z0fW4cQc0bkBhvv7FhL2PG5eAYwHieKA3gNY2Nb1Y1vi4aRLIyA0tTzvaQU5oXP24cSKYsYrUYH86ezbU2UDjMIP96cTNz6btBNr6bOpWIAkzfV4vyAlA1SAEDR1QnIMCcgNCHGLwy5kgjz3buh1kJNCpIKUrQd4BRQFQM8hOhMth7lwB9PqLXUCPASO6ARw8QLN7X6zdC1VHeRkABQpa-lxcfonFpX75kfmZyRmZVgGZiXn5DjUGNdUgixRsLLTswAxsBRCksGsAJgoFDRNgGPY_X9-gAy81NLFoAFoHMqxGwVhBFwiNwLSBgilYBMQzVTCMAwvpAoWM4kDIGEyChc1AVA1QEUgzBIJVgg31MaxReNy8DCz6uHklEK8CsuLBYiCZlWBxkNjj5g6wDMgOYCkCxPOBeB4Q9wHxVLCKXqhsH5JdYB0Qu4yAck1tELsagbqbuiB2AcWAMkARoDhYDBiZCLsa14FFHzcuAOKZQAwy4XHjPrgsVruMQe6YhMVfk_D6axnYLyBVj5u7wf4DqQCZA5KFuB3DLhOQO1ow_QUUw-ev_UAMtAOsowlIg2IBmGIhskARdLvwJ6ldPeQkKUiqMIOnjhow21jBEJiw4CkKnMRAWBeSosCJDGdqatoKDfVNSCkBJv64aS009axGhETTIkioNwFjGpyaIKEOihdQqIPCDEdqagTFICjUQGEJMhFqFzSNgEJ3MxBPRwr1uZAU1Qh0HTA2IDGCCHWQnbhSEygGQe4CpXtkf4HSzAwwRktNKP7qB9KQ9AZKKSDzYO7Flpr6IXY1dQIxJBVDXA9OS6AUA3QxJMXA_LUVHBrA0hQqD1MJkQX5j5TUtKOTnNQETRaQ8gdMg4seMyAbnHBAKQiSppBTGUgUlMpwl0-QWHncPBsYGuvBLFD4wOLkcfMaMAmKc1jI74WnJJBuSMkEyfUgXaDSCleKWosIeWAaAYUhSDVIZgFYvBEshhzy66EhPx2KIbpA6QrkEki5gD1FwVI2zFeLoHpWwzy2EEyCDIR5bAk0CwEtBBVQTRvBKkAJC5FEsSYpcAEEySygwIM7ENQs2Q8XgOQimM-A5SYwR4D8DElviJIMkfeITlPAhgM5acoQbD6ookNUeqaQSg2RnOBC4BQITnxAnXgKKVhmbtoJzcygqmEFNIRBIQqOZnAyQ64aQFkfGAOgpNW0G6xiMzRetj9uXoo98MGpClrrgVMVJIRB6QQkAzIAkj9RUxWobAKWXcC6ERRhsBINGtHwyMRTTtHBa-B0BavQgUUwOLGDvAaxrhsqDiJB1TTMayAv7YBmGlCyAlsHq9CbejDsquXi0rVTQG5xRfsYxipgiBlhETPGImYCFlPmAgA)]
+- [鋼琴伴奏 TMD 檔案](nasu_no_yoichi_piano.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7PKqMzPKs2LL87Iz06MT0_MLi3OKE3OyFeCqy3LzynNTbVKL0pMSY03RogX55cWJadaFQMV5-fEl6RWlCTl52ejy8cXJKanWgUYGJnpAglzhHRBUX5Zal5iHtCI1JTMkvyizMSc-MSiosS89NTc1LwShMrUssyUVJC6xOTk_NyCxLxMVPmy1KJikE8KMhPz8uNxKMovKsnIB_qhIKPSKjc_JbUoL74gIz8vtSQzOT47MS8RoRKkPb84tcgqOz83saS4ND47v7g0OxWhIKeyKDM5s7jEKru0qjQjsSgRGHiZ6alFpQglJRlAP1hlABXlF1ViCKcWIQUv0OPpmXlWJYmZwCgARUNeKjQ2lLi0tBReNi1-uaDjRUf7kx0N7_d0PNmz5enS_vd7OhW0tLgUbRUszbjsbRWcuWxM9E3sQGa-WDnv_Z5ZLybOfto3_3Hj9MeNkx43dYNtezZ7E1Dm6Yb-Z3P3vWiY-mLPFLDw0_ZdL2ZOBcksWf5s7eKnGyY-3bnl6ZSNz9b2gOVftO962jP96Y7Vz9e3PF2749mChS9ntjzduAZoEIT7tHW5AlDjs2VTn81pfr59xeOGrmcrZj7bNQ1iCFDR8_2Tnu6YpvB8zZonOzqBfKAFCk9bJz1fvfT5FKDybqC_ns1Y-3RSz5NdPUC5J7umPJvT8bS38cmO5mfTlz6fuefFwp73e3qeb1n0bPaOFzPnKxiYG1kqmJgDg0GJi8svsbjULz8yPzM5I9MqAJQGgjwcagxqqrkUgMDGQssOzNDXUrBFBxAnNQCNV9AwUQD66Pn6Bh0FUGLVyypI18SiQUsfbFiNgrGCLhAagWkDBVOwCIhnqmAYBxbSBQoZxYGQMZgEC5uBqBqgIpBmCASrBBvqY1ij8LipDSz6uKkTiLuArHiwGEimEywOEnvcuAIsA7LjceMqIN4PxPuAeB0QbwWrWAuVXYdkF1gHxC4jJLsa56PbBRTBbhfQfKDo48YFQDwTiEEmgGzGa5cxSG4Tpr-AYnj8BXQJyHyQqseNq6G2PG5sgdq1DLtdJiA5kBo0fwHF8PkLFH7dUB1NUNMfN_ZCXdKEYRf-JLWrh5wkBUkVZvDUUQNmGysYAhMWPEWBkxgI60JSFDiR4UxNjVOhIQGKM1jswMRB_gOnnqZupJAAqQSFeh80NUFCHRRWoJDowB7qoNQENAliFygsVyPZBUkjoNDdDMTTkeyaC7UDFMMroLYgQh2HXeDUhGwXsr9ALu8AY_QYRvJXUz-YD1KxBGoXKARwpaZ-iF2glAvWBbMLnJZAKQYcjqAUA7NrKyRcGzdA5WEqIbIg_5GSmnZ0kpOaoMkCUv6AaXDRYwZkgxMOKAVB0hRyKgOJglIZ7hQFClNYigKFDCg0YeUQiNcDlkUODVgsg8onUCyDSiZIroelDlwpCqQSFvKgPA1JtyCZBWDxRgy71kNDfjoUg0odROqFlAtYUxQ8tcF8BcrzIBO7YR6DWAYpTiBSLZCoBxeIoAJqIlgdSAUiiWJNUmA1SJbBHNjYBkrRMAFILoJZthLsRpAzIOkNUZJhtwxvmno6ezY5acoQbD6ookNUeqaQSg2RnOBC4BQITnxAnfgKKVhmBlUooMwMqoY6oCEMEl8I9ioopJCrBmDWB0YoJGnNBquYDA2M6Y-bWrEHPjhVIdWw0BCG1kTA8glW_qCmKlCqBZZdYGtBZQekRAM5Gzky8ZVTtPcaOF3BKnSIARCvrYAXcLDEBXEIaoEJyjSgZLUbrAJaoYMzM6pdtdgaXD7IDS4TRIML0bxCJKF4BeN4bdN4BANVzABUEcbHKxjBBEzitc2wKEK2AlLdEmcFyGyYHahKELZC1aD4AlwGI6pqZBfCDDABCkJcC_UHiqUQ5fitgWZLTJ8gGwAOEyQrgByQNJCFGUjA2NK1U0COsGgfw1gFDDEjLGLGWMRMwGLKXAA)]
 
 ## 分析
 
@@ -95,50 +95,50 @@ tmd_source:
 🎼 Key & Tempo:    首調基準 C, != 96.0 BPM, <4/4>
    - 分析範圍：      由實際發聲的音符與和弦推測調性；播放脈絡另行呈現
 🎤 人聲音域:    C4 (MIDI 60) – E5 (MIDI 76) [跨度: 16 個半音 / 1.3 個八度, 難度: moderate]
-   - 最低音:  C4 in [NasuNoYoichi[L1] #1 @ m.3, 0:06]
-   - 最高音: E5 in [NasuNoYoichi[L1] #1 @ m.9, 0:21]
+   - 最低音:  C4 in [NasuNoYoichi[L1] #1 @ m.6, 0:13]
+   - 最高音: E5 in [NasuNoYoichi[L1] #1 @ m.3, 0:05]
    - 適合: soprano, mezzo-soprano, contralto, tenor, baritone, bass
 🏛  結構:      NasuNoYoichi[L1] (40.0s) -> NasuNoYoichi[L2] (40.0s) -> NasuNoYoichi[L3] (40.0s) -> NasuNoYoichi[L4] (40.0s)
 ⚡ 編曲密度:        Peak 1 軌道同時演奏
-🗝  調性診斷：       A 小調（純淨自然小調，未偵測到可信轉調）
-   - 風格氣質:    純淨自然小調（陰鬱抒情、旋律集中，無明顯調外色彩）
+🗝  調性診斷：       G 大調（純淨自然大調，未偵測到可信轉調）
+   - 風格氣質:    純淨自然大調（陽光明朗、易唱易記，無明顯調外色彩）
    - 轉調歷程:    全曲維持單一推測調性（未偵測到可信轉調）
-   - 核心骨幹音:  A, B, E, C, D
-   - 調性數值:    A 小調 [相關度: 0.78, 穩定度: Moderate, 自然音純度: 97.1%]
-   - 候選調性 (K-S): A 小調 (0.78), A 大調 (0.73), E 大調 (0.55)
-   - 五度圈歷程:   +3 -> +3 -> +3 -> +3
+   - 核心骨幹音:  D, G, C, E, A
+   - 調性數值:    G 大調 [相關度: 0.84, 穩定度: Moderate, 自然音純度: 100.0%]
+   - 候選調性 (K-S): G 大調 (0.84), C 大調 (0.73), E 小調 (0.55)
+   - 五度圈歷程:   +1 -> +1 -> +1 -> +1
    - 各段落調性細節:
-     • [NasuNoYoichi[L1] #1]: A 小調 (r: 0.78, 自然音純度: 97.1%, 調外音: C#)
-     • [NasuNoYoichi[L2] #1]: A 小調 (r: 0.78, 自然音純度: 97.1%, 調外音: C#)
-     • [NasuNoYoichi[L3] #1]: A 小調 (r: 0.78, 自然音純度: 97.1%, 調外音: C#)
-     • [NasuNoYoichi[L4] #1]: A 小調 (r: 0.78, 自然音純度: 97.1%, 調外音: C#)
+     • [NasuNoYoichi[L1] #1]: G 大調 (r: 0.84, 自然音純度: 100.0%)
+     • [NasuNoYoichi[L2] #1]: G 大調 (r: 0.84, 自然音純度: 100.0%)
+     • [NasuNoYoichi[L3] #1]: G 大調 (r: 0.84, 自然音純度: 100.0%)
+     • [NasuNoYoichi[L4] #1]: G 大調 (r: 0.84, 自然音純度: 100.0%)
 
   [ 五度圈游移軌跡 ]
                C  
-         F            G  
+         F           [G ]*
       Bb               D  
-      Eb              [A ]*
+      Eb               A  
          Ab           E  
             Db       B  
                F# 
      (* = active key center)
 
   [ 十二半音累積音高分佈 ]
-     C  : ██████                     9.6%
-     C# : ██                         2.9%
-     D  : ███                        3.8%
+     C  : ██████████████████        20.9%
+     C# :                            0.0%
+     D  : ████████████████████████  28.2%
      D# :                            0.0%
-     E  : ████████████              18.3%
-     F  : █                          1.9%
+     E  : ███████████████           17.3%
+     F  :                            0.0%
      F# :                            0.0%
-     G  : ███                        3.8%
+     G  : ██████████████████████    26.4%
      G# :                            0.0%
-     A  : ████████████████████████  36.5%
+     A  : ██████                     7.3%
      A# :                            0.0%
-     B  : ███████████████           23.1%
+     B  :                            0.0%
 --------------------------------------------------------------------------------
 Assignment 軌道音域：
-  - Piano         : C4 – E5 (16 個半音 / 1.3 個八度, 236 個音符)
+  - Piano         : C4 – E5 (16 個半音 / 1.3 個八度, 252 個音符)
 ================================================================================
 ```
 
