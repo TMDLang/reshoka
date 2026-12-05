@@ -1,0 +1,25 @@
+X:1
+T:友情
+C:曲：P. Phillips
+M:6/8
+L:1/16
+Q:3/8=48
+K:Bb
+V:V1 name="Piano" snm="Pia"
+[V:V1]
+!mf! z2 z2 z2 z2 z2 F2 | d4 B2 c2 B2 G2 | F10 F2 | G4 G2 F2 G2 F2 |
+w: ユ | カ シ ウ ー レ | シ ト | モ ノ コ ー コ
+D10 F2 | d4 B2 c2 B2 G2 | F4 D2 F4 F2 | G2 A2 B2 F4 A2 |
+w: ロ ナ | ツ カ シ ー ヤ | ソ ノ カ ツ | ユ ー ノ コ ギ
+B12 | !f! c3 d c2 B4 G2 | d3 e d2 c6 | d3 c B2 B2 A2 G2 |
+w: ク | ヤ ミ タ ル ー | コ ノ ミ ヲ | ナ グ サ メ ー グ
+!mf! F4 D2 F4 B2 | G2 A2 c2 F4 A2 | !mf! B10 F2 | d4 B2 c2 B2 G2 |
+w: サ ニ ト ハ | ナ ー ニ ヨ セ | テ ウ | レ シ ヤ ー サ
+F10 F2 | G4 G2 F2 G2 F2 | D10 F2 | d4 B2 c2 B2 G2 |
+w: シ ハ | ナ ノ ニ ー ホ | ヒ ソ | ノ フ カ ー キ
+F4 D2 F4 F2 | G2 A2 B2 F4 A2 | B12 | !f! c3 d c2 B4 G2 |
+w: コ コ ロ ツ | タ ー ヘ ガ ホ | ニ | イ ハ ネ ド ー
+d3 e d2 c6 | d3 c B2 B2 A2 G2 | !mf! F4 D2 F4 B2 | G2 A2 c2 F4 A2 ||
+w: モ ノ イ フ | ワ レ ハ ヤ ー ケ | フ ヨ リ ヤ | マ ー ヒ イ エ
+B10 z2 |]
+w: ヌ

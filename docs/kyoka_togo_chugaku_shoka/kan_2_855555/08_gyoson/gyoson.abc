@@ -1,0 +1,23 @@
+X:1
+T:漁村
+C:曲：F. D. Schubert
+M:4/4
+L:1/16
+Q:1/4=112
+K:C
+V:V1 name="Piano" snm="Pia"
+[V:V1]
+!f! z4 z4 z4 G4 | c6 G2 G2 F2 E2 D2 | C4 C4 C4 z2 G2 | D2 G2 B2 d2 d2 c2 B2 A2 |
+w: ウ | ナ バ ラ _ ハ _ | ル ケ ク サ | ギ _ リ _ ハ _ レ _
+!p! G8 z4 G2 F2 | E4 E4 A6 G2 | G2 F2 F2 E2 F4 G2 F2 | E4 E4 A6 G2 |
+w: テ カ _ | ヘ ル ア ミ | ノ _ フ _ ネ イ _ | ヅ ル ツ リ
+!f! G2 F2 F2 E2 F4 G4 | c6 G2 F2 E2 D2 C2 | G4 z4 c8 | c6 A2 G2 F2 E2 D2 |
+w: ノ _ フ _ ネ エ | モ ノ オ _ ホ _ | ク ハ | マ ニ ミ _ チ _
+!f! C4 z4 z4 G4 | c6 G2 G2 F2 E2 D2 | C4 C4 C4 z2 G2 | D2 G2 B2 d2 d2 c2 B2 A2 |
+w: ヌ ナ | ミ カ ゼ _ シ _ | ヅ ケ キ イ | ソ _ ノ _ ユ _ フ _
+!p! G8 z4 G2 F2 | E4 E4 A6 G2 | G2 F2 F2 E2 F4 G2 F2 | E4 E4 A6 G2 |
+w: ベ ミ _ | ル メ カ リ | シ _ コ _ モ カ _ | ヒ ヲ ト リ
+!f! G2 F2 F2 E2 F4 G4 | c6 G2 F2 E2 D2 C2 | G4 z4 c8 | c6 A2 G2 F2 E2 D2 ||
+w: シ _ コ _ モ イ | マ ゾ イ _ ソ _ | グ オ | ノ ガ イ _ ヘ _
+C4 z4 z4 z4 |]
+w: ニ

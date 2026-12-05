@@ -1,6 +1,6 @@
 {
-  "total_corpus_songs": 2086,
-  "same_melody_different_lyrics_group_count": 26,
+  "total_corpus_songs": 2115,
+  "same_melody_different_lyrics_group_count": 29,
   "groups": [
     {
       "versions": [
@@ -190,6 +190,152 @@
     {
       "versions": [
         {
+          "id": "kyoka_togo_chugaku_shoka/kan_1_855554/05_wagakuni_heishi",
+          "lyrics": "みくにのためにはわがみおわすれいのちおすててつゆちりおしまぬわがくにへいしちきゅうのうへにたぐひはあらじふじのねよりもこころのたかさそのゆきよりもこころのきよさ",
+          "titles": [
+            "我國兵士"
+          ],
+          "year": 1910,
+          "occurrences": [
+            {
+              "rel_dir": "kyoka_togo_chugaku_shoka/kan_1_855554/05_wagakuni_heishi",
+              "md_file": "kyoka_togo_chugaku_shoka/kan_1_855554/05_wagakuni_heishi/index.md",
+              "book_label": "《教科統合 中學唱歌》 第壹卷・第一學年用（NDL PID 855554，明治43年／1910）",
+              "raw_title": "我國兵士",
+              "year": 1910
+            }
+          ]
+        },
+        {
+          "id": "seinen_shokashu_1939/54_wagakuni_heishi",
+          "lyrics": "わがくにへいしのゆうきおみよやゆうきおみよやくんしゅにほうずるちゅうぎはたかしひまらやさんのけんそもなにぞこつかにつくすこうぎはふかしたいへいようのふうはもなに",
+          "titles": [
+            "我が國兵士",
+            "我國兵士"
+          ],
+          "year": 1923,
+          "occurrences": [
+            {
+              "rel_dir": "shoka_kyozai_shu_1923/koto_1_2/32_wagakuni_heishi",
+              "md_file": "shoka_kyozai_shu_1923/koto_1_2/32_wagakuni_heishi/index.md",
+              "book_label": "《新編小公學校唱歌教材集》高等一、二學年（大正12年／1923，國臺圖 0725-41）",
+              "raw_title": "我國兵士",
+              "year": 1923
+            },
+            {
+              "rel_dir": "shokacho/vol_01/p159_wagakuni_heishi",
+              "md_file": "shokacho/vol_01/p159_wagakuni_heishi/index.md",
+              "book_label": "楊金土手抄《唱歌帖》第 1 冊（2020.006.0843）",
+              "raw_title": "我國兵士",
+              "year": 1923
+            },
+            {
+              "rel_dir": "shintei_jido_shoka/grade_6_2020.006.0847.0006/1_10_wagakuni_heishi",
+              "md_file": "shintei_jido_shoka/grade_6_2020.006.0847.0006/1_10_wagakuni_heishi/index.md",
+              "book_label": "《新定兒童唱歌》尋常科第六學年用（2020.006.0847.0006）",
+              "raw_title": "我國兵士",
+              "year": 1934
+            },
+            {
+              "rel_dir": "seinen_shokashu_1939/54_wagakuni_heishi",
+              "md_file": "seinen_shokashu_1939/54_wagakuni_heishi/index.md",
+              "book_label": "《臺中州下青年團用 青年唱歌集》",
+              "raw_title": "我が國兵士",
+              "year": 9999
+            }
+          ]
+        }
+      ],
+      "id": "005_05_wagakuni_heishi"
+    },
+    {
+      "versions": [
+        {
+          "id": "kyoka_togo_chugaku_shoka/kan_1_855554/10_shingun",
+          "lyrics": "すすめよすすめいさみてすすめゆくてせくかはもつるぎなすやまもてきおのみめあてにわたれよこせよときのこえつくりいっきょにせめてあだなすてきおうちてぞすすめせいぎに",
+          "titles": [
+            "進軍"
+          ],
+          "year": 1910,
+          "occurrences": [
+            {
+              "rel_dir": "kyoka_togo_chugaku_shoka/kan_1_855554/10_shingun",
+              "md_file": "kyoka_togo_chugaku_shoka/kan_1_855554/10_shingun/index.md",
+              "book_label": "《教科統合 中學唱歌》 第壹卷・第一學年用（NDL PID 855554，明治43年／1910）",
+              "raw_title": "進軍",
+              "year": 1910
+            }
+          ]
+        },
+        {
+          "id": "shintei_jido_shoka/koto_boys_2020.006.0848/2_1_08_mikuni_no_tami",
+          "lyrics": "みくにのたみよわがはらからよくにのためつくせきみのためつくせいへのためみのためつくせよつくせやだまふるなかもおそれずすすめたちゅうつしたもひるまずすすめあさひの",
+          "titles": [
+            "御國の民"
+          ],
+          "year": 1934,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jido_shoka/koto_boys_2020.006.0848/2_1_08_mikuni_no_tami",
+              "md_file": "shintei_jido_shoka/koto_boys_2020.006.0848/2_1_08_mikuni_no_tami/index.md",
+              "book_label": "《新定兒童唱歌》高等科男子用（2020.006.0848）",
+              "raw_title": "御國の民",
+              "year": 1934
+            }
+          ]
+        }
+      ],
+      "id": "006_10_shingun"
+    },
+    {
+      "versions": [
+        {
+          "id": "kyoka_togo_chugaku_shoka/kan_2_855555/10_yaei_no_tsuki",
+          "lyrics": "やえいのかがりびおぐらくなりてしずかにふけゆくよるほうしみつおもふもいさましきのふのたたかひほまれおのこしてたふれしせんいうそのからいずこぞ",
+          "titles": [
+            "野營の月"
+          ],
+          "year": 1910,
+          "occurrences": [
+            {
+              "rel_dir": "kyoka_togo_chugaku_shoka/kan_2_855555/10_yaei_no_tsuki",
+              "md_file": "kyoka_togo_chugaku_shoka/kan_2_855555/10_yaei_no_tsuki/index.md",
+              "book_label": "《教科統合 中學唱歌》 第貳卷・第二學年用（NDL PID 855555，明治43年／1910）",
+              "raw_title": "野營の月",
+              "year": 1910
+            }
+          ]
+        },
+        {
+          "id": "shoka_kyozai_shu_1923/koto_1_2/14_jinei_no_tsuki",
+          "lyrics": "たたかひかちたりてきぐんにげつとどろくつつおとがいかのひびきゅうしほのごとくにみちくるわがぐんはやしのしたかげあなたにこなたにひらめくひのはた",
+          "titles": [
+            "陣營の月"
+          ],
+          "year": 1923,
+          "occurrences": [
+            {
+              "rel_dir": "shoka_kyozai_shu_1923/koto_1_2/14_jinei_no_tsuki",
+              "md_file": "shoka_kyozai_shu_1923/koto_1_2/14_jinei_no_tsuki/index.md",
+              "book_label": "《新編小公學校唱歌教材集》高等一、二學年（大正12年／1923，國臺圖 0725-41）",
+              "raw_title": "陣營の月",
+              "year": 1923
+            },
+            {
+              "rel_dir": "shokacho/vol_08/p019_jinei_no_tsuki",
+              "md_file": "shokacho/vol_08/p019_jinei_no_tsuki/index.md",
+              "book_label": "楊金土手抄《唱歌帖》第 8 冊・VIII（2020.006.0843）",
+              "raw_title": "陣營の月（軍營之月）",
+              "year": 1923
+            }
+          ]
+        }
+      ],
+      "id": "007_10_yaei_no_tsuki"
+    },
+    {
+      "versions": [
+        {
           "id": "jinjo_shogaku_shoka/grade_1_4103/14_kiku_no_hana",
           "lyrics": "みごとにさいたかきねのこぎくひとつとりたいきいろなはなおへいたいあそびのくんしゃうに",
           "titles": [
@@ -239,7 +385,7 @@
           ]
         }
       ],
-      "id": "005_14_kiku_no_hana"
+      "id": "008_14_kiku_no_hana"
     },
     {
       "versions": [
@@ -309,7 +455,7 @@
           ]
         }
       ],
-      "id": "006_1_meiji_tenno_gyosei"
+      "id": "009_1_meiji_tenno_gyosei"
     },
     {
       "versions": [
@@ -348,7 +494,7 @@
           ]
         }
       ],
-      "id": "007_19_sotsugyo_no_uta"
+      "id": "010_19_sotsugyo_no_uta"
     },
     {
       "versions": [
@@ -395,7 +541,7 @@
           ]
         }
       ],
-      "id": "008_1_03_nawatobi"
+      "id": "011_1_03_nawatobi"
     },
     {
       "versions": [
@@ -469,7 +615,7 @@
           ]
         }
       ],
-      "id": "009_3_06_kigensetsu"
+      "id": "012_3_06_kigensetsu"
     },
     {
       "versions": [
@@ -508,7 +654,7 @@
           ]
         }
       ],
-      "id": "010_10_gakko"
+      "id": "013_10_gakko"
     },
     {
       "versions": [
@@ -547,7 +693,7 @@
           ]
         }
       ],
-      "id": "011_19_botandai"
+      "id": "014_19_botandai"
     },
     {
       "versions": [
@@ -586,7 +732,7 @@
           ]
         }
       ],
-      "id": "012_08_oryokko"
+      "id": "015_08_oryokko"
     },
     {
       "versions": [
@@ -625,7 +771,7 @@
           ]
         }
       ],
-      "id": "013_14_keijo"
+      "id": "016_14_keijo"
     },
     {
       "versions": [
@@ -664,7 +810,7 @@
           ]
         }
       ],
-      "id": "014_18_aki_no_yama"
+      "id": "017_18_aki_no_yama"
     },
     {
       "versions": [
@@ -710,7 +856,7 @@
           ]
         }
       ],
-      "id": "015_19_fusanko"
+      "id": "018_19_fusanko"
     },
     {
       "versions": [
@@ -773,7 +919,7 @@
           ]
         }
       ],
-      "id": "016_22_yuki_no_ashita"
+      "id": "019_22_yuki_no_ashita"
     },
     {
       "versions": [
@@ -819,7 +965,7 @@
           ]
         }
       ],
-      "id": "017_18_kongosan"
+      "id": "020_18_kongosan"
     },
     {
       "versions": [
@@ -889,7 +1035,7 @@
           ]
         }
       ],
-      "id": "018_p042_hotaru_no_hikari"
+      "id": "021_p042_hotaru_no_hikari"
     },
     {
       "versions": [
@@ -935,7 +1081,7 @@
           ]
         }
       ],
-      "id": "019_p069_osaru"
+      "id": "022_p069_osaru"
     },
     {
       "versions": [
@@ -982,7 +1128,7 @@
           ]
         }
       ],
-      "id": "020_20_dosokai"
+      "id": "023_20_dosokai"
     },
     {
       "versions": [
@@ -1021,7 +1167,7 @@
           ]
         }
       ],
-      "id": "021_p043_yukedomo"
+      "id": "024_p043_yukedomo"
     },
     {
       "versions": [
@@ -1060,7 +1206,7 @@
           ]
         }
       ],
-      "id": "022_p044_kotaishi_denka_hogei_no_uta"
+      "id": "025_p044_kotaishi_denka_hogei_no_uta"
     },
     {
       "versions": [
@@ -1099,7 +1245,7 @@
           ]
         }
       ],
-      "id": "023_p053_rikugun_kinembi_koshinka"
+      "id": "026_p053_rikugun_kinembi_koshinka"
     },
     {
       "versions": [
@@ -1152,7 +1298,7 @@
           ]
         }
       ],
-      "id": "024_11_04_kabin_no_hana"
+      "id": "027_11_04_kabin_no_hana"
     },
     {
       "versions": [
@@ -1198,7 +1344,7 @@
           ]
         }
       ],
-      "id": "025_1_2_05_yamato_damashii"
+      "id": "028_1_2_05_yamato_damashii"
     },
     {
       "versions": [
@@ -1237,7 +1383,7 @@
           ]
         }
       ],
-      "id": "026_1_3_05_sakuradamon_gai"
+      "id": "029_1_3_05_sakuradamon_gai"
     }
   ]
 }

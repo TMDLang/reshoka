@@ -15,6 +15,7 @@ COLLECTIONS_ORDER: list[tuple[str, str]] = [
     ("izawa_shogaku_shoka", "小學唱歌（伊澤修二編／明治二十五年至二十六年／1892–1893）"),
     ("kyoeki_shoka", "共益商社唱歌教科書（明治三十五年／1902）"),
     ("taiwan_shuyu_shoka", "臺灣周遊唱歌（明治四十三年／1910）"),
+    ("kyoka_togo_chugaku_shoka", "教科統合 中學唱歌（田村虎藏編／明治四十三年／1910）"),
     ("jinjo_shogaku_shoka", "尋常小學唱歌（明治四十四年至大正三年／1911–1914）"),
     ("kogakko_shokashu_1915", "公學校唱歌集（大正四年／1915）"),
     ("futsu_gakko_shokasho", "普通學校唱歌書（朝鮮總督府編纂／大正九年／1920）"),
@@ -45,6 +46,7 @@ COLLECTION_TITLES: dict[str, str] = {
     "futsu_gakko_shokasho": "《普通學校唱歌書》",
     "shoka_kyozai_shu_1923": "《新編 小學校・公學校 唱歌教材集》",
     "taiwan_shuyu_shoka": "《臺灣周遊唱歌》",
+    "kyoka_togo_chugaku_shoka": "《教科統合 中學唱歌》",
     "taiwan_no_uta": "《臺灣の歌》",
     "taiwan_no_uta_1930": "《臺灣教育》〈臺灣の歌 審査員の作曲發表〉",
     "taiwan_seinen_ka_1930": "《社會教育》〈新作臺灣青年歌〉",
@@ -126,6 +128,8 @@ VOLUME_TITLES: dict[str, str] = {
     "grade_2_1920": "第二學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
     "grade_3_1920": "第三學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
     "grade_4_1920": "第四學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+    "kan_1_855554": "第壹卷・第一學年用（NDL PID 855554，明治43年／1910）",
+    "kan_2_855555": "第貳卷・第二學年用（NDL PID 855555，明治43年／1910）",
 }
 
 VOLUME_NAV_TITLES: dict[str, str] = {
@@ -187,6 +191,8 @@ VOLUME_NAV_TITLES: dict[str, str] = {
     "grade_2_1920": "第二學年用",
     "grade_3_1920": "第三學年用",
     "grade_4_1920": "第四學年用",
+    "kan_1_855554": "第壹卷（第一學年用）",
+    "kan_2_855555": "第貳卷（第二學年用）",
 }
 
 COLLECTION_VOLUME_TITLES: dict[tuple[str, str], str] = {
@@ -1479,6 +1485,18 @@ def classify_song_section(
             sec = "唱歌（第一～六曲）" if n <= 6 else "臺灣民謠（第七～十二曲）"
             num = f"({n})" if n <= 6 else f"({n - 6})"
             return None, sec, num
+        return None, None, folder_name
+
+    if col_name == "kyoka_togo_chugaku_shoka":
+        if parts[0].isdigit():
+            n = int(parts[0])
+            if 1 <= n <= 5:
+                sec = "第一學期（第一～五課）"
+            elif 6 <= n <= 11:
+                sec = "第二學期（第六～十一課）"
+            else:
+                sec = "第三學期（第十二～十五課）"
+            return None, sec, f"({n})"
         return None, None, folder_name
 
     if col_name == "futsu_gakko_shokasho":

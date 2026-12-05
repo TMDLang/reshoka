@@ -1,0 +1,27 @@
+X:1
+T:故鄉
+C:曲：G. Fr. Hanitsch
+M:4/4
+L:1/16
+Q:1/4=108
+K:G
+V:V1 name="Piano" snm="Pia"
+[V:V1]
+!mf! z4 z4 z2 D2 G2 A2 | B6 B2 A2 d2 c2 A2 | G2 D2 D4 z2 G2 G2 F2 | E6 E2 A4 G4 |
+w: ア ヲ ギ | リ ノ コ _ ズ _ | エ _ ニ セ ミ ノ | コ エ タ カ
+D8 z2 D2 G2 A2 | B6 B2 A2 d2 c2 A2 | G2 D2 D4 z2 G2 G2 F2 | E6 E2 A4 G4 |
+w: シ フ ル サ | ト ニ カ _ ヘ _ | ラ _ ン ナ ツ ヤ | ス ミ キ タ
+D8 z2 D2 F2 G2 | A6 F2 G2 B2 d2 B2 | A2 F2 D4 z2 D2 B,2 D2 | G6 G2 G2 B2 d2 B2 |
+w: ル ナ ニ ヨ | リ ノ ミ _ ヤ _ | ゲ _ ハ ス コ ヤ | カ ノ カ _ ラ _
+A8 z2 B2 B2 c2 | d6 c2 B2 A2 G2 F2 | !f! G2 E2 E4 z2 c2 B2 A2 | d6 G2 B4 A4 |
+w: ダ コ ゾ ヨ | リ ノ ハ _ ナ _ | シ _ ハ ヒ ト ツ | キ モ ツ キ
+!mf! G8 z2 D2 G2 A2 | B6 B2 A2 d2 c2 A2 | G2 D2 D4 z2 G2 G2 F2 | E6 E2 A4 G4 |
+w: ジ シ バ ハ | シ ヲ ワ _ タ _ | ル _ ヤ サ ト ガ | ハ ノ キ シ
+D8 z2 D2 G2 A2 | B6 B2 A2 d2 c2 A2 | G2 D2 D4 z2 G2 G2 F2 | E6 E2 A4 G4 |
+w: ベ ク ヌ ギ | バ ラ ヘ _ ダ _ | テ _ テ ワ ガ イ | ヘ ゾ ミ ユ
+D8 z2 D2 F2 G2 | A6 F2 G2 B2 d2 B2 | A2 F2 D4 z2 D2 B,2 D2 | G6 G2 G2 B2 d2 B2 |
+w: ル ワ ガ ム | ネ ハ ヲ _ ド _ | リ _ テ ワ ガ ア | シ ハ ス _ ス _
+A8 z2 B2 B2 c2 | d6 c2 B2 A2 G2 F2 | !f! G2 E2 E4 z2 c2 B2 A2 | d6 G2 B4 A4 ||
+w: ム カ ド ニ | ヨ リ ハ _ ハ _ | ウ _ ヘ カ ヘ リ | ヲ ヤ マ タ
+G8 z8 |]
+w: ン

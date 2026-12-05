@@ -1,0 +1,25 @@
+X:1
+T:祝歌
+C:曲：Bellini
+M:4/4
+L:1/16
+Q:1/4=112
+K:C
+V:V1 name="Piano" snm="Pia"
+[V:V1]
+!f! z4 z4 z4 C3 E | G4 E3 G c4 G3 c | e12 c3 d | f3 e d3 c d3 c B3 A |
+w: バ ン | 歲 バ ン 歲 バ ン | 歲 モ モ | ト リ ナ キ ハ ナ モ サ
+!mf! G6 E2 E2 z2 G3 F | G6 F2 D2 z2 A3 G | G6 E2 C2 z2 c3 B | A3 A A3 B c3 B c3 d |
+w: キ イ デ ハ ル | ノ コ エ ソ ラ | ニ ミ チ ハ ル | ノ _ イ ロ ヨ モ ニ ミ
+G8 z4 F3 F | G4 G4 G3 ^F G3 A | B8 G2 z2 A3 G | F3 E F3 G A3 B c3 d |
+w: ツ オ モ | ヘ バ ウ _ レ _ | シ ヤ ケ フ | ノ _ ヒ ノ ト モ ノ ホ
+e8 c2 z2 F3 F | G4 G4 G3 ^F G3 A | B8 G2 z2 A3 G | F3 E F3 G A3 B c3 d |
+w: マ レ オ モ | ヘ バ タ _ ノ _ | シ ヤ ワ ザ | ヲ _ ヘ シ ト モ ノ サ
+!f! e8 z4 c3 c | c8 z4 c3 c | d8 z4 d3 d | e4 c4 d4 B4 |
+w: チ イ ハ | ヘ ツ キ | ノ カ ツ | ラ ノ カ ム
+c8 z4 c3 c | c8 z4 c3 c | d8 z4 d3 d | e4 c4 d4 B4 |
+w: リ ヒ カ | リ タ カ | ク イ タ | ダ ク キ ミ
+c4 z4 c4 z4 | c4 z4 B4 z4 | c4 z4 c4 z4 | !ff! f8 d8 |
+w: ヲ ア | ア ア | ア ア | 万 万
+c8 z4 z4 |]
+w: 歲
