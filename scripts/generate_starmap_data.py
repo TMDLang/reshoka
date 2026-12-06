@@ -554,9 +554,10 @@ CEREMONIAL_TITLE_RE = re.compile(
 INDIGENOUS_COLLECTIONS = {"banjin_no_ongaku", "taiwan_banzoku_no_uta_1935"}
 
 
-# Institutions, textbook series and folk/regional tune labels that are NOT individual authors.
+# Institutions, textbook series and folk/regional tune labels that are NOT individual authors
+# (文部省 is intentionally kept to highlight its overwhelming footprint in school songbooks).
 _NON_PERSON_AUTHOR_RE = re.compile(
-    r"文部省|總督府|教育會|東京音樂學校|軍樂隊|選歌|撰歌|^臺灣軍$|關東軍|軍事普及會|陸軍省|"
+    r"總督府|教育會|東京音樂學校|軍樂隊|選歌|撰歌|^臺灣軍$|關東軍|軍事普及會|陸軍省|"
     r"日本教育音樂會|女學校|青年團歌|幼年唱歌|教育幼稚唱歌集|檢定唱歌集|大正・昭和初期|"
     r"西洋曲|風曲|風歌|國風歌|民謠|民歌|伝統曲|傳統曲|古曲|歐洲曲|歐美曲|^美國曲$|"
     r"德國曲|ドイツ曲|獨逸曲|^英國曲$|^民歌$"

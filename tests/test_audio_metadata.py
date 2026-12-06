@@ -122,3 +122,39 @@ class AudioMetadataTests(unittest.TestCase):
                 "https://pub.example/reshoka/song/P216.jpg",
                 html_path.read_text(encoding="utf-8"),
             )
+
+    def test_externalize_media_rewrites_absolute_site_meta_urls(self):
+        with tempfile.TemporaryDirectory() as directory:
+            tmp_path = Path(directory)
+            site_root = tmp_path / "site"
+            media_root = tmp_path / "docs"
+            html_path = site_root / "index.html"
+            image_path = media_root / "img" / "index.png"
+            other_img = media_root / "shokacho" / "vol_07" / "p246_ushi_yo_ushi_yo" / "P246.jpg"
+            html_path.parent.mkdir(parents=True)
+            image_path.parent.mkdir(parents=True)
+            other_img.parent.mkdir(parents=True)
+            image_path.write_bytes(b"png")
+            other_img.write_bytes(b"jpg")
+            html_path.write_text(
+                '<meta property="og:image" content="https://tmdlang.github.io/reshoka/shokacho/vol_07/p246_ushi_yo_ushi_yo/P246.jpg">'
+                '<meta name="twitter:image" content="https://tmdlang.github.io/reshoka/img/index.png">'
+                '<meta property="og:image" content="https://other.example/keep.png">',
+                encoding="utf-8",
+            )
+
+            changed = rewrite_html(
+                html_path,
+                site_root,
+                media_root,
+                "https://pub.example/reshoka",
+            )
+
+            self.assertTrue(changed)
+            result = html_path.read_text(encoding="utf-8")
+            self.assertIn(
+                "https://pub.example/reshoka/shokacho/vol_07/p246_ushi_yo_ushi_yo/P246.jpg",
+                result,
+            )
+            self.assertIn("https://pub.example/reshoka/img/index.png", result)
+            self.assertIn("https://other.example/keep.png", result)
