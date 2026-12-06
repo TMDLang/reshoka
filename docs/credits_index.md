@@ -4,7 +4,7 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 ---
 # 詞曲作者索引
 
-> 本頁由 `scripts/generate_credits_index.py` 產生；目前掃描 2130 首歌曲、整理 2174 筆作者標註，並自動合併同作者異體字／敬稱（如 `氏`、`君`、括號註記）與跨冊重複收錄曲目。
+> 本頁由 `scripts/generate_credits_index.py` 產生；目前掃描 2130 首歌曲、整理 2175 筆作者標註，並自動合併同作者異體字／敬稱（如 `氏`、`君`、括號註記）與跨冊重複收錄曲目。
 
 ## 作詞者
 
@@ -25,10 +25,10 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 - [嘉義中學校校歌](koka/08_kagi_chugakko_koka/index.md)
 - [皇太子殿下奉迎歌（臺南第一公學校）](togu_gyokei_1923/02_tainan_daiichi_hogei_ka/index.md)
 
-### 三木露風（9 首，跨冊 11 筆）
+### 三木露風（9 首，跨冊 12 筆）
 
 - [けむり](shintei_jido_shoka/grade_3_2020.006.0847.0003/4_05_kemuri/index.md)
-- [れんげさう](hyojun_shoka_gakushucho/grade_4/02_renge_so/index.md)
+- **れんげさう**（2 冊收錄）：[れんげさう](hyojun_shoka_gakushucho/grade_4/02_renge_so/index.md) ／ [れんげさう](shokacho/vol_03/p063_rengeso/index.md)
 - **オヤウシコウシ／親牛子牛**（2 冊收錄）：[《新定兒童唱歌》尋常科第一學年用（2020.006.0847.0001）](shintei_jido_shoka/grade_1_2020.006.0847.0001/2_06_oyaushi_koushi/index.md) ／ [《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/3_15_oyaushi_koushi/index.md)
 - [ヒバリ（雲雀）](shintei_jido_shoka/grade_2_2020.006.0847.0002/4_01_hibari/index.md)
 - [冬の朝](shintei_jido_shoka/grade_3_2020.006.0847.0003/4_20_fuyu_no_asa/index.md)
@@ -2161,10 +2161,10 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 - **案山子／かかし／カカシ**（3 冊收錄）：[《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/4_16_kakashi/index.md) ／ [《公學校唱歌》第二學年用（昭和11年／1936）](kogakko_shoka/grade_2/9_kakashi/index.md) ／ [《新編小公學校唱歌教材集》第一、二學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_1_2/46_kakashi/index.md)
 - **軍艦**（2 冊收錄）：[軍艦](kogakko_shoka/grade_6/9_gunkan/index.md) ／ [軍艦](seinen_shokashu_1939/19_gunkan/index.md)
 
-### 山田耕筰（18 首，跨冊 22 筆）
+### 山田耕筰（18 首，跨冊 23 筆）
 
 - [けむり](shintei_jido_shoka/grade_3_2020.006.0847.0003/4_05_kemuri/index.md)
-- [れんげさう](hyojun_shoka_gakushucho/grade_4/02_renge_so/index.md)
+- **れんげさう**（2 冊收錄）：[れんげさう](hyojun_shoka_gakushucho/grade_4/02_renge_so/index.md) ／ [れんげさう](shokacho/vol_03/p063_rengeso/index.md)
 - [ヒバリ（雲雀）](shintei_jido_shoka/grade_2_2020.006.0847.0002/4_01_hibari/index.md)
 - **兎の電報**（2 冊收錄）：[《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/4_10_usagi_no_denpo/index.md) ／ [楊金土手抄《唱歌帖》第 7 冊・VII（2020.006.0843）](shokacho/vol_07/p237_usagi_no_denpo/index.md)
 - [冬の朝](shintei_jido_shoka/grade_3_2020.006.0847.0003/4_20_fuyu_no_asa/index.md)
