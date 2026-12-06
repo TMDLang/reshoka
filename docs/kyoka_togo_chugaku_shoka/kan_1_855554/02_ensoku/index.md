@@ -4,7 +4,7 @@ song_title: "遠足"
 song_id: "kyoka_togo_chugaku_shoka_kan_1_855554_02_ensoku"
 collection: "kyoka_togo_chugaku_shoka"
 volume: "kan_1_855554"
-description: "〈遠足〉收錄於日治時期臺灣《教科統合 中學唱歌》（第壹卷・第一學年用（NDL PID 855554，明治43年／1910））（詞：大和田建樹、曲：田村虎藏（編者）），調號拍號：C 4/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：（一） 流るる水は太鼓の聲、　松ふく風は唱歌の聲。…"
+description: "〈遠足〉收錄於日治時期臺灣《教科統合 中學唱歌》（第壹卷・第一學年用（NDL PID 855554，明治43年／1910））（詞：大和田建樹、曲：田村虎藏（編者）），調號拍號：C 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：（一） 流るる水は太鼓の聲、　松ふく風は唱歌の聲。…"
 keywords: "遠足, 教科統合 中學唱歌, 第壹卷（第一學年用）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 大和田建樹, 田村虎藏（編者）"
 schema_type: "MusicComposition"
 is_part_of: "《教科統合 中學唱歌》 第壹卷・第一學年用（NDL PID 855554，明治43年／1910）"
@@ -22,6 +22,9 @@ audio:
   - id: "ensoku"
     label: "鋼琴伴奏版"
     file: "ensoku.mp3"
+  - id: "ensoku_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "ensoku_neutrino.mp3"
 tmd_source:
   - "ensoku.tmd"
   - "ensoku_piano.tmd"
@@ -32,6 +35,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="ensoku.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="ensoku_neutrino.mp3"></audio>
 
 - 詞：大和田建樹
 - 曲：田村虎藏（編者）

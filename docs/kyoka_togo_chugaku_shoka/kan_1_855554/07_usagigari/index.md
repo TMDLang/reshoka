@@ -4,7 +4,7 @@ song_title: "兎狩"
 song_id: "kyoka_togo_chugaku_shoka_kan_1_855554_07_usagigari"
 collection: "kyoka_togo_chugaku_shoka"
 volume: "kan_1_855554"
-description: "〈兎狩〉收錄於日治時期臺灣《教科統合 中學唱歌》（第壹卷・第一學年用（NDL PID 855554，明治43年／1910））（詞：蘆田惠之助、曲：Kommerslied），調號拍號：C 2/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：（一） この山一山、　狩り立て行かん、…"
+description: "〈兎狩〉收錄於日治時期臺灣《教科統合 中學唱歌》（第壹卷・第一學年用（NDL PID 855554，明治43年／1910））（詞：蘆田惠之助、曲：Kommerslied），調號拍號：C 2/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：（一） この山一山、　狩り立て行かん、…"
 keywords: "兎狩, 教科統合 中學唱歌, 第壹卷（第一學年用）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 蘆田惠之助, Kommerslied"
 schema_type: "MusicComposition"
 is_part_of: "《教科統合 中學唱歌》 第壹卷・第一學年用（NDL PID 855554，明治43年／1910）"
@@ -22,6 +22,9 @@ audio:
   - id: "usagigari"
     label: "鋼琴伴奏版"
     file: "usagigari.mp3"
+  - id: "usagigari_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "usagigari_neutrino.mp3"
 tmd_source:
   - "usagigari.tmd"
   - "usagigari_piano.tmd"
@@ -32,6 +35,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="usagigari.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="usagigari_neutrino.mp3"></audio>
 
 - 詞：蘆田惠之助
 - 曲：Kommerslied

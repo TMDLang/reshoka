@@ -4,7 +4,7 @@ song_title: "鎌倉懷古"
 song_id: "kyoka_togo_chugaku_shoka_kan_1_855554_11_kamakura_kaiko"
 collection: "kyoka_togo_chugaku_shoka"
 volume: "kan_1_855554"
-description: "〈鎌倉懷古〉收錄於日治時期臺灣《教科統合 中學唱歌》（第壹卷・第一學年用（NDL PID 855554，明治43年／1910））（詞：佐々木信綱、曲：Volkslied），調號拍號：D 4/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：（一） 昔を思へば、我が胸迫る、…"
+description: "〈鎌倉懷古〉收錄於日治時期臺灣《教科統合 中學唱歌》（第壹卷・第一學年用（NDL PID 855554，明治43年／1910））（詞：佐々木信綱、曲：Volkslied），調號拍號：D 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：（一） 昔を思へば、我が胸迫る、…"
 keywords: "鎌倉懷古, 教科統合 中學唱歌, 第壹卷（第一學年用）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 佐々木信綱, Volkslied"
 schema_type: "MusicComposition"
 is_part_of: "《教科統合 中學唱歌》 第壹卷・第一學年用（NDL PID 855554，明治43年／1910）"
@@ -22,6 +22,9 @@ audio:
   - id: "kamakura_kaiko"
     label: "鋼琴伴奏版"
     file: "kamakura_kaiko.mp3"
+  - id: "kamakura_kaiko_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "kamakura_kaiko_neutrino.mp3"
 tmd_source:
   - "kamakura_kaiko.tmd"
   - "kamakura_kaiko_piano.tmd"
@@ -32,6 +35,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="kamakura_kaiko.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="kamakura_kaiko_neutrino.mp3"></audio>
 
 - 詞：佐々木信綱
 - 曲：Volkslied

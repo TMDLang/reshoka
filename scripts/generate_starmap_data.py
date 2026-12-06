@@ -28,6 +28,11 @@ from scripts.song_markdown.catalog import (
     resolve_col_and_vol,
 )
 from scripts.song_markdown.tmd_parser import parse_metadata
+from scripts.generate_credits_index import (
+    _split_outside_parens,
+    normalize_person_name,
+    parse_credit_value,
+)
 from scripts.song_markdown.utils import choose_main_tmd
 
 # Spectral color classes (all 6 switchable lenses)
@@ -449,6 +454,14 @@ GALAXY_CONFIG: dict[str, dict] = {
         "cx": 3240,
         "cy": 1620,
     },
+    "shinkensetsu_1943_1944": {
+        "short": "新建設 選定歌",
+        "year": 1943,
+        "year_label": "1943–1944",
+        "region": "taiwan",
+        "cx": 3290,
+        "cy": 1850,
+    },
     "shintei_jido_shoka": {
         "short": "新定兒童唱歌",
         "year": 1930,
@@ -531,6 +544,38 @@ CEREMONIAL_TITLE_RE = re.compile(
 )
 
 INDIGENOUS_COLLECTIONS = {"banjin_no_ongaku", "taiwan_banzoku_no_uta_1935"}
+
+
+# Institutions, textbook series and folk/regional tune labels that are NOT individual authors.
+_NON_PERSON_AUTHOR_RE = re.compile(
+    r"文部省|總督府|教育會|東京音樂學校|軍樂隊|選歌|撰歌|^臺灣軍$|關東軍|軍事普及會|陸軍省|"
+    r"日本教育音樂會|女學校|青年團歌|幼年唱歌|教育幼稚唱歌集|檢定唱歌集|大正・昭和初期|"
+    r"西洋曲|風曲|風歌|國風歌|民謠|民歌|伝統曲|傳統曲|古曲|歐洲曲|歐美曲|^美國曲$|"
+    r"德國曲|ドイツ曲|獨逸曲|^英國曲$|^民歌$"
+)
+
+AUTHOR_PALETTE = [
+    "#58B4FF", "#F5B952", "#C084FC", "#4ADE80",
+    "#FF6B6B", "#F472B6", "#6EE7D2", "#FACC15",
+]
+
+
+def extract_authors(credits_list: list[str]) -> tuple[list[str], list[str]]:
+    """Return (lyricists, composers) as normalized individual person names (institutions excluded)."""
+    lyricists: list[str] = []
+    composers: list[str] = []
+    for raw in credits_list:
+        for role, person in parse_credit_value(raw):
+            if role not in ("作詞", "作曲"):
+                continue
+            for part in _split_outside_parens(person, {"、"}):
+                name = normalize_person_name(part)
+                if not name or _NON_PERSON_AUTHOR_RE.search(name):
+                    continue
+                target = lyricists if role == "作詞" else composers
+                if name not in target:
+                    target.append(name)
+    return lyricists, composers
 
 
 def is_ceremonial(col_id: str, song_dir_name: str, title: str, raw_header: str) -> bool:
@@ -712,6 +757,7 @@ def main() -> None:
         title = (parsed_title or song_dir.name).strip()
         credits_list = [c.strip() for c in parsed_credits if c.strip()]
         credits_str = " ／ ".join(credits_list[:3])
+        lyricists, composers = extract_authors(credits_list)
 
         cfg = GALAXY_CONFIG[col_id]
         year = extract_volume_year(col_id, vol_id, cfg["year"])
@@ -734,9 +780,38 @@ def main() -> None:
                 "mt": meter_cls,
                 "rg": range_cls,
                 "cr": credits_str,
+                "lyricists": lyricists,
+                "composers": composers,
                 "cer": 1 if cer else 0,
             }
         )
+
+    # 1b. Build author spectra (top-8 lyricists / composers, rest -> "other")
+    for mode_key, mode_label, people_key, node_field, role_label in (
+        ("lyricist", "作詞者光譜", "lyricists", "ly", "作詞"),
+        ("composer", "作曲者光譜", "composers", "cp", "作曲"),
+    ):
+        counter: dict[str, int] = defaultdict(int)
+        for items in by_col.values():
+            for it in items:
+                for name in it[people_key]:
+                    counter[name] += 1
+        top = sorted(counter.items(), key=lambda kv: (-kv[1], kv[0]))[:8]
+        name_to_cls = {name: f"p{i}" for i, (name, _) in enumerate(top)}
+        classes = [
+            {"id": f"p{i}", "label": f"{name}（{cnt} 首）", "color": AUTHOR_PALETTE[i]}
+            for i, (name, cnt) in enumerate(top)
+        ]
+        classes.append({"id": "other", "label": f"其他{role_label}者（含未署名）", "color": "#94A3B8"})
+        SPECTRAL_MODES[mode_key] = {"label": mode_label, "field": node_field, "classes": classes}
+        for items in by_col.values():
+            for it in items:
+                cls = "other"
+                for name in it[people_key]:
+                    if name in name_to_cls:
+                        cls = name_to_cls[name]
+                        break
+                it[node_field] = cls
 
     # 2. Place stars in each galaxy using golden-angle spiral (slightly elliptical)
     nodes: list[dict] = []
@@ -779,6 +854,8 @@ def main() -> None:
                 "sc": item["sc"],
                 "mt": item["mt"],
                 "rg": item["rg"],
+                "ly": item["ly"],
+                "cp": item["cp"],
                 "x": round(px, 1),
                 "py": round(py, 1),
             }

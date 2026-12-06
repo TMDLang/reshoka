@@ -699,6 +699,8 @@
       <button class="spec-tab" data-mode="meter">拍號</button>
       <button class="spec-tab" data-mode="range">音域</button>
       <button class="spec-tab" data-mode="life">壽命</button>
+      <button class="spec-tab" data-mode="lyricist">作詞</button>
+      <button class="spec-tab" data-mode="composer">作曲</button>
     </div>
     <div class="legend-header">
       <span class="legend-title" id="legend-title">曲源光譜（點擊篩選）</span>
@@ -860,7 +862,7 @@
     // Interaction & filter state
     const state = {
       filter: "all",        // all | cross | span15 | span25
-      spectralMode: "origin", // origin | theme | scale | meter | range | life
+      spectralMode: "origin", // origin | theme | scale | meter | range | life | lyricist | composer
       showCer: false,       // default OFF
       showMel: false,
       showLyr: false,

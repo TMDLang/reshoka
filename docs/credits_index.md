@@ -4,7 +4,7 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 ---
 # 詞曲作者索引
 
-> 本頁由 `scripts/generate_credits_index.py` 產生；目前掃描 2127 首歌曲、整理 2168 筆作者標註，並自動合併同作者異體字／敬稱（如 `氏`、`君`、括號註記）與跨冊重複收錄曲目。
+> 本頁由 `scripts/generate_credits_index.py` 產生；目前掃描 2130 首歌曲、整理 2174 筆作者標註，並自動合併同作者異體字／敬稱（如 `氏`、`君`、括號註記）與跨冊重複收錄曲目。
 
 ## 作詞者
 
@@ -984,6 +984,11 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 - [ワニの子（小鱷魚）](shokacho/vol_07/p240_wani_no_ko/index.md)
 - [銀杏の樹（銀杏樹）](shokacho/vol_08/p005_icho_no_ki/index.md)
 
+### 矢野峰人（2 首）
+
+- [大詔奉戴日の歌](shinkensetsu_1943_1944/02_taisho_hotaibi_no_uta/index.md)
+- [島民歌 米英擊滅の歌](shinkensetsu_1943_1944/01_beiei_gekimetsu_no_uta/index.md)
+
 ### 石原和三郎（23 首，跨冊 36 筆）
 
 - [おほさむ こさむ](kyoyusho_shoka_1935/3_26_ohosamu_kosamu/index.md)
@@ -1273,6 +1278,10 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 ### 鍵谷德三郎（1 首）
 
 - [橘中佐](seinen_shokashu_1939/20_tachibana_chusa/index.md)
+
+### 長崎浩（1 首）
+
+- [全島民總蹶起の歌](shinkensetsu_1943_1944/03_zentomin_sokekki_no_uta/index.md)
 
 ### 關東軍（1 首）
 
@@ -1863,6 +1872,10 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 
 - [田舍の夕暮](shintei_jido_shoka/koto_boys_2020.006.0848/2_2_07_inaka_no_yugure/index.md)
 
+### 南崎晃（1 首）
+
+- [大詔奉戴日の歌](shinkensetsu_1943_1944/02_taisho_hotaibi_no_uta/index.md)
+
 ### 南能衛（1 首）
 
 - [皇太子殿下奉迎歌（臺南第一公學校）](togu_gyokei_1923/02_tainan_daiichi_hogei_ka/index.md)
@@ -1889,6 +1902,10 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 ### 台湾伝統曲（1 首）
 
 - [嘆烟花](shokacho/vol_02/p081_tan_yenhua/index.md)
+
+### 吉江潤國（1 首）
+
+- [全島民總蹶起の歌](shinkensetsu_1943_1944/03_zentomin_sokekki_no_uta/index.md)
 
 ### 吉田亟雄（1 首）
 
@@ -2144,7 +2161,7 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 - **案山子／かかし／カカシ**（3 冊收錄）：[《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/4_16_kakashi/index.md) ／ [《公學校唱歌》第二學年用（昭和11年／1936）](kogakko_shoka/grade_2/9_kakashi/index.md) ／ [《新編小公學校唱歌教材集》第一、二學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_1_2/46_kakashi/index.md)
 - **軍艦**（2 冊收錄）：[軍艦](kogakko_shoka/grade_6/9_gunkan/index.md) ／ [軍艦](seinen_shokashu_1939/19_gunkan/index.md)
 
-### 山田耕筰（17 首，跨冊 21 筆）
+### 山田耕筰（18 首，跨冊 22 筆）
 
 - [けむり](shintei_jido_shoka/grade_3_2020.006.0847.0003/4_05_kemuri/index.md)
 - [れんげさう](hyojun_shoka_gakushucho/grade_4/02_renge_so/index.md)
@@ -2152,6 +2169,7 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 - **兎の電報**（2 冊收錄）：[《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/4_10_usagi_no_denpo/index.md) ／ [楊金土手抄《唱歌帖》第 7 冊・VII（2020.006.0843）](shokacho/vol_07/p237_usagi_no_denpo/index.md)
 - [冬の朝](shintei_jido_shoka/grade_3_2020.006.0847.0003/4_20_fuyu_no_asa/index.md)
 - **十五ヤ／十五夜**（2 冊收錄）：[《新定兒童唱歌》尋常科第二學年用（2020.006.0847.0002）](shintei_jido_shoka/grade_2_2020.006.0847.0002/2_02_jugoya/index.md) ／ [《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/3_19_jugoya/index.md)
+- [島民歌 米英擊滅の歌](shinkensetsu_1943_1944/01_beiei_gekimetsu_no_uta/index.md)
 - [平和なる村](shintei_jido_shoka/grade_5_2020.006.0847.0005/3_06_heiwa_naru_mura/index.md)
 - **日本國民歌**（2 冊收錄）：[《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/5_11_nihon_kokuminka/index.md) ／ [《臺中州下青年團用 青年唱歌集》](seinen_shokashu_1939/40_nihon_kokuminka/index.md)
 - [校歌（第二）](taihoku_koko_kashu_1940/02_koko_kashu_koka_2/index.md)

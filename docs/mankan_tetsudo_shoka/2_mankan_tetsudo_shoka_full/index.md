@@ -4,7 +4,7 @@ song_title: "滿韓鐵道唱歌（完整版・全六〇節）"
 song_id: "mankan_tetsudo_shoka_mankan_tetsudo_shoka_2_mankan_tetsudo_shoka_full"
 collection: "mankan_tetsudo_shoka"
 volume: "mankan_tetsudo_shoka"
-description: "〈滿韓鐵道唱歌（完整版・全六〇節）〉收錄於日治時期臺灣《滿韓鐵道唱歌》（明治三十九年初版／十二月六版（金港堂，韓國國立中央圖書館 CNTS-00048003906））（詞：大和田建樹、曲：天谷秀），調號拍號：G 2/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：大和田建樹作《滿韓鐵道唱歌》全六十節完整歌詞（對應 P004.jpg–P038.jpg） ・書名：《滿韓鐵道唱歌》（明治…"
+description: "〈滿韓鐵道唱歌（完整版・全六〇節）〉收錄於日治時期臺灣《滿韓鐵道唱歌》（明治三十九年初版／十二月六版（金港堂，韓國國立中央圖書館 CNTS-00048003906））（詞：大和田建樹、曲：天谷秀），調號拍號：G 2/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：大和田建樹作《滿韓鐵道唱歌》全六十節完整歌詞（對應 P004.jpg–P038.jpg） ・書名：《滿韓鐵道唱歌》（明治…"
 keywords: "滿韓鐵道唱歌（完整版・全六〇節）, 滿韓鐵道唱歌, 明治三十九年（全一冊）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 大和田建樹, 天谷秀"
 schema_type: "MusicComposition"
 is_part_of: "《滿韓鐵道唱歌》 明治三十九年初版／十二月六版（金港堂，韓國國立中央圖書館 CNTS-00048003906）"
@@ -56,6 +56,9 @@ audio:
   - id: "mankan_tetsudo_shoka_full"
     label: "鋼琴伴奏版"
     file: "mankan_tetsudo_shoka_full.mp3"
+  - id: "mankan_tetsudo_shoka_full_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "mankan_tetsudo_shoka_full_neutrino.mp3"
 tmd_source:
   - "mankan_tetsudo_shoka_full.tmd"
   - "mankan_tetsudo_shoka_full_piano.tmd"
@@ -66,6 +69,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="mankan_tetsudo_shoka_full.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="mankan_tetsudo_shoka_full_neutrino.mp3"></audio>
 
 - 詞：大和田建樹
 - 曲：天谷秀

@@ -4,7 +4,7 @@ song_title: "樂しき一月"
 song_id: "kyoka_togo_chugaku_shoka_kan_1_855554_12_tanoshiki_ichigatsu"
 collection: "kyoka_togo_chugaku_shoka"
 volume: "kan_1_855554"
-description: "〈樂しき一月〉收錄於日治時期臺灣《教科統合 中學唱歌》（第壹卷・第一學年用（NDL PID 855554，明治43年／1910））（詞：蘆田惠之助、曲：W. H. Doane），調號拍號：D 4/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：（一） 初日の光、空に滿ちて、…"
+description: "〈樂しき一月〉收錄於日治時期臺灣《教科統合 中學唱歌》（第壹卷・第一學年用（NDL PID 855554，明治43年／1910））（詞：蘆田惠之助、曲：W. H. Doane），調號拍號：D 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：（一） 初日の光、空に滿ちて、…"
 keywords: "樂しき一月, 教科統合 中學唱歌, 第壹卷（第一學年用）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 蘆田惠之助, W. H. Doane"
 schema_type: "MusicComposition"
 is_part_of: "《教科統合 中學唱歌》 第壹卷・第一學年用（NDL PID 855554，明治43年／1910）"
@@ -22,6 +22,9 @@ audio:
   - id: "tanoshiki_ichigatsu"
     label: "鋼琴伴奏版"
     file: "tanoshiki_ichigatsu.mp3"
+  - id: "tanoshiki_ichigatsu_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "tanoshiki_ichigatsu_neutrino.mp3"
 tmd_source:
   - "tanoshiki_ichigatsu.tmd"
   - "tanoshiki_ichigatsu_piano.tmd"
@@ -32,6 +35,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="tanoshiki_ichigatsu.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="tanoshiki_ichigatsu_neutrino.mp3"></audio>
 
 - 詞：蘆田惠之助
 - 曲：W. H. Doane

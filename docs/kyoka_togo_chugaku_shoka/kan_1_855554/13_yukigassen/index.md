@@ -4,7 +4,7 @@ song_title: "雪合戰"
 song_id: "kyoka_togo_chugaku_shoka_kan_1_855554_13_yukigassen"
 collection: "kyoka_togo_chugaku_shoka"
 volume: "kan_1_855554"
-description: "〈雪合戰〉收錄於日治時期臺灣《教科統合 中學唱歌》（第壹卷・第一學年用（NDL PID 855554，明治43年／1910））（詞：桑田春風、曲：F. Mair），調號拍號：D 4/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：（一） 降れよ、雪よ、降れよと、…"
+description: "〈雪合戰〉收錄於日治時期臺灣《教科統合 中學唱歌》（第壹卷・第一學年用（NDL PID 855554，明治43年／1910））（詞：桑田春風、曲：F. Mair），調號拍號：D 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：（一） 降れよ、雪よ、降れよと、…"
 keywords: "雪合戰, 教科統合 中學唱歌, 第壹卷（第一學年用）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 桑田春風, F. Mair"
 schema_type: "MusicComposition"
 is_part_of: "《教科統合 中學唱歌》 第壹卷・第一學年用（NDL PID 855554，明治43年／1910）"
@@ -22,6 +22,9 @@ audio:
   - id: "yukigassen"
     label: "鋼琴伴奏版"
     file: "yukigassen.mp3"
+  - id: "yukigassen_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "yukigassen_neutrino.mp3"
 tmd_source:
   - "yukigassen.tmd"
   - "yukigassen_piano.tmd"
@@ -32,6 +35,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="yukigassen.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="yukigassen_neutrino.mp3"></audio>
 
 - 詞：桑田春風
 - 曲：F. Mair

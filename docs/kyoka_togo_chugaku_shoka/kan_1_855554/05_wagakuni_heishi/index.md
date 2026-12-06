@@ -4,7 +4,7 @@ song_title: "我國兵士"
 song_id: "kyoka_togo_chugaku_shoka_kan_1_855554_05_wagakuni_heishi"
 collection: "kyoka_togo_chugaku_shoka"
 volume: "kan_1_855554"
-description: "〈我國兵士〉收錄於日治時期臺灣《教科統合 中學唱歌》（第壹卷・第一學年用（NDL PID 855554，明治43年／1910））（曲：Kücken），調號拍號：C 2/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：（一）（依 P013.jpg 譜下假名） ミクニノタメニハ　ワガミヲワスレ…"
+description: "〈我國兵士〉收錄於日治時期臺灣《教科統合 中學唱歌》（第壹卷・第一學年用（NDL PID 855554，明治43年／1910））（曲：Kücken），調號拍號：C 2/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：（一）（依 P013.jpg 譜下假名） ミクニノタメニハ　ワガミヲワスレ…"
 keywords: "我國兵士, 教科統合 中學唱歌, 第壹卷（第一學年用）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, Kücken"
 schema_type: "MusicComposition"
 is_part_of: "《教科統合 中學唱歌》 第壹卷・第一學年用（NDL PID 855554，明治43年／1910）"
@@ -22,6 +22,9 @@ audio:
   - id: "wagakuni_heishi"
     label: "鋼琴伴奏版"
     file: "wagakuni_heishi.mp3"
+  - id: "wagakuni_heishi_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "wagakuni_heishi_neutrino.mp3"
 tmd_source:
   - "wagakuni_heishi.tmd"
   - "wagakuni_heishi_piano.tmd"
@@ -32,6 +35,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="wagakuni_heishi.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="wagakuni_heishi_neutrino.mp3"></audio>
 
 - 曲：Kücken
 - 田村虎藏編《教科統合 中學唱歌 第壹卷》（明治四十三年／1910，東京音樂書院，NDL PID 855554）
