@@ -507,6 +507,7 @@ def update_site_indexes_and_mkdocs(docs_dir: Path, mkdocs_path: Path) -> None:
             "kayocho_taiwan_angya",
             "seinen_shokashu_1939",
             "taihoku_koko_kashu_1940",
+            "tomin_kayo",
             "koka",
         ):
             generate_volume_index(col_dir)

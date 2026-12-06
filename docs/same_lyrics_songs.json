@@ -1,6 +1,6 @@
 {
-  "total_corpus_songs": 2126,
-  "same_lyrics_different_melody_group_count": 33,
+  "total_corpus_songs": 2137,
+  "same_lyrics_different_melody_group_count": 34,
   "groups": [
     {
       "lyrics": "あおばのみどりしずくのおとものはなゆれてさざなみたつなつのあしたのこるやつきなつかしくひなおちこちなく",
@@ -1386,6 +1386,41 @@
               "md_file": "seinen_shokashu_1939/19_gunkan/index.md",
               "book_label": "《臺中州下青年團用 青年唱歌集》",
               "raw_title": "軍艦",
+              "year": 9999
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lyrics": "みどりいろこきけんたんのみやいまじかにあふぎつつそびえたちたるわがこうのすがたはわれらのほこりなり",
+      "titles": [
+        "太平公學校校歌",
+        "臺北市太平國民小學校歌"
+      ],
+      "versions": [
+        {
+          "id": "koka/01_taihei_kogakko_koka",
+          "year": 9999,
+          "occurrences": [
+            {
+              "rel_dir": "koka/01_taihei_kogakko_koka",
+              "md_file": "koka/01_taihei_kogakko_koka/index.md",
+              "book_label": "《校歌》",
+              "raw_title": "太平公學校校歌",
+              "year": 9999
+            }
+          ]
+        },
+        {
+          "id": "koka/01b_taiping_guoxiao_koka",
+          "year": 9999,
+          "occurrences": [
+            {
+              "rel_dir": "koka/01b_taiping_guoxiao_koka",
+              "md_file": "koka/01b_taiping_guoxiao_koka/index.md",
+              "book_label": "《校歌》",
+              "raw_title": "臺北市太平國民小學校歌（F 大調伴奏手抄譜）",
               "year": 9999
             }
           ]

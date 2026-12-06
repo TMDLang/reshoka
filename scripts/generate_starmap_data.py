@@ -518,6 +518,14 @@ GALAXY_CONFIG: dict[str, dict] = {
         "cx": 3100,
         "cy": 1840,
     },
+    "tomin_kayo": {
+        "short": "島民歌謠",
+        "year": 1940,
+        "year_label": "1940–1941",
+        "region": "taiwan",
+        "cx": 3160,
+        "cy": 1620,
+    },
     "utanohon": {
         "short": "うたのほん（下卷）",
         "year": 1943,

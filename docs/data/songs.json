@@ -3522,6 +3522,12 @@
     "url": "koka/01_taihei_kogakko_koka/"
   },
   {
+    "title": "臺北市太平國民小學校歌（F 大調伴奏手抄譜）",
+    "collection": "《校歌》",
+    "volume": "日治時期臺灣各校校歌",
+    "url": "koka/01b_taiping_guoxiao_koka/"
+  },
+  {
     "title": "北投公學校校歌",
     "collection": "《校歌》",
     "volume": "日治時期臺灣各校校歌",
@@ -11962,6 +11968,48 @@
     "collection": "《臺灣教育》〈皇太子殿下臺灣行啓奉迎歌〉",
     "volume": "《臺灣教育》第252號・大正十二年版（國臺圖 0705_6）",
     "url": "togu_gyokei_1923/05_taihoku_daisan_jogakko_hogei_no_uta/"
+  },
+  {
+    "title": "南の島から",
+    "collection": "《島民歌謠》",
+    "volume": "社團法人臺灣放送協會選定・昭和十五至十六年版（國臺圖 0786-16，第 1、2、4、5、8、9、10 輯）",
+    "url": "tomin_kayo/01_minami_no_shima_kara/"
+  },
+  {
+    "title": "讚へんかな台灣",
+    "collection": "《島民歌謠》",
+    "volume": "社團法人臺灣放送協會選定・昭和十五至十六年版（國臺圖 0786-16，第 1、2、4、5、8、9、10 輯）",
+    "url": "tomin_kayo/02_tataen_kana_taiwan/"
+  },
+  {
+    "title": "芽ぐむ大地",
+    "collection": "《島民歌謠》",
+    "volume": "社團法人臺灣放送協會選定・昭和十五至十六年版（國臺圖 0786-16，第 1、2、4、5、8、9、10 輯）",
+    "url": "tomin_kayo/04_megumu_daichi/"
+  },
+  {
+    "title": "島の船出",
+    "collection": "《島民歌謠》",
+    "volume": "社團法人臺灣放送協會選定・昭和十五至十六年版（國臺圖 0786-16，第 1、2、4、5、8、9、10 輯）",
+    "url": "tomin_kayo/05_shima_no_funade/"
+  },
+  {
+    "title": "なんの非常時この意氣で",
+    "collection": "《島民歌謠》",
+    "volume": "社團法人臺灣放送協會選定・昭和十五至十六年版（國臺圖 0786-16，第 1、2、4、5、8、9、10 輯）",
+    "url": "tomin_kayo/08_nan_no_hijoji_kono_iki_de/"
+  },
+  {
+    "title": "四季の台灣",
+    "collection": "《島民歌謠》",
+    "volume": "社團法人臺灣放送協會選定・昭和十五至十六年版（國臺圖 0786-16，第 1、2、4、5、8、9、10 輯）",
+    "url": "tomin_kayo/09_shiki_no_taiwan/"
+  },
+  {
+    "title": "北白川宮能久親王殿下御事蹟奉讚歌",
+    "collection": "《島民歌謠》",
+    "volume": "社團法人臺灣放送協會選定・昭和十五至十六年版（國臺圖 0786-16，第 1、2、4、5、8、9、10 輯）",
+    "url": "tomin_kayo/10_kitashirakawanomiya_honsanka/"
   },
   {
     "title": "二年生",

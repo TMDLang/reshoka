@@ -1,6 +1,6 @@
 # 人工校對進度紀錄（Proofreading Checklist）
 
-本頁追蹤全站 **77 冊、2,126 首**歷史曲目之校對進度（目前已校對 **2,035 / 2,126** 首，完成率 **95.7%**；由 `scripts/generate_proofreading.py` 同步 `.tmd` `evidence:scan_verified` 與既有人工紀錄產生）。
+本頁追蹤全站 **79 冊、2,137 首**歷史曲目之校對進度（目前已校對 **2,046 / 2,137** 首，完成率 **95.7%**；由 `scripts/generate_proofreading.py` 同步 `.tmd` `evidence:scan_verified` 與既有人工紀錄產生）。
 
 ## 校對檢核要點
 
@@ -90,10 +90,12 @@
 | 〈臺北市民歌〉 | [taipei_shiminka](#taipei_shiminka) | 1 | 1 | 100% |
 | 《臺中州下青年團用 青年唱歌集》 | [昭和十四年（全一冊）](#seinen_shokashu_1939) | 89 | 89 | 100% |
 | 《臺北高等學校 歌曲集》 | [昭和十五年（全一冊）](#taihoku_koko_kashu_1940) | 27 | 27 | 100% |
+| 《島民歌謠》 | [昭和十五至十六年（第 1、2、4、5、8、9、10 輯）](#tomin_kayo) | 7 | 7 | 100% |
 | 《皇國の道》〈サヨンの鐘〉 | [sayon_no_kane_1942](#sayon_no_kane_1942) | 1 | 1 | 100% |
 | 《うたのほん》（唱歌課本） | [下卷（初等科第二學年）](#utanohon_ge_2006.006.0878) | 20 | 20 | 100% |
-| 《校歌》 | [koka](#koka) | 20 | 20 | 100% |
-| **合計** | **全 77 冊** | **2,035** | **2,126** | **95.7%** |
+| 皇民奉公會《新建設》選定歌 | [shinkensetsu_1943_1944](#shinkensetsu_1943_1944) | 3 | 3 | 100% |
+| 《校歌》 | [koka](#koka) | 21 | 21 | 100% |
+| **合計** | **全 79 冊** | **2,046** | **2,137** | **95.7%** |
 
 ---
 
@@ -2460,6 +2462,18 @@
 - [x] **28 凱旋歌**（`F` / `2/4`）— [單曲頁](taihoku_koko_kashu_1940/28_gaisenka/index.md) · [主譜 TMD](taihoku_koko_kashu_1940/28_gaisenka/gaisenka.tmd) · [伴奏 TMD](taihoku_koko_kashu_1940/28_gaisenka/gaisenka_piano.tmd) — scan_verified
 - [x] **29 野球部應援歌**（`F` / `4/4`）— [單曲頁](taihoku_koko_kashu_1940/29_yakyu_buka_oenka/index.md) · [主譜 TMD](taihoku_koko_kashu_1940/29_yakyu_buka_oenka/yakyu_buka_oenka.tmd) · [伴奏 TMD](taihoku_koko_kashu_1940/29_yakyu_buka_oenka/yakyu_buka_oenka_piano.tmd) — scan_verified
 
+## 《島民歌謠》
+
+### 社團法人臺灣放送協會選定・昭和十五至十六年版（國臺圖 0786-16，第 1、2、4、5、8、9、10 輯）（7 / 7 首） {#tomin_kayo}
+
+- [x] **01 南の島から**（`G` / `3/4`）— [單曲頁](tomin_kayo/01_minami_no_shima_kara/index.md) · [主譜 TMD](tomin_kayo/01_minami_no_shima_kara/minami_no_shima_kara.tmd) · [伴奏 TMD](tomin_kayo/01_minami_no_shima_kara/minami_no_shima_kara_piano.tmd) — scan_verified
+- [x] **02 讚へんかな台灣**（`B,` / `6/8`）— [單曲頁](tomin_kayo/02_tataen_kana_taiwan/index.md) · [主譜 TMD](tomin_kayo/02_tataen_kana_taiwan/tataen_kana_taiwan.tmd) · [伴奏 TMD](tomin_kayo/02_tataen_kana_taiwan/tataen_kana_taiwan_piano.tmd) — scan_verified
+- [x] **04 芽ぐむ大地**（`C` / `4/4`）— [單曲頁](tomin_kayo/04_megumu_daichi/index.md) · [主譜 TMD](tomin_kayo/04_megumu_daichi/megumu_daichi.tmd) · [伴奏 TMD](tomin_kayo/04_megumu_daichi/megumu_daichi_piano.tmd) — scan_verified
+- [x] **05 島の船出**（`A` / `2/4`）— [單曲頁](tomin_kayo/05_shima_no_funade/index.md) · [主譜 TMD](tomin_kayo/05_shima_no_funade/shima_no_funade.tmd) · [伴奏 TMD](tomin_kayo/05_shima_no_funade/shima_no_funade_piano.tmd) — scan_verified
+- [x] **08 なんの非常時この意氣で**（`G` / `2/4`）— [單曲頁](tomin_kayo/08_nan_no_hijoji_kono_iki_de/index.md) · [主譜 TMD](tomin_kayo/08_nan_no_hijoji_kono_iki_de/nan_no_hijoji_kono_iki_de.tmd) · [伴奏 TMD](tomin_kayo/08_nan_no_hijoji_kono_iki_de/nan_no_hijoji_kono_iki_de_piano.tmd) — scan_verified
+- [x] **09 四季の台灣**（`D` / `2/4`）— [單曲頁](tomin_kayo/09_shiki_no_taiwan/index.md) · [主譜 TMD](tomin_kayo/09_shiki_no_taiwan/shiki_no_taiwan.tmd) · [伴奏 TMD](tomin_kayo/09_shiki_no_taiwan/shiki_no_taiwan_piano.tmd) — scan_verified
+- [x] **10 北白川宮能久親王殿下御事蹟奉讚歌**（`G` / `4/4`）— [單曲頁](tomin_kayo/10_kitashirakawanomiya_honsanka/index.md) · [主譜 TMD](tomin_kayo/10_kitashirakawanomiya_honsanka/kitashirakawanomiya_honsanka.tmd) · [伴奏 TMD](tomin_kayo/10_kitashirakawanomiya_honsanka/kitashirakawanomiya_honsanka_piano.tmd) — scan_verified
+
 ## 《皇國の道》〈サヨンの鐘〉
 
 ### 《皇國の道》七月號・昭和十七年版（國臺圖 0718_23）（1 / 1 首） {#sayon_no_kane_1942}
@@ -2491,11 +2505,20 @@
 - [x] **19 おばあさん（老奶奶／阿嬤）**（`C` / `2/4`）— [單曲頁](utanohon/ge_2006.006.0878/19_obaasan/index.md) · [主譜 TMD](utanohon/ge_2006.006.0878/19_obaasan/obaasan.tmd) · [伴奏 TMD](utanohon/ge_2006.006.0878/19_obaasan/obaasan_piano.tmd)
 - [x] **20 ひな祭（女兒節／雛祭）**（`F` / `2/4`）— [單曲頁](utanohon/ge_2006.006.0878/20_hinamatsuri/index.md) · [主譜 TMD](utanohon/ge_2006.006.0878/20_hinamatsuri/hinamatsuri.tmd) · [伴奏 TMD](utanohon/ge_2006.006.0878/20_hinamatsuri/hinamatsuri_piano.tmd)
 
+## 皇民奉公會《新建設》選定歌
+
+### 《新建設》第二至三卷・昭和十八至十九年版（國臺圖藏本）（3 / 3 首） {#shinkensetsu_1943_1944}
+
+- [x] **01 島民歌 米英擊滅の歌**（`G` / `4/4`）— [單曲頁](shinkensetsu_1943_1944/01_beiei_gekimetsu_no_uta/index.md) · [主譜 TMD](shinkensetsu_1943_1944/01_beiei_gekimetsu_no_uta/beiei_gekimetsu_no_uta.tmd) · [伴奏 TMD](shinkensetsu_1943_1944/01_beiei_gekimetsu_no_uta/beiei_gekimetsu_no_uta_piano.tmd) — scan_verified
+- [x] **02 大詔奉戴日の歌**（`D` / `4/4`）— [單曲頁](shinkensetsu_1943_1944/02_taisho_hotaibi_no_uta/index.md) · [主譜 TMD](shinkensetsu_1943_1944/02_taisho_hotaibi_no_uta/taisho_hotaibi_no_uta.tmd) · [伴奏 TMD](shinkensetsu_1943_1944/02_taisho_hotaibi_no_uta/taisho_hotaibi_no_uta_piano.tmd) — scan_verified
+- [x] **03 全島民總蹶起の歌**（`E,` / `2/4`）— [單曲頁](shinkensetsu_1943_1944/03_zentomin_sokekki_no_uta/index.md) · [主譜 TMD](shinkensetsu_1943_1944/03_zentomin_sokekki_no_uta/zentomin_sokekki_no_uta.tmd) · [伴奏 TMD](shinkensetsu_1943_1944/03_zentomin_sokekki_no_uta/zentomin_sokekki_no_uta_piano.tmd) — scan_verified
+
 ## 《校歌》
 
-### 日治時期臺灣各校校歌（20 / 20 首） {#koka}
+### 日治時期臺灣各校校歌（21 / 21 首） {#koka}
 
 - [x] **01 太平公學校校歌**（`G` / `4/4`）— [單曲頁](koka/01_taihei_kogakko_koka/index.md) · [主譜 TMD](koka/01_taihei_kogakko_koka/taihei_kogakko_koka.tmd) · [伴奏 TMD](koka/01_taihei_kogakko_koka/taihei_kogakko_koka_piano.tmd) — scan_verified
+- [x] **01b 臺北市太平國民小學校歌（F 大調伴奏手抄譜）**（`F` / `4/4`）— [單曲頁](koka/01b_taiping_guoxiao_koka/index.md) · [主譜 TMD](koka/01b_taiping_guoxiao_koka/taiping_guoxiao_koka.tmd) · [伴奏 TMD](koka/01b_taiping_guoxiao_koka/taiping_guoxiao_koka_piano.tmd) — scan_verified
 - [x] **02 北投公學校校歌**（`F` / `4/4`）— [單曲頁](koka/02_hokuto_kogakko_koka/index.md) · [主譜 TMD](koka/02_hokuto_kogakko_koka/hokuto_kogakko_koka.tmd) · [伴奏 TMD](koka/02_hokuto_kogakko_koka/hokuto_kogakko_koka_piano.tmd) — scan_verified
 - [x] **03 高雄州立高雄中學校校歌**（`C` / `4/4`）— [單曲頁](koka/03_takao_chugakko_koka/index.md) · [主譜 TMD](koka/03_takao_chugakko_koka/takao_chugakko_koka.tmd) · [伴奏 TMD](koka/03_takao_chugakko_koka/takao_chugakko_koka_piano.tmd) — scan_verified
 - [x] **04 淡水公學校校歌**（`C` / `2/4`）— [單曲頁](koka/04_tansui_kogakko_koka/index.md) · [主譜 TMD](koka/04_tansui_kogakko_koka/tansui_kogakko_koka.tmd) · [伴奏 TMD](koka/04_tansui_kogakko_koka/tansui_kogakko_koka_piano.tmd) — scan_verified

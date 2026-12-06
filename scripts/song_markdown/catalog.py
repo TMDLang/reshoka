@@ -40,6 +40,7 @@ COLLECTIONS_ORDER: list[tuple[str, str]] = [
     ("taipei_shiminka", "臺北市民歌（臺北市役所／1920 制定・1938–1940 刊本）"),
     ("seinen_shokashu_1939", "臺中州下青年團用 青年唱歌集（昭和十四年／1939）"),
     ("taihoku_koko_kashu_1940", "臺北高等學校 歌曲集（昭和十五年／1940）"),
+    ("tomin_kayo", "島民歌謠（社團法人臺灣放送協會／昭和十五至十六年／1940–1941）"),
     ("sayon_no_kane_1942", "サヨンの鐘（《皇國の道》昭和十七年／1942）"),
     ("utanohon", "うたのほん（唱歌課本）（昭和十八年／1943）"),
     ("shinkensetsu_1943_1944", "新建設（皇民奉公會／昭和十八至十九年／1943–1944）"),
@@ -70,6 +71,7 @@ COLLECTION_TITLES: dict[str, str] = {
     "kayocho_taiwan_angya": "《臺灣鐵道》〈歌謠調臺灣行腳〉",
     "seinen_shokashu_1939": "《臺中州下青年團用 青年唱歌集》",
     "taihoku_koko_kashu_1940": "《臺北高等學校 歌曲集》",
+    "tomin_kayo": "《島民歌謠》",
     "shintei_jido_shoka": "《新定兒童唱歌》",
     "utanohon": "《うたのほん》（唱歌課本）",
     "kyoeki_shoka": "《共益商社唱歌教科書》",
@@ -109,6 +111,7 @@ VOLUME_TITLES: dict[str, str] = {
     "kayocho_taiwan_angya": "西川榮一編・《臺灣鐵道》第309–311號（昭和13年／1938，國臺圖 0705-12）",
     "seinen_shokashu_1939": "臺中州教化聯合會發行・昭和十四年版（國臺圖 0728 117）",
     "taihoku_koko_kashu_1940": "臺北高等學校七星寮編纂發行・昭和十五年版（國臺圖 0726-53）",
+    "tomin_kayo": "社團法人臺灣放送協會選定・昭和十五至十六年版（國臺圖 0786-16，第 1、2、4、5、8、9、10 輯）",
     "grade_1": "尋常科 第一學年用（國臺圖 0729 73）",
     "grade_2": "尋常科 第二學年用（國臺圖 523.37 4322-4）",
     "grade_3": "尋常科 第三學年用（臺史博 2020.006.0855）",
@@ -174,6 +177,7 @@ VOLUME_NAV_TITLES: dict[str, str] = {
     "kayocho_taiwan_angya": "昭和十三年（全三回）",
     "seinen_shokashu_1939": "昭和十四年（全一冊）",
     "taihoku_koko_kashu_1940": "昭和十五年（全一冊）",
+    "tomin_kayo": "昭和十五至十六年（第 1、2、4、5、8、9、10 輯）",
     "grade_1": "第一學年用",
     "grade_2": "第二學年用",
     "grade_3": "第三學年用",
@@ -1129,6 +1133,9 @@ VOLUME_BLOCKQUOTES: dict[tuple[str, str], str] = {
     ("taihoku_koko_kashu_1940", "taihoku_koko_kashu_1940"): (
         "國立臺灣圖書館典藏**《臺北高等學校 歌曲集》**（索書號 **`0726-53`**，昭和 15 年／1940 年 5 月 13 日，臺北高等學校七星寮編纂發行）。全書收錄臺北高等學校校歌（第一、第二）、七星寮寮歌、歷屆寮祭歌與記念祭歌、臺高踊歌、觀月舟行之賦、別離の歌，以及劍道、柔道、野球、競技、水泳、庭球、山岳等各運動部々歌與應援歌共 29 筆（其中 27 首附鉛印簡譜並已轉錄為 TMD 樂譜、五線譜與伴奏音訊，另 2 筆為原刊留白無譜之〈第八回寮祭歌（惜春宵之賦）〉與〈野球部々歌〉歌詞總頁）。"
     ),
+    ("tomin_kayo", "tomin_kayo"): (
+        "國立臺灣圖書館典藏**社團法人臺灣放送協會選定《島民歌謠》**系列單曲樂譜小冊（索書號 **`0786-16`**，昭和 15–16 年／1940–1941 年，臺北市本町三ノ三 社團法人臺灣放送協會發行、代表者小坂正文、青木商店印刷部印行）。本館現收錄第一輯**〈南の島から〉**（有田黃牛詞／**鄧雨賢**曲）、第二輯**〈讚へんかな台灣〉**（中山ちゑ詞／勝山文吾曲）、第四輯**〈芽ぐむ大地〉**（守田千冬詞／富田嘉明曲）、第五輯**〈島の船出〉**（久保田與市詞／上原げんと曲）、第八輯**〈なんの非常時この意氣で〉**（矢口賢之助詞／能代八郎曲）、第九輯**〈四季の台灣〉**（堀切政雄詞／飯田三郎曲）、第十輯**〈北白川宮能久親王殿下御事蹟奉讚歌〉**（矢野峰人謹作詞／**古賀政男**謹作曲）共 7 輯。各冊均印有人聲與雙手鋼琴完整伴奏五線譜（含前奏、間奏、尾奏）及全段歌詞，本輯並同時轉錄單聲部主旋律（`.tmd`）與原譜完整鋼琴伴奏版（`_piano.tmd`）。"
+    ),
     ("koka", "koka"): (
         "收錄日治時期臺灣各公學校、小學校與中等學校之原版印刷校歌樂譜與歌詞，並附雙手鋼琴伴奏與五線譜數位重建。"
     ),
@@ -1319,6 +1326,7 @@ FLAT_TABLE_FIRST_COL: dict[str, str] = {
     "shokacho": "原書頁碼",
     "hyojun_shoka_gakushucho": "課次",
     "taihoku_koko_kashu_1940": "曲次",
+    "tomin_kayo": "輯次",
     "taiwan_no_uta_1930": "曲次",
     "taiwan_seinen_ka_1930": "曲次",
     "taiwan_keisatsuka": "曲次",
@@ -1431,6 +1439,9 @@ FLAT_NUMBER_FORMATTERS: dict[str, Callable[[str, list[str]], str]] = {
     ),
     "taihoku_koko_kashu_1940": lambda _, parts: (
         f"第 {int(parts[0])} 曲" if parts[0].isdigit() else parts[0]
+    ),
+    "tomin_kayo": lambda _, parts: (
+        f"第 {int(parts[0])} 輯" if parts[0].isdigit() else parts[0]
     ),
     "taiwan_no_uta_1930": lambda _, parts: (
         f"第 {int(parts[0])} 曲" if parts[0].isdigit() else parts[0]

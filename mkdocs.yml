@@ -2521,6 +2521,15 @@ nav:
       - "27 山岳部々歌": taihoku_koko_kashu_1940/27_sangaku_buka/index.md
       - "28 凱旋歌": taihoku_koko_kashu_1940/28_gaisenka/index.md
       - "29 野球部應援歌": taihoku_koko_kashu_1940/29_yakyu_buka_oenka/index.md
+  - 島民歌謠（社團法人臺灣放送協會／昭和十五至十六年／1940–1941）:
+      - 總覽: tomin_kayo/index.md
+      - "01 南の島から": tomin_kayo/01_minami_no_shima_kara/index.md
+      - "02 讚へんかな台灣": tomin_kayo/02_tataen_kana_taiwan/index.md
+      - "04 芽ぐむ大地": tomin_kayo/04_megumu_daichi/index.md
+      - "05 島の船出": tomin_kayo/05_shima_no_funade/index.md
+      - "08 なんの非常時この意氣で": tomin_kayo/08_nan_no_hijoji_kono_iki_de/index.md
+      - "09 四季の台灣": tomin_kayo/09_shiki_no_taiwan/index.md
+      - "10 北白川宮能久親王殿下御事蹟奉讚歌": tomin_kayo/10_kitashirakawanomiya_honsanka/index.md
   - サヨンの鐘（《皇國の道》昭和十七年／1942）:
       - 總覽: sayon_no_kane_1942/index.md
       - "01 サヨンの鐘": sayon_no_kane_1942/01_sayon_no_kane/index.md
@@ -2556,6 +2565,7 @@ nav:
   - 校歌:
       - 總覽: koka/index.md
       - "01 太平公學校校歌": koka/01_taihei_kogakko_koka/index.md
+      - "01b 臺北市太平國民小學校歌（F 大調伴奏手抄譜）": koka/01b_taiping_guoxiao_koka/index.md
       - "02 北投公學校校歌": koka/02_hokuto_kogakko_koka/index.md
       - "03 高雄州立高雄中學校校歌": koka/03_takao_chugakko_koka/index.md
       - "04 淡水公學校校歌": koka/04_tansui_kogakko_koka/index.md

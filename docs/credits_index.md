@@ -4,7 +4,7 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 ---
 # 詞曲作者索引
 
-> 本頁由 `scripts/generate_credits_index.py` 產生；目前掃描 2130 首歌曲、整理 2175 筆作者標註，並自動合併同作者異體字／敬稱（如 `氏`、`君`、括號註記）與跨冊重複收錄曲目。
+> 本頁由 `scripts/generate_credits_index.py` 產生；目前掃描 2138 首歌曲、整理 2189 筆作者標註，並自動合併同作者異體字／敬稱（如 `氏`、`君`、括號註記）與跨冊重複收錄曲目。
 
 ## 作詞者
 
@@ -66,6 +66,10 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 
 - [宜蘭小學校校歌](koka/12_giran_shogakko_koka/index.md)
 
+### 中山ちゑ（1 首）
+
+- [讚へんかな台灣](tomin_kayo/02_tataen_kana_taiwan/index.md)
+
 ### 中山末一（1 首，跨冊 2 筆）
 
 - **日本國民歌**（2 冊收錄）：[《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/5_11_nihon_kokuminka/index.md) ／ [《臺中州下青年團用 青年唱歌集》](seinen_shokashu_1939/40_nihon_kokuminka/index.md)
@@ -97,6 +101,10 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 
 - [健兒よ來れ](shintei_jido_shoka/koto_boys_2020.006.0848/2_4_04_kenji_yo_kitare/index.md)
 - [皇太子さま](kyoyusho_shoka_1935/4_04_kotaishisama/index.md)
+
+### 久保田與市（1 首）
+
+- [島の船出](tomin_kayo/05_shima_no_funade/index.md)
 
 ### 二見孝平（1 首）
 
@@ -299,6 +307,10 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 
 - [進め健兒](kyoyusho_shoka_1935/6_06_susume_kenji/index.md)
 
+### 堀切政雄（1 首）
+
+- [四季の台灣](tomin_kayo/09_shiki_no_taiwan/index.md)
+
 ### 堀澤周安（1 首，跨冊 4 筆）
 
 - **明治節唱歌／明治節**（4 冊收錄）：[《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/0_06_meijisetsu/index.md) ／ [《新定兒童唱歌》尋常科第一學年用（2020.006.0847.0001）](shintei_jido_shoka/grade_1_2020.006.0847.0001/0_06_meijisetsu/index.md) ／ [楊金土手抄《唱歌帖》第 1 冊（2020.006.0843）](shokacho/vol_01/p182_meijisetsu_shoka/index.md) ／ [楊金土手抄《唱歌帖》第 1 冊（2020.006.0843）](shokacho/vol_01/p185_meijisetsu_shoka_printed/index.md)
@@ -382,6 +394,10 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 ### 宇井英（1 首，跨冊 2 筆）
 
 - **臺灣周遊唱歌**（2 冊收錄）：[《臺灣周遊唱歌》（明治43年／1910，國臺圖 0786 10）](taiwan_shuyu_shoka/2_taiwan_shuyu_shoka_full/index.md) ／ [《臺灣周遊唱歌》（明治43年／1910，國臺圖 0786 10）](taiwan_shuyu_shoka/1_taiwan_shuyu_shoka/index.md)
+
+### 守田千冬（1 首）
+
+- [芽ぐむ大地](tomin_kayo/04_megumu_daichi/index.md)
 
 ### 安村章一（1 首）
 
@@ -722,6 +738,10 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 
 - [日の丸行進曲](seinen_shokashu_1939/44_hinomaru_koshinkyoku/index.md)
 
+### 有田黃牛（1 首）
+
+- [南の島から](tomin_kayo/01_minami_no_shima_kara/index.md)
+
 ### 木本森太郎（1 首）
 
 - [すゐれん（睡蓮）](kogakko_shoka/grade_3/7_suiren/index.md)
@@ -984,8 +1004,13 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 - [ワニの子（小鱷魚）](shokacho/vol_07/p240_wani_no_ko/index.md)
 - [銀杏の樹（銀杏樹）](shokacho/vol_08/p005_icho_no_ki/index.md)
 
-### 矢野峰人（2 首）
+### 矢口賢之助（1 首）
 
+- [なんの非常時この意氣で](tomin_kayo/08_nan_no_hijoji_kono_iki_de/index.md)
+
+### 矢野峰人（3 首）
+
+- [北白川宮能久親王殿下御事蹟奉讚歌](tomin_kayo/10_kitashirakawanomiya_honsanka/index.md)
 - [大詔奉戴日の歌](shinkensetsu_1943_1944/02_taisho_hotaibi_no_uta/index.md)
 - [島民歌 米英擊滅の歌](shinkensetsu_1943_1944/01_beiei_gekimetsu_no_uta/index.md)
 
@@ -1717,6 +1742,10 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 
 - [七星寮々歌](taihoku_koko_kashu_1940/03_shichisei_ryoka/index.md)
 
+### 上原げんと（1 首）
+
+- [島の船出](tomin_kayo/05_shima_no_funade/index.md)
+
 ### 上眞行（1 首，跨冊 13 筆）
 
 - **一月一日**（13 冊收錄）：[《普通學校唱歌書》 第三學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）](futsu_gakko_shokasho/grade_3_1920/02_ichigatsu_ichijitsu/index.md) ／ [《普通學校唱歌書》 第四學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）](futsu_gakko_shokasho/grade_4_1920/02_ichigatsu_ichijitsu/index.md) ／ [《標準唱歌學習帖》第一學年 兒童用（昭和2年／1927，國臺圖 0729 47）](hyojun_shoka_gakushucho/grade_1/15_ichigatsu_ichijitsu/index.md) ／ [《標準唱歌學習帖》第二學年 兒童用（昭和2年／1927，國臺圖 0729 47）](hyojun_shoka_gakushucho/grade_2/15_ichigatsu_ichijitsu/index.md) ／ [《標準唱歌學習帖》第三學年 兒童用（昭和2年／1927，國臺圖 0729 47）](hyojun_shoka_gakushucho/grade_3/15_ichigatsu_ichijitsu/index.md) ／ [《標準唱歌學習帖》第四學年 兒童用（昭和2年／1927，國臺圖 0729 47）](hyojun_shoka_gakushucho/grade_4/13_ichigatsu_ichijitsu/index.md) ／ [《標準唱歌學習帖》第五學年 兒童用（昭和2年／1927，國臺圖 0729 47）](hyojun_shoka_gakushucho/grade_5/14_ichigatsu_ichijitsu/index.md) ／ [《標準唱歌學習帖》第六學年 兒童用（昭和2年／1927，國臺圖 0729 47）](hyojun_shoka_gakushucho/grade_6/15_ichigatsu_ichijitsu/index.md) ／ [《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）](kogakko_shokashu_1915/4_08_ichigatsu_ichijitsu/index.md) ／ [《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/0_05_ichigatsu_ichijitsu/index.md) ／ [《新定兒童唱歌》尋常科第一學年用（2020.006.0847.0001）](shintei_jido_shoka/grade_1_2020.006.0847.0001/0_05_ichigatsu_ichijitsu/index.md) ／ [《新編小公學校唱歌教材集》第一、二學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_1_2/60_ichigatsu_ichijitsu/index.md) ／ [楊金土手抄《唱歌帖》第 1 冊（2020.006.0843）](shokacho/vol_01/p123_ichigatsu_ichijitsu/index.md)
@@ -1853,6 +1882,10 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 
 - [秋の野](shintei_jido_shoka/grade_4_2020.006.0847.0004/4_09_aki_no_no/index.md)
 
+### 勝山文吾（1 首）
+
+- [讚へんかな台灣](tomin_kayo/02_tataen_kana_taiwan/index.md)
+
 ### 北川義雄（1 首）
 
 - [蓬萊小唄](taiwan_no_uta/11_horai_kouta/index.md)
@@ -1889,6 +1922,10 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 - [健兒よ來れ](shintei_jido_shoka/koto_boys_2020.006.0848/2_4_04_kenji_yo_kitare/index.md)
 - [僕等は少年だ](shintei_jido_shoka/grade_3_2020.006.0847.0003/4_06_bokura_wa_shonen_da/index.md)
 - [富士の山 (富士山)](shokacho/vol_07/p255_fuji_no_yama/index.md)
+
+### 古賀政男（1 首）
+
+- [北白川宮能久親王殿下御事蹟奉讚歌](tomin_kayo/10_kitashirakawanomiya_honsanka/index.md)
 
 ### 古關祐而（1 首）
 
@@ -2030,6 +2067,10 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 ### 宮良長包（1 首）
 
 - [茶摘歌](kyoyusho_shoka_1935/7_15_chatsumi_uta/index.md)
+
+### 富田嘉明（1 首）
+
+- [芽ぐむ大地](tomin_kayo/04_megumu_daichi/index.md)
 
 ### 小山作之助（13 首，跨冊 16 筆）
 
@@ -2748,6 +2789,10 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 
 - [秋の實（二部輪唱）](shoka_kyozai_shu_1923/koto_1_2/05_aki_no_mi/index.md)
 
+### 能代八郎（1 首）
+
+- [なんの非常時この意氣で](tomin_kayo/08_nan_no_hijoji_kono_iki_de/index.md)
+
 ### 臺灣教育會（5 首）
 
 - [せんだん](kyoyusho_shoka_1935/7_18_sendan/index.md)
@@ -2884,6 +2929,10 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 
 - [水グルマ（水車）](shokacho/vol_07/p231_mizuguruma/index.md)
 
+### 鄧雨賢（1 首）
+
+- [南の島から](tomin_kayo/01_minami_no_shima_kara/index.md)
+
 ### 鈴木保羅（1 首）
 
 - [士林公學校校歌](koka/09_shirin_kogakko_koka/index.md)
@@ -2923,6 +2972,10 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 - [子猫](taisho_yonen_shoka/gappon_987580/12_05_koneko/index.md)
 - [蠅と蜘蛛](taisho_yonen_shoka/gappon_987580/12_02_hae_to_kumo/index.md)
 - [鷄](taisho_yonen_shoka/gappon_987580/12_03_hina/index.md)
+
+### 飯田三郎（1 首）
+
+- [四季の台灣](tomin_kayo/09_shiki_no_taiwan/index.md)
 
 ### 高梨寬之助（2 首）
 
