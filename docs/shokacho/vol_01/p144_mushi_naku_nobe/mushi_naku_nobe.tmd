@@ -7,9 +7,12 @@
 ~ "tag: evidence:scan_verified"
 ~ "tag: version:source_transcription"
 ~ "tag: theme:animal"
-~ "tag: origin:unidentified"
+~ "tag: origin:taisho_showa_mainland"
+~ "tag: origin:western_melody"
 ~ "tag: orthography:historical_kana"
 ** 虫なく野辺 **
+~ "曲：歐美曲（依國立音樂大學《童謡・唱歌索引》確認：https://www.lib.kunitachi.ac.jp/songindex/detail/11039）"
+~ "詞：小松耕輔（依國立音樂大學《童謡・唱歌索引》確認：https://www.lib.kunitachi.ac.jp/songindex/detail/11039）"
 != 96
 ?= G
 <2/4>

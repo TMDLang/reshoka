@@ -1,4 +1,6 @@
 ::SCORE::
+~ "tag: origin:taisho_showa_mainland"
+~ "tag: origin:western_melody"
 ~ "tag: collection:hyojun_shoka_gakushucho"
 ~ "tag: volume:grade_4"
 ~ "tag: source:school_textbook"
@@ -11,6 +13,8 @@
 ~ "tag: theme:seasons"
 ~ "tag: theme:animal"
 ** 蟲なく野邊 **
+~ "曲：歐美曲（依國立音樂大學《童謡・唱歌索引》確認：https://www.lib.kunitachi.ac.jp/songindex/detail/11039）"
+~ "詞：小松耕輔（依國立音樂大學《童謡・唱歌索引》確認：https://www.lib.kunitachi.ac.jp/songindex/detail/11039）"
 != 84
 ?= G
 <2/4>

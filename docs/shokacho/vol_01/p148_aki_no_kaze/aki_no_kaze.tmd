@@ -8,9 +8,12 @@
 ~ "tag: version:source_transcription"
 ~ "tag: theme:weather"
 ~ "tag: theme:seasons"
-~ "tag: origin:unidentified"
+~ "tag: origin:taisho_showa_mainland"
+~ "tag: origin:western_melody"
 ~ "tag: orthography:historical_kana"
 ** 秋の風 **
+~ "曲：俄國民謠（依國立音樂大學《童謡・唱歌索引》確認：https://www.lib.kunitachi.ac.jp/songindex/detail/274）"
+~ "詞：吉丸一昌（依國立音樂大學《童謡・唱歌索引》確認：https://www.lib.kunitachi.ac.jp/songindex/detail/274）"
 != 92
 ?= D
 <2/4>

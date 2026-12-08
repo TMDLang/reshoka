@@ -7,11 +7,13 @@
 ~ "tag: evidence:scan_verified"
 ~ "tag: version:source_transcription"
 ~ "tag: orthography:historical_kana"
-~ "tag: origin:unidentified"
+~ "tag: origin:taisho_showa_mainland"
+~ "tag: origin:western_melody"
 ~ "tag: theme:plant"
 ~ "tag: theme:animal"
 ~ "tag: theme:nature"
 ** わたしのくわだん **
+~ "曲：英國曲（《大正幼年唱歌》第11集〈私の花壇〉）"
 != 108
 ?= F
 <4/4>

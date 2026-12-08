@@ -4,7 +4,7 @@ song_title: "霞か雲か"
 song_id: "shogaku_shokashu_dai2hen_992052_35_kasumi_ka_kumo_ka"
 collection: "shogaku_shokashu"
 volume: "dai2hen_992052"
-description: "〈霞か雲か〉收錄於日治時期臺灣《小學唱歌集》（文部省音樂取調掛）（第二編（NDL PID 992052，明治16年／1883）），調號拍號：D 4/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：霞か雲か。はた雪か。とばかりにほふ。その花ざかり。 百鳥さへも。うたふなり。…"
+description: "〈霞か雲か〉收錄於日治時期臺灣《小學唱歌集》（文部省音樂取調掛）（第二編（NDL PID 992052，明治16年／1883）），調號拍號：D 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：霞か雲か。はた雪か。とばかりにほふ。その花ざかり。 百鳥さへも。うたふなり。…"
 keywords: "霞か雲か, 小學唱歌集》（文部省音樂取調掛）, 第二編（1883）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD"
 schema_type: "MusicComposition"
 is_part_of: "《小學唱歌集》（文部省音樂取調掛） 第二編（NDL PID 992052，明治16年／1883）"
@@ -20,6 +20,9 @@ audio:
   - id: "kasumi_ka_kumo_ka"
     label: "鋼琴伴奏版"
     file: "kasumi_ka_kumo_ka.mp3"
+  - id: "kasumi_ka_kumo_ka_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "kasumi_ka_kumo_ka_neutrino.mp3"
 tmd_source:
   - "kasumi_ka_kumo_ka.tmd"
   - "kasumi_ka_kumo_ka_piano.tmd"
@@ -30,6 +33,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="kasumi_ka_kumo_ka.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="kasumi_ka_kumo_ka_neutrino.mp3"></audio>
 
 - 文部省音樂取調掛《小學唱歌集 第二編》（明治十六年三月，NDL PID 992052）
 - 第三十五 霞か雲か（掃描 P005.jpg）

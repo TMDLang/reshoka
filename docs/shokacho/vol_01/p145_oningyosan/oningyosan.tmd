@@ -6,10 +6,12 @@
 ~ "tag: provenance:manuscript_copy"
 ~ "tag: evidence:scan_verified"
 ~ "tag: version:source_transcription"
-~ "tag: origin:unidentified"
+~ "tag: origin:taisho_showa_mainland"
 ~ "tag: orthography:historical_kana"
 ~ "tag: theme:toy"
 ** お人形さん **
+~ "曲：町田櫻園（依國立音樂大學《童謡・唱歌索引》確認：https://www.lib.kunitachi.ac.jp/songindex/detail/1975）"
+~ "詞：町田櫻園（依國立音樂大學《童謡・唱歌索引》確認：https://www.lib.kunitachi.ac.jp/songindex/detail/1975）"
 != 92
 ?= F
 key= Dm

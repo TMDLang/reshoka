@@ -7,9 +7,11 @@
 ~ "tag: evidence:editorial"
 ~ "tag: version:source_transcription"
 ~ "tag: theme:nature"
-~ "tag: origin:unidentified"
+~ "tag: origin:taisho_showa_mainland"
 ~ "tag: orthography:historical_kana"
 ** 月 **
+~ "曲：梁田貞（依國立音樂大學《童謡・唱歌索引》確認：https://www.lib.kunitachi.ac.jp/songindex/detail/6873）"
+~ "詞：田中末廣（依國立音樂大學《童謡・唱歌索引》確認：https://www.lib.kunitachi.ac.jp/songindex/detail/6873）"
 != 128
 ?= C
 <2/2>
