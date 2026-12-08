@@ -54,11 +54,18 @@
     });
   }
 
+  var resolvedSiteRoot = null;
+
   function getBaseUrl(rootEl) {
+    if (resolvedSiteRoot) return resolvedSiteRoot;
     var raw = (rootEl && rootEl.getAttribute("data-base-url")) || ".";
-    if (raw === ".") return new URL("./", window.location.href).href;
-    if (!raw.endsWith("/")) raw += "/";
-    return new URL(raw, window.location.href).href;
+    if (raw === ".") {
+      resolvedSiteRoot = new URL("./", window.location.href).href;
+    } else {
+      if (!raw.endsWith("/")) raw += "/";
+      resolvedSiteRoot = new URL(raw, window.location.href).href;
+    }
+    return resolvedSiteRoot;
   }
 
   var cachedData = null;
@@ -237,7 +244,9 @@
       var limit = Math.min(total, MAX_DROPDOWN);
       for (var idx = 0; idx < limit; idx++) {
         var item = scored[idx].s;
-        var col = colMap[item.c] ? colMap[item.c].short : item.c;
+        var col = colMap[item.c]
+          ? (colMap[item.c].title || colMap[item.c].short || item.c)
+          : item.c;
         var metaParts = [col + "（" + item.y + "）"];
         if (item.cr) metaParts.push(item.cr);
         var lySnippet = item.ly
@@ -351,7 +360,9 @@
     document$.subscribe(function () {
       initSmartSearchBar();
     });
-  } else {
+  } else if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", initSmartSearchBar);
+  } else {
+    initSmartSearchBar();
   }
 })();

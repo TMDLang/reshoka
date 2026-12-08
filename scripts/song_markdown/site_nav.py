@@ -108,6 +108,8 @@ MKDOCS_CONFIG_HEADER: list[str] = [
     "",
     "nav:",
     "  - 首頁: index.md",
+    "  - 歌謠星圖: https://tmdlang.github.io/reshoka/starmap/",
+    "  - Re:shoka YouTube 歌單: https://www.youtube.com/watch?v=gR--jRtPbJY&list=PLFV7KDXbiWXs",
 ]
 
 NavItem = tuple[str, str] | tuple[str, list["NavItem"]]
