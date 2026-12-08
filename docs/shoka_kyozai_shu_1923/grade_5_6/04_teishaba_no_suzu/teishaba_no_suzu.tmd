@@ -8,8 +8,11 @@
 ~ "tag: version:source_transcription"
 ~ "tag: orthography:historical_kana"
 ~ "tag: theme:transport"
-~ "tag: origin:unidentified"
+~ "tag: origin:taisho_showa_mainland"
+~ "tag: origin:western_melody"
 ** 停車場の鈴 **
+~ "作曲：J. Morris（原書未署名；大正10年《新作唱歌 第10輯》）"
+~ "作詞：吉丸一昌（原書未署名；大正10年《新作唱歌 第10輯》）"
 != 112
 ?= G
 <4/4>
