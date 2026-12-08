@@ -1,8 +1,8 @@
 {
-  "total_corpus_songs": 2197,
-  "unique_song_count": 1571,
-  "duplicate_group_count": 335,
-  "duplicate_occurrence_count": 961,
+  "total_corpus_songs": 2246,
+  "unique_song_count": 1614,
+  "duplicate_group_count": 337,
+  "duplicate_occurrence_count": 969,
   "theme_categories": [
     {
       "id": "ritual_and_commemoration",
@@ -52,7 +52,7 @@
     {
       "id": "other",
       "label": "其他",
-      "duplicate_group_count": 192
+      "duplicate_group_count": 194
     }
   ],
   "duplicate_groups": [
@@ -2865,6 +2865,12 @@
           "raw_title": "君が代"
         },
         {
+          "rel_dir": "chuto_shokashu/chuto_855558/01_kimi_ga_yo",
+          "md_file": "chuto_shokashu/chuto_855558/01_kimi_ga_yo/index.md",
+          "book_label": "《中等唱歌集》（東京音樂學校編） 全一冊（NDL PID 855558，明治22年／1889）",
+          "raw_title": "君が代"
+        },
+        {
           "rel_dir": "futsu_gakko_shokasho/grade_1_1920/01_kimigayo",
           "md_file": "futsu_gakko_shokasho/grade_1_1920/01_kimigayo/index.md",
           "book_label": "《普通學校唱歌書》 第一學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
@@ -3020,6 +3026,12 @@
           "rel_dir": "kogakko_shoka/grade_6/13_hanyu_no_yado",
           "md_file": "kogakko_shoka/grade_6/13_hanyu_no_yado/index.md",
           "book_label": "《公學校唱歌》第六學年用（昭和15年／1940，國臺圖 523.37 4322-4）",
+          "raw_title": "埴生の宿"
+        },
+        {
+          "rel_dir": "chuto_shokashu/chuto_855558/15_hanyu_no_yado",
+          "md_file": "chuto_shokashu/chuto_855558/15_hanyu_no_yado/index.md",
+          "book_label": "《中等唱歌集》（東京音樂學校編） 全一冊（NDL PID 855558，明治22年／1889）",
           "raw_title": "埴生の宿"
         },
         {
@@ -3927,6 +3939,26 @@
           "md_file": "kogakko_shoka/grade_5/19_hirose_chusa/index.md",
           "book_label": "《公學校唱歌》第五學年用（昭和13年／1938）",
           "raw_title": "廣瀨中佐"
+        }
+      ]
+    },
+    {
+      "id": "mikuninotami",
+      "title": "御國の民",
+      "theme_category": "other",
+      "theme_category_label": "其他",
+      "entries": [
+        {
+          "rel_dir": "shintei_jido_shoka/koto_boys_2020.006.0848/2_1_08_mikuni_no_tami",
+          "md_file": "shintei_jido_shoka/koto_boys_2020.006.0848/2_1_08_mikuni_no_tami/index.md",
+          "book_label": "《新定兒童唱歌》高等科男子用（2020.006.0848）",
+          "raw_title": "御國の民"
+        },
+        {
+          "rel_dir": "chuto_shokashu/chuto_855558/10_mikuni_no_tami",
+          "md_file": "chuto_shokashu/chuto_855558/10_mikuni_no_tami/index.md",
+          "book_label": "《中等唱歌集》（東京音樂學校編） 全一冊（NDL PID 855558，明治22年／1889）",
+          "raw_title": "御國の民"
         }
       ]
     },
@@ -6341,6 +6373,26 @@
       ]
     },
     {
+      "id": "yadamawaarare",
+      "title": "矢玉は霰／矢玉ハ霰",
+      "theme_category": "other",
+      "theme_category_label": "其他",
+      "entries": [
+        {
+          "rel_dir": "izawa_shogaku_shoka/kan_5_3152/19_yadama_wa_arare",
+          "md_file": "izawa_shogaku_shoka/kan_5_3152/19_yadama_wa_arare/index.md",
+          "book_label": "《小學唱歌》巻五（明治26年／1893）",
+          "raw_title": "矢玉は霰"
+        },
+        {
+          "rel_dir": "chuto_shokashu/chuto_855558/06_yadama_wa_arare",
+          "md_file": "chuto_shokashu/chuto_855558/06_yadama_wa_arare/index.md",
+          "book_label": "《中等唱歌集》（東京音樂學校編） 全一冊（NDL PID 855558，明治22年／1889）",
+          "raw_title": "矢玉ハ霰"
+        }
+      ]
+    },
+    {
       "id": "iwaibi",
       "title": "祝ひ日／いはひ日",
       "theme_category": "other",
@@ -6566,6 +6618,12 @@
           "rel_dir": "kyoyusho_shoka_1935/0_04_kigensetsu",
           "md_file": "kyoyusho_shoka_1935/0_04_kigensetsu/index.md",
           "book_label": "《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）",
+          "raw_title": "紀元節"
+        },
+        {
+          "rel_dir": "chuto_shokashu/chuto_855558/02_kigensetsu",
+          "md_file": "chuto_shokashu/chuto_855558/02_kigensetsu/index.md",
+          "book_label": "《中等唱歌集》（東京音樂學校編） 全一冊（NDL PID 855558，明治22年／1889）",
           "raw_title": "紀元節"
         },
         {
@@ -6970,6 +7028,12 @@
           "rel_dir": "kogakko_shoka/grade_5/17_funako",
           "md_file": "kogakko_shoka/grade_5/17_funako/index.md",
           "book_label": "《公學校唱歌》第五學年用（昭和13年／1938）",
+          "raw_title": "船子"
+        },
+        {
+          "rel_dir": "shogaku_shokashu/dai3hen_992053/70_funako",
+          "md_file": "shogaku_shokashu/dai3hen_992053/70_funako/index.md",
+          "book_label": "《小學唱歌集》（文部省音樂取調掛） 第三編（NDL PID 992053，明治17年／1884）",
           "raw_title": "船子"
         }
       ]

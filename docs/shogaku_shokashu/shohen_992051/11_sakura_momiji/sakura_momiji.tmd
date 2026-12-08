@@ -1,0 +1,43 @@
+::SCORE::
+~ "tag: collection:shogaku_shokashu"
+~ "tag: volume:shohen_992051"
+~ "tag: source:school_textbook"
+~ "tag: source_page:P011"
+~ "tag: provenance:printed_text"
+~ "tag: evidence:scan_verified"
+~ "tag: version:source_transcription"
+~ "tag: orthography:historical_kana"
+~ "tag: origin:monbusho"
+~ "tag: theme:nature"
+~ "tag: theme:seasons"
+~ "tag: theme:plant"
+~ "tag: theme:place"
+** 櫻紅葉 **
+!= 92
+?= C
+<4/4>
+~ "文部省音樂取調掛《小學唱歌集 初編》（明治十四年十一月，NDL PID 992051）"
+
+/* =========================================================================
+   原書資訊與歌詞全文（NDL PID 992051《小學唱歌集 初編》第十一曲，掃描 P011.jpg）：
+   調性與拍號：ハ調（C 大調）四拍子（4/4），五音音階（C-D-E-F-G）練習曲
+
+   【歌詞】
+   一、春みに。ゆきませ。吉野（よしの）の櫻。あきみて。つげませ。龍田（たつた）のもみぢ。
+   二、よし野は。さくらの。花さくみやま。たつたは。紅葉（もみぢ）の。ちりしくながれ。
+   ========================================================================= */
+
+SakuraMomiji:Piano@|0|{
+    <4*>
+    /* 1-4 */
+    | 1 2 3 4 | 5 5 5 5 | 4 3 2 1 | 2 2 2 0 |
+    L1| ハ ル ミ ニ | ユ キ マ セ | ヨ シ ノ ノ | サ ク ラ 0 |
+    L2| よ し の は | さ く ら の | は な さ く | み や ま 0 |
+
+    /* 5-8 */
+    | 1 3 4 5 | 5 5 5 5 | 4 3 2 1 | 2 2 1 0 |
+    L1| ア キ ミ テ | ツ ゲ マ セ | タ ツ タ ノ | モ ミ ヂ 0 |
+    L2| た つ た は | も み ぢ の | ち り し く | な が れ 0 |
+}
+
+-> SakuraMomiji[L1] -> SakuraMomiji[L2] -> #

@@ -1,6 +1,6 @@
 {
-  "total_corpus_songs": 2197,
-  "same_melody_different_lyrics_group_count": 29,
+  "total_corpus_songs": 2246,
+  "same_melody_different_lyrics_group_count": 32,
   "groups": [
     {
       "versions": [
@@ -83,6 +83,204 @@
     {
       "versions": [
         {
+          "id": "shogaku_shokashu/shohen_992051/15_haru_no_yayoi",
+          "lyrics": "はるのやよひのあけぼのによものやまべおみわたせばはなざかりかもしらくものかからぬみねこそなかりけれ",
+          "titles": [
+            "春のやよひ"
+          ],
+          "year": 1881,
+          "occurrences": [
+            {
+              "rel_dir": "shogaku_shokashu/shohen_992051/15_haru_no_yayoi",
+              "md_file": "shogaku_shokashu/shohen_992051/15_haru_no_yayoi/index.md",
+              "book_label": "《小學唱歌集》（文部省音樂取調掛） 初編（NDL PID 992051，明治14年／1881）",
+              "raw_title": "春のやよひ",
+              "year": 1881
+            }
+          ]
+        },
+        {
+          "id": "shogaku_shokashu/shohen_992051/16_waga_hinomoto",
+          "lyrics": "わがひのもとのあさぼらけかすめるひかげあふぎみてもろこしびともこまびともはるたつきょうおばしりぬべし",
+          "titles": [
+            "わが日の本"
+          ],
+          "year": 1881,
+          "occurrences": [
+            {
+              "rel_dir": "shogaku_shokashu/shohen_992051/16_waga_hinomoto",
+              "md_file": "shogaku_shokashu/shohen_992051/16_waga_hinomoto/index.md",
+              "book_label": "《小學唱歌集》（文部省音樂取調掛） 初編（NDL PID 992051，明治14年／1881）",
+              "raw_title": "わが日の本",
+              "year": 1881
+            }
+          ]
+        }
+      ],
+      "id": "002_15_haru_no_yayoi"
+    },
+    {
+      "versions": [
+        {
+          "id": "shogaku_shokashu/shohen_992051/17_chocho",
+          "lyrics": "ちょうちょうちょうちょうなのはにとまれなのはにあいたらさくらにとまれさくらのはなのさかゆるみよにとまれよあそべあそべよとまれ",
+          "titles": [
+            "蝶々"
+          ],
+          "year": 1881,
+          "occurrences": [
+            {
+              "rel_dir": "shogaku_shokashu/shohen_992051/17_chocho",
+              "md_file": "shogaku_shokashu/shohen_992051/17_chocho/index.md",
+              "book_label": "《小學唱歌集》（文部省音樂取調掛） 初編（NDL PID 992051，明治14年／1881）",
+              "raw_title": "蝶々",
+              "year": 1881
+            }
+          ]
+        },
+        {
+          "id": "kyoyusho_shoka_1935/1_10_kisha",
+          "lyrics": "きしやがとおるけむりおはいてぽっぽっぽっぽっぽっぽっぽっぽっしゅつしゅつしゅつしゅつしゅつしゅつしゅつとんねるぬけててつきようわたってぽっぽっぽっぽっぽっぽっぽ",
+          "titles": [
+            "汽車"
+          ],
+          "year": 1935,
+          "occurrences": [
+            {
+              "rel_dir": "kyoyusho_shoka_1935/1_10_kisha",
+              "md_file": "kyoyusho_shoka_1935/1_10_kisha/index.md",
+              "book_label": "《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）",
+              "raw_title": "汽車",
+              "year": 1935
+            }
+          ]
+        }
+      ],
+      "id": "003_17_chocho"
+    },
+    {
+      "versions": [
+        {
+          "id": "chuto_shokashu/chuto_855558/02_kigensetsu",
+          "lyrics": "くもにそびゆるたかちほのたかねおろしにくさもきもなびきふしけんおおみよおあふぐきょうこそたのしけれ",
+          "titles": [
+            "紀元節"
+          ],
+          "year": 1889,
+          "occurrences": [
+            {
+              "rel_dir": "chuto_shokashu/chuto_855558/02_kigensetsu",
+              "md_file": "chuto_shokashu/chuto_855558/02_kigensetsu/index.md",
+              "book_label": "《中等唱歌集》（東京音樂學校編） 全一冊（NDL PID 855558，明治22年／1889）",
+              "raw_title": "紀元節",
+              "year": 1889
+            },
+            {
+              "rel_dir": "kogakko_shokashu_1915/3_06_kigensetsu",
+              "md_file": "kogakko_shokashu_1915/3_06_kigensetsu/index.md",
+              "book_label": "《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）",
+              "raw_title": "紀元節",
+              "year": 1915
+            },
+            {
+              "rel_dir": "shoka_kyozai_shu_1923/grade_1_2/31_kigensetsu",
+              "md_file": "shoka_kyozai_shu_1923/grade_1_2/31_kigensetsu/index.md",
+              "book_label": "《新編小公學校唱歌教材集》第一、二學年（大正12年／1923，國臺圖 0725-41）",
+              "raw_title": "紀元節",
+              "year": 1923
+            },
+            {
+              "rel_dir": "shokacho/vol_01/p124_kigensetsu",
+              "md_file": "shokacho/vol_01/p124_kigensetsu/index.md",
+              "book_label": "楊金土手抄《唱歌帖》第 1 冊（2020.006.0843）",
+              "raw_title": "紀元節",
+              "year": 1923
+            },
+            {
+              "rel_dir": "shintei_jido_shoka/grade_1_2020.006.0847.0001/0_04_kigensetsu",
+              "md_file": "shintei_jido_shoka/grade_1_2020.006.0847.0001/0_04_kigensetsu/index.md",
+              "book_label": "《新定兒童唱歌》尋常科第一學年用（2020.006.0847.0001）",
+              "raw_title": "紀元節",
+              "year": 1934
+            },
+            {
+              "rel_dir": "kyoyusho_shoka_1935/0_04_kigensetsu",
+              "md_file": "kyoyusho_shoka_1935/0_04_kigensetsu/index.md",
+              "book_label": "《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）",
+              "raw_title": "紀元節",
+              "year": 1935
+            }
+          ]
+        },
+        {
+          "id": "futsu_gakko_shokasho/grade_3_1920/03_kigensetsu",
+          "lyrics": "ちよにやちよにゆるぎなきくにのみはしらたてまししたかきみいつおあおぎつついわえもろびときょうのひお",
+          "titles": [
+            "紀元節"
+          ],
+          "year": 1920,
+          "occurrences": [
+            {
+              "rel_dir": "futsu_gakko_shokasho/grade_3_1920/03_kigensetsu",
+              "md_file": "futsu_gakko_shokasho/grade_3_1920/03_kigensetsu/index.md",
+              "book_label": "《普通學校唱歌書》 第三學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+              "raw_title": "紀元節",
+              "year": 1920
+            },
+            {
+              "rel_dir": "futsu_gakko_shokasho/grade_4_1920/03_kigensetsu",
+              "md_file": "futsu_gakko_shokasho/grade_4_1920/03_kigensetsu/index.md",
+              "book_label": "《普通學校唱歌書》 第四學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+              "raw_title": "紀元節",
+              "year": 1920
+            }
+          ]
+        }
+      ],
+      "id": "004_02_kigensetsu"
+    },
+    {
+      "versions": [
+        {
+          "id": "chuto_shokashu/chuto_855558/16_mi_mo_yo_mo_wasure",
+          "lyrics": "みもよもわすれよるひるつとめよるひるはげめとしつきつめばこころのつきはわがみにそひてくにおもてらすつとめよはげめ",
+          "titles": [
+            "身も世も忘れ"
+          ],
+          "year": 1889,
+          "occurrences": [
+            {
+              "rel_dir": "chuto_shokashu/chuto_855558/16_mi_mo_yo_mo_wasure",
+              "md_file": "chuto_shokashu/chuto_855558/16_mi_mo_yo_mo_wasure/index.md",
+              "book_label": "《中等唱歌集》（東京音樂學校編） 全一冊（NDL PID 855558，明治22年／1889）",
+              "raw_title": "身も世も忘れ",
+              "year": 1889
+            }
+          ]
+        },
+        {
+          "id": "shintei_jido_shoka/koto_girls_2020.006.0849/1_1_04_mizu_wa_nagaruru",
+          "lyrics": "ささぶねうけてあそびしともこぶなおとりてあそびしともおもへばなつかしいまはたいずこぞむかしのままにみずはながるる",
+          "titles": [
+            "水は流るゝ"
+          ],
+          "year": 1934,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jido_shoka/koto_girls_2020.006.0849/1_1_04_mizu_wa_nagaruru",
+              "md_file": "shintei_jido_shoka/koto_girls_2020.006.0849/1_1_04_mizu_wa_nagaruru/index.md",
+              "book_label": "《新定兒童唱歌》高等科女子用（2020.006.0849）",
+              "raw_title": "水は流るゝ",
+              "year": 1934
+            }
+          ]
+        }
+      ],
+      "id": "005_16_mi_mo_yo_mo_wasure"
+    },
+    {
+      "versions": [
+        {
           "id": "izawa_shogaku_shoka/kan_1_855321/17_kazoeuta",
           "lyrics": "ひとつとやひととうまれてちゆうこおかさねてはみくのひとであれひとであれ",
           "titles": [
@@ -146,7 +344,7 @@
           ]
         }
       ],
-      "id": "002_17_kazoeuta"
+      "id": "006_17_kazoeuta"
     },
     {
       "versions": [
@@ -185,7 +383,7 @@
           ]
         }
       ],
-      "id": "003_3_kari"
+      "id": "007_3_kari"
     },
     {
       "versions": [
@@ -224,7 +422,7 @@
           ]
         }
       ],
-      "id": "004_11_yasukuni_jinja"
+      "id": "008_11_yasukuni_jinja"
     },
     {
       "versions": [
@@ -263,7 +461,7 @@
           ]
         }
       ],
-      "id": "005_16_santo"
+      "id": "009_16_santo"
     },
     {
       "versions": [
@@ -324,7 +522,7 @@
           ]
         }
       ],
-      "id": "006_05_wagakuni_heishi"
+      "id": "010_05_wagakuni_heishi"
     },
     {
       "versions": [
@@ -363,7 +561,7 @@
           ]
         }
       ],
-      "id": "007_10_shingun"
+      "id": "011_10_shingun"
     },
     {
       "versions": [
@@ -409,7 +607,7 @@
           ]
         }
       ],
-      "id": "008_10_yaei_no_tsuki"
+      "id": "012_10_yaei_no_tsuki"
     },
     {
       "versions": [
@@ -463,7 +661,7 @@
           ]
         }
       ],
-      "id": "009_14_kiku_no_hana"
+      "id": "013_14_kiku_no_hana"
     },
     {
       "versions": [
@@ -533,7 +731,7 @@
           ]
         }
       ],
-      "id": "010_1_meiji_tenno_gyosei"
+      "id": "014_1_meiji_tenno_gyosei"
     },
     {
       "versions": [
@@ -572,7 +770,7 @@
           ]
         }
       ],
-      "id": "011_19_sotsugyo_no_uta"
+      "id": "015_19_sotsugyo_no_uta"
     },
     {
       "versions": [
@@ -619,81 +817,7 @@
           ]
         }
       ],
-      "id": "012_1_03_nawatobi"
-    },
-    {
-      "versions": [
-        {
-          "id": "kogakko_shokashu_1915/3_06_kigensetsu",
-          "lyrics": "くもにそびゆるたかちほのたかねおろしにくさもきもなびきふしけんおおみよおあふぐきょうこそたのしけれ",
-          "titles": [
-            "紀元節"
-          ],
-          "year": 1915,
-          "occurrences": [
-            {
-              "rel_dir": "kogakko_shokashu_1915/3_06_kigensetsu",
-              "md_file": "kogakko_shokashu_1915/3_06_kigensetsu/index.md",
-              "book_label": "《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）",
-              "raw_title": "紀元節",
-              "year": 1915
-            },
-            {
-              "rel_dir": "shoka_kyozai_shu_1923/grade_1_2/31_kigensetsu",
-              "md_file": "shoka_kyozai_shu_1923/grade_1_2/31_kigensetsu/index.md",
-              "book_label": "《新編小公學校唱歌教材集》第一、二學年（大正12年／1923，國臺圖 0725-41）",
-              "raw_title": "紀元節",
-              "year": 1923
-            },
-            {
-              "rel_dir": "shokacho/vol_01/p124_kigensetsu",
-              "md_file": "shokacho/vol_01/p124_kigensetsu/index.md",
-              "book_label": "楊金土手抄《唱歌帖》第 1 冊（2020.006.0843）",
-              "raw_title": "紀元節",
-              "year": 1923
-            },
-            {
-              "rel_dir": "shintei_jido_shoka/grade_1_2020.006.0847.0001/0_04_kigensetsu",
-              "md_file": "shintei_jido_shoka/grade_1_2020.006.0847.0001/0_04_kigensetsu/index.md",
-              "book_label": "《新定兒童唱歌》尋常科第一學年用（2020.006.0847.0001）",
-              "raw_title": "紀元節",
-              "year": 1934
-            },
-            {
-              "rel_dir": "kyoyusho_shoka_1935/0_04_kigensetsu",
-              "md_file": "kyoyusho_shoka_1935/0_04_kigensetsu/index.md",
-              "book_label": "《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）",
-              "raw_title": "紀元節",
-              "year": 1935
-            }
-          ]
-        },
-        {
-          "id": "futsu_gakko_shokasho/grade_3_1920/03_kigensetsu",
-          "lyrics": "ちよにやちよにゆるぎなきくにのみはしらたてまししたかきみいつおあおぎつついわえもろびときょうのひお",
-          "titles": [
-            "紀元節"
-          ],
-          "year": 1920,
-          "occurrences": [
-            {
-              "rel_dir": "futsu_gakko_shokasho/grade_3_1920/03_kigensetsu",
-              "md_file": "futsu_gakko_shokasho/grade_3_1920/03_kigensetsu/index.md",
-              "book_label": "《普通學校唱歌書》 第三學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
-              "raw_title": "紀元節",
-              "year": 1920
-            },
-            {
-              "rel_dir": "futsu_gakko_shokasho/grade_4_1920/03_kigensetsu",
-              "md_file": "futsu_gakko_shokasho/grade_4_1920/03_kigensetsu/index.md",
-              "book_label": "《普通學校唱歌書》 第四學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
-              "raw_title": "紀元節",
-              "year": 1920
-            }
-          ]
-        }
-      ],
-      "id": "013_3_06_kigensetsu"
+      "id": "016_1_03_nawatobi"
     },
     {
       "versions": [
@@ -732,7 +856,7 @@
           ]
         }
       ],
-      "id": "014_10_gakko"
+      "id": "017_10_gakko"
     },
     {
       "versions": [
@@ -771,7 +895,7 @@
           ]
         }
       ],
-      "id": "015_19_botandai"
+      "id": "018_19_botandai"
     },
     {
       "versions": [
@@ -810,7 +934,7 @@
           ]
         }
       ],
-      "id": "016_08_oryokko"
+      "id": "019_08_oryokko"
     },
     {
       "versions": [
@@ -849,7 +973,7 @@
           ]
         }
       ],
-      "id": "017_14_keijo"
+      "id": "020_14_keijo"
     },
     {
       "versions": [
@@ -888,7 +1012,7 @@
           ]
         }
       ],
-      "id": "018_18_aki_no_yama"
+      "id": "021_18_aki_no_yama"
     },
     {
       "versions": [
@@ -934,7 +1058,7 @@
           ]
         }
       ],
-      "id": "019_19_fusanko"
+      "id": "022_19_fusanko"
     },
     {
       "versions": [
@@ -997,7 +1121,7 @@
           ]
         }
       ],
-      "id": "020_22_yuki_no_ashita"
+      "id": "023_22_yuki_no_ashita"
     },
     {
       "versions": [
@@ -1043,7 +1167,7 @@
           ]
         }
       ],
-      "id": "021_18_kongosan"
+      "id": "024_18_kongosan"
     },
     {
       "versions": [
@@ -1089,7 +1213,7 @@
           ]
         }
       ],
-      "id": "022_p069_osaru"
+      "id": "025_p069_osaru"
     },
     {
       "versions": [
@@ -1136,7 +1260,7 @@
           ]
         }
       ],
-      "id": "023_20_dosokai"
+      "id": "026_20_dosokai"
     },
     {
       "versions": [
@@ -1175,7 +1299,7 @@
           ]
         }
       ],
-      "id": "024_p043_yukedomo"
+      "id": "027_p043_yukedomo"
     },
     {
       "versions": [
@@ -1238,7 +1362,7 @@
           ]
         }
       ],
-      "id": "025_p044_kotaishi_denka_hogei_no_uta"
+      "id": "028_p044_kotaishi_denka_hogei_no_uta"
     },
     {
       "versions": [
@@ -1277,7 +1401,7 @@
           ]
         }
       ],
-      "id": "026_p053_rikugun_kinembi_koshinka"
+      "id": "029_p053_rikugun_kinembi_koshinka"
     },
     {
       "versions": [
@@ -1330,7 +1454,7 @@
           ]
         }
       ],
-      "id": "027_11_04_kabin_no_hana"
+      "id": "030_11_04_kabin_no_hana"
     },
     {
       "versions": [
@@ -1376,7 +1500,7 @@
           ]
         }
       ],
-      "id": "028_1_2_05_yamato_damashii"
+      "id": "031_1_2_05_yamato_damashii"
     },
     {
       "versions": [
@@ -1415,7 +1539,7 @@
           ]
         }
       ],
-      "id": "029_1_3_05_sakuradamon_gai"
+      "id": "032_1_3_05_sakuradamon_gai"
     }
   ]
 }

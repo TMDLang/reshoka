@@ -1,0 +1,37 @@
+::SCORE::
+~ "tag: collection:shogaku_shokashu"
+~ "tag: volume:shohen_992051"
+~ "tag: source:school_textbook"
+~ "tag: source_page:P008"
+~ "tag: provenance:printed_text"
+~ "tag: evidence:scan_verified"
+~ "tag: version:source_transcription"
+~ "tag: orthography:historical_kana"
+~ "tag: origin:monbusho"
+~ "tag: theme:imperial"
+~ "tag: theme:ceremonial"
+~ "tag: theme:plant"
+** いはへ **
+!= 88
+?= C
+<2/4>
+~ "文部省音樂取調掛《小學唱歌集 初編》（明治十四年十一月，NDL PID 992051）"
+
+/* =========================================================================
+   原書資訊與歌詞全文（NDL PID 992051《小學唱歌集 初編》第四曲，掃描 P008.jpg）：
+   調性與拍號：ハ調（C 大調）二拍子（2/4），四音音階（C-D-E-F）練習曲
+
+   【歌詞】
+   一、いはへ。いはへ。きみが代いはへ。
+   二、しげれ。しげれ。ふたばの小松。
+   ========================================================================= */
+
+Iwae:Piano@|0|{
+    <4*>
+    /* 1-8 */
+    | 1 2 | 3 0 | 2 3 | 4 0 | 3 2 | 1 3 | 2 2 | 1 0 |
+    L1| イ ハ | ヘ 0 | イ ハ | ヘ 0 | キ ミ | ガ ヨ | イ ハ | ヘ 0 |
+    L2| し げ | れ 0 | し げ | れ 0 | ふ た | ば の | こ ま | つ 0 |
+}
+
+-> Iwae[L1] -> Iwae[L2] -> #

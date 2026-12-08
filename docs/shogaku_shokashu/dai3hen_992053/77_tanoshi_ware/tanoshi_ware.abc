@@ -1,0 +1,30 @@
+X:1
+T:樂しわれ
+M:4/4
+L:1/16
+Q:1/4=100
+K:D
+V:V1 name="Piano" snm="Pia"
+V:V2 name="Piano2" snm="Pia"
+[V:V1]
+|:z4 z4 z4 F2 G2 | A6 A2 A4 A4 | A3 G A3 B A4 A4 | F2 A2 B2 A2 G2 F2 E2 F2 |
+w: 1.~タ ー | ノ シ ワ レ | マ ナ ビ モ ヲ ヘ | ヒ ー モ ー ク ー レ ー
+w: 2.~う ー | れ し わ れ | ふ み よ み は て | ひ ー も ー く ー れ ー
+E8 z4 F2 G2 | A6 A2 A4 A4 | B3 A B3 c B4 B4 | A2 B2 c2 d2 c2 B2 A2 ^G2 |
+w: 1.~ヌ ア ー | ス モ マ タ | ア サ ト ク ヨ リ | マ ー ナ ー バ ー マ ー
+w: 2.~ぬ あ ー | す も ま た | あ さ と く よ り | つ ー と ー め ー ま ー
+A8 z4 A4 | G6 G2 A4 B4 | d8 B4 A4 | G6 G2 A4 B4 |
+w: 1.~シ カ | ク テ ト シ | ツ キ タ | エ セ ザ ラ
+w: 2.~し か | く て と し | つ き た | ゆ ま ざ ら
+d8 z4 d4 | c6 B2 A2 B2 c2 d2 | e2 d2 e2 d2 c2 B2 A2 G2 | F3 G A2 G2 F6 E2 |
+w: 1.~バ ツ | キ ノ カ ー ツ ー | ラ ー ヲ ー モ ー ワ レ | ゾ ヲ ル ー ベ ー
+w: 2.~ば た | つ の あ ー ぎ ー | と ー な ー る ー た ま | を と る ー べ ー
+D8 z4 z4 :|
+w: 1.~キ
+w: 2.~し
+[V:V2]
+|:z4 z4 z4 D2 E2 | F6 F2 F4 F4 | F3 E F3 G F4 F4 | D2 F2 G2 F2 E2 D2 C2 D2 |
+C8 z4 D2 E2 | F6 F2 F4 F4 | G3 F G3 A G4 G4 | D2 E2 F2 G2 F2 E2 E2 E2 |
+C8 z4 F4 | E6 E2 F4 G4 | F8 G4 F4 | E6 E2 F4 G4 |
+F8 z4 F4 | A6 G2 F2 G2 A2 B2 | c2 B2 c2 B2 A2 G2 F2 E2 | D3 E F2 E2 D6 C2 |
+D8 z4 z4 :|

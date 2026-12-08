@@ -271,6 +271,14 @@ GALAXY_CONFIG: dict[str, dict] = {
         "cx": 150,
         "cy": 215,
     },
+    "chuto_shokashu": {
+        "short": "中等唱歌集（東京音樂學校）",
+        "year": 1889,
+        "year_label": "1889",
+        "region": "japan",
+        "cx": 350,
+        "cy": 215,
+    },
     "izawa_shogaku_shoka": {
         "short": "小學唱歌（伊澤修二）",
         "year": 1892,

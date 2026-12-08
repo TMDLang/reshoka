@@ -1,0 +1,45 @@
+::SCORE::
+~ "tag: collection:shogaku_shokashu"
+~ "tag: volume:shohen_992051"
+~ "tag: source:school_textbook"
+~ "tag: source_page:P007"
+~ "tag: provenance:printed_text"
+~ "tag: evidence:accompaniment"
+~ "tag: version:source_transcription"
+~ "tag: orthography:historical_kana"
+~ "tag: origin:monbusho"
+~ "tag: theme:nature"
+~ "tag: theme:plant"
+~ "tag: theme:animal"
+~ "tag: theme:seasons"
+** かをれ（鋼琴伴奏版） **
+!= 88
+?= C
+<2/4>
+~ "文部省音樂取調掛《小學唱歌集 初編》（明治十四年十一月，NDL PID 992051）"
+
+KaoreA:PianoRH@|0|{
+    <4*>
+    | 1 2 | 3 0 | 3 2 | 1 0 | 1 2 | 3 2 | 3 2 | 1 0 |
+    L1| カ オ | レ 0 | ニ オ | エ 0 | ソ ノ | ウ ノ | サ ク | ラ 0 |
+    L2| ト マ | レ 0 | ヤ ド | レ 0 | チ グ | サ ノ | ホ タ | ル 0 |
+}
+
+KaoreA:PianoLH@|0|{
+    <4*>
+    | 1_ 5__ | 1_ [1] | 1_ 5__ | 1_ [1] | 1_ 5__ | 1_ 5__ | 1_ 5__ | 1_ 0 |
+}
+
+KaoreB:PianoRH@|0|{
+    <4*>
+    | 3 2 | 1 0 | 1 2 | 3 0 | 3 2 | 1 2 | 3 2 | 1 0 |
+    L1| マ ネ | ケ 0 | ナ ビ | ケ 0 | ノ ハ | ラ ノ | ス ス | キ 0 |
+    L2| ナ ケ | ヨ 0 | タ テ | ヨ 0 | カ ワ | セ ノ | チ ド | リ 0 |
+}
+
+KaoreB:PianoLH@|0|{
+    <4*>
+    | 1_ 5__ | 1_ [1] | 1_ 5__ | 1_ [1] | 1_ 5__ | 1_ 5__ | 1_ 5__ | 1_ 0 |
+}
+
+-> KaoreA[L1] -> KaoreA[L2] -> KaoreB[L1] -> KaoreB[L2] -> #

@@ -25,7 +25,7 @@ from .volume_page import generate_volume_index
 
 MKDOCS_CONFIG_HEADER: list[str] = [
     "site_name: Re:shoka — 日治時期唱歌教材數位重建計畫",
-    "site_description: Re:shoka 是 TMD 電腦音樂語言的非官方子計畫，運用 AI 協助重建 1892–1945 年臺灣與日本唱歌教材的音樂史，收錄 62 冊、1,951 首歷史曲目，提供 MP3、五線譜、歌詞檢索與純文字 TMD 樂譜。",
+    "site_description: Re:shoka 是 TMD 電腦音樂語言的非官方子計畫，運用 AI 協助重建 1881–1945 年臺灣、日本與朝鮮唱歌教材的音樂史，收錄 35 套書目、83 冊、2,246 首歷史曲目，提供 MP3、五線譜、歌詞檢索與純文字 TMD 樂譜。",
     "site_author: TMD Contributors",
     "site_url: https://tmdlang.github.io/reshoka/",
     "copyright: Released under the MIT License. In memory of Chen, Chih-Han / aguai (阿怪, 1974–2019)",

@@ -1,6 +1,6 @@
 # 人工校對進度紀錄（Proofreading Checklist）
 
-本頁追蹤全站 **82 冊、2,197 首**歷史曲目之校對進度（目前已校對 **2,106 / 2,197** 首，完成率 **95.9%**；由 `scripts/generate_proofreading.py` 同步 `.tmd` `evidence:scan_verified` 與既有人工紀錄產生）。
+本頁追蹤全站 **83 冊、2,246 首**歷史曲目之校對進度（目前已校對 **2,155 / 2,246** 首，完成率 **95.9%**；由 `scripts/generate_proofreading.py` 同步 `.tmd` `evidence:scan_verified` 與既有人工紀錄產生）。
 
 ## 校對檢核要點
 
@@ -17,8 +17,9 @@
 | 叢書 | 冊別 | 已校對 | 總曲數 | 進度 |
 | :--- | :--- | ---: | ---: | ---: |
 | 《小學唱歌集》（文部省音樂取調掛） | [第二編（1883）](#shogaku_shokashu_dai2hen_992052) | 16 | 16 | 100% |
-| 《小學唱歌集》（文部省音樂取調掛） | [第三編（1884）](#shogaku_shokashu_dai3hen_992053) | 28 | 28 | 100% |
-| 《小學唱歌集》（文部省音樂取調掛） | [初編（1881）](#shogaku_shokashu_shohen_992051) | 16 | 16 | 100% |
+| 《小學唱歌集》（文部省音樂取調掛） | [第三編（1884）](#shogaku_shokashu_dai3hen_992053) | 42 | 42 | 100% |
+| 《小學唱歌集》（文部省音樂取調掛） | [初編（1881）](#shogaku_shokashu_shohen_992051) | 33 | 33 | 100% |
+| 《中等唱歌集》（東京音樂學校編） | [全一冊（1889）](#chuto_shokashu_chuto_855558) | 18 | 18 | 100% |
 | 《小學唱歌》（伊澤修二編） | [巻一](#izawa_shogaku_shoka_kan_1_855321) | 17 | 17 | 100% |
 | 《小學唱歌》（伊澤修二編） | [巻四](#izawa_shogaku_shoka_kan_4_3151) | 25 | 25 | 100% |
 | 《小學唱歌》（伊澤修二編） | [巻五](#izawa_shogaku_shoka_kan_5_3152) | 24 | 24 | 100% |
@@ -98,7 +99,7 @@
 | 《うたのほん》（唱歌課本） | [下卷（初等科第二學年）](#utanohon_ge_2006.006.0878) | 20 | 20 | 100% |
 | 皇民奉公會《新建設》選定歌 | [shinkensetsu_1943_1944](#shinkensetsu_1943_1944) | 3 | 3 | 100% |
 | 《校歌》 | [koka](#koka) | 21 | 21 | 100% |
-| **合計** | **全 82 冊** | **2,106** | **2,197** | **95.9%** |
+| **合計** | **全 83 冊** | **2,155** | **2,246** | **95.9%** |
 
 ---
 
@@ -123,7 +124,7 @@
 - [x] **48 太平の曲**（`F` / `4/4`）— [單曲頁](shogaku_shokashu/dai2hen_992052/48_taihei_no_kyoku/index.md) · [主譜 TMD](shogaku_shokashu/dai2hen_992052/48_taihei_no_kyoku/taihei_no_kyoku.tmd) · [伴奏 TMD](shogaku_shokashu/dai2hen_992052/48_taihei_no_kyoku/taihei_no_kyoku_piano.tmd) — scan_verified
 - [x] **49 御寺の鐘の音**（`C` / `4/4`）— [單曲頁](shogaku_shokashu/dai2hen_992052/49_mitera_no_kane_no_ne/index.md) · [主譜 TMD](shogaku_shokashu/dai2hen_992052/49_mitera_no_kane_no_ne/mitera_no_kane_no_ne.tmd) · [伴奏 TMD](shogaku_shokashu/dai2hen_992052/49_mitera_no_kane_no_ne/mitera_no_kane_no_ne_piano.tmd) — scan_verified
 
-### 第三編（NDL PID 992053，明治17年／1884）（28 / 28 首） {#shogaku_shokashu_dai3hen_992053}
+### 第三編（NDL PID 992053，明治17年／1884）（42 / 42 首） {#shogaku_shokashu_dai3hen_992053}
 
 - [x] **50 やよ御民**（`G` / `6/8`）— [單曲頁](shogaku_shokashu/dai3hen_992053/50_yayo_mitami/index.md) · [主譜 TMD](shogaku_shokashu/dai3hen_992053/50_yayo_mitami/yayo_mitami.tmd) · [伴奏 TMD](shogaku_shokashu/dai3hen_992053/50_yayo_mitami/yayo_mitami_piano.tmd) — scan_verified
 - [x] **51 春の夜**（`F` / `2/4`）— [單曲頁](shogaku_shokashu/dai3hen_992053/51_haru_no_yo/index.md) · [主譜 TMD](shogaku_shokashu/dai3hen_992053/51_haru_no_yo/haru_no_yo.tmd) · [伴奏 TMD](shogaku_shokashu/dai3hen_992053/51_haru_no_yo/haru_no_yo_piano.tmd) — scan_verified
@@ -139,6 +140,20 @@
 - [x] **61 古戰場**（`C` / `3/4`）— [單曲頁](shogaku_shokashu/dai3hen_992053/61_kosenjo/index.md) · [主譜 TMD](shogaku_shokashu/dai3hen_992053/61_kosenjo/kosenjo.tmd) · [伴奏 TMD](shogaku_shokashu/dai3hen_992053/61_kosenjo/kosenjo_piano.tmd) — scan_verified
 - [x] **62 秋艸**（`G` / `3/4`）— [單曲頁](shogaku_shokashu/dai3hen_992053/62_akikusa/index.md) · [主譜 TMD](shogaku_shokashu/dai3hen_992053/62_akikusa/akikusa.tmd) · [伴奏 TMD](shogaku_shokashu/dai3hen_992053/62_akikusa/akikusa_piano.tmd) — scan_verified
 - [x] **63 富士筑波**（`C` / `4/4`）— [單曲頁](shogaku_shokashu/dai3hen_992053/63_fuji_tsukuba/index.md) · [主譜 TMD](shogaku_shokashu/dai3hen_992053/63_fuji_tsukuba/fuji_tsukuba.tmd) · [伴奏 TMD](shogaku_shokashu/dai3hen_992053/63_fuji_tsukuba/fuji_tsukuba_piano.tmd) — scan_verified
+- [x] **64 園生の梅**（`F` / `4/4`）— [單曲頁](shogaku_shokashu/dai3hen_992053/64_sonofu_no_ume/index.md) · [主譜 TMD](shogaku_shokashu/dai3hen_992053/64_sonofu_no_ume/sonofu_no_ume.tmd) · [伴奏 TMD](shogaku_shokashu/dai3hen_992053/64_sonofu_no_ume/sonofu_no_ume_piano.tmd) — scan_verified
+- [x] **65 橘**（`C` / `4/4`）— [單曲頁](shogaku_shokashu/dai3hen_992053/65_tachibana/index.md) · [主譜 TMD](shogaku_shokashu/dai3hen_992053/65_tachibana/tachibana.tmd) · [伴奏 TMD](shogaku_shokashu/dai3hen_992053/65_tachibana/tachibana_piano.tmd) — scan_verified
+- [x] **66 四季の月**（`G` / `4/4`）— [單曲頁](shogaku_shokashu/dai3hen_992053/66_shiki_no_tsuki/index.md) · [主譜 TMD](shogaku_shokashu/dai3hen_992053/66_shiki_no_tsuki/shiki_no_tsuki.tmd) · [伴奏 TMD](shogaku_shokashu/dai3hen_992053/66_shiki_no_tsuki/shiki_no_tsuki_piano.tmd) — scan_verified
+- [x] **67 白蓮白菊**（`D` / `4/4`）— [單曲頁](shogaku_shokashu/dai3hen_992053/67_hakuren_hakugiku/index.md) · [主譜 TMD](shogaku_shokashu/dai3hen_992053/67_hakuren_hakugiku/hakuren_hakugiku.tmd) · [伴奏 TMD](shogaku_shokashu/dai3hen_992053/67_hakuren_hakugiku/hakuren_hakugiku_piano.tmd) — scan_verified
+- [x] **68 學び**（`C` / `4/4`）— [單曲頁](shogaku_shokashu/dai3hen_992053/68_manabi/index.md) · [主譜 TMD](shogaku_shokashu/dai3hen_992053/68_manabi/manabi.tmd) · [伴奏 TMD](shogaku_shokashu/dai3hen_992053/68_manabi/manabi_piano.tmd) — scan_verified
+- [x] **69 小枝**（`G` / `4/4`）— [單曲頁](shogaku_shokashu/dai3hen_992053/69_saeda/index.md) · [主譜 TMD](shogaku_shokashu/dai3hen_992053/69_saeda/saeda.tmd) · [伴奏 TMD](shogaku_shokashu/dai3hen_992053/69_saeda/saeda_piano.tmd) — scan_verified
+- [x] **70 船子**（`D` / `6/8`）— [單曲頁](shogaku_shokashu/dai3hen_992053/70_funako/index.md) · [主譜 TMD](shogaku_shokashu/dai3hen_992053/70_funako/funako.tmd) · [伴奏 TMD](shogaku_shokashu/dai3hen_992053/70_funako/funako_piano.tmd) — scan_verified
+- [x] **71 鷹狩**（`D` / `6/8`）— [單曲頁](shogaku_shokashu/dai3hen_992053/71_takagari/index.md) · [主譜 TMD](shogaku_shokashu/dai3hen_992053/71_takagari/takagari.tmd) · [伴奏 TMD](shogaku_shokashu/dai3hen_992053/71_takagari/takagari_piano.tmd) — scan_verified
+- [x] **72 小船**（`G` / `6/8`）— [單曲頁](shogaku_shokashu/dai3hen_992053/72_obune/index.md) · [主譜 TMD](shogaku_shokashu/dai3hen_992053/72_obune/obune.tmd) · [伴奏 TMD](shogaku_shokashu/dai3hen_992053/72_obune/obune_piano.tmd) — scan_verified
+- [x] **73 誠ハ人の道**（`G` / `4/4`）— [單曲頁](shogaku_shokashu/dai3hen_992053/73_makoto_wa_hito_no_michi/index.md) · [主譜 TMD](shogaku_shokashu/dai3hen_992053/73_makoto_wa_hito_no_michi/makoto_wa_hito_no_michi.tmd) · [伴奏 TMD](shogaku_shokashu/dai3hen_992053/73_makoto_wa_hito_no_michi/makoto_wa_hito_no_michi_piano.tmd) — scan_verified
+- [x] **74 千里のみち**（`F` / `4/4`）— [單曲頁](shogaku_shokashu/dai3hen_992053/74_chisato_no_michi/index.md) · [主譜 TMD](shogaku_shokashu/dai3hen_992053/74_chisato_no_michi/chisato_no_michi.tmd) · [伴奏 TMD](shogaku_shokashu/dai3hen_992053/74_chisato_no_michi/chisato_no_michi_piano.tmd) — scan_verified
+- [x] **75 春の野**（`A,` / `4/4`）— [單曲頁](shogaku_shokashu/dai3hen_992053/75_haru_no_no/index.md) · [主譜 TMD](shogaku_shokashu/dai3hen_992053/75_haru_no_no/haru_no_no.tmd) · [伴奏 TMD](shogaku_shokashu/dai3hen_992053/75_haru_no_no/haru_no_no_piano.tmd) — scan_verified
+- [x] **76 瑞穗**（`D` / `3/4`）— [單曲頁](shogaku_shokashu/dai3hen_992053/76_mizuho/index.md) · [主譜 TMD](shogaku_shokashu/dai3hen_992053/76_mizuho/mizuho.tmd) · [伴奏 TMD](shogaku_shokashu/dai3hen_992053/76_mizuho/mizuho_piano.tmd) — scan_verified
+- [x] **77 樂しわれ**（`D` / `4/4`）— [單曲頁](shogaku_shokashu/dai3hen_992053/77_tanoshi_ware/index.md) · [主譜 TMD](shogaku_shokashu/dai3hen_992053/77_tanoshi_ware/tanoshi_ware.tmd) · [伴奏 TMD](shogaku_shokashu/dai3hen_992053/77_tanoshi_ware/tanoshi_ware_piano.tmd) — scan_verified
 - [x] **78 菊**（`E` / `3/4`）— [單曲頁](shogaku_shokashu/dai3hen_992053/78_kiku/index.md) · [主譜 TMD](shogaku_shokashu/dai3hen_992053/78_kiku/kiku.tmd) · [伴奏 TMD](shogaku_shokashu/dai3hen_992053/78_kiku/kiku_piano.tmd) — scan_verified
 - [x] **79 忠臣**（`D` / `3/4`）— [單曲頁](shogaku_shokashu/dai3hen_992053/79_chushin/index.md) · [主譜 TMD](shogaku_shokashu/dai3hen_992053/79_chushin/chushin.tmd) · [伴奏 TMD](shogaku_shokashu/dai3hen_992053/79_chushin/chushin_piano.tmd) — scan_verified
 - [x] **80 千草の花**（`C` / `4/4`）— [單曲頁](shogaku_shokashu/dai3hen_992053/80_chigusa_no_hana/index.md) · [主譜 TMD](shogaku_shokashu/dai3hen_992053/80_chigusa_no_hana/chigusa_no_hana.tmd) · [伴奏 TMD](shogaku_shokashu/dai3hen_992053/80_chigusa_no_hana/chigusa_no_hana_piano.tmd) — scan_verified
@@ -154,8 +169,25 @@
 - [x] **90 心ハ玉**（`C` / `3/4`）— [單曲頁](shogaku_shokashu/dai3hen_992053/90_kokoro_wa_tama/index.md) · [主譜 TMD](shogaku_shokashu/dai3hen_992053/90_kokoro_wa_tama/kokoro_wa_tama.tmd) · [伴奏 TMD](shogaku_shokashu/dai3hen_992053/90_kokoro_wa_tama/kokoro_wa_tama_piano.tmd) — scan_verified
 - [x] **91 招魂祭**（`E,` / `2/4`）— [單曲頁](shogaku_shokashu/dai3hen_992053/91_shokonsai/index.md) · [主譜 TMD](shogaku_shokashu/dai3hen_992053/91_shokonsai/shokonsai.tmd) · [伴奏 TMD](shogaku_shokashu/dai3hen_992053/91_shokonsai/shokonsai_piano.tmd) — scan_verified
 
-### 初編（NDL PID 992051，明治14年／1881）（16 / 16 首） {#shogaku_shokashu_shohen_992051}
+### 初編（NDL PID 992051，明治14年／1881）（33 / 33 首） {#shogaku_shokashu_shohen_992051}
 
+- [x] **01 かをれ**（`C` / `2/4`）— [單曲頁](shogaku_shokashu/shohen_992051/01_kaore/index.md) · [主譜 TMD](shogaku_shokashu/shohen_992051/01_kaore/kaore.tmd) · [伴奏 TMD](shogaku_shokashu/shohen_992051/01_kaore/kaore_piano.tmd) — scan_verified
+- [x] **02 春山**（`C` / `2/4`）— [單曲頁](shogaku_shokashu/shohen_992051/02_haruyama/index.md) · [主譜 TMD](shogaku_shokashu/shohen_992051/02_haruyama/haruyama.tmd) · [伴奏 TMD](shogaku_shokashu/shohen_992051/02_haruyama/haruyama_piano.tmd) — scan_verified
+- [x] **03 あがれ**（`C` / `2/4`）— [單曲頁](shogaku_shokashu/shohen_992051/03_agare/index.md) · [主譜 TMD](shogaku_shokashu/shohen_992051/03_agare/agare.tmd) · [伴奏 TMD](shogaku_shokashu/shohen_992051/03_agare/agare_piano.tmd) — scan_verified
+- [x] **04 いはへ**（`C` / `2/4`）— [單曲頁](shogaku_shokashu/shohen_992051/04_iwae/index.md) · [主譜 TMD](shogaku_shokashu/shohen_992051/04_iwae/iwae.tmd) · [伴奏 TMD](shogaku_shokashu/shohen_992051/04_iwae/iwae_piano.tmd) — scan_verified
+- [x] **05 千代に**（`C` / `2/4`）— [單曲頁](shogaku_shokashu/shohen_992051/05_chiyo_ni/index.md) · [主譜 TMD](shogaku_shokashu/shohen_992051/05_chiyo_ni/chiyo_ni.tmd) · [伴奏 TMD](shogaku_shokashu/shohen_992051/05_chiyo_ni/chiyo_ni_piano.tmd) — scan_verified
+- [x] **06 和歌の浦**（`C` / `2/4`）— [單曲頁](shogaku_shokashu/shohen_992051/06_waka_no_ura/index.md) · [主譜 TMD](shogaku_shokashu/shohen_992051/06_waka_no_ura/waka_no_ura.tmd) · [伴奏 TMD](shogaku_shokashu/shohen_992051/06_waka_no_ura/waka_no_ura_piano.tmd) — scan_verified
+- [x] **07 春は花**（`C` / `2/4`）— [單曲頁](shogaku_shokashu/shohen_992051/07_haru_wa_hana/index.md) · [主譜 TMD](shogaku_shokashu/shohen_992051/07_haru_wa_hana/haru_wa_hana.tmd) · [伴奏 TMD](shogaku_shokashu/shohen_992051/07_haru_wa_hana/haru_wa_hana_piano.tmd) — scan_verified
+- [x] **08 鶯**（`C` / `2/4`）— [單曲頁](shogaku_shokashu/shohen_992051/08_uguisu/index.md) · [主譜 TMD](shogaku_shokashu/shohen_992051/08_uguisu/uguisu.tmd) · [伴奏 TMD](shogaku_shokashu/shohen_992051/08_uguisu/uguisu_piano.tmd) — scan_verified
+- [x] **09 野邊に**（`C` / `3/4`）— [單曲頁](shogaku_shokashu/shohen_992051/09_nobe_ni/index.md) · [主譜 TMD](shogaku_shokashu/shohen_992051/09_nobe_ni/nobe_ni.tmd) · [伴奏 TMD](shogaku_shokashu/shohen_992051/09_nobe_ni/nobe_ni_piano.tmd) — scan_verified
+- [x] **10 春風**（`C` / `2/4`）— [單曲頁](shogaku_shokashu/shohen_992051/10_harukaze/index.md) · [主譜 TMD](shogaku_shokashu/shohen_992051/10_harukaze/harukaze.tmd) · [伴奏 TMD](shogaku_shokashu/shohen_992051/10_harukaze/harukaze_piano.tmd) — scan_verified
+- [x] **11 櫻紅葉**（`C` / `4/4`）— [單曲頁](shogaku_shokashu/shohen_992051/11_sakura_momiji/index.md) · [主譜 TMD](shogaku_shokashu/shohen_992051/11_sakura_momiji/sakura_momiji.tmd) · [伴奏 TMD](shogaku_shokashu/shohen_992051/11_sakura_momiji/sakura_momiji_piano.tmd) — scan_verified
+- [x] **12 花さく春**（`C` / `4/4`）— [單曲頁](shogaku_shokashu/shohen_992051/12_hanasaku_haru/index.md) · [主譜 TMD](shogaku_shokashu/shohen_992051/12_hanasaku_haru/hanasaku_haru.tmd) · [伴奏 TMD](shogaku_shokashu/shohen_992051/12_hanasaku_haru/hanasaku_haru_piano.tmd) — scan_verified
+- [x] **13 見わたせば**（`C` / `4/4`）— [單曲頁](shogaku_shokashu/shohen_992051/13_miwataseba/index.md) · [主譜 TMD](shogaku_shokashu/shohen_992051/13_miwataseba/miwataseba.tmd) · [伴奏 TMD](shogaku_shokashu/shohen_992051/13_miwataseba/miwataseba_piano.tmd) — scan_verified
+- [x] **14 松の木蔭**（`C` / `4/4`）— [單曲頁](shogaku_shokashu/shohen_992051/14_matsu_no_kokage/index.md) · [主譜 TMD](shogaku_shokashu/shohen_992051/14_matsu_no_kokage/matsu_no_kokage.tmd) · [伴奏 TMD](shogaku_shokashu/shohen_992051/14_matsu_no_kokage/matsu_no_kokage_piano.tmd) — scan_verified
+- [x] **15 春のやよひ**（`C` / `4/4`）— [單曲頁](shogaku_shokashu/shohen_992051/15_haru_no_yayoi/index.md) · [主譜 TMD](shogaku_shokashu/shohen_992051/15_haru_no_yayoi/haru_no_yayoi.tmd) · [伴奏 TMD](shogaku_shokashu/shohen_992051/15_haru_no_yayoi/haru_no_yayoi_piano.tmd) — scan_verified
+- [x] **16 わが日の本**（`C` / `4/4`）— [單曲頁](shogaku_shokashu/shohen_992051/16_waga_hinomoto/index.md) · [主譜 TMD](shogaku_shokashu/shohen_992051/16_waga_hinomoto/waga_hinomoto.tmd) · [伴奏 TMD](shogaku_shokashu/shohen_992051/16_waga_hinomoto/waga_hinomoto_piano.tmd) — scan_verified
+- [x] **17 蝶々**（`C` / `4/8`）— [單曲頁](shogaku_shokashu/shohen_992051/17_chocho/index.md) · [主譜 TMD](shogaku_shokashu/shohen_992051/17_chocho/chocho.tmd) · [伴奏 TMD](shogaku_shokashu/shohen_992051/17_chocho/chocho_piano.tmd) — scan_verified
 - [x] **18 うつくしき**（`C` / `4/4`）— [單曲頁](shogaku_shokashu/shohen_992051/18_utsukushiki/index.md) · [主譜 TMD](shogaku_shokashu/shohen_992051/18_utsukushiki/utsukushiki.tmd) · [伴奏 TMD](shogaku_shokashu/shohen_992051/18_utsukushiki/utsukushiki_piano.tmd) — scan_verified
 - [x] **19 閨の板戸**（`C` / `4/4`）— [單曲頁](shogaku_shokashu/shohen_992051/19_neya_no_itado/index.md) · [主譜 TMD](shogaku_shokashu/shohen_992051/19_neya_no_itado/neya_no_itado.tmd) · [伴奏 TMD](shogaku_shokashu/shohen_992051/19_neya_no_itado/neya_no_itado_piano.tmd) — scan_verified
 - [x] **20 螢**（`G` / `4/4`）— [單曲頁](shogaku_shokashu/shohen_992051/20_hotaru/index.md) · [主譜 TMD](shogaku_shokashu/shohen_992051/20_hotaru/hotaru.tmd) · [伴奏 TMD](shogaku_shokashu/shohen_992051/20_hotaru/hotaru_piano.tmd) — scan_verified
@@ -172,6 +204,29 @@
 - [x] **31 大和撫子**（`G` / `4/4`）— [單曲頁](shogaku_shokashu/shohen_992051/31_yamato_nadeshiko/index.md) · [主譜 TMD](shogaku_shokashu/shohen_992051/31_yamato_nadeshiko/yamato_nadeshiko.tmd) · [伴奏 TMD](shogaku_shokashu/shohen_992051/31_yamato_nadeshiko/yamato_nadeshiko_piano.tmd) — scan_verified
 - [x] **32 五常の歌**（`D` / `4/4`）— [單曲頁](shogaku_shokashu/shohen_992051/32_gojo_no_uta/index.md) · [主譜 TMD](shogaku_shokashu/shohen_992051/32_gojo_no_uta/gojo_no_uta.tmd) · [伴奏 TMD](shogaku_shokashu/shohen_992051/32_gojo_no_uta/gojo_no_uta_piano.tmd) — scan_verified
 - [x] **33 五倫の歌**（`F` / `4/4`）— [單曲頁](shogaku_shokashu/shohen_992051/33_gorin_no_uta/index.md) · [主譜 TMD](shogaku_shokashu/shohen_992051/33_gorin_no_uta/gorin_no_uta.tmd) · [伴奏 TMD](shogaku_shokashu/shohen_992051/33_gorin_no_uta/gorin_no_uta_piano.tmd) — scan_verified
+
+## 《中等唱歌集》（東京音樂學校編）
+
+### 全一冊（NDL PID 855558，明治22年／1889）（18 / 18 首） {#chuto_shokashu_chuto_855558}
+
+- [x] **01 君が代**（`C` / `4/4`）— [單曲頁](chuto_shokashu/chuto_855558/01_kimi_ga_yo/index.md) · [主譜 TMD](chuto_shokashu/chuto_855558/01_kimi_ga_yo/kimi_ga_yo.tmd) · [伴奏 TMD](chuto_shokashu/chuto_855558/01_kimi_ga_yo/kimi_ga_yo_piano.tmd) — scan_verified
+- [x] **02 紀元節**（`C` / `4/4`）— [單曲頁](chuto_shokashu/chuto_855558/02_kigensetsu/index.md) · [主譜 TMD](chuto_shokashu/chuto_855558/02_kigensetsu/kigensetsu.tmd) · [伴奏 TMD](chuto_shokashu/chuto_855558/02_kigensetsu/kigensetsu_piano.tmd) — scan_verified
+- [x] **03 天長節**（`G` / `4/4`）— [單曲頁](chuto_shokashu/chuto_855558/03_tenchosetsu/index.md) · [主譜 TMD](chuto_shokashu/chuto_855558/03_tenchosetsu/tenchosetsu.tmd) · [伴奏 TMD](chuto_shokashu/chuto_855558/03_tenchosetsu/tenchosetsu_piano.tmd) — scan_verified
+- [x] **04 旭の旗**（`F` / `6/8`）— [單曲頁](chuto_shokashu/chuto_855558/04_asahi_no_hata/index.md) · [主譜 TMD](chuto_shokashu/chuto_855558/04_asahi_no_hata/asahi_no_hata.tmd) · [伴奏 TMD](chuto_shokashu/chuto_855558/04_asahi_no_hata/asahi_no_hata_piano.tmd) — scan_verified
+- [x] **05 三千餘萬**（`D` / `2/4`）— [單曲頁](chuto_shokashu/chuto_855558/05_sanzen_yoman/index.md) · [主譜 TMD](chuto_shokashu/chuto_855558/05_sanzen_yoman/sanzen_yoman.tmd) · [伴奏 TMD](chuto_shokashu/chuto_855558/05_sanzen_yoman/sanzen_yoman_piano.tmd) — scan_verified
+- [x] **06 矢玉ハ霰**（`G` / `4/4`）— [單曲頁](chuto_shokashu/chuto_855558/06_yadama_wa_arare/index.md) · [主譜 TMD](chuto_shokashu/chuto_855558/06_yadama_wa_arare/yadama_wa_arare.tmd) · [伴奏 TMD](chuto_shokashu/chuto_855558/06_yadama_wa_arare/yadama_wa_arare_piano.tmd) — scan_verified
+- [x] **07 君が代の初春**（`F` / `4/4`）— [單曲頁](chuto_shokashu/chuto_855558/07_kimi_ga_yo_no_hatsuharu/index.md) · [主譜 TMD](chuto_shokashu/chuto_855558/07_kimi_ga_yo_no_hatsuharu/kimi_ga_yo_no_hatsuharu.tmd) · [伴奏 TMD](chuto_shokashu/chuto_855558/07_kimi_ga_yo_no_hatsuharu/kimi_ga_yo_no_hatsuharu_piano.tmd) — scan_verified
+- [x] **08 織なす錦**（`B,` / `4/4`）— [單曲頁](chuto_shokashu/chuto_855558/08_orinasu_nishiki/index.md) · [主譜 TMD](chuto_shokashu/chuto_855558/08_orinasu_nishiki/orinasu_nishiki.tmd) · [伴奏 TMD](chuto_shokashu/chuto_855558/08_orinasu_nishiki/orinasu_nishiki_piano.tmd) — scan_verified
+- [x] **09 御稜威の光**（`E,` / `4/4`）— [單曲頁](chuto_shokashu/chuto_855558/09_miitsu_no_hikari/index.md) · [主譜 TMD](chuto_shokashu/chuto_855558/09_miitsu_no_hikari/miitsu_no_hikari.tmd) · [伴奏 TMD](chuto_shokashu/chuto_855558/09_miitsu_no_hikari/miitsu_no_hikari_piano.tmd) — scan_verified
+- [x] **10 御國の民**（`B,` / `4/4`）— [單曲頁](chuto_shokashu/chuto_855558/10_mikuni_no_tami/index.md) · [主譜 TMD](chuto_shokashu/chuto_855558/10_mikuni_no_tami/mikuni_no_tami.tmd) · [伴奏 TMD](chuto_shokashu/chuto_855558/10_mikuni_no_tami/mikuni_no_tami_piano.tmd) — scan_verified
+- [x] **11 保昌**（`G` / `4/4`）— [單曲頁](chuto_shokashu/chuto_855558/11_yasumasa/index.md) · [主譜 TMD](chuto_shokashu/chuto_855558/11_yasumasa/yasumasa.tmd) · [伴奏 TMD](chuto_shokashu/chuto_855558/11_yasumasa/yasumasa_piano.tmd) — scan_verified
+- [x] **12 凱旋**（`G` / `2/2`）— [單曲頁](chuto_shokashu/chuto_855558/12_gaisen/index.md) · [主譜 TMD](chuto_shokashu/chuto_855558/12_gaisen/gaisen.tmd) · [伴奏 TMD](chuto_shokashu/chuto_855558/12_gaisen/gaisen_piano.tmd) — scan_verified
+- [x] **13 國旗**（`A` / `4/4`）— [單曲頁](chuto_shokashu/chuto_855558/13_kokki/index.md) · [主譜 TMD](chuto_shokashu/chuto_855558/13_kokki/kokki.tmd) · [伴奏 TMD](chuto_shokashu/chuto_855558/13_kokki/kokki_piano.tmd) — scan_verified
+- [x] **14 火砲の雷**（`B,` / `4/4`）— [單曲頁](chuto_shokashu/chuto_855558/14_hoho_no_ikazuchi/index.md) · [主譜 TMD](chuto_shokashu/chuto_855558/14_hoho_no_ikazuchi/hoho_no_ikazuchi.tmd) · [伴奏 TMD](chuto_shokashu/chuto_855558/14_hoho_no_ikazuchi/hoho_no_ikazuchi_piano.tmd) — scan_verified
+- [x] **15 埴生の宿**（`E,` / `4/4`）— [單曲頁](chuto_shokashu/chuto_855558/15_hanyu_no_yado/index.md) · [主譜 TMD](chuto_shokashu/chuto_855558/15_hanyu_no_yado/hanyu_no_yado.tmd) · [伴奏 TMD](chuto_shokashu/chuto_855558/15_hanyu_no_yado/hanyu_no_yado_piano.tmd) — scan_verified
+- [x] **16 身も世も忘れ**（`C` / `3/4`）— [單曲頁](chuto_shokashu/chuto_855558/16_mi_mo_yo_mo_wasure/index.md) · [主譜 TMD](chuto_shokashu/chuto_855558/16_mi_mo_yo_mo_wasure/mi_mo_yo_mo_wasure.tmd) · [伴奏 TMD](chuto_shokashu/chuto_855558/16_mi_mo_yo_mo_wasure/mi_mo_yo_mo_wasure_piano.tmd) — scan_verified
+- [x] **17 君なる神**（`C` / `4/4`）— [單曲頁](chuto_shokashu/chuto_855558/17_kimi_naru_kami/index.md) · [主譜 TMD](chuto_shokashu/chuto_855558/17_kimi_naru_kami/kimi_naru_kami.tmd) · [伴奏 TMD](chuto_shokashu/chuto_855558/17_kimi_naru_kami/kimi_naru_kami_piano.tmd) — scan_verified
+- [x] **18 憲法發布の頌**（`A` / `4/4`）— [單曲頁](chuto_shokashu/chuto_855558/18_kenpo_happu_no_sho/index.md) · [主譜 TMD](chuto_shokashu/chuto_855558/18_kenpo_happu_no_sho/kenpo_happu_no_sho.tmd) · [伴奏 TMD](chuto_shokashu/chuto_855558/18_kenpo_happu_no_sho/kenpo_happu_no_sho_piano.tmd) — scan_verified
 
 ## 《小學唱歌》（伊澤修二編）
 

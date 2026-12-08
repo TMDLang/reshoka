@@ -1,0 +1,57 @@
+::SCORE::
+~ "tag: collection:shogaku_shokashu"
+~ "tag: volume:shohen_992051"
+~ "tag: source:school_textbook"
+~ "tag: source_page:P015"
+~ "tag: provenance:printed_text"
+~ "tag: evidence:accompaniment"
+~ "tag: version:source_transcription"
+~ "tag: orthography:historical_kana"
+~ "tag: origin:monbusho"
+~ "tag: origin:western_melody"
+~ "tag: theme:nature"
+~ "tag: theme:seasons"
+~ "tag: theme:plant"
+~ "tag: theme:landscape"
+** 春のやよひ（鋼琴伴奏版） **
+!= 96
+?= C
+<4/4>
+~ "文部省音樂取調掛《小學唱歌集 初編》（明治十四年十一月，NDL PID 992051）"
+
+HaruNoYayoi:PianoRH@|0|{
+    <4*>
+    | 3 - 3 2 | 3 5 5 5 | 4 3 3 2 | 1 - 0 - |
+    L1| ハ - ル ノ | ヤ ヨ イ ノ | ア ケ ボ ノ | ニ - 0 - |
+    L2| ハナ - タ チ | バ ナ コ ソ | ニ オ ウ ナ | リ - 0 - |
+    L3| ア - キ ノ | ハ ジ メ ニ | ナ リ ヌ レ | バ - 0 - |
+    L4| フ - ユ ノ | ヨ サ ム ノ | ア サ ボ ラ | ケ - 0 - |
+
+    | 3 - 3 2 | 3 5 5 5 | 4 3 3 2 | 1 - 0 - |
+    L1| ヨ - モ ノ | ヤ マ ベ オ | ミ ワ タ セ | バ - 0 - |
+    L2| ノ - キ ノ | ア ヤ メ モ | カ オ ル ナ | リ - 0 - |
+    L3| コト - シ モ | ナ カ バ ワ | ス ギ ニ ケ | リ - 0 - |
+    L4| チギ - リ シ | ヤ マ ジ オ | ユ キ ミ レ | バ - 0 - |
+
+    | 1^ 1^ 1^ 6 | 6 5 5 5 | 3 2 3 4 | 5 4 3 - |
+    L1| ハ ナ ザ カ | リ - カ モ | シ - ラ - | ク モ ノ - |
+    L2| ユ ウ グ レ | サ - マ ノ | サ - ミ - | ダ レ ニ - |
+    L3| ワ ガ ヨ フ | ケ - ユ ク | ツ - キ ノ | カ ゲ ノ - |
+    L4| コ コ ロ ノ | ア - ト オ | タ - ズ - | ネ テ モ - |
+
+    | 1^ 1^ 1^ 6 | 6 5 5 5 | 4 3 3 2 | 1 - 0 - |
+    L1| カ カ ラ ヌ | ミ ネ コ ソ | ナ カ リ ケ | レ - 0 - |
+    L2| ヤ マ ホ ト | ト - ギ ス | ナ ノ ル ナ | リ - 0 - |
+    L3| カ タ ブ ク | ミ ル コ ソ | ア ワ レ ナ | レ - 0 - |
+    L4| オ モ イ ヤ | ル - コ ソ | ア ワ レ ナ | レ - 0 - |
+}
+
+HaruNoYayoi:PianoLH@|0|{
+    <4*>
+    | 1_ [1] 1_ 5__ | 1_ [1] 1_ [1] | 4_ 1_ 1_ 5__ | 1_ [1] 0 - |
+    | 1_ [1] 1_ 5__ | 1_ [1] 1_ [1] | 4_ 1_ 1_ 5__ | 1_ [1] 0 - |
+    | 1_ [1] 4_ [4] | 4_ 1_ 1_ [1] | 1_ 5__ 1_ 4_ | 1_ 4_ 1_ [1] |
+    | 1_ [1] 4_ [4] | 4_ 1_ 1_ [1] | 4_ 1_ 1_ 5__ | 1_ [1] 0 - |
+}
+
+-> HaruNoYayoi[L1] -> HaruNoYayoi[L2] -> HaruNoYayoi[L3] -> HaruNoYayoi[L4] -> #

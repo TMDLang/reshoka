@@ -1,0 +1,49 @@
+::SCORE::
+~ "tag: collection:shogaku_shokashu"
+~ "tag: volume:shohen_992051"
+~ "tag: source:school_textbook"
+~ "tag: source_page:P007"
+~ "tag: provenance:printed_text"
+~ "tag: evidence:scan_verified"
+~ "tag: version:source_transcription"
+~ "tag: orthography:historical_kana"
+~ "tag: origin:monbusho"
+~ "tag: theme:nature"
+~ "tag: theme:seasons"
+~ "tag: theme:landscape"
+~ "tag: theme:plant"
+** 春山 **
+!= 88
+?= C
+<2/4>
+~ "文部省音樂取調掛《小學唱歌集 初編》（明治十四年十一月，NDL PID 992051）"
+
+/* =========================================================================
+   原書資訊與歌詞全文（NDL PID 992051《小學唱歌集 初編》第二曲，掃描 P007.jpg）：
+   調性與拍號：ハ調（C 大調）二拍子（2/4），三音音階（C-D-E）練習曲
+   結構：第一段（6 小節，反覆兩次）＋第二段（6 小節，反覆兩次）
+
+   【歌詞】
+   はるやまに。たつかすみ。
+   あきやまに。わたるきり。
+   さくらにも。もみぢにも。
+   きぬきする。こゝちして。
+   ========================================================================= */
+
+HaruyamaA:Piano@|0|{
+    <4*>
+    /* 1-6 */
+    | 1 2 | 1 2 | 3 0 | 1 2 | 1 2 | 1 0 |
+    L1| ハ ル | ヤ マ | ニ 0 | タ ツ | カ ス | ミ 0 |
+    L2| ア キ | ヤ マ | ニ 0 | ワ タ | ル キ | リ 0 |
+}
+
+HaruyamaB:Piano@|0|{
+    <4*>
+    /* 7-12 */
+    | 3 2 | 1 2 | 3 0 | 3 2 | 3 2 | 1 0 |
+    L1| サ ク | ラ ニ | モ 0 | モ ミ | ヂ ニ | モ 0 |
+    L2| キ ヌ | キ ス | ル 0 | コ コ | チ シ | テ 0 |
+}
+
+-> HaruyamaA[L1] -> HaruyamaA[L2] -> HaruyamaB[L1] -> HaruyamaB[L2] -> #

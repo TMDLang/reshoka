@@ -1,0 +1,38 @@
+::SCORE::
+~ "tag: collection:shogaku_shokashu"
+~ "tag: volume:shohen_992051"
+~ "tag: source:school_textbook"
+~ "tag: source_page:P008"
+~ "tag: provenance:printed_text"
+~ "tag: evidence:scan_verified"
+~ "tag: version:source_transcription"
+~ "tag: orthography:historical_kana"
+~ "tag: origin:monbusho"
+~ "tag: theme:nature"
+~ "tag: theme:water"
+~ "tag: theme:place"
+~ "tag: theme:animal"
+** 和歌の浦 **
+!= 88
+?= C
+<2/4>
+~ "文部省音樂取調掛《小學唱歌集 初編》（明治十四年十一月，NDL PID 992051）"
+
+/* =========================================================================
+   原書資訊與歌詞全文（NDL PID 992051《小學唱歌集 初編》第六曲，掃描 P008.jpg）：
+   調性與拍號：ハ調（C 大調）二拍子（2/4，弱起一拍），四音音階（C-D-E-F）練習曲
+
+   【歌詞】
+   わかの浦わに。夕しほみちくれば。
+   きしのむら鶴（づる）。あし邊（べ）になきわたる。
+   ========================================================================= */
+
+WakaNoUra:Piano@|-1|{
+    <4*>
+    /* 弱起與第 1-8 小節 */
+    | 0 1 | 1 2 | 2 1 | 2 3 | 4 2 | 3 2 | 1 3 | 2 2 | 1 0 |
+    L1| 0 ワ | カ ノ | ウ ラ | ワ ニ | ユ フ | シ ホ | ミ チ | ク レ | バ 0 |
+    L2| 0 キ | シ ノ | ム ラ | ヅ ル | ア シ | ベ ニ | ナ キ | ワ タ | ル 0 |
+}
+
+-> WakaNoUra[L1] -> WakaNoUra[L2] -> #

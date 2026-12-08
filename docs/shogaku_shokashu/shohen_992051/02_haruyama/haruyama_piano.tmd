@@ -1,0 +1,45 @@
+::SCORE::
+~ "tag: collection:shogaku_shokashu"
+~ "tag: volume:shohen_992051"
+~ "tag: source:school_textbook"
+~ "tag: source_page:P007"
+~ "tag: provenance:printed_text"
+~ "tag: evidence:accompaniment"
+~ "tag: version:source_transcription"
+~ "tag: orthography:historical_kana"
+~ "tag: origin:monbusho"
+~ "tag: theme:nature"
+~ "tag: theme:seasons"
+~ "tag: theme:landscape"
+~ "tag: theme:plant"
+** 春山（鋼琴伴奏版） **
+!= 88
+?= C
+<2/4>
+~ "文部省音樂取調掛《小學唱歌集 初編》（明治十四年十一月，NDL PID 992051）"
+
+HaruyamaA:PianoRH@|0|{
+    <4*>
+    | 1 2 | 1 2 | 3 0 | 1 2 | 1 2 | 1 0 |
+    L1| ハ ル | ヤ マ | ニ 0 | タ ツ | カ ス | ミ 0 |
+    L2| ア キ | ヤ マ | ニ 0 | ワ タ | ル キ | リ 0 |
+}
+
+HaruyamaA:PianoLH@|0|{
+    <4*>
+    | 1_ 5__ | 1_ 5__ | 1_ [1] | 1_ 5__ | 1_ 5__ | 1_ 0 |
+}
+
+HaruyamaB:PianoRH@|0|{
+    <4*>
+    | 3 2 | 1 2 | 3 0 | 3 2 | 3 2 | 1 0 |
+    L1| サ ク | ラ ニ | モ 0 | モ ミ | ジ ニ | モ 0 |
+    L2| キ ヌ | キ ス | ル 0 | コ コ | チ シ | テ 0 |
+}
+
+HaruyamaB:PianoLH@|0|{
+    <4*>
+    | 1_ 5__ | 1_ 5__ | 1_ [1] | 1_ 5__ | 1_ 5__ | 1_ 0 |
+}
+
+-> HaruyamaA[L1] -> HaruyamaA[L2] -> HaruyamaB[L1] -> HaruyamaB[L2] -> #

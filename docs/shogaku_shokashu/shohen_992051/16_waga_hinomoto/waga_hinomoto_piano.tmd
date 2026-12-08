@@ -1,0 +1,57 @@
+::SCORE::
+~ "tag: collection:shogaku_shokashu"
+~ "tag: volume:shohen_992051"
+~ "tag: source:school_textbook"
+~ "tag: source_page:P016"
+~ "tag: provenance:printed_text"
+~ "tag: evidence:accompaniment"
+~ "tag: version:source_transcription"
+~ "tag: orthography:historical_kana"
+~ "tag: origin:monbusho"
+~ "tag: origin:western_melody"
+~ "tag: theme:nature"
+~ "tag: theme:seasons"
+~ "tag: theme:imperial"
+~ "tag: theme:landscape"
+** わが日の本（鋼琴伴奏版） **
+!= 96
+?= C
+<4/4>
+~ "文部省音樂取調掛《小學唱歌集 初編》（明治十四年十一月，NDL PID 992051）"
+
+WagaHinomoto:PianoRH@|0|{
+    <4*>
+    | 3 3 3 2 | 3 5 5 5 | 4 3 3 2 | 1 - 0 - |
+    L1| ワ ガ ヒ ノ | モ - ト ノ | ア サ ボ ラ | ケ - 0 - |
+    L2| ク モ イ ニ | サ - ケ ブ | ホ ト ト ギ | ス - 0 - |
+    L3| キ ヌ タ ノ | ヒ - ビ キ | ミ ニ シ ミ | テ - 0 - |
+    L4| マ ド ウ ツ | ア - ラ レ | ニ オ シ ミ | テ - 0 - |
+
+    | 3 3 3 2 | 3 5 5 5 | 4 3 3 2 | 1 - 0 - |
+    L1| カ ス メ ル | ヒ - カ ゲ | ア オ ギ ミ | テ - 0 - |
+    L2| カ キ ネ ニ | ニ - オ ウ | タ チ バ ナ | - - 0 - |
+    L3| ア キ ヨ ノ | カ - リ ゾ | ワ タ ル ナ | ル - 0 - |
+    L4| フ リ ク ル | オ - ト モ | ミ ネ ノ ユ | キ - 0 - |
+
+    | 1^ 1^ 1^ 6 | 6 5 5 5 | 3 2 3 4 | 5 4 3 - |
+    L1| モ ロ コ シ | ビ - ト モ | コ - マ - | ビ ト モ - |
+    L2| ナ ツ モ タ | ケ - ヌ ト | ア - メ - | ツ チ ニ - |
+    L3| ヤ マ ニ モ | ノ - ニ モ | オ - シ - | ナ ベ テ - |
+    L4| ミ ヤ コ ノ | ウ - チ モ | ヤ - マ - | ザ ト モ - |
+
+    | 1^ 1^ 1^ 6 | 6 5 5 5 | 4 3 3 2 | 1 - 0 - |
+    L1| ハ ル タ ツ | キョ ウ オ バ | シ リ ヌ ベ | シ - 0 - |
+    L2| ア ラ ソ イ | ツ - グ ル | ハ ナ ト ト | リ - 0 - |
+    L3| オ - ナ ジ | ア ワ レ ノ | ア キ ノ カ | ゼ - 0 - |
+    L4| ヒ ト ツ ニ | キ - ユ ル | フ ユ ノ ソ | ラ - 0 - |
+}
+
+WagaHinomoto:PianoLH@|0|{
+    <4*>
+    | 1_ [1] 1_ 5__ | 1_ [1] 1_ [1] | 4_ 1_ 1_ 5__ | 1_ [1] 0 - |
+    | 1_ [1] 1_ 5__ | 1_ [1] 1_ [1] | 4_ 1_ 1_ 5__ | 1_ [1] 0 - |
+    | 1_ [1] 4_ [4] | 4_ 1_ 1_ [1] | 1_ 5__ 1_ 4_ | 1_ 4_ 1_ [1] |
+    | 1_ [1] 4_ [4] | 4_ 1_ 1_ [1] | 4_ 1_ 1_ 5__ | 1_ [1] 0 - |
+}
+
+-> WagaHinomoto[L1] -> WagaHinomoto[L2] -> WagaHinomoto[L3] -> WagaHinomoto[L4] -> #

@@ -1,0 +1,22 @@
+X:1
+T:千里のみち
+M:4/4
+L:1/16
+Q:1/4=92
+K:F
+V:V1 name="Piano" snm="Pia"
+V:V2 name="Piano2" snm="Pia"
+[V:V1]
+|:A4 A4 A4 G4 | F4 F4 F4 z4 | B4 B4 B4 A4 | G4 G4 G4 z4 |
+w: 1.~チ サ ト ノ | ミ チ モ | ア シ モ ト | ヨ リ ゾ
+w: 2.~く も ゐ る | や ま も | ち り ひ ぢ | よ り ぞ
+c4 c4 d2 c2 B2 A2 | G8 G4 z4 | c4 c4 c4 G4 | B4 B4 B4 z4 |
+w: 1.~ハ ジ マ ー レ ー | ル ー | ハ ズ ヱ ノ | ツ ユ モ
+w: 2.~な れ り ー け ー | る ー | ふ み よ む | み ち も
+A4 A4 A4 B4 | c4 c4 c4 z4 | B4 A4 G4 G4 | F12 z4 :|
+w: 1.~ツ モ レ バ | フ チ ト | ナ ル ゾ カ | シ
+w: 2.~こ と わ り | の み は | ひ と つ な | り
+[V:V2]
+|:F4 F4 F4 E4 | C4 C4 C4 z4 | G4 G4 G4 F4 | E4 C4 C4 z4 |
+A4 A4 B2 A2 G2 F2 | E8 E4 z4 | A4 A4 A4 E4 | G4 G4 G4 z4 |
+F4 F4 F4 G4 | A4 A4 A4 z4 | G4 F4 E4 E4 | F12 z4 :|

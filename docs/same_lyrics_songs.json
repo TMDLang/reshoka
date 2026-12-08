@@ -1,6 +1,6 @@
 {
-  "total_corpus_songs": 2197,
-  "same_lyrics_different_melody_group_count": 38,
+  "total_corpus_songs": 2246,
+  "same_lyrics_different_melody_group_count": 39,
   "groups": [
     {
       "lyrics": "ああかぐはしくすのふたもとああたえせじみなとがはなみのおとともにぞしむなるそのあはれそのいさおちゅうしんああちゅうしんきようだいのひとちゅうしんああちゅうしんた",
@@ -613,11 +613,52 @@
       ]
     },
     {
-      "lyrics": "きみがよはちよにやちよにさざれいしのいわおとなりてこけのむすまで",
+      "lyrics": "きみがよのはつはるのさかりににほふうめのはないつしかいろにあらはれてかおれるものおよのひとよ",
       "titles": [
+        "君が代の初春"
+      ],
+      "versions": [
+        {
+          "id": "chuto_shokashu/chuto_855558/07_kimi_ga_yo_no_hatsuharu",
+          "year": 1889,
+          "occurrences": [
+            {
+              "rel_dir": "chuto_shokashu/chuto_855558/07_kimi_ga_yo_no_hatsuharu",
+              "md_file": "chuto_shokashu/chuto_855558/07_kimi_ga_yo_no_hatsuharu/index.md",
+              "book_label": "《中等唱歌集》（東京音樂學校編） 全一冊（NDL PID 855558，明治22年／1889）",
+              "raw_title": "君が代の初春",
+              "year": 1889
+            }
+          ]
+        },
+        {
+          "id": "shintei_jido_shoka/grade_6_2020.006.0847.0006/3_02_kimigayo_no_hatsuharu",
+          "year": 1923,
+          "occurrences": [
+            {
+              "rel_dir": "shoka_kyozai_shu_1923/koto_1_2/29_kimigayo_no_hatsuharu",
+              "md_file": "shoka_kyozai_shu_1923/koto_1_2/29_kimigayo_no_hatsuharu/index.md",
+              "book_label": "《新編小公學校唱歌教材集》高等一、二學年（大正12年／1923，國臺圖 0725-41）",
+              "raw_title": "君が代の初春（二部）",
+              "year": 1923
+            },
+            {
+              "rel_dir": "shintei_jido_shoka/grade_6_2020.006.0847.0006/3_02_kimigayo_no_hatsuharu",
+              "md_file": "shintei_jido_shoka/grade_6_2020.006.0847.0006/3_02_kimigayo_no_hatsuharu/index.md",
+              "book_label": "《新定兒童唱歌》尋常科第六學年用（2020.006.0847.0006）",
+              "raw_title": "君が代の初春",
+              "year": 1934
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lyrics": "きみがよはちよにやちよにさざれいしのいはほとなりてこけのむすまで",
+      "titles": [
+        "君が代",
         "君ガヨ",
-        "君がよ",
-        "君が代"
+        "君がよ"
       ],
       "versions": [
         {
@@ -634,9 +675,16 @@
           ]
         },
         {
-          "id": "futsu_gakko_shokasho/grade_1_1920/01_kimigayo",
-          "year": 1892,
+          "id": "chuto_shokashu/chuto_855558/01_kimi_ga_yo",
+          "year": 1889,
           "occurrences": [
+            {
+              "rel_dir": "chuto_shokashu/chuto_855558/01_kimi_ga_yo",
+              "md_file": "chuto_shokashu/chuto_855558/01_kimi_ga_yo/index.md",
+              "book_label": "《中等唱歌集》（東京音樂學校編） 全一冊（NDL PID 855558，明治22年／1889）",
+              "raw_title": "君が代",
+              "year": 1889
+            },
             {
               "rel_dir": "izawa_shogaku_shoka/kan_1_855321/8_kimigayo",
               "md_file": "izawa_shogaku_shoka/kan_1_855321/8_kimigayo/index.md",
@@ -892,22 +940,16 @@
       ],
       "versions": [
         {
-          "id": "izawa_shogaku_shoka/kan_1_855321/11_kigensetsu",
-          "year": 1892,
+          "id": "chuto_shokashu/chuto_855558/02_kigensetsu",
+          "year": 1889,
           "occurrences": [
             {
-              "rel_dir": "izawa_shogaku_shoka/kan_1_855321/11_kigensetsu",
-              "md_file": "izawa_shogaku_shoka/kan_1_855321/11_kigensetsu/index.md",
-              "book_label": "《小學唱歌》巻一（明治25年／1892）",
+              "rel_dir": "chuto_shokashu/chuto_855558/02_kigensetsu",
+              "md_file": "chuto_shokashu/chuto_855558/02_kigensetsu/index.md",
+              "book_label": "《中等唱歌集》（東京音樂學校編） 全一冊（NDL PID 855558，明治22年／1889）",
               "raw_title": "紀元節",
-              "year": 1892
-            }
-          ]
-        },
-        {
-          "id": "kogakko_shokashu_1915/3_06_kigensetsu",
-          "year": 1915,
-          "occurrences": [
+              "year": 1889
+            },
             {
               "rel_dir": "kogakko_shokashu_1915/3_06_kigensetsu",
               "md_file": "kogakko_shokashu_1915/3_06_kigensetsu/index.md",
@@ -942,6 +984,19 @@
               "book_label": "《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）",
               "raw_title": "紀元節",
               "year": 1935
+            }
+          ]
+        },
+        {
+          "id": "izawa_shogaku_shoka/kan_1_855321/11_kigensetsu",
+          "year": 1892,
+          "occurrences": [
+            {
+              "rel_dir": "izawa_shogaku_shoka/kan_1_855321/11_kigensetsu",
+              "md_file": "izawa_shogaku_shoka/kan_1_855321/11_kigensetsu/index.md",
+              "book_label": "《小學唱歌》巻一（明治25年／1892）",
+              "raw_title": "紀元節",
+              "year": 1892
             }
           ]
         },

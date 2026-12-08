@@ -1,0 +1,48 @@
+::SCORE::
+~ "tag: collection:shogaku_shokashu"
+~ "tag: volume:shohen_992051"
+~ "tag: source:school_textbook"
+~ "tag: source_page:P014"
+~ "tag: provenance:printed_text"
+~ "tag: evidence:accompaniment"
+~ "tag: version:source_transcription"
+~ "tag: orthography:historical_kana"
+~ "tag: origin:monbusho"
+~ "tag: theme:nature"
+~ "tag: theme:plant"
+~ "tag: theme:seasons"
+~ "tag: theme:weather"
+** 松の木蔭（鋼琴伴奏版） **
+!= 92
+?= C
+<4/4>
+~ "文部省音樂取調掛《小學唱歌集 初編》（明治十四年十一月，NDL PID 992051）"
+
+MatsuNoKokage:PianoRH@|0|{
+    <4*>
+    | 1^ - 7 7 | 6 5 6 5 | 3 3 4 3 | 2 - 0 - |
+    L1| マ - ツ ノ | コ カ ゲ ニ | タ チ ヨ レ | バ - 0 - |
+    L2| ウ - メ ノ | ハ ナ カ ザ | シ ツ レ - | バ - 0 - |
+
+    | 3 4 5 5 | 6 6 5 5 | 6 6 7 7 | 1^ - 0 - |
+    L1| チ ト セ ノ | ミ ド リ ゾ | ミ ニ ワ シ | ム - 0 - |
+    L2| カ シ ラ ニ | ハ - ル ノ | ユ キ ツ モ | リ - 0 - |
+
+    | 1^ 1^ 7 7 | 6 6 5 5 | 3 3 4 3 | 2 - 0 - |
+    L1| ウ メ ガ エ | カ ザ シ ニ | サ シ ツ レ | バ - 0 - |
+    L2| ツ - ル ノ | ケ ゴ ロ モ | カ サ ヌ レ | バ - 0 - |
+
+    | 3 - 4 5 | 6 6 5 5 | 6 6 7 7 | 1^ - 0 - |
+    L1| ハ - ル ノ | ユ キ コ ソ | フ リ カ カ | レ - 0 - |
+    L2| ア - キ ノ | シ モ コ ゾ | ミ ニ ワ オ | ケ - 0 - |
+}
+
+MatsuNoKokage:PianoLH@|0|{
+    <4*>
+    | 1_ [1] 5__ [5_] | 4_ 1_ 4_ 1_ | 1_ [1] 4_ 1_ | 5__ [5_] 0 - |
+    | 1_ 4_ 1_ [1] | 4_ [4] 1_ [1] | 4_ [4] 5__ [5_] | 1_ [1] 0 - |
+    | 1_ [1] 5__ [5_] | 4_ [4] 1_ [1] | 1_ [1] 4_ 1_ | 5__ [5_] 0 - |
+    | 1_ [1] 4_ 1_ | 4_ [4] 1_ [1] | 4_ [4] 5__ [5_] | 1_ [1] 0 - |
+}
+
+-> MatsuNoKokage[L1] -> MatsuNoKokage[L2] -> #

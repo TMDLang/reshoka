@@ -13,6 +13,7 @@ DUPLICATE_INDEX_MD = DOCS_ROOT / "duplicate_songs.md"
 
 COLLECTIONS_ORDER: list[tuple[str, str]] = [
     ("shogaku_shokashu", "小學唱歌集（文部省音樂取調掛／明治十四年至十七年／1881–1884）"),
+    ("chuto_shokashu", "中等唱歌集（東京音樂學校編／明治二十二年／1889）"),
     ("izawa_shogaku_shoka", "小學唱歌（伊澤修二編／明治二十五年至二十六年／1892–1893）"),
     ("kyoeki_shoka", "共益商社唱歌教科書（明治三十五年／1902）"),
     ("mankan_tetsudo_shoka", "滿韓鐵道唱歌（大和田建樹作・天谷秀曲／明治三十九年／1906）"),
@@ -50,6 +51,7 @@ COLLECTIONS_ORDER: list[tuple[str, str]] = [
 
 COLLECTION_TITLES: dict[str, str] = {
     "shogaku_shokashu": "《小學唱歌集》（文部省音樂取調掛）",
+    "chuto_shokashu": "《中等唱歌集》（東京音樂學校編）",
     "izawa_shogaku_shoka": "《小學唱歌》（伊澤修二編）",
     "jinjo_shogaku_shoka": "《尋常小學唱歌》",
     "kogakko_shokashu_1915": "《公學校唱歌集》",
@@ -138,6 +140,7 @@ VOLUME_TITLES: dict[str, str] = {
     "shohen_992051": "初編（NDL PID 992051，明治14年／1881）",
     "dai2hen_992052": "第二編（NDL PID 992052，明治16年／1883）",
     "dai3hen_992053": "第三編（NDL PID 992053，明治17年／1884）",
+    "chuto_855558": "全一冊（NDL PID 855558，明治22年／1889）",
     "kan_1_855321": "巻一（NDL PID 855321，明治25年／1892）",
     "kan_4_3151": "巻四（廣島大學圖書館 ID 3151，明治26年／1893）",
     "kan_5_3152": "巻五（廣島大學圖書館 ID 3152，明治26年／1893）",
@@ -207,6 +210,7 @@ VOLUME_NAV_TITLES: dict[str, str] = {
     "shohen_992051": "初編（1881）",
     "dai2hen_992052": "第二編（1883）",
     "dai3hen_992053": "第三編（1884）",
+    "chuto_855558": "全一冊（1889）",
     "kan_1_855321": "巻一",
     "kan_4_3151": "巻四",
     "kan_5_3152": "巻五",
@@ -286,6 +290,18 @@ SHOKACHO_VOL_NOTES: dict[str, str] = {
 }
 
 BOOK_INFO_IMAGE_DESCRIPTIONS: dict[str, dict[str, str]] = {
+    "chuto_855558": {
+        "P001.jpg": "外封（原藏本合裝深澤登代吉《歌曲集 初編》封面）。",
+        "P002.jpg": "封面裏（見返頁）。",
+        "P003.jpg": "扉頁：題「中等唱歌集」（附羅馬字「Chūtō Shōkashū.」），署「東京音樂學校」、「明治廿二年十二月刊行」。",
+        "P004.jpg": "目次頁（前半）：列出第一〈君が代〉至第十二〈凱旋〉。",
+        "P005.jpg": "目次頁（後半）：列出第十三〈國旗〉至第十八〈憲法發布の頌〉。",
+        "P029.jpg": "版權頁（奧付）與出版書目：標明「明治廿二年十二月廿二日出板」、「版權所有 東京音樂學校藏板」、「定價金貳拾貳錢」、發賣元東京甲乙部圖書關東取扱所、特別賣捌所大坂關西取扱所。",
+        "P030.jpg": "卷末留白襯頁。",
+        "P031.jpg": "封底裏頁。",
+        "P032.jpg": "封底外頁。",
+        "P033.jpg": "日本國立國會圖書館（NDL）書誌票與微捲數位化資訊卡（索書號 特67-107）。",
+    },
     "banjin_no_ongaku/vol_02_ami": {
         "P000_cp01.jpg": "原書封面：口琴（弓琴／口琴）吹奏圖繪與書名《アミ族蕃謠歌曲》（國臺圖 0786 6，登錄號 31111004748586）",
         "P000_pf01.jpg": "序（臺灣教育會，大正十四年十一月，記載委任臺北師範學校教諭一條愼三郎採譜）",
@@ -1201,6 +1217,9 @@ VOLUME_BLOCKQUOTES[("shogaku_shokashu", "dai2hen_992052")] = (
 VOLUME_BLOCKQUOTES[("shogaku_shokashu", "dai3hen_992053")] = (
     "文部省音樂取調掛編纂、明治十七年（1884）三月出版届・六月刊行之《小學唱歌集》第三編。收錄第 50–91 曲（含〈あふげば尊し〉、〈才女〉、〈船子〉、〈菊〉、〈招魂祭〉等單聲部、輪唱與二／三部合唱曲），掃描影像取自日本國立國會圖書館 NDL Digital Collections（[NDL PID 992053](https://dl.ndl.go.jp/pid/992053)）。"
 )
+VOLUME_BLOCKQUOTES[("chuto_shokashu", "chuto_855558")] = (
+    "東京音樂學校編纂藏板、明治二十二年（1889）十二月二十二日出板之《中等唱歌集》（Chūtō Shōkashū，定價金貳拾貳錢）。全冊收錄 18 首歌曲，自單聲部（第一〈君が代〉至第七〈君が代の初春〉）、二部合唱（第八〈織なす錦〉）、同聲與混聲三部合唱（第九〈御稜威の光〉至第十二〈凱旋〉），循序進至混聲四部合唱（第十三〈國旗〉至第十八〈憲法發布の頌〉，含〈埴生の宿〉等）。掃描影像取自日本國立國會圖書館 NDL Digital Collections（[NDL PID 855558](https://dl.ndl.go.jp/pid/855558)，索書號 `特67-107`）。"
+)
 VOLUME_BLOCKQUOTES[("izawa_shogaku_shoka", "kan_1_855321")] = (
     "伊澤修二編纂、大日本圖書株式會社於明治二十五年（1892）出版之《小學唱歌》巻一。主為初學生徒口授唱歌之用，收錄〈おほわた〉、〈からす〉等 17 首歌曲，掃描影像取自日本國立國會圖書館 NDL Digital Collections（[NDL PID 855321](https://dl.ndl.go.jp/pid/855321)）。"
 )
@@ -1320,6 +1339,10 @@ VOLUME_SEO_TEMPLATES: dict[str, str] = {
         "明治時期文部省音樂取調掛編纂{col_title} {vol_title}全冊數位化曲目總覽"
         "（共 {song_count} 首），提供五線譜、TMD 樂譜、歌詞檢索及 NDL 原書掃描圖檔。"
     ),
+    "chuto_shokashu": (
+        "明治二十二年（1889）東京音樂學校編纂{col_title} {vol_title}全冊數位化曲目總覽"
+        "（共 {song_count} 首），提供五線譜、TMD 樂譜、歌詞檢索及 NDL 原書掃描圖檔。"
+    ),
     "izawa_shogaku_shoka": (
         "明治時期伊澤修二編纂{col_title} {vol_title}全冊數位化曲目總覽"
         "（共 {song_count} 首），提供五線譜、TMD 樂譜、歌詞檢索及原書掃描圖檔。"
@@ -1341,6 +1364,7 @@ DEFAULT_VOLUME_SEO_TEMPLATE = (
 
 FLAT_TABLE_FIRST_COL: dict[str, str] = {
     "shogaku_shokashu": "曲次",
+    "chuto_shokashu": "曲次",
     "izawa_shogaku_shoka": "曲次",
     "jinjo_shogaku_shoka": "課次",
     "kogakko_shoka": "課次",
@@ -1433,6 +1457,9 @@ KOTO_SPECIAL_SECTIONS: dict[tuple[str, str], str] = {
 
 FLAT_NUMBER_FORMATTERS: dict[str, Callable[[str, list[str]], str]] = {
     "shogaku_shokashu": lambda _, parts: (
+        f"第 {int(parts[0])} 曲" if parts[0].isdigit() else parts[0]
+    ),
+    "chuto_shokashu": lambda _, parts: (
         f"第 {int(parts[0])} 曲" if parts[0].isdigit() else parts[0]
     ),
     "izawa_shogaku_shoka": lambda _, parts: (

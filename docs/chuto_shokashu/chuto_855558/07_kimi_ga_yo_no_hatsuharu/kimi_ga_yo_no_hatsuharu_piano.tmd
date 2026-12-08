@@ -1,0 +1,42 @@
+::SCORE::
+~ "tag: collection:chuto_shokashu"
+~ "tag: volume:chuto_855558"
+~ "tag: source:school_textbook"
+~ "tag: source_page:P010"
+~ "tag: provenance:printed_text"
+~ "tag: evidence:accompaniment"
+~ "tag: version:piano_arrangement"
+~ "tag: orthography:modern_phonetic"
+~ "tag: origin:monbusho"
+~ "tag: theme:seasons"
+~ "tag: theme:ceremony"
+** 君が代の初春（鋼琴伴奏版） **
+!= 108
+?= F
+<4/4>
+~ "東京音樂學校編《中等唱歌集》（明治二十二年十二月二十二日，NDL PID 855558）"
+
+KimiGaYoNoHatsuharu:Piano@|0|{
+    <4*>
+    | {p} 5 - 6 5 | 5 - 3 - | 1 1 2 1 | 3 - - 0 | {mf} 4 4 5 4 | 4 - 2 2 | 3 5 4 3 | 2 - - 0 |
+    L1| き - み が | よ - の - | は つ は る | の - - _ | さ か り に | に - お う | う め の は | な - - _ |
+    L2| き - み が | よ - の - | は る く れ | ば - - _ | こ ず え に | う - つ る | う ぐ い す | も - - _ |
+
+    | {f} 3 1 1 1 | 5 - 4 4 | 3 2 1 2 | 3 - - 0 | {mf} 4 4 5 4 | 4 - 2 2 | 3 1 2 7_ | 1 - - 0 |
+    L1| い つ し か | い - ろ に | あ ら わ れ | て - - _ | か お れ る | も - の お | よ の ひ と | よ - - _ |
+    L2| い つ し か | こ - え に | う ち い で | て - - _ | さ え ず る | も - の お | よ の ひ と | よ - - _ |
+}
+
+KimiGaYoNoHatsuharu:PianoRH@|0|{
+    <4*>
+    | 1+3 - 1+4 1+3 | 1+3 - 5_+1 - | 3_+5_ - 5_+7_ 3_+5_ | 5_+1 - - 0 | 6_+1 - 5_+7_ 6_+1 | 6_+1 - 5_+7_ - | 5_+1 - 6_+1 5_+1 | 5_+7_ - - 0 |
+    | 5_+1 - 3_+5_ - | 1+3 - 6_+1 - | 5_+1 5_+7_ 3_+5_ 5_+7_ | 5_+1 - - 0 | 6_+1 - 5_+7_ 6_+1 | 6_+1 - 5_+7_ - | 5_+1 3_+5_ 5_+7_ - | 3_+5_+1 - - 0 |
+}
+
+KimiGaYoNoHatsuharu:PianoLH@|0|{
+    <4*>
+    | 1_ - 4__ 1_ | 1_ - 1_ - | 1_ - 5__ 1_ | 1_ - - 0 | 4__ - 5__ 4__ | 4__ - 5__ - | 1_ - 4__ 1_ | 5__ - - 0 |
+    | 1_ - 1_ - | 1_ - 4__ - | 1_ 5__ 1_ 5__ | 1_ - - 0 | 4__ - 5__ 4__ | 4__ - 5__ - | 1_ 1_ 5__ - | 1_ - - 0 |
+}
+
+-> KimiGaYoNoHatsuharu[L1] -> KimiGaYoNoHatsuharu[L2] -> #

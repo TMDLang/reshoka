@@ -1,0 +1,43 @@
+::SCORE::
+~ "tag: collection:shogaku_shokashu"
+~ "tag: volume:shohen_992051"
+~ "tag: source:school_textbook"
+~ "tag: source_page:P010"
+~ "tag: provenance:printed_text"
+~ "tag: evidence:scan_verified"
+~ "tag: version:source_transcription"
+~ "tag: orthography:historical_kana"
+~ "tag: origin:monbusho"
+~ "tag: theme:nature"
+~ "tag: theme:seasons"
+~ "tag: theme:weather"
+~ "tag: theme:time_of_day"
+** 春風 **
+!= 92
+?= C
+<2/4>
+~ "文部省音樂取調掛《小學唱歌集 初編》（明治十四年十一月，NDL PID 992051）"
+
+/* =========================================================================
+   原書資訊與歌詞全文（NDL PID 992051《小學唱歌集 初編》第十曲，掃描 P010.jpg）：
+   調性與拍號：ハ調（C 大調）二拍子（2/4），五音音階（C-D-E-F-G）練習曲
+
+   【歌詞】
+   一、春風そよふく。やよひのあした。あき風みにしむ。はづきのゆふべ。
+   二、弥生（やよひ）は。野山のはなさくさかり。はつきは。みそらの月すむよごろ。
+   ========================================================================= */
+
+Harukaze:Piano@|0|{
+    <4*>
+    /* 1-8 */
+    | 1 2 | 3 3 | 2 2 | 1 1 | 3 4 | 5 5 | 3 3 | 2 0 |
+    L1| ハ ル | カ ゼ | ソ ヨ | フ ク | ヤ ヨ | ヒ ノ | ア シ | タ 0 |
+    L2| や よ | ひ は | の や | ま の | は な | さ く | さ か | り 0 |
+
+    /* 9-16 */
+    | 1 2 | 3 3 | 2 3 | 4 4 | 5 5 | 4 3 | 2 2 | 1 0 |
+    L1| ア キ | カ ゼ | ミ ニ | シ ム | ハ ツ | キ ノ | ユ フ | ベ 0 |
+    L2| は つ | き は | み そ | ら の | つ き | す む | よ ご | ろ 0 |
+}
+
+-> Harukaze[L1] -> Harukaze[L2] -> #

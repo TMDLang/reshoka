@@ -1,0 +1,37 @@
+::SCORE::
+~ "tag: collection:shogaku_shokashu"
+~ "tag: volume:shohen_992051"
+~ "tag: source:school_textbook"
+~ "tag: source_page:P010"
+~ "tag: provenance:printed_text"
+~ "tag: evidence:accompaniment"
+~ "tag: version:source_transcription"
+~ "tag: orthography:historical_kana"
+~ "tag: origin:monbusho"
+~ "tag: theme:nature"
+~ "tag: theme:plant"
+~ "tag: theme:imperial"
+** 野邊に（鋼琴伴奏版） **
+!= 92
+?= C
+<3/4>
+~ "文部省音樂取調掛《小學唱歌集 初編》（明治十四年十一月，NDL PID 992051）"
+
+NobeNi:PianoRH@|0|{
+    <4*>
+    | 1 2 2 | 3 3 4 | 5 4 3 | 2 - 0 |
+    L1| ノ ベ ニ | ナ ビ ク | チ グ サ | ワ - 0 |
+    L2| ハ マ ニ | ア マ ル | マ サ ゴ | ワ - 0 |
+
+    | 3 3 4 | 5 4 3 | 4 3 2 | 1 - 0 |
+    L1| ヨ モ ノ | タ ミ ノ | マ ゴ コ | ロ - 0 |
+    L2| キ ミ ガ | ミ ヨ ノ | カ ズ ナ | リ - 0 |
+}
+
+NobeNi:PianoLH@|0|{
+    <4*>
+    | 1_ 5__ [5_] | 1_ [1] 4_ | 1_ 4_ 1_ | 5__ [5_] 0 |
+    | 1_ [1] 4_ | 1_ 4_ 1_ | 4_ 1_ 5__ | 1_ [1] 0 |
+}
+
+-> NobeNi[L1] -> NobeNi[L2] -> #

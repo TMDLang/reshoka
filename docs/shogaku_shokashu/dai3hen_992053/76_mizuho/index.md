@@ -1,0 +1,137 @@
+---
+title: "瑞穗 — 《小學唱歌集》（文部省音樂取調掛） 第三編（1884）"
+song_title: "瑞穗"
+song_id: "shogaku_shokashu_dai3hen_992053_76_mizuho"
+collection: "shogaku_shokashu"
+volume: "dai3hen_992053"
+description: "〈瑞穗〉收錄於日治時期臺灣《小學唱歌集》（文部省音樂取調掛）（第三編（NDL PID 992053，明治17年／1884）），調號拍號：D 3/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：蒼生の。いのちの種と。かしこき 神の。たまへるたねぞ。…"
+keywords: "瑞穗, 小學唱歌集》（文部省音樂取調掛）, 第三編（1884）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD"
+schema_type: "MusicComposition"
+is_part_of: "《小學唱歌集》（文部省音樂取調掛） 第三編（NDL PID 992053，明治17年／1884）"
+sources:
+  - "文部省音樂取調掛《小學唱歌集 第三編》（明治十七年三月，NDL PID 992053）"
+  - "第七十六〈瑞穗〉二部合唱（掃描 P032.jpg）"
+musical_key: "D"
+meter: "3/4"
+tempo: "96"
+image:
+  - file: "P032.jpg"
+audio:
+  - id: "mizuho"
+    label: "鋼琴伴奏版"
+    file: "mizuho.mp3"
+tmd_source:
+  - "mizuho.tmd"
+  - "mizuho_piano.tmd"
+---
+
+# 瑞穗
+
+> Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
+
+- **鋼琴伴奏版**：<br><audio controls src="mizuho.mp3"></audio>
+
+- 文部省音樂取調掛《小學唱歌集 第三編》（明治十七年三月，NDL PID 992053）
+- 第七十六〈瑞穗〉二部合唱（掃描 P032.jpg）
+
+## 說明
+
+原書資訊與歌詞全文（NDL PID 992053《小學唱歌集 第三編》第七十六，P032.jpg）：
+調性與拍號：ニ調（D 大調）／四分ノ三拍子（二部合唱）
+
+
+## 歌詞
+
+```text
+一、
+蒼生の。いのちの種と。かしこき
+神の。たまへるたねぞ。
+
+二、
+採る手もたゆき。山田の早苗。
+ゆたけき秋の。たのみをたのし。
+
+三、
+わづかにのこる。門田のいねを。
+刈るまで殘れ。夕日のうげも。
+
+四、
+ことしの稻の。初穗をとりて。
+新嘗つゝみ。神をぞまつる。
+```
+
+## ABC
+
+<div class="abc-score" data-abc-src="mizuho.abc" aria-label="五線譜載入中"></div>
+
+[下載 ABC 原始檔](mizuho.abc)
+
+## TMD 檔案連結
+
+- [主旋律 TMD 檔案](mizuho.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqzshPT8wujQfS2YnFGaVKcEVl-TmlualWKYmZxhmpefGWlkYGpsYI6eL80qLkVKvi5Iz8_Jz4ktSKkqT8_Gx0-fiCxPRUqwADYyOETEFRfllqXmIeUHdBUWZeSWoKWDtCQWpZZkoqSLo4OTEvviy1KDMtMzUFyWWpRcVgt0OsKClKzCtOLsosAHkIoSq_qATot6LEgoxKq4zM4pL8oszkxJz47MS8RGRFmemZeVa5-XlJpcAgQEiUZKQCPV-eX4TkJYhYUWoOUA-yTRDx4tTE4vy8YiUuLS2F5xPnPV85XUFLi0vRVsHSjMveVsGFy8ZY38QOpOnZtPaXzSuez2l8OX_zsxVNT_unvVi1_1nf7McNXU839D9du-PplI3P1va8nN2m8HzNmic7Op9vX_G4ofv9no5nM_qebdr9tLfxyY7mpzu3AKWezel4v6fHz8VHIcDTRQESSe_3dIIdB9bcDFT9tHXt44YOiKMeN3Q-2dUDtP_phA6gPSBD-5qf9fcrgCJJL6sgHaybS19LwZZagEtBQeFp3_xns3e82Nz-YkXXi452oPderJz3tHUFMCyATkB1P4FwQPYW0O9I7n6_ZxbILlBoNiwH2dLd-2LmfKDo4-ZuoCDQIheFp0uWg5lAxf1PZ89-2tH2uLkPFJDdvU_XTgAqQQ2dTi6QiY8bJkBc_LhhIoj_ZEfD44ZGsF2T9jyfMv9x47rHDU2PG1tAjMaFQPL5CiAD6FqgYPfjxumPGyc_buwFaXi-dB5MNVDbvseNOx43AVUA2WsfNwLNbwJbCHQE1IJnfQuBCp51dj9uAmtpagMaBFT2dOPG51M2AI16Nn3li25gtDaBHQqSBpo1Eajo-XKguXCbgM7Z_7hpEowN1gDxSifUpsdN_Y8bl4LduxqsZjLIZQ1NL6c1QGwC-28tyBCIZU87OsBuB3pi-bN1Mx43Ad3c9HTJ1GfTgaYAVQOdMgnkaqhNwNCG2QQKjRXgYAEG1G6IK592zAUlT5ATVzxu6nrcuAxqzbNpG57OACpd8rhpLsgTDU2gMASpA4Yk0G6gOMiZIKWUp1UoUNDS5-Lyzawqzci3CshMzMt3qDGoqQZZoWBjomUHZgCzSK6eoa4FSC2IX6NgrKALxDUKJkDaBMw3AvONgHwDIG0KpE2BtBmQNgPzTeDqgfJgU3wMa4AxsQgo8rh5E1DucfMkMLsDxG7aAGTtAdJbwTJ9UHMfNy0Bq-kDizYi2E37Ieqbe8EyHcj2GAFFGleA1DZ1g2Qbl4HZTWD2fKg9bWBeL9yeFpCaxn1g0QVg9joweypEfeMqMG8Hsj3GIH39YLVLwbLdYPZqMHsdVN9ksOkgGbA9UDUrMexpgapfC1YPChm4PSYg-clgtSvAaqfj0gcUg9mzHqxmCZi9G-z_SWD2Cqj_u-AhA7IHEe2WuoZmiHjHFq8wPogGxbIRkDYE8g3B6QHBR4331WA3bAf7bjOYDfHpamg8zofHO4iPHMPzwDIzwDLgsEWN-6Z96HEPjFuQ38EmNk4Es8EqG5ugYQXhgcIKahcsVUDDdD9SeMHSCyT1gEIeJf4h8QlNZyCXAEsMLPHfg-SvNqgMOKU3bkKKy26oDNhmoI3oaQAchkAdIPYqsL2NYPYSFNeDXQT1FzSkgDQsVQHLFqhbITLgFAJLn1y1qGWDEZbCATmydaGRbR4PFgBSkOSHrbiA6YB5CXehAuJDChewycDUBjIXSIBtgIrBUhjQxbp2ChBHR_sYxiog8YxQeMYoPBMwT5kLAA)]
+- [鋼琴伴奏 TMD 檔案](mizuho_piano.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqzshPT8wujQfS2YnFGaVKcEVl-TmlualWKYmZxhmpefGWlkYGpsYI6eL80qLkVKvi5Iz8_Jz4ktSKkqT8_Gx0-fiCxPRUqwADYyOETEFRfllqXmIeUHdBUWZeSWoKWDtCQWpZZkoqSDoxOTk_tyAxLzM3NQ9Jviy1qBjsdogVJUWJecXJRZkFIA8hVOUXZaZn5lnl5ucllQJ9h5AoyUgF-qs8vwjJtRCxotQcoB5kQyDixamJxfl5xUpcWloKzyfOe75y-vs9HS-79zyfsOXJni1Pl_Y_7-x4v6dTQUuLS9FWwdKMy95WwYXLxljfxA5k0rNp7S-bVzyf0_hy_uZnK5qe9k97sWr_s77Zjxu6nm7of7p2x9MpG5-t7Xk5u03h-Zo1T3Z0Pt--4nFDN9COZzP6nm3a_bS38cmO5qc7twClns0B2tTj5-KjEODpogCJFKDVYBeDNTcDVT9tXfu4oQPi0scNnSgu3b7i2exNQKOf9-97snvx85l7gI562tj-dEIvxBNKXFy-mVWlGflWAZmJeflBHg41BjXVXApAYGOiZQdm6Gsp5OoZ6looaOmD-TUKxgq6QFyjYAKkTcB8IzDfCMg3ANKmQNoUSJsBaTMw3wSuHigPNsXHsEbhcdMioMjjplVAucfNk0Ds5g4Qu2kDkLUHSG8Fy_RBzX3ctASspg8s2ohgN-2HqG_uBct0INtjBBN53LwaLNsGZi9C0bcMzFsLs6cZYs88MLsByZ6tUPVdYN4KZHuMQWrXg_2zCyy7GqyvG-oDiH82g3kgGYh_IGo6MexZguwfYPgg2WMCEtmMFFbbcelDhFtzP1hNC5g9GynMO6DqITxQyIDsQUS7pa6hGSLescUrjA-iQbFsBKQNgXxDcHpA8FHjHexvoMvhfgGGPUQc4p75cPeD-MgxBY4TcMhD4xM17pv2YcT9MrD5-8GyG5HsWgSNEzAPq12QdDYfEV5wGUjqAYU8SvxD4xOSzuaB2e1Y4n8Nwi6g6yAy4BQIzQOQuISGRdMmsAwop6CkAWDKArlrCVi2C6xvIZjdgux6qIsgds1HDl1wqgKFF8StEBlICoGmT65a1NLBB1vpAIzdeIVow1gwBiYBIMcEyAFisIxpfDyIAqYVICPaND4WnCDxagHywTqg4jBPk6YLrgjqBjTdUGehyEB9rGunAPF0tA9QEIlnhMIzRuEBbQTylLkA)]
+
+## 分析
+
+```text
+================================================================================
+📊 TMD Song Profile: [ 瑞穗 ]
+================================================================================
+⏱  Duration:       2:00 (120.0s), 64 measures total
+🎼 Key & Tempo:    首調基準 D, != 96.0 BPM, <3/4>
+   - 分析範圍：      由實際發聲的音符與和弦推測調性；播放脈絡另行呈現
+🎤 人聲音域:    D4 (MIDI 62) – B4 (MIDI 71) [跨度: 9 個半音 / 0.8 個八度, 難度: easy]
+   - 最低音:  D4 in [Mizuho[L1] #1 @ m.14, 0:24]
+   - 最高音: B4 in [Mizuho[L1] #1 @ m.6, 0:09]
+   - 適合: soprano, mezzo-soprano, contralto, tenor, baritone, bass
+🏛  結構:      Mizuho[L1] (30.0s) -> Mizuho[L2] (30.0s) -> Mizuho[L3] (30.0s) -> Mizuho[L4] (30.0s)
+⚡ 編曲密度:        Peak 2 軌道同時演奏
+🗝  調性診斷：       D 大調（純淨自然大調，未偵測到可信轉調）
+   - 風格氣質:    純淨自然大調（陽光明朗、易唱易記，無明顯調外色彩）
+   - 轉調歷程:    全曲維持單一推測調性（未偵測到可信轉調）
+   - 核心骨幹音:  F#, G, D, E, B
+   - 調性數值:    D 大調 [相關度: 0.80, 穩定度: Moderate, 自然音純度: 100.0%]
+   - 候選調性 (K-S): D 大調 (0.80), B 小調 (0.72), G 大調 (0.64)
+   - 五度圈歷程:   +2 -> +2 -> +2 -> +2
+   - 各段落調性細節:
+     • [Mizuho[L1] #1]: D 大調 (r: 0.80, 自然音純度: 100.0%)
+     • [Mizuho[L2] #1]: D 大調 (r: 0.80, 自然音純度: 100.0%)
+     • [Mizuho[L3] #1]: D 大調 (r: 0.80, 自然音純度: 100.0%)
+     • [Mizuho[L4] #1]: D 大調 (r: 0.80, 自然音純度: 100.0%)
+
+  [ 五度圈游移軌跡 ]
+               C  
+         F            G  
+      Bb              [D ]*
+      Eb               A  
+         Ab           E  
+            Db       B  
+               F# 
+     (* = active key center)
+
+  [ 十二半音累積音高分佈 ]
+     C  :                            0.0%
+     C# : ████████                   6.7%
+     D  : ████████████████████      16.7%
+     D# :                            0.0%
+     E  : ███████████████████       15.6%
+     F  :                            0.0%
+     F# : ████████████████████████  20.0%
+     G  : █████████████████████     17.8%
+     G# :                            0.0%
+     A  : █████████████             11.1%
+     A# :                            0.0%
+     B  : ███████████████           12.2%
+--------------------------------------------------------------------------------
+Assignment 軌道音域：
+  - Piano         : D4 – B4 (9 個半音 / 0.8 個八度, 136 個音符)
+  - Piano2        : B3 – G4 (8 個半音 / 0.7 個八度, 136 個音符)
+================================================================================
+```
+
+
+## 原書掃描頁
+
+![瑞穗 — 《小學唱歌集》（文部省音樂取調掛） 第三編（1884） 原書掃描頁 P032.jpg](P032.jpg)
+
+

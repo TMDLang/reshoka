@@ -5,15 +5,15 @@ description: Re:shōka 收錄的日治時期臺灣、日本與朝鮮唱歌教材
 
 # 資料來源與各冊導覽
 
-本專案目前已收錄日治時期臺灣、日本與朝鮮唱歌教材、公學校與小學校教科書、手抄筆記本、原住民族音樂文獻、校歌、民間出版歌集及期刊所載歌曲，共計 **31 套書目、77 冊、2,126 首（次）曲目**。
+本專案目前已收錄日治時期臺灣、日本與朝鮮唱歌教材、公學校與小學校教科書、手抄筆記本、原住民族音樂文獻、校歌、民間出版歌集及期刊所載歌曲，共計 **35 套書目、83 冊、2,246 首（次）曲目**。
 
 ## 資料索引與延伸閱讀
 
 - 🧭 [日治時期臺灣公學校唱歌教材的流動與變化](shoka_genealogy.md)
-- 🔍 [全站歌曲去重統計（1,505 首不重複歌曲、330 組重複歌曲）](duplicate_songs.md)
-- 🔍 [同一歌名的多個版本（191 組）](same_title_songs.md)
-- 🔍 [同詞異曲歌曲（33 組）](same_lyrics_songs.md)
-- 🔍 [同曲異詞歌曲（29 組）](same_melody_songs.md)
+- 🔍 [全站歌曲去重統計（1,614 首不重複歌曲、337 組重複歌曲）](duplicate_songs.md)
+- 🔍 [同一歌名的多個版本（206 組）](same_title_songs.md)
+- 🔍 [同詞異曲歌曲（39 組）](same_lyrics_songs.md)
+- 🔍 [同曲異詞歌曲（32 組）](same_melody_songs.md)
 - ✍️ [全站作詞者、作曲者與採譜者人名索引](credits_index.md)
 - 📜 [〈懸賞募集 公學校唱歌教材入選歌詞〉與作詞者名單](kogakko_shoka/lyrics_contest/index.md)
 - 📊 [《尋常小學唱歌》專題統計](jinjo_shogaku_shoka/index.md)
@@ -39,6 +39,9 @@ description: Re:shōka 收錄的日治時期臺灣、日本與朝鮮唱歌教材
 
 | 教材／抄本叢書 | 冊別與線上總覽 | 發行／公認／抄錄資訊與年代 | 典藏號 | 收錄曲數 | 書訊與掃描頁 |
 | :--- | :--- | :--- | :--- | ---: | :--- |
+| 《小學唱歌集》 | [初編](shogaku_shokashu/shohen_992051/index.md) | 文部省音樂取調掛編（1881） | NDL `992051` | 33 首 | [書訊與原書掃描頁](shogaku_shokashu/shohen_992051/0_book_info/index.md) |
+| 《小學唱歌集》 | [第二編](shogaku_shokashu/dai2hen_992052/index.md) | 文部省音樂取調掛編（1883） | NDL `992052` | 16 首 | [書訊與原書掃描頁](shogaku_shokashu/dai2hen_992052/0_book_info/index.md) |
+| 《小學唱歌集》 | [第三編](shogaku_shokashu/dai3hen_992053/index.md) | 文部省音樂取調掛編（1884） | NDL `992053` | 42 首 | [書訊與原書掃描頁](shogaku_shokashu/dai3hen_992053/0_book_info/index.md) |
 | 《小學唱歌》 | [卷一（生徒用）](izawa_shogaku_shoka/kan_1_855321/index.md) | 伊澤修二編、大日本圖書發行（1892） | NDL `855321` | 17 首 | [書訊與原書掃描頁](izawa_shogaku_shoka/kan_1_855321/0_book_info/index.md) |
 | 《小學唱歌》 | [卷四](izawa_shogaku_shoka/kan_4_3151/index.md) | 伊澤修二編、大日本圖書發行（1893） | 廣島大學圖書館 `3151` | 25 首 | [書訊與原書掃描頁](izawa_shogaku_shoka/kan_4_3151/0_book_info/index.md) |
 | 《小學唱歌》 | [卷五](izawa_shogaku_shoka/kan_5_3152/index.md) | 伊澤修二編、大日本圖書發行（1893） | 廣島大學圖書館 `3152` | 24 首 | [書訊與原書掃描頁](izawa_shogaku_shoka/kan_5_3152/0_book_info/index.md) |

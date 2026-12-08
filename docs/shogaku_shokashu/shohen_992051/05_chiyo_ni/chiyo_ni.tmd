@@ -1,0 +1,36 @@
+::SCORE::
+~ "tag: collection:shogaku_shokashu"
+~ "tag: volume:shohen_992051"
+~ "tag: source:school_textbook"
+~ "tag: source_page:P008"
+~ "tag: provenance:printed_text"
+~ "tag: evidence:scan_verified"
+~ "tag: version:source_transcription"
+~ "tag: orthography:historical_kana"
+~ "tag: origin:monbusho"
+~ "tag: theme:imperial"
+~ "tag: theme:ceremonial"
+** 千代に **
+!= 88
+?= C
+<2/4>
+~ "文部省音樂取調掛《小學唱歌集 初編》（明治十四年十一月，NDL PID 992051）"
+
+/* =========================================================================
+   原書資訊與歌詞全文（NDL PID 992051《小學唱歌集 初編》第五曲，掃描 P008.jpg）：
+   調性與拍號：ハ調（C 大調）二拍子（2/4），四音音階（C-D-E-F）練習曲
+
+   【歌詞】
+   一、ちよに。ちよに。ち代ませきみは。
+   二、いませ。いませ。わが君ちよに。
+   ========================================================================= */
+
+ChiyoNi:Piano@|0|{
+    <4*>
+    /* 1-8 */
+    | 1 3 | 1 0 | 2 4 | 2 0 | 3 1 | 4 3 | 2 2 | 1 0 |
+    L1| チ ヨ | ニ 0 | チ ヨ | ニ 0 | チ ヨ | マ セ | キ ミ | ハ 0 |
+    L2| い ま | せ 0 | い ま | せ 0 | わ が | き み | ち よ | に 0 |
+}
+
+-> ChiyoNi[L1] -> ChiyoNi[L2] -> #

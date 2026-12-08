@@ -1,0 +1,34 @@
+X:1
+T:埴生の宿
+M:4/4
+L:1/16
+Q:1/4=84
+K:Eb
+V:V1 name="Piano" snm="Pia"
+[V:V1]
+!p! z2 z2 z2 z2 z2 z2 E4 | F6 G2 G6 A2 | B8 G4 G4 | A6 G2 A4 F4 |
+w: ハ | ニ フ ノ ヤ | ド モ ワ | ガ ー ヤ ー
+G8 z4 E4 | F6 G2 G6 A2 | B8 G4 B4 | A6 G2 A4 F4 |
+w: ド タ | マ ー ノ ヨ | ソ ヒ ウ | ラ ー ヤ マ
+!f! E8 z4 B4 | e6 d2 c6 B2 | B8 G4 B4 | A6 G2 A4 F4 |
+w: ジ ノ | ド ー カ ナ | リ ヤ ハ | ル ー ノ ソ
+!f! G8 z4 B4 | e6 d2 c6 B2 | B8 G4 B4 | A8 G4 F4 |
+w: ラ ハ | ナ ー ハ ア | ル ジ ト | リ ハ ト
+E8 z8 | !pp! B12 z4 | !p! G8 F8 | !mf! E8 F8 |
+w: モ | オ | ワ ガ | ヤ ド
+!f! !ff! G8 z4 B4 | e6 d2 c6 B2 | B8 G4 B4 | A4 c4 G4 F4 |
+w: ヨ タ | ノ ー シ ト | モ ー タ | ノ ー モ シ
+E8 z8 | !p! z2 z2 z2 z2 z2 z2 E4 | F6 G2 G6 A2 | B8 G4 G4 |
+w: ヤ | ふ | み よ む ま | ど も わ
+A6 G2 A4 F4 | G8 z4 E4 | F6 G2 G6 A2 | B8 G4 B4 |
+w: が ー ま ー | ど る | り ー の ゆ | か も う
+A6 G2 A4 F4 | !f! E8 z4 B4 | e6 d2 c6 B2 | B8 G4 B4 |
+w: ら ー や ま | じ き | よ ー ら な | り や あ
+A6 G2 A4 F4 | !f! G8 z4 B4 | e6 d2 c6 B2 | B8 G4 B4 |
+w: き ー の よ | は つ | き ー は あ | る じ む
+A8 G4 F4 | E8 z8 | !pp! B12 z4 | !p! G8 F8 |
+w: し は と | も | お | わ が
+!mf! E8 F8 | !f! !ff! G8 z4 B4 | e6 d2 c6 B2 | B8 G4 B4 |
+w: ま ど | よ た | の ー し と | も ー た
+A4 c4 G4 F4 | E8 z8 |]
+w: の ー も し | や

@@ -1,0 +1,69 @@
+::SCORE::
+~ "tag: collection:shogaku_shokashu"
+~ "tag: volume:shohen_992051"
+~ "tag: source:school_textbook"
+~ "tag: source_page:P012"
+~ "tag: provenance:printed_text"
+~ "tag: evidence:scan_verified"
+~ "tag: version:source_transcription"
+~ "tag: orthography:historical_kana"
+~ "tag: origin:monbusho"
+~ "tag: origin:western_melody"
+~ "tag: theme:nature"
+~ "tag: theme:seasons"
+~ "tag: theme:plant"
+~ "tag: theme:landscape"
+** 見わたせば **
+!= 96
+?= C
+<4/4>
+~ "文部省音樂取調掛《小學唱歌集 初編》（明治十四年十一月，NDL PID 992051）"
+
+/* =========================================================================
+   原書資訊與歌詞全文（NDL PID 992051《小學唱歌集 初編》第十三曲，掃描 P012.jpg）：
+   調性與拍號：ハ調（C 大調）四拍子（4/4），A-B-A 返始（Dal Segno al Fine）三段體
+   曲調來源：盧梭（Jean-Jacques Rousseau）歌劇《村中卜者》（Le Devin du Village）旋律
+
+   【歌詞】
+   一、
+   みわたせば。あをやなぎ花櫻（はなざくら）。こきまぜて。
+   みやこには。みちもせに。春の錦（にしき）をぞ。
+   きほひつゝ。おりなして。ふるあめぞ。そめかける。
+
+   二、
+   みわたせば。やまべには。をのへにも。ふもとにも。
+   うすきこき。もみぢ葉の。あきの錦（にしき）をぞ。
+   たつたひめ。おりかけて。つゆしもに。さらしける。
+   ========================================================================= */
+
+MiwatasebaA:Piano@|0|{
+    <4*>
+    /* 1-4 */
+    | 3 - 3 2 | 1 - 1 - | 2 - 2 - | 3 2 1 - |
+    L1| ミ - ワ タ | セ - バ - | ア - ヲ - | ヤ ナ ギ - |
+    L2| キ - ホ ヒ | ツ - ツ - | オ - リ - | ナ シ テ - |
+    L3| み - わ た | せ - ば - | や - ま - | べ に は - |
+    L4| た - つ た | ひ - め - | お - り - | か け て - |
+
+    /* 5-8 */
+    | 5 - 5 4 | 3 - 3 - | 2 1 2 3 | 1 - 0 - |
+    L1| ハ - ナ ザ | ク - ラ - | コ キ マ ゼ | テ - 0 - |
+    L2| フ - ル ア | メ - ニ - | ソ メ カ ケ | ル - 0 - |
+    L3| を - の へ | に - も - | ふ も と に | も - 0 - |
+    L4| つ - ゆ し | も - に - | さ ら し け | る - 0 - |
+}
+
+MiwatasebaB:Piano@|0|{
+    <4*>
+    /* 9-12 */
+    | 3 - 3 4 | 5 - 5 - | 6 - 6 - | 5 4 3 0 |
+    L1| ミ - ヤ コ | ニ - ハ - | ミ - チ - | モ セ ニ 0 |
+    L2| う - す き | こ - き - | も - み - | ぢ ば の 0 |
+
+    /* 13-16 */
+    | 3 - 3 4 | 5 - 5 - | 6 - 6 - | 5 - 0 - |
+    L1| ハ - ル ノ | ニ - シ - | キ - ヲ - | ゾ - 0 - |
+    L2| あ - き の | に - し - | き - を - | ぞ - 0 - |
+}
+
+-> MiwatasebaA[L1] -> MiwatasebaB[L1] -> MiwatasebaA[L2] -> MiwatasebaA[L3] -> MiwatasebaB[L2] -> MiwatasebaA[L4] -> #

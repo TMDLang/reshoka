@@ -1,5 +1,5 @@
 site_name: Re:shoka — 日治時期唱歌教材數位重建計畫
-site_description: Re:shoka 是 TMD 電腦音樂語言的非官方子計畫，運用 AI 協助重建 1892–1945 年臺灣與日本唱歌教材的音樂史，收錄 62 冊、1,951 首歷史曲目，提供 MP3、五線譜、歌詞檢索與純文字 TMD 樂譜。
+site_description: Re:shoka 是 TMD 電腦音樂語言的非官方子計畫，運用 AI 協助重建 1881–1945 年臺灣、日本與朝鮮唱歌教材的音樂史，收錄 35 套書目、83 冊、2,246 首歷史曲目，提供 MP3、五線譜、歌詞檢索與純文字 TMD 樂譜。
 site_author: TMD Contributors
 site_url: https://tmdlang.github.io/reshoka/
 copyright: Released under the MIT License. In memory of Chen, Chih-Han / aguai (阿怪, 1974–2019)
@@ -93,35 +93,38 @@ nav:
       - 同詞異曲歌曲: same_lyrics_songs.md
       - 同曲異詞歌曲:
           - 總覽: same_melody_songs.md
-          - 001 數へうた／かぞへ歌／數へ歌: same_melody_songs/001_17_kazoeuta.md
-          - 002 かり／雁: same_melody_songs/002_3_kari.md
-          - 003 靖國神社／歲暮歌: same_melody_songs/003_11_yasukuni_jinja.md
-          - 004 三都／靖國神社: same_melody_songs/004_16_santo.md
-          - 005 我國兵士／我が國兵士: same_melody_songs/005_05_wagakuni_heishi.md
-          - 006 進軍／御國の民: same_melody_songs/006_10_shingun.md
-          - 007 野營の月／陣營の月: same_melody_songs/007_10_yaei_no_tsuki.md
-          - 008 菊の花／花／ハナ: same_melody_songs/008_14_kiku_no_hana.md
-          - 009 明治天皇御製: same_melody_songs/009_1_meiji_tenno_gyosei.md
-          - 010 卒業の歌: same_melody_songs/010_19_sotsugyo_no_uta.md
-          - 011 なはとび／繩飛び／トモダチ: same_melody_songs/011_1_03_nawatobi.md
-          - 012 紀元節: same_melody_songs/012_3_06_kigensetsu.md
-          - 013 ガッコウ／ガクカウ: same_melody_songs/013_10_gakko.md
-          - 014 牡丹臺／舊友: same_melody_songs/014_19_botandai.md
-          - 015 鴨綠江／揚子江: same_melody_songs/015_08_oryokko.md
-          - 016 京城／漁船: same_melody_songs/016_14_keijo.md
-          - 017 秋の山／故郷の空: same_melody_songs/017_18_aki_no_yama.md
-          - 018 釜山港／港: same_melody_songs/018_19_fusanko.md
-          - 019 雪の朝／雲雀の歌／夏の海: same_melody_songs/019_22_yuki_no_ashita.md
-          - 020 金剛山／松島: same_melody_songs/020_18_kongosan.md
-          - 021 螢の光／送別の歌／告別: same_melody_songs/021_p042_hotaru_no_hikari.md
-          - 022 オサル／おさる: same_melody_songs/022_p069_osaru.md
-          - 023 同窓會／同窓會（二部合唱）／誠實: same_melody_songs/023_20_dosokai.md
-          - 024 行けども／樂シキ我家: same_melody_songs/024_p043_yukedomo.md
-          - 025 皇太子殿下奉迎の歌／皇太子殿下御成婚奉祝提燈行列進行歌／北白川宮大妃殿下奉迎歌: same_melody_songs/025_p044_kotaishi_denka_hogei_no_uta.md
-          - 026 陸軍記念日行進歌／橘中佐: same_melody_songs/026_p053_rikugun_kinembi_koshinka.md
-          - 027 花瓶の花／一日の終: same_melody_songs/027_11_04_kabin_no_hana.md
-          - 028 大和魂／殖民の歌: same_melody_songs/028_1_2_05_yamato_damashii.md
-          - 029 櫻田門外／進軍: same_melody_songs/029_1_3_05_sakuradamon_gai.md
+          - 001 螢の光／螢／送別の歌／告別: same_melody_songs/001_20_hotaru.md
+          - 002 春のやよひ／わが日の本: same_melody_songs/002_15_haru_no_yayoi.md
+          - 003 蝶々／汽車: same_melody_songs/003_17_chocho.md
+          - 004 紀元節: same_melody_songs/004_02_kigensetsu.md
+          - 005 身も世も忘れ／水は流るゝ: same_melody_songs/005_16_mi_mo_yo_mo_wasure.md
+          - 006 數へうた／かぞへ歌／數へ歌: same_melody_songs/006_17_kazoeuta.md
+          - 007 かり／雁: same_melody_songs/007_3_kari.md
+          - 008 靖國神社／歲暮歌: same_melody_songs/008_11_yasukuni_jinja.md
+          - 009 三都／靖國神社: same_melody_songs/009_16_santo.md
+          - 010 我國兵士／我が國兵士: same_melody_songs/010_05_wagakuni_heishi.md
+          - 011 進軍／御國の民: same_melody_songs/011_10_shingun.md
+          - 012 野營の月／陣營の月: same_melody_songs/012_10_yaei_no_tsuki.md
+          - 013 菊の花／花／ハナ: same_melody_songs/013_14_kiku_no_hana.md
+          - 014 明治天皇御製: same_melody_songs/014_1_meiji_tenno_gyosei.md
+          - 015 卒業の歌: same_melody_songs/015_19_sotsugyo_no_uta.md
+          - 016 なはとび／繩飛び／トモダチ: same_melody_songs/016_1_03_nawatobi.md
+          - 017 ガッコウ／ガクカウ: same_melody_songs/017_10_gakko.md
+          - 018 牡丹臺／舊友: same_melody_songs/018_19_botandai.md
+          - 019 鴨綠江／揚子江: same_melody_songs/019_08_oryokko.md
+          - 020 京城／漁船: same_melody_songs/020_14_keijo.md
+          - 021 秋の山／故郷の空: same_melody_songs/021_18_aki_no_yama.md
+          - 022 釜山港／港: same_melody_songs/022_19_fusanko.md
+          - 023 雪の朝／雲雀の歌／夏の海: same_melody_songs/023_22_yuki_no_ashita.md
+          - 024 金剛山／松島: same_melody_songs/024_18_kongosan.md
+          - 025 オサル／おさる: same_melody_songs/025_p069_osaru.md
+          - 026 同窓會／同窓會（二部合唱）／誠實: same_melody_songs/026_20_dosokai.md
+          - 027 行けども／樂シキ我家: same_melody_songs/027_p043_yukedomo.md
+          - 028 皇太子殿下奉迎の歌／皇太子殿下御成婚奉祝提燈行列進行歌／北白川宮大妃殿下奉迎歌: same_melody_songs/028_p044_kotaishi_denka_hogei_no_uta.md
+          - 029 陸軍記念日行進歌／橘中佐: same_melody_songs/029_p053_rikugun_kinembi_koshinka.md
+          - 030 花瓶の花／一日の終: same_melody_songs/030_11_04_kabin_no_hana.md
+          - 031 大和魂／殖民の歌: same_melody_songs/031_1_2_05_yamato_damashii.md
+          - 032 櫻田門外／進軍: same_melody_songs/032_1_3_05_sakuradamon_gai.md
       - 《小學校唱歌教授書》:
           - 原始分卷 PDF 典藏: archives/kogakko_shoka_kyoju/index.md
           - 《臺灣教育》第179號參考歌曲改作與正誤表（1917年5月）: archives/kogakko_shoka_kyoju/taiwan_kyoiku_1917_n179/index.md
@@ -165,6 +168,20 @@ nav:
           - "61 古戰場": shogaku_shokashu/dai3hen_992053/61_kosenjo/index.md
           - "62 秋艸": shogaku_shokashu/dai3hen_992053/62_akikusa/index.md
           - "63 富士筑波": shogaku_shokashu/dai3hen_992053/63_fuji_tsukuba/index.md
+          - "64 園生の梅": shogaku_shokashu/dai3hen_992053/64_sonofu_no_ume/index.md
+          - "65 橘": shogaku_shokashu/dai3hen_992053/65_tachibana/index.md
+          - "66 四季の月": shogaku_shokashu/dai3hen_992053/66_shiki_no_tsuki/index.md
+          - "67 白蓮白菊": shogaku_shokashu/dai3hen_992053/67_hakuren_hakugiku/index.md
+          - "68 學び": shogaku_shokashu/dai3hen_992053/68_manabi/index.md
+          - "69 小枝": shogaku_shokashu/dai3hen_992053/69_saeda/index.md
+          - "70 船子": shogaku_shokashu/dai3hen_992053/70_funako/index.md
+          - "71 鷹狩": shogaku_shokashu/dai3hen_992053/71_takagari/index.md
+          - "72 小船": shogaku_shokashu/dai3hen_992053/72_obune/index.md
+          - "73 誠ハ人の道": shogaku_shokashu/dai3hen_992053/73_makoto_wa_hito_no_michi/index.md
+          - "74 千里のみち": shogaku_shokashu/dai3hen_992053/74_chisato_no_michi/index.md
+          - "75 春の野": shogaku_shokashu/dai3hen_992053/75_haru_no_no/index.md
+          - "76 瑞穗": shogaku_shokashu/dai3hen_992053/76_mizuho/index.md
+          - "77 樂しわれ": shogaku_shokashu/dai3hen_992053/77_tanoshi_ware/index.md
           - "78 菊": shogaku_shokashu/dai3hen_992053/78_kiku/index.md
           - "79 忠臣": shogaku_shokashu/dai3hen_992053/79_chushin/index.md
           - "80 千草の花": shogaku_shokashu/dai3hen_992053/80_chigusa_no_hana/index.md
@@ -182,6 +199,23 @@ nav:
       - 初編（1881）:
           - 總覽: shogaku_shokashu/shohen_992051/index.md
           - 書訊與掃描頁: shogaku_shokashu/shohen_992051/0_book_info/index.md
+          - "01 かをれ": shogaku_shokashu/shohen_992051/01_kaore/index.md
+          - "02 春山": shogaku_shokashu/shohen_992051/02_haruyama/index.md
+          - "03 あがれ": shogaku_shokashu/shohen_992051/03_agare/index.md
+          - "04 いはへ": shogaku_shokashu/shohen_992051/04_iwae/index.md
+          - "05 千代に": shogaku_shokashu/shohen_992051/05_chiyo_ni/index.md
+          - "06 和歌の浦": shogaku_shokashu/shohen_992051/06_waka_no_ura/index.md
+          - "07 春は花": shogaku_shokashu/shohen_992051/07_haru_wa_hana/index.md
+          - "08 鶯": shogaku_shokashu/shohen_992051/08_uguisu/index.md
+          - "09 野邊に": shogaku_shokashu/shohen_992051/09_nobe_ni/index.md
+          - "10 春風": shogaku_shokashu/shohen_992051/10_harukaze/index.md
+          - "11 櫻紅葉": shogaku_shokashu/shohen_992051/11_sakura_momiji/index.md
+          - "12 花さく春": shogaku_shokashu/shohen_992051/12_hanasaku_haru/index.md
+          - "13 見わたせば": shogaku_shokashu/shohen_992051/13_miwataseba/index.md
+          - "14 松の木蔭": shogaku_shokashu/shohen_992051/14_matsu_no_kokage/index.md
+          - "15 春のやよひ": shogaku_shokashu/shohen_992051/15_haru_no_yayoi/index.md
+          - "16 わが日の本": shogaku_shokashu/shohen_992051/16_waga_hinomoto/index.md
+          - "17 蝶々": shogaku_shokashu/shohen_992051/17_chocho/index.md
           - "18 うつくしき": shogaku_shokashu/shohen_992051/18_utsukushiki/index.md
           - "19 閨の板戸": shogaku_shokashu/shohen_992051/19_neya_no_itado/index.md
           - "20 螢": shogaku_shokashu/shohen_992051/20_hotaru/index.md
@@ -198,6 +232,28 @@ nav:
           - "31 大和撫子": shogaku_shokashu/shohen_992051/31_yamato_nadeshiko/index.md
           - "32 五常の歌": shogaku_shokashu/shohen_992051/32_gojo_no_uta/index.md
           - "33 五倫の歌": shogaku_shokashu/shohen_992051/33_gorin_no_uta/index.md
+  - 中等唱歌集（東京音樂學校編／明治二十二年／1889）:
+      - 全一冊（1889）:
+          - 總覽: chuto_shokashu/chuto_855558/index.md
+          - 書訊與掃描頁: chuto_shokashu/chuto_855558/0_book_info/index.md
+          - "01 君が代": chuto_shokashu/chuto_855558/01_kimi_ga_yo/index.md
+          - "02 紀元節": chuto_shokashu/chuto_855558/02_kigensetsu/index.md
+          - "03 天長節": chuto_shokashu/chuto_855558/03_tenchosetsu/index.md
+          - "04 旭の旗": chuto_shokashu/chuto_855558/04_asahi_no_hata/index.md
+          - "05 三千餘萬": chuto_shokashu/chuto_855558/05_sanzen_yoman/index.md
+          - "06 矢玉ハ霰": chuto_shokashu/chuto_855558/06_yadama_wa_arare/index.md
+          - "07 君が代の初春": chuto_shokashu/chuto_855558/07_kimi_ga_yo_no_hatsuharu/index.md
+          - "08 織なす錦": chuto_shokashu/chuto_855558/08_orinasu_nishiki/index.md
+          - "09 御稜威の光": chuto_shokashu/chuto_855558/09_miitsu_no_hikari/index.md
+          - "10 御國の民": chuto_shokashu/chuto_855558/10_mikuni_no_tami/index.md
+          - "11 保昌": chuto_shokashu/chuto_855558/11_yasumasa/index.md
+          - "12 凱旋": chuto_shokashu/chuto_855558/12_gaisen/index.md
+          - "13 國旗": chuto_shokashu/chuto_855558/13_kokki/index.md
+          - "14 火砲の雷": chuto_shokashu/chuto_855558/14_hoho_no_ikazuchi/index.md
+          - "15 埴生の宿": chuto_shokashu/chuto_855558/15_hanyu_no_yado/index.md
+          - "16 身も世も忘れ": chuto_shokashu/chuto_855558/16_mi_mo_yo_mo_wasure/index.md
+          - "17 君なる神": chuto_shokashu/chuto_855558/17_kimi_naru_kami/index.md
+          - "18 憲法發布の頌": chuto_shokashu/chuto_855558/18_kenpo_happu_no_sho/index.md
   - 小學唱歌（伊澤修二編／明治二十五年至二十六年／1892–1893）:
       - 巻一:
           - 總覽: izawa_shogaku_shoka/kan_1_855321/index.md

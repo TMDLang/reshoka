@@ -1,0 +1,43 @@
+::SCORE::
+~ "tag: collection:shogaku_shokashu"
+~ "tag: volume:shohen_992051"
+~ "tag: source:school_textbook"
+~ "tag: source_page:P009"
+~ "tag: provenance:printed_text"
+~ "tag: evidence:scan_verified"
+~ "tag: version:source_transcription"
+~ "tag: orthography:historical_kana"
+~ "tag: origin:monbusho"
+~ "tag: theme:nature"
+~ "tag: theme:animal"
+~ "tag: theme:plant"
+~ "tag: theme:seasons"
+** 鶯 **
+!= 88
+?= C
+<2/4>
+~ "文部省音樂取調掛《小學唱歌集 初編》（明治十四年十一月，NDL PID 992051）"
+
+/* =========================================================================
+   原書資訊與歌詞全文（NDL PID 992051《小學唱歌集 初編》第八曲，掃描 P009.jpg）：
+   調性與拍號：ハ調（C 大調）二拍子（2/4），五音音階（C-D-E-F-G）練習曲
+
+   【歌詞】
+   一、うぐひす。きなけ。うめさく。そのに。
+   二、かりがね。わたれ。霧（きり）たつ。そらに。
+   ========================================================================= */
+
+Uguisu:Piano@|0|{
+    <4*>
+    /* 1-4 */
+    | 1 2 | 3 4 | 5 4 | 3 - |
+    L1| ウ グ | ヒ ス | キ ナ | ケ - |
+    L2| か り | が ね | わ た | れ - |
+
+    /* 5-8 */
+    | 3 4 | 5 4 | 3 2 | 1 - |
+    L1| ウ メ | サ ク | ソ ノ | ニ - |
+    L2| き り | た つ | そ ら | に - |
+}
+
+-> Uguisu[L1] -> Uguisu[L2] -> #

@@ -1,0 +1,42 @@
+::SCORE::
+~ "tag: collection:shogaku_shokashu"
+~ "tag: volume:shohen_992051"
+~ "tag: source:school_textbook"
+~ "tag: source_page:P010"
+~ "tag: provenance:printed_text"
+~ "tag: evidence:scan_verified"
+~ "tag: version:source_transcription"
+~ "tag: orthography:historical_kana"
+~ "tag: origin:monbusho"
+~ "tag: theme:nature"
+~ "tag: theme:plant"
+~ "tag: theme:imperial"
+** 野邊に **
+!= 92
+?= C
+<3/4>
+~ "文部省音樂取調掛《小學唱歌集 初編》（明治十四年十一月，NDL PID 992051）"
+
+/* =========================================================================
+   原書資訊與歌詞全文（NDL PID 992051《小學唱歌集 初編》第九曲，掃描 P010.jpg）：
+   調性與拍號：ハ調（C 大調）三拍子（3/4），五音音階（C-D-E-F-G）練習曲
+
+   【歌詞】
+   一、野邊（のべ）に。なびく。ちぐさは。よもの。民（たみ）の。まごころ。
+   二、はまに。あまる。まさごは。きみが。みよの。かずなり。
+   ========================================================================= */
+
+NobeNi:Piano@|0|{
+    <4*>
+    /* 1-4 */
+    | 1 2 2 | 3 3 4 | 5 4 3 | 2 - 0 |
+    L1| ノ ベ ニ | ナ ビ ク | チ グ サ | ハ - 0 |
+    L2| は ま に | あ ま る | ま さ ご | は - 0 |
+
+    /* 5-8 */
+    | 3 3 4 | 5 4 3 | 4 3 2 | 1 - 0 |
+    L1| ヨ モ ノ | タ ミ ノ | マ ゴ コ | ロ - 0 |
+    L2| き み が | み よ の | か ず な | り - 0 |
+}
+
+-> NobeNi[L1] -> NobeNi[L2] -> #

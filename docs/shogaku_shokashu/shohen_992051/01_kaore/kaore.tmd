@@ -1,0 +1,49 @@
+::SCORE::
+~ "tag: collection:shogaku_shokashu"
+~ "tag: volume:shohen_992051"
+~ "tag: source:school_textbook"
+~ "tag: source_page:P007"
+~ "tag: provenance:printed_text"
+~ "tag: evidence:scan_verified"
+~ "tag: version:source_transcription"
+~ "tag: orthography:historical_kana"
+~ "tag: origin:monbusho"
+~ "tag: theme:nature"
+~ "tag: theme:plant"
+~ "tag: theme:animal"
+~ "tag: theme:seasons"
+** かをれ **
+!= 88
+?= C
+<2/4>
+~ "文部省音樂取調掛《小學唱歌集 初編》（明治十四年十一月，NDL PID 992051）"
+
+/* =========================================================================
+   原書資訊與歌詞全文（NDL PID 992051《小學唱歌集 初編》第一曲，掃描 P007.jpg）：
+   調性與拍號：ハ調（C 大調）二拍子（2/4），三音音階（C-D-E）練習曲
+   結構：第一段（第一・二節，8 小節）與第二段（第三・四節，8 小節）為不同旋律
+
+   【歌詞】
+   一、かをれ。にほへ。そのふのさくら。
+   二、とまれ。やどれ。ちぐさのほたる。
+   三、まねけ。なびけ。野はらのすゝき。
+   四、なけよ。たてよ。かは瀬のちどり。
+   ========================================================================= */
+
+KaoreA:Piano@|0|{
+    <4*>
+    /* 1-8 */
+    | 1 2 | 3 0 | 3 2 | 1 0 | 1 2 | 3 2 | 3 2 | 1 0 |
+    L1| カ ヲ | レ 0 | ニ ホ | ヘ 0 | ソ ノ | フ ノ | サ ク | ラ 0 |
+    L2| と ま | れ 0 | や ど | れ 0 | ち ぐ | さ の | ほ た | る 0 |
+}
+
+KaoreB:Piano@|0|{
+    <4*>
+    /* 9-16 */
+    | 3 2 | 1 0 | 1 2 | 3 0 | 3 2 | 1 2 | 3 2 | 1 0 |
+    L1| マ ネ | ケ 0 | ナ ビ | ケ 0 | ノ ハ | ラ ノ | ス ス | キ 0 |
+    L2| な け | よ 0 | た て | よ 0 | か は | せ の | ち ど | り 0 |
+}
+
+-> KaoreA[L1] -> KaoreA[L2] -> KaoreB[L1] -> KaoreB[L2] -> #
