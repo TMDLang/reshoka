@@ -4,7 +4,7 @@ song_title: "山居の美"
 song_id: "hyojun_shoka_gakushucho_grade_6_08_sankyo_no_bi"
 collection: "hyojun_shoka_gakushucho"
 volume: "grade_6"
-description: "〈山居の美〉收錄於日治時期臺灣《標準唱歌學習帖》（第六學年 兒童用（國臺圖 0729 47）），調號拍號：B, 4/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：深山の中に　愉快は、 「尾上の日影　青葉にさして…"
+description: "〈山居の美〉收錄於日治時期臺灣《標準唱歌學習帖》（第六學年 兒童用（國臺圖 0729 47）），調號拍號：B, 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：深山の中に　愉快は、 「尾上の日影　青葉にさして…"
 keywords: "山居の美, 標準唱歌學習帖, 第六學年 兒童用, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD"
 schema_type: "MusicComposition"
 is_part_of: "《標準唱歌學習帖》 第六學年 兒童用（國臺圖 0729 47）"
@@ -21,6 +21,9 @@ audio:
   - id: "sankyo_no_bi"
     label: "鋼琴伴奏版"
     file: "sankyo_no_bi.mp3"
+  - id: "sankyo_no_bi_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "sankyo_no_bi_neutrino.mp3"
 tmd_source:
   - "sankyo_no_bi.tmd"
   - "sankyo_no_bi_piano.tmd"
@@ -31,6 +34,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="sankyo_no_bi.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="sankyo_no_bi_neutrino.mp3"></audio>
 
 - 音樂新樂譜
 - 臺北師範學校附屬小學校內 正榕會編《標準唱歌學習帖 第六學年 兒童用》（昭和二年五月十七日發行，索書號 0729 47）

@@ -4,7 +4,7 @@ song_title: "ヒヨコ"
 song_id: "hyojun_shoka_gakushucho_grade_1_04_hiyoko"
 collection: "hyojun_shoka_gakushucho"
 volume: "grade_1"
-description: "〈ヒヨコ〉收錄於日治時期臺灣《標準唱歌學習帖》（第一學年 兒童用（國臺圖 0729 47））（詞：大正幼年唱歌、曲：大正幼年唱歌），調號拍號：B, 2/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：1. **第 9 小節末音底線筆誤**：原抄作 `3. 2=`（附點四分音符 `3.` 後將八分音符 `2_` 誤畫雙底…"
+description: "〈ヒヨコ〉收錄於日治時期臺灣《標準唱歌學習帖》（第一學年 兒童用（國臺圖 0729 47））（詞：大正幼年唱歌、曲：大正幼年唱歌），調號拍號：B, 2/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：1. **第 9 小節末音底線筆誤**：原抄作 `3. 2=`（附點四分音符 `3.` 後將八分音符 `2_` 誤畫雙底…"
 keywords: "ヒヨコ, 標準唱歌學習帖, 第一學年 兒童用, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 大正幼年唱歌"
 schema_type: "MusicComposition"
 is_part_of: "《標準唱歌學習帖》 第一學年 兒童用（國臺圖 0729 47）"
@@ -25,6 +25,9 @@ audio:
   - id: "hiyoko"
     label: "鋼琴伴奏版"
     file: "hiyoko.mp3"
+  - id: "hiyoko_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "hiyoko_neutrino.mp3"
 tmd_source:
   - "hiyoko.tmd"
   - "hiyoko_piano.tmd"
@@ -35,6 +38,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="hiyoko.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="hiyoko_neutrino.mp3"></audio>
 
 - 詞：大正幼年唱歌
 - 曲：大正幼年唱歌

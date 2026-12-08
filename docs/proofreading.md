@@ -1,6 +1,6 @@
 # 人工校對進度紀錄（Proofreading Checklist）
 
-本頁追蹤全站 **83 冊、2,246 首**歷史曲目之校對進度（目前已校對 **2,155 / 2,246** 首，完成率 **95.9%**；由 `scripts/generate_proofreading.py` 同步 `.tmd` `evidence:scan_verified` 與既有人工紀錄產生）。
+本頁追蹤全站 **83 冊、2,247 首**歷史曲目之校對進度（目前已校對 **2,156 / 2,247** 首，完成率 **96.0%**；由 `scripts/generate_proofreading.py` 同步 `.tmd` `evidence:scan_verified` 與既有人工紀錄產生）。
 
 ## 校對檢核要點
 
@@ -67,7 +67,7 @@
 | 《標準唱歌學習帖》 | [第四學年 兒童用](#hyojun_shoka_gakushucho_grade_4) | 14 | 14 | 100% |
 | 《標準唱歌學習帖》 | [第五學年 兒童用](#hyojun_shoka_gakushucho_grade_5) | 15 | 15 | 100% |
 | 《標準唱歌學習帖》 | [第六學年 兒童用](#hyojun_shoka_gakushucho_grade_6) | 16 | 16 | 100% |
-| 《臺灣警察協會雜誌》〈臺灣警察歌〉 | [taiwan_keisatsuka](#taiwan_keisatsuka) | 1 | 1 | 100% |
+| 《臺灣警察協會雜誌》〈臺灣警察歌〉 | [taiwan_keisatsuka](#taiwan_keisatsuka) | 2 | 2 | 100% |
 | 《臺灣の歌》 | [昭和四年（全一冊）](#taiwan_no_uta) | 12 | 12 | 100% |
 | 《臺灣教育》〈臺灣の歌 審査員の作曲發表〉 | [昭和五年（第337號）](#taiwan_no_uta_1930) | 3 | 3 | 100% |
 | 《社會教育》〈新作臺灣青年歌〉 | [taiwan_seinen_ka_1930](#taiwan_seinen_ka_1930) | 1 | 1 | 100% |
@@ -99,7 +99,7 @@
 | 《うたのほん》（唱歌課本） | [下卷（初等科第二學年）](#utanohon_ge_2006.006.0878) | 20 | 20 | 100% |
 | 皇民奉公會《新建設》選定歌 | [shinkensetsu_1943_1944](#shinkensetsu_1943_1944) | 3 | 3 | 100% |
 | 《校歌》 | [koka](#koka) | 21 | 21 | 100% |
-| **合計** | **全 83 冊** | **2,155** | **2,246** | **95.9%** |
+| **合計** | **全 83 冊** | **2,156** | **2,247** | **96.0%** |
 
 ---
 
@@ -1516,9 +1516,10 @@
 
 ## 《臺灣警察協會雜誌》〈臺灣警察歌〉
 
-### 《臺灣警察協會雜誌》第139號・昭和四年版（國臺圖 0705_28）（1 / 1 首） {#taiwan_keisatsuka}
+### 《臺灣警察協會雜誌》第139號・昭和四年版（國臺圖 0705_28）（2 / 2 首） {#taiwan_keisatsuka}
 
 - [x] **01 臺灣警察歌**（`G` / `4/4`）— [單曲頁](taiwan_keisatsuka/01_taiwan_keisatsuka/index.md) · [主譜 TMD](taiwan_keisatsuka/01_taiwan_keisatsuka/taiwan_keisatsuka.tmd) · [伴奏 TMD](taiwan_keisatsuka/01_taiwan_keisatsuka/taiwan_keisatsuka_piano.tmd) — scan_verified
+- [x] **02 蕃界勤務の歌**（`G` / `4/4`）— [單曲頁](taiwan_keisatsuka/02_bankai_kinmu_no_uta/index.md) · [主譜 TMD](taiwan_keisatsuka/02_bankai_kinmu_no_uta/bankai_kinmu_no_uta.tmd) · [伴奏 TMD](taiwan_keisatsuka/02_bankai_kinmu_no_uta/bankai_kinmu_no_uta_piano.tmd) — scan_verified
 
 ## 《臺灣の歌》
 

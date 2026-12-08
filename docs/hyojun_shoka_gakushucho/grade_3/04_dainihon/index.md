@@ -4,7 +4,7 @@ song_title: "大日本"
 song_id: "hyojun_shoka_gakushucho_grade_3_04_dainihon"
 collection: "hyojun_shoka_gakushucho"
 volume: "grade_3"
-description: "〈大日本〉收錄於日治時期臺灣《標準唱歌學習帖》（第三學年 兒童用（國臺圖 0729 47））（詞：文部省、曲：山本壽），調號拍號：G 2/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：一、大日本、大日本、 神のみすゑの　天皇陛下は…"
+description: "〈大日本〉收錄於日治時期臺灣《標準唱歌學習帖》（第三學年 兒童用（國臺圖 0729 47））（詞：文部省、曲：山本壽），調號拍號：G 2/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：一、大日本、大日本、 神のみすゑの　天皇陛下は…"
 keywords: "大日本, 標準唱歌學習帖, 第三學年 兒童用, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 文部省, 山本壽"
 schema_type: "MusicComposition"
 is_part_of: "《標準唱歌學習帖》 第三學年 兒童用（國臺圖 0729 47）"
@@ -23,6 +23,9 @@ audio:
   - id: "dainihon"
     label: "鋼琴伴奏版"
     file: "dainihon.mp3"
+  - id: "dainihon_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "dainihon_neutrino.mp3"
 tmd_source:
   - "dainihon.tmd"
   - "dainihon_piano.tmd"
@@ -33,6 +36,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="dainihon.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="dainihon_neutrino.mp3"></audio>
 
 - 詞：文部省
 - 曲：山本壽

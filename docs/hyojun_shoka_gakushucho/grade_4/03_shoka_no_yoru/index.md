@@ -4,7 +4,7 @@ song_title: "初夏の夜"
 song_id: "hyojun_shoka_gakushucho_grade_4_03_shoka_no_yoru"
 collection: "hyojun_shoka_gakushucho"
 volume: "grade_4"
-description: "〈初夏の夜〉收錄於日治時期臺灣《標準唱歌學習帖》（第四學年 兒童用（國臺圖 0729 47））（詞：國語讀本、曲：岡野貞一），調號拍號：F 4/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：縄手伝ひに来る風も、 若葉の匂ひかんばしく、…"
+description: "〈初夏の夜〉收錄於日治時期臺灣《標準唱歌學習帖》（第四學年 兒童用（國臺圖 0729 47））（詞：國語讀本、曲：岡野貞一），調號拍號：F 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：縄手伝ひに来る風も、 若葉の匂ひかんばしく、…"
 keywords: "初夏の夜, 標準唱歌學習帖, 第四學年 兒童用, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 國語讀本, 岡野貞一"
 schema_type: "MusicComposition"
 is_part_of: "《標準唱歌學習帖》 第四學年 兒童用（國臺圖 0729 47）"
@@ -24,6 +24,9 @@ audio:
   - id: "shoka_no_yoru"
     label: "鋼琴伴奏版"
     file: "shoka_no_yoru.mp3"
+  - id: "shoka_no_yoru_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "shoka_no_yoru_neutrino.mp3"
 tmd_source:
   - "shoka_no_yoru.tmd"
   - "shoka_no_yoru_piano.tmd"
@@ -34,6 +37,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="shoka_no_yoru.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="shoka_no_yoru_neutrino.mp3"></audio>
 
 - 詞：國語讀本
 - 曲：岡野貞一

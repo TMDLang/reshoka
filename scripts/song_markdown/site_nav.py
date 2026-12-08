@@ -149,6 +149,10 @@ COLLECTION_EXTRA_NAV_ITEMS: dict[str, list[NavItem]] = {
             "kogakko_shokashu_1915/taiwan_kyoiku_1914_n141/index.md",
         ),
         (
+            "《臺灣教育》第179號改作歌曲與正誤表（1917年5月）",
+            "archives/kogakko_shoka_kyoju/taiwan_kyoiku_1917_n179/index.md",
+        ),
+        (
             "1904年公學校唱歌制度起點公文全紀錄",
             [
                 (
@@ -493,6 +497,16 @@ def update_site_indexes_and_mkdocs(docs_dir: Path, mkdocs_path: Path) -> None:
     if info_lines:
         nav_lines.append("  - 資料與說明:")
         nav_lines.extend(info_lines)
+
+    people_items: list[NavItem] = [
+        ("人物總覽", "people/index.md"),
+        ("一條慎三郎（宮島慎三郎）年譜", "people/ichijo_shinzaburo/index.md"),
+        ("赤尾寅吉年譜", "people/akao_torakichi/index.md"),
+    ]
+    people_lines = _format_extra_nav_items(people_items, docs_dir, indent_level=6)
+    if people_lines:
+        nav_lines.append("  - 人物與年譜:")
+        nav_lines.extend(people_lines)
 
     for col_slug, col_short in COLLECTIONS_ORDER:
         col_dir = docs_dir / col_slug

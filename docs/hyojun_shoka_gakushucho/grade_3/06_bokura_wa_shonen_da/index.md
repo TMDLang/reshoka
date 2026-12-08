@@ -4,7 +4,7 @@ song_title: "僕等は少年だ"
 song_id: "hyojun_shoka_gakushucho_grade_3_06_bokura_wa_shonen_da"
 collection: "hyojun_shoka_gakushucho"
 volume: "grade_3"
-description: "〈僕等は少年だ〉收錄於日治時期臺灣《標準唱歌學習帖》（第三學年 兒童用（國臺圖 0729 47）），調號拍號：C 2/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：うれしい　うれしい　うれしいな。 僕等は今こそ　少年だ。…"
+description: "〈僕等は少年だ〉收錄於日治時期臺灣《標準唱歌學習帖》（第三學年 兒童用（國臺圖 0729 47）），調號拍號：C 2/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：うれしい　うれしい　うれしいな。 僕等は今こそ　少年だ。…"
 keywords: "僕等は少年だ, 標準唱歌學習帖, 第三學年 兒童用, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD"
 schema_type: "MusicComposition"
 is_part_of: "《標準唱歌學習帖》 第三學年 兒童用（國臺圖 0729 47）"
@@ -21,6 +21,9 @@ audio:
   - id: "bokura_wa_shonen_da"
     label: "鋼琴伴奏版"
     file: "bokura_wa_shonen_da.mp3"
+  - id: "bokura_wa_shonen_da_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "bokura_wa_shonen_da_neutrino.mp3"
 tmd_source:
   - "bokura_wa_shonen_da.tmd"
   - "bokura_wa_shonen_da_piano.tmd"
@@ -31,6 +34,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="bokura_wa_shonen_da.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="bokura_wa_shonen_da_neutrino.mp3"></audio>
 
 - 小學唱歌五十曲集
 - 臺北師範學校附屬小學校內 正榕會編《標準唱歌學習帖 第三學年 兒童用》（昭和二年五月十七日發行，索書號 0729 47）

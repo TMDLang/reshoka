@@ -4,7 +4,7 @@ song_title: "樂しき農夫"
 song_id: "hyojun_shoka_gakushucho_grade_6_06_tanoshiki_nofu"
 collection: "hyojun_shoka_gakushucho"
 volume: "grade_6"
-description: "〈樂しき農夫〉收錄於日治時期臺灣《標準唱歌學習帖》（第六學年 兒童用（國臺圖 0729 47））（作曲：舒曼（Robert Schumann, Op. 68 No. 10）），調號拍號：F 4/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：小鍬を肩にかたげ、 こぼくしたごるや野らみち、…"
+description: "〈樂しき農夫〉收錄於日治時期臺灣《標準唱歌學習帖》（第六學年 兒童用（國臺圖 0729 47））（作曲：舒曼（Robert Schumann, Op. 68 No. 10）），調號拍號：F 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：小鍬を肩にかたげ、 こぼくしたごるや野らみち、…"
 keywords: "樂しき農夫, 標準唱歌學習帖, 第六學年 兒童用, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD"
 schema_type: "MusicComposition"
 is_part_of: "《標準唱歌學習帖》 第六學年 兒童用（國臺圖 0729 47）"
@@ -23,6 +23,9 @@ audio:
   - id: "tanoshiki_nofu"
     label: "鋼琴伴奏版"
     file: "tanoshiki_nofu.mp3"
+  - id: "tanoshiki_nofu_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "tanoshiki_nofu_neutrino.mp3"
 tmd_source:
   - "tanoshiki_nofu.tmd"
   - "tanoshiki_nofu_piano.tmd"
@@ -33,6 +36,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="tanoshiki_nofu.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="tanoshiki_nofu_neutrino.mp3"></audio>
 
 - 作曲：舒曼（Robert Schumann, Op. 68 No. 10）
 - 中等音樂教科書

@@ -4,7 +4,7 @@ song_title: "オンマヨハシレ"
 song_id: "hyojun_shoka_gakushucho_grade_1_09_onma_yo_hashire"
 collection: "hyojun_shoka_gakushucho"
 volume: "grade_1"
-description: "〈オンマヨハシレ〉收錄於日治時期臺灣《標準唱歌學習帖》（第一學年 兒童用（國臺圖 0729 47））（詞：佛蘭西童謠、曲：ロオル、コルラン），調號拍號：E, 2/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：オンマヨハシレ　アシナミソロヘ。 アヲクサタヅネテ　ミドリノマキバ、…"
+description: "〈オンマヨハシレ〉收錄於日治時期臺灣《標準唱歌學習帖》（第一學年 兒童用（國臺圖 0729 47））（詞：佛蘭西童謠、曲：ロオル、コルラン），調號拍號：E, 2/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：オンマヨハシレ　アシナミソロヘ。 アヲクサタヅネテ　ミドリノマキバ、…"
 keywords: "オンマヨハシレ, 標準唱歌學習帖, 第一學年 兒童用, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 佛蘭西童謠, ロオル、コルラン"
 schema_type: "MusicComposition"
 is_part_of: "《標準唱歌學習帖》 第一學年 兒童用（國臺圖 0729 47）"
@@ -23,6 +23,9 @@ audio:
   - id: "onma_yo_hashire"
     label: "鋼琴伴奏版"
     file: "onma_yo_hashire.mp3"
+  - id: "onma_yo_hashire_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "onma_yo_hashire_neutrino.mp3"
 tmd_source:
   - "onma_yo_hashire.tmd"
   - "onma_yo_hashire_piano.tmd"
@@ -33,6 +36,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="onma_yo_hashire.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="onma_yo_hashire_neutrino.mp3"></audio>
 
 - 詞：佛蘭西童謠
 - 曲：ロオル、コルラン

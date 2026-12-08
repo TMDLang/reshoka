@@ -4,7 +4,7 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 ---
 # 詞曲作者索引
 
-> 本頁由 `scripts/generate_credits_index.py` 產生；目前掃描 2247 首歌曲、整理 2214 筆作者標註，並自動合併同作者異體字／敬稱（如 `氏`、`君`、括號註記）與跨冊重複收錄曲目。
+> 本頁由 `scripts/generate_credits_index.py` 產生；目前掃描 2248 首歌曲、整理 2216 筆作者標註，並自動合併同作者異體字／敬稱（如 `氏`、`君`、括號註記）與跨冊重複收錄曲目。
 
 ## 作詞者
 
@@ -953,6 +953,10 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 
 - [月夜の兎](kyoyusho_shoka_1935/3_23_tsukiyo_no_usagi/index.md)
 
+### 瀨野尾寧（1 首）
+
+- [蕃界勤務の歌](taiwan_keisatsuka/02_bankai_kinmu_no_uta/index.md)
+
 ### 瀨野尾翠（1 首）
 
 - [三十一里の旅（東海バスの歌）](kayocho_taiwan_angya/08_sanjuichiri_no_tabi/index.md)
@@ -1721,7 +1725,7 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 
 - [夏の夜半](hyojun_shoka_gakushucho/grade_5/03_natsu_no_yowa/index.md)
 
-### 一條愼三郎（舊姓宮島）（29 首，跨冊 54 筆）
+### 一條愼三郎（舊姓宮島）（30 首，跨冊 55 筆）
 
 - **かめ／龜**（2 冊收錄）：[《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）](kogakko_shokashu_1915/1_02_kame/index.md) ／ [《新編小公學校唱歌教材集》第一、二學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_1_2/06_kame/index.md)
 - [こだま](kogakko_shokashu_1915/3_03_kodama/index.md)
@@ -1748,6 +1752,7 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 - [臺灣警察歌](taiwan_keisatsuka/01_taiwan_keisatsuka/index.md)
 - [臺灣青年歌](taiwan_seinen_ka_1930/01_taiwan_seinen_ka/index.md)
 - [菊の花](kogakko_shokashu_1915/4_05_kiku_no_hana/index.md)
+- [蕃界勤務の歌](taiwan_keisatsuka/02_bankai_kinmu_no_uta/index.md)
 - **蘭の花**（2 冊收錄）：[《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）](kogakko_shokashu_1915/1_06_ran_no_hana/index.md) ／ [《新編小公學校唱歌教材集》第一、二學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_1_2/13_ran_no_hana/index.md)
 - **農商工**（3 冊收錄）：[《公學校唱歌》第五學年用（昭和13年／1938）](kogakko_shoka/grade_5/9_no_sho_ko/index.md) ／ [《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）](kogakko_shokashu_1915/6_03_no_sho_ko/index.md) ／ [《新編小公學校唱歌教材集》第五、六學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_5_6/30_no_sho_ko/index.md)
 - **運動會**（2 冊收錄）：[《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）](kogakko_shokashu_1915/3_05_undokai/index.md) ／ [《新編小公學校唱歌教材集》第三、四學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_3_4/05_undokai/index.md)

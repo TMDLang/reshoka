@@ -4,7 +4,7 @@ song_title: "獵"
 song_id: "hyojun_shoka_gakushucho_grade_6_09_ryo"
 collection: "hyojun_shoka_gakushucho"
 volume: "grade_6"
-description: "〈獵〉收錄於日治時期臺灣《標準唱歌學習帖》（第六學年 兒童用（國臺圖 0729 47））（作曲：萊夏特（Johann Friedrich Reichardt）、作歌：木村勳），調號拍號：A 6/8。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：待ちわびしけさは　空さへ晴れ、 よろこびに滿てる　朝日の影。…"
+description: "〈獵〉收錄於日治時期臺灣《標準唱歌學習帖》（第六學年 兒童用（國臺圖 0729 47））（作曲：萊夏特（Johann Friedrich Reichardt）、作歌：木村勳），調號拍號：A 6/8。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：待ちわびしけさは　空さへ晴れ、 よろこびに滿てる　朝日の影。…"
 keywords: "獵, 標準唱歌學習帖, 第六學年 兒童用, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 作歌：木村勳"
 schema_type: "MusicComposition"
 is_part_of: "《標準唱歌學習帖》 第六學年 兒童用（國臺圖 0729 47）"
@@ -23,6 +23,9 @@ audio:
   - id: "ryo"
     label: "鋼琴伴奏版"
     file: "ryo.mp3"
+  - id: "ryo_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "ryo_neutrino.mp3"
 tmd_source:
   - "ryo.tmd"
   - "ryo_piano.tmd"
@@ -33,6 +36,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="ryo.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="ryo_neutrino.mp3"></audio>
 
 - 作曲：萊夏特（Johann Friedrich Reichardt）
 - 作歌：木村勳

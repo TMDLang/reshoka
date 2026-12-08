@@ -4,7 +4,7 @@ song_title: "登山"
 song_id: "hyojun_shoka_gakushucho_grade_5_02_tozan"
 collection: "hyojun_shoka_gakushucho"
 volume: "grade_5"
-description: "〈登山〉收錄於日治時期臺灣《標準唱歌學習帖》（第五學年 兒童用（國臺圖 0729 47））（詞：安村章一、曲：五十嵐悌三郎），調號拍號：G 4/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：我等が前に　そばだつ山は、 いかにけはしく　高くとも、…"
+description: "〈登山〉收錄於日治時期臺灣《標準唱歌學習帖》（第五學年 兒童用（國臺圖 0729 47））（詞：安村章一、曲：五十嵐悌三郎），調號拍號：G 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：我等が前に　そばだつ山は、 いかにけはしく　高くとも、…"
 keywords: "登山, 標準唱歌學習帖, 第五學年 兒童用, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 安村章一, 五十嵐悌三郎"
 schema_type: "MusicComposition"
 is_part_of: "《標準唱歌學習帖》 第五學年 兒童用（國臺圖 0729 47）"
@@ -23,6 +23,9 @@ audio:
   - id: "tozan"
     label: "鋼琴伴奏版"
     file: "tozan.mp3"
+  - id: "tozan_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "tozan_neutrino.mp3"
 tmd_source:
   - "tozan.tmd"
   - "tozan_piano.tmd"
@@ -33,6 +36,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="tozan.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="tozan_neutrino.mp3"></audio>
 
 - 詞：安村章一
 - 曲：五十嵐悌三郎

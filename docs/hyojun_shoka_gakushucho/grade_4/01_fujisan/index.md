@@ -4,7 +4,7 @@ song_title: "富士山"
 song_id: "hyojun_shoka_gakushucho_grade_4_01_fujisan"
 collection: "hyojun_shoka_gakushucho"
 volume: "grade_4"
-description: "〈富士山〉收錄於日治時期臺灣《標準唱歌學習帖》（第四學年 兒童用（國臺圖 0729 47）），調號拍號：D 4/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：一、あたまを雲（くも）の上（うへ）に出（だ）し、 四方（しはう）の山（やま）を見（み）おろして、…"
+description: "〈富士山〉收錄於日治時期臺灣《標準唱歌學習帖》（第四學年 兒童用（國臺圖 0729 47）），調號拍號：D 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：一、あたまを雲（くも）の上（うへ）に出（だ）し、 四方（しはう）の山（やま）を見（み）おろして、…"
 keywords: "富士山, 標準唱歌學習帖, 第四學年 兒童用, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD"
 schema_type: "MusicComposition"
 is_part_of: "《標準唱歌學習帖》 第四學年 兒童用（國臺圖 0729 47）"
@@ -20,6 +20,9 @@ audio:
   - id: "fujisan"
     label: "鋼琴伴奏版"
     file: "fujisan.mp3"
+  - id: "fujisan_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "fujisan_neutrino.mp3"
 tmd_source:
   - "fujisan.tmd"
   - "fujisan_piano.tmd"
@@ -30,6 +33,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="fujisan.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="fujisan_neutrino.mp3"></audio>
 
 - 臺北師範學校附屬小學校內 正榕會編《標準唱歌學習帖 第四學年 兒童用》（昭和二年五月十七日發行，索書號 0729 47）
 

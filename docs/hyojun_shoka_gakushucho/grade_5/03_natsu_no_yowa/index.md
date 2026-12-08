@@ -4,7 +4,7 @@ song_title: "夏の夜半"
 song_id: "hyojun_shoka_gakushucho_grade_5_03_natsu_no_yowa"
 collection: "hyojun_shoka_gakushucho"
 volume: "grade_5"
-description: "〈夏の夜半〉收錄於日治時期臺灣《標準唱歌學習帖》（第五學年 兒童用（國臺圖 0729 47））（詞：北川一、曲：ヴェートーヴェン（Ludwig van Beethoven）），調號拍號：C 2/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：月は涼しき　光かかげて、 風をさそひて　今し訪ひ來つ。…"
+description: "〈夏の夜半〉收錄於日治時期臺灣《標準唱歌學習帖》（第五學年 兒童用（國臺圖 0729 47））（詞：北川一、曲：ヴェートーヴェン（Ludwig van Beethoven）），調號拍號：C 2/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：月は涼しき　光かかげて、 風をさそひて　今し訪ひ來つ。…"
 keywords: "夏の夜半, 標準唱歌學習帖, 第五學年 兒童用, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 北川一"
 schema_type: "MusicComposition"
 is_part_of: "《標準唱歌學習帖》 第五學年 兒童用（國臺圖 0729 47）"
@@ -23,6 +23,9 @@ audio:
   - id: "natsu_no_yowa"
     label: "鋼琴伴奏版"
     file: "natsu_no_yowa.mp3"
+  - id: "natsu_no_yowa_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "natsu_no_yowa_neutrino.mp3"
 tmd_source:
   - "natsu_no_yowa.tmd"
   - "natsu_no_yowa_piano.tmd"
@@ -33,6 +36,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="natsu_no_yowa.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="natsu_no_yowa_neutrino.mp3"></audio>
 
 - 詞：北川一
 - 曲：ヴェートーヴェン（Ludwig van Beethoven）

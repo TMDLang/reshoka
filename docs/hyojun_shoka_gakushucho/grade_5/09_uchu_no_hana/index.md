@@ -4,7 +4,7 @@ song_title: "雨中の花"
 song_id: "hyojun_shoka_gakushucho_grade_5_09_uchu_no_hana"
 collection: "hyojun_shoka_gakushucho"
 volume: "grade_5"
-description: "〈雨中の花〉收錄於日治時期臺灣《標準唱歌學習帖》（第五學年 兒童用（國臺圖 0729 47）），調號拍號：G 3/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：ちらく／＼、草葉の上に、 音なく落つるは、霰か雪か。…"
+description: "〈雨中の花〉收錄於日治時期臺灣《標準唱歌學習帖》（第五學年 兒童用（國臺圖 0729 47）），調號拍號：G 3/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：ちらく／＼、草葉の上に、 音なく落つるは、霰か雪か。…"
 keywords: "雨中の花, 標準唱歌學習帖, 第五學年 兒童用, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD"
 schema_type: "MusicComposition"
 is_part_of: "《標準唱歌學習帖》 第五學年 兒童用（國臺圖 0729 47）"
@@ -20,6 +20,9 @@ audio:
   - id: "uchu_no_hana"
     label: "鋼琴伴奏版"
     file: "uchu_no_hana.mp3"
+  - id: "uchu_no_hana_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "uchu_no_hana_neutrino.mp3"
 tmd_source:
   - "uchu_no_hana.tmd"
   - "uchu_no_hana_piano.tmd"
@@ -30,6 +33,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="uchu_no_hana.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="uchu_no_hana_neutrino.mp3"></audio>
 
 - 統合女學唱歌
 

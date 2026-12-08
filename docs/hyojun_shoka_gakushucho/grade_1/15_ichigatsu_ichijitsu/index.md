@@ -4,7 +4,7 @@ song_title: "一月一日"
 song_id: "hyojun_shoka_gakushucho_grade_1_15_ichigatsu_ichijitsu"
 collection: "hyojun_shoka_gakushucho"
 volume: "grade_1"
-description: "〈一月一日〉收錄於日治時期臺灣《標準唱歌學習帖》（第一學年 兒童用（國臺圖 0729 47））（詞：千家尊福、曲：上真行），調號拍號：D 4/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：一　年（とし）の始（はじめ）の　例（ためし）とて 終（をは）りなき世（よ）の目出（めで）たさを…"
+description: "〈一月一日〉收錄於日治時期臺灣《標準唱歌學習帖》（第一學年 兒童用（國臺圖 0729 47））（詞：千家尊福、曲：上真行），調號拍號：D 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：一　年（とし）の始（はじめ）の　例（ためし）とて 終（をは）りなき世（よ）の目出（めで）たさを…"
 keywords: "一月一日, 標準唱歌學習帖, 第一學年 兒童用, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 千家尊福, 上真行"
 schema_type: "MusicComposition"
 is_part_of: "《標準唱歌學習帖》 第一學年 兒童用（國臺圖 0729 47）"
@@ -24,6 +24,9 @@ audio:
   - id: "ichigatsu_ichijitsu"
     label: "鋼琴伴奏版"
     file: "ichigatsu_ichijitsu.mp3"
+  - id: "ichigatsu_ichijitsu_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "ichigatsu_ichijitsu_neutrino.mp3"
 tmd_source:
   - "ichigatsu_ichijitsu.tmd"
   - "ichigatsu_ichijitsu_piano.tmd"
@@ -34,6 +37,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="ichigatsu_ichijitsu.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="ichigatsu_ichijitsu_neutrino.mp3"></audio>
 
 - 詞：千家尊福
 - 曲：上真行

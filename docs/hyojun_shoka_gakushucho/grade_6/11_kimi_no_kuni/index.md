@@ -4,7 +4,7 @@ song_title: "君國"
 song_id: "hyojun_shoka_gakushucho_grade_6_11_kimi_no_kuni"
 collection: "hyojun_shoka_gakushucho"
 volume: "grade_6"
-description: "〈君國〉收錄於日治時期臺灣《標準唱歌學習帖》（第六學年 兒童用（國臺圖 0729 47））（作曲：奧特姆（オータム / Autumn）、作歌：藤村作），調號拍號：A, 4/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：見よ清き　日の本。 我が祖國　日の本。…"
+description: "〈君國〉收錄於日治時期臺灣《標準唱歌學習帖》（第六學年 兒童用（國臺圖 0729 47））（作曲：奧特姆（オータム / Autumn）、作歌：藤村作），調號拍號：A, 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：見よ清き　日の本。 我が祖國　日の本。…"
 keywords: "君國, 標準唱歌學習帖, 第六學年 兒童用, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 奧特姆（オータム / Autumn）, 作歌：藤村作"
 schema_type: "MusicComposition"
 is_part_of: "《標準唱歌學習帖》 第六學年 兒童用（國臺圖 0729 47）"
@@ -23,6 +23,9 @@ audio:
   - id: "kimi_no_kuni"
     label: "鋼琴伴奏版"
     file: "kimi_no_kuni.mp3"
+  - id: "kimi_no_kuni_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "kimi_no_kuni_neutrino.mp3"
 tmd_source:
   - "kimi_no_kuni.tmd"
   - "kimi_no_kuni_piano.tmd"
@@ -33,6 +36,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="kimi_no_kuni.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="kimi_no_kuni_neutrino.mp3"></audio>
 
 - 作曲：奧特姆（オータム / Autumn）
 - 作歌：藤村作

@@ -4,7 +4,7 @@ song_title: "シャボン玉"
 song_id: "hyojun_shoka_gakushucho_grade_2_07_shabondama"
 collection: "hyojun_shoka_gakushucho"
 volume: "grade_2"
-description: "〈シャボン玉〉收錄於日治時期臺灣《標準唱歌學習帖》（第二學年 兒童用（國臺圖 0729 47））（詞：野口雨情、曲：中山晋平），調號拍號：E, 2/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。"
+description: "〈シャボン玉〉收錄於日治時期臺灣《標準唱歌學習帖》（第二學年 兒童用（國臺圖 0729 47））（詞：野口雨情、曲：中山晋平），調號拍號：E, 2/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。"
 keywords: "シャボン玉, 標準唱歌學習帖, 第二學年 兒童用, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 野口雨情, 中山晋平"
 schema_type: "MusicComposition"
 is_part_of: "《標準唱歌學習帖》 第二學年 兒童用（國臺圖 0729 47）"
@@ -24,6 +24,9 @@ audio:
   - id: "shabondama"
     label: "鋼琴伴奏版"
     file: "shabondama.mp3"
+  - id: "shabondama_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "shabondama_neutrino.mp3"
 tmd_source:
   - "shabondama.tmd"
   - "shabondama_piano.tmd"
@@ -34,6 +37,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="shabondama.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="shabondama_neutrino.mp3"></audio>
 
 - 詞：野口雨情
 - 曲：中山晋平

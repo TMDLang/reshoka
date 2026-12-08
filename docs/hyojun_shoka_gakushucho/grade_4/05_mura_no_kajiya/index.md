@@ -4,7 +4,7 @@ song_title: "村の鍛冶屋"
 song_id: "hyojun_shoka_gakushucho_grade_4_05_mura_no_kajiya"
 collection: "hyojun_shoka_gakushucho"
 volume: "grade_4"
-description: "〈村の鍛冶屋〉收錄於日治時期臺灣《標準唱歌學習帖》（第四學年 兒童用（國臺圖 0729 47）），調號拍號：F 2/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：暫時（しばし）もやまずに　槌（つち）うつ響（ひゞき）。 飛び散る火の花　はしる湯玉。…"
+description: "〈村の鍛冶屋〉收錄於日治時期臺灣《標準唱歌學習帖》（第四學年 兒童用（國臺圖 0729 47）），調號拍號：F 2/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：暫時（しばし）もやまずに　槌（つち）うつ響（ひゞき）。 飛び散る火の花　はしる湯玉。…"
 keywords: "村の鍛冶屋, 標準唱歌學習帖, 第四學年 兒童用, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD"
 schema_type: "MusicComposition"
 is_part_of: "《標準唱歌學習帖》 第四學年 兒童用（國臺圖 0729 47）"
@@ -21,6 +21,9 @@ audio:
   - id: "mura_no_kajiya"
     label: "鋼琴伴奏版"
     file: "mura_no_kajiya.mp3"
+  - id: "mura_no_kajiya_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "mura_no_kajiya_neutrino.mp3"
 tmd_source:
   - "mura_no_kajiya.tmd"
   - "mura_no_kajiya_piano.tmd"
@@ -31,6 +34,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="mura_no_kajiya.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="mura_no_kajiya_neutrino.mp3"></audio>
 
 - 文部省唱歌
 - 臺北師範學校附屬小學校內 正榕會編《標準唱歌學習帖 第四學年 兒童用》（昭和二年五月十七日發行，索書號 0729 47）

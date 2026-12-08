@@ -4,7 +4,7 @@ song_title: "七面鳥"
 song_id: "hyojun_shoka_gakushucho_grade_2_05_shichimencho"
 collection: "hyojun_shoka_gakushucho"
 volume: "grade_2"
-description: "〈七面鳥〉收錄於日治時期臺灣《標準唱歌學習帖》（第二學年 兒童用（國臺圖 0729 47））（詞：葛原しげる、曲：梁田貞），調號拍號：C 2/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：キヨロッ～～～～。　クッ　クッ　ク。 アカイ　カホ　シテ　オコリマハル…"
+description: "〈七面鳥〉收錄於日治時期臺灣《標準唱歌學習帖》（第二學年 兒童用（國臺圖 0729 47））（詞：葛原しげる、曲：梁田貞），調號拍號：C 2/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：キヨロッ～～～～。　クッ　クッ　ク。 アカイ　カホ　シテ　オコリマハル…"
 keywords: "七面鳥, 標準唱歌學習帖, 第二學年 兒童用, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 葛原しげる, 梁田貞"
 schema_type: "MusicComposition"
 is_part_of: "《標準唱歌學習帖》 第二學年 兒童用（國臺圖 0729 47）"
@@ -24,6 +24,9 @@ audio:
   - id: "shichimencho"
     label: "鋼琴伴奏版"
     file: "shichimencho.mp3"
+  - id: "shichimencho_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "shichimencho_neutrino.mp3"
 tmd_source:
   - "shichimencho.tmd"
   - "shichimencho_piano.tmd"
@@ -34,6 +37,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="shichimencho.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="shichimencho_neutrino.mp3"></audio>
 
 - 詞：葛原しげる
 - 曲：梁田貞

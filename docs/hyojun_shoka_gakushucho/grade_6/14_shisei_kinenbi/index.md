@@ -4,7 +4,7 @@ song_title: "始政紀念日"
 song_id: "hyojun_shoka_gakushucho_grade_6_14_shisei_kinenbi"
 collection: "hyojun_shoka_gakushucho"
 volume: "grade_6"
-description: "〈始政紀念日〉收錄於日治時期臺灣《標準唱歌學習帖》（第六學年 兒童用（國臺圖 0729 47）），調號拍號：C 4/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：一、扶桑（ふさう）ノ空（そら）ニ高光（たかひか）ル 我（わ）ガ日（ひ）ノ御子（みこ）ノ政事（まつりごと）…"
+description: "〈始政紀念日〉收錄於日治時期臺灣《標準唱歌學習帖》（第六學年 兒童用（國臺圖 0729 47）），調號拍號：C 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：一、扶桑（ふさう）ノ空（そら）ニ高光（たかひか）ル 我（わ）ガ日（ひ）ノ御子（みこ）ノ政事（まつりごと）…"
 keywords: "始政紀念日, 標準唱歌學習帖, 第六學年 兒童用, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD"
 schema_type: "MusicComposition"
 is_part_of: "《標準唱歌學習帖》 第六學年 兒童用（國臺圖 0729 47）"
@@ -20,6 +20,9 @@ audio:
   - id: "shisei_kinenbi"
     label: "鋼琴伴奏版"
     file: "shisei_kinenbi.mp3"
+  - id: "shisei_kinenbi_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "shisei_kinenbi_neutrino.mp3"
 tmd_source:
   - "shisei_kinenbi.tmd"
   - "shisei_kinenbi_piano.tmd"
@@ -30,6 +33,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="shisei_kinenbi.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="shisei_kinenbi_neutrino.mp3"></audio>
 
 - 臺北師範學校附屬小學校內 正榕會編《標準唱歌學習帖 第六學年 兒童用》（昭和二年五月十七日發行，索書號 0729 47）
 
