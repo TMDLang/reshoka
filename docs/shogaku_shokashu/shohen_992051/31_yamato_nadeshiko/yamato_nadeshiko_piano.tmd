@@ -1,0 +1,50 @@
+::SCORE::
+~ "tag: collection:shogaku_shokashu"
+~ "tag: volume:shohen_992051"
+~ "tag: source:school_textbook"
+~ "tag: source_page:P030"
+~ "tag: provenance:printed_text"
+~ "tag: evidence:accompaniment"
+~ "tag: version:source_transcription"
+~ "tag: origin:monbusho"
+~ "tag: theme:plant"
+~ "tag: theme:family"
+~ "tag: theme:school_life"
+** 大和撫子（鋼琴伴奏版） **
+!= 92
+?= G
+<4/4>
+~ "文部省音樂取調掛《小學唱歌集 初編》（明治十四年十一月，NDL PID 992051）"
+
+YamatoNadeshiko:PianoRH@|0|{
+    <4*>
+    /* 1-4 */
+    | 1 - 1 2 | 3 3 2 1 | 2 2 1 7_ | 1 - - 0 |
+    L1| ヤ - マ ト | ナ デ シ コ | サ マ ザ マ | ニ - - _ |
+    L2| ノ - ベ ノ | チ グ サ ノ | イ ロ イ ロ | ニ - - _ |
+
+    /* 5-8 */
+    | 3 - 2 2 | 1 2 3 2 | 1 1 6_ 6_ | 5_ - - 0 |
+    L1| オ - ノ ガ | ム キ ム キ | サ キ ヌ ト | モ - - _ |
+    L2| オ - ノ ガ | サ マ ザ マ | サ キ ヌ ト | モ - - _ |
+
+    /* 9-12 */
+    | 5 4 3 2 | 3 3 2 3 | 5 5 4 3 | 2 - - 0 |
+    L1| オ ー オ シ | タ テ テ シ | チ チ ハ ハ | ノ - - _ |
+    L2| オ ー オ シ | タ テ テ シ | ア メ ツ チ | ノ - - _ |
+
+    /* 13-16 */
+    | 2 - 3 3 | 5 5 3 3 | 2 2 3 2 | 1 - - 0 |
+    L1| ニ - ワ ノ | オ シ エ ニ | タ ガ ウ ナ | ヨ - - _ |
+    L2| ツ - ユ ノ | メ グ ミ オ | ワ ス ル ナ | ヨ - - _ |
+}
+
+YamatoNadeshiko:PianoLH@|0|{
+    <4*>
+    | 1_ [1] 1_ 5__ | 1_ [1] 5__ 1_ | 5__ [5_] 1_ 5__ | 1_ [1] 1_ 0 |
+    | 1_ [1] 5__ [5_] | 1_ 5__ 1_ 5__ | 1_ [1] 4_ [4_] | 5__ [5_] 5__ 0 |
+    | 1_ 4_ 1_ 5__ | 1_ [1] 5__ 1_ | 1_ [1] 4_ 1_ | 5__ [5_] 5__ 0 |
+    | 5__ [5_] 1_ [1] | 1_ [1] 1_ [1] | 5__ [5_] 1_ 5__ | 1_ [1] 1_ 0 |
+}
+
+-> YamatoNadeshiko[L1] -> YamatoNadeshiko[L2] -> #

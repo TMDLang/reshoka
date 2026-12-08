@@ -148,19 +148,6 @@ ORIGIN_MAP = {
 # Shown only when the user toggles "未收錄源頭" on the starmap; never counted in stats.
 GHOST_SOURCES: list[dict] = [
     {
-        "id": "ghost_shogaku_shokashu",
-        "short": "小學唱歌集",
-        "full": "文部省音樂取調掛《小學唱歌集》（未收錄母本）",
-        "year": 1881,
-        "year_label": "1881–1884",
-        "region": "japan",
-        "cx": 150,
-        "cy": 215,
-        "note": "明治 14–17 年文部省音樂取調掛（伊澤修二・L. W. Mason）編纂之日本最早官定唱歌集，奠定〈蝶々〉、〈螢の光〉、〈仰げば尊し〉等西洋旋律填詞範式。",
-        "header_re": r"小學唱歌集|小学唱歌集",
-        "titles": ["蝶々", "蝶", "螢の光", "蛍の光", "仰げば尊し", "庭の千草", "見渡せば", "かすみか雲か", "霞か雲か"],
-    },
-    {
         "id": "ghost_yonen_shoka",
         "short": "幼年唱歌",
         "full": "納所弁次郎・田村虎藏編《幼年唱歌》（未收錄母本）",
@@ -276,6 +263,14 @@ GHOST_SOURCES: list[dict] = [
 # North Sky (y < 655) = Japan mainland; Mid Sky (655 < y < 985) = Korean Peninsula; South Sky (y > 985) = Taiwan.
 GALAXY_CONFIG: dict[str, dict] = {
     # --- North Sky: Japan Mainland ---
+    "shogaku_shokashu": {
+        "short": "小學唱歌集（文部省音樂取調掛）",
+        "year": 1881,
+        "year_label": "1881–1884",
+        "region": "japan",
+        "cx": 150,
+        "cy": 215,
+    },
     "izawa_shogaku_shoka": {
         "short": "小學唱歌（伊澤修二）",
         "year": 1892,
@@ -700,6 +695,9 @@ def analyze_music_features(raw_text: str, score_info: dict[str, str]) -> tuple[s
 def extract_volume_year(col_id: str, vol_id: str, default_year: int) -> int:
     # Per-volume accurate years where known
     vol_years = {
+        ("shogaku_shokashu", "shohen_992051"): 1881,
+        ("shogaku_shokashu", "dai2hen_992052"): 1883,
+        ("shogaku_shokashu", "dai3hen_992053"): 1884,
         ("izawa_shogaku_shoka", "kan_1_855321"): 1892,
         ("izawa_shogaku_shoka", "kan_4_3151"): 1893,
         ("izawa_shogaku_shoka", "kan_5_3152"): 1893,

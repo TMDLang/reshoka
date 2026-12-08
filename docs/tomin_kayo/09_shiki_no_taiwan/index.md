@@ -4,7 +4,7 @@ song_title: "四季の台灣"
 song_id: "tomin_kayo_tomin_kayo_09_shiki_no_taiwan"
 collection: "tomin_kayo"
 volume: "tomin_kayo"
-description: "〈四季の台灣〉收錄於日治時期臺灣《島民歌謠》（社團法人臺灣放送協會選定・昭和十五至十六年版（國臺圖 0786-16，第 1、2、4、5、8、9、10 輯））（作詞：堀切政雄、作曲：飯田三郎），調號拍號：D 2/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：とろり朝凪（あさなぎ）　鷗（かもめ）の唄（うた）に 島（しま）は麗（うら）らか　濱木綿（はまゆふ）日和（びより）…"
+description: "〈四季の台灣〉收錄於日治時期臺灣《島民歌謠》（社團法人臺灣放送協會選定・昭和十五至十六年版（國臺圖 0786-16，第 1、2、4、5、8、9、10 輯））（作詞：堀切政雄、作曲：飯田三郎），調號拍號：D 2/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：とろり朝凪（あさなぎ）　鷗（かもめ）の唄（うた）に 島（しま）は麗（うら）らか　濱木綿（はまゆふ）日和（びより）…"
 keywords: "四季の台灣, 島民歌謠, 昭和十五至十六年（第 1、2、4、5、8、9、10 輯）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 堀切政雄, 飯田三郎"
 schema_type: "MusicComposition"
 is_part_of: "《島民歌謠》 社團法人臺灣放送協會選定・昭和十五至十六年版（國臺圖 0786-16，第 1、2、4、5、8、9、10 輯）"
@@ -25,6 +25,9 @@ audio:
   - id: "shiki_no_taiwan"
     label: "鋼琴伴奏版"
     file: "shiki_no_taiwan.mp3"
+  - id: "shiki_no_taiwan_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "shiki_no_taiwan_neutrino.mp3"
 tmd_source:
   - "shiki_no_taiwan.tmd"
   - "shiki_no_taiwan_piano.tmd"
@@ -35,6 +38,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="shiki_no_taiwan.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="shiki_no_taiwan_neutrino.mp3"></audio>
 
 - 作詞：堀切政雄
 - 作曲：飯田三郎

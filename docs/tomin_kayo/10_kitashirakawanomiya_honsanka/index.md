@@ -4,7 +4,7 @@ song_title: "北白川宮能久親王殿下御事蹟奉讚歌"
 song_id: "tomin_kayo_tomin_kayo_10_kitashirakawanomiya_honsanka"
 collection: "tomin_kayo"
 volume: "tomin_kayo"
-description: "〈北白川宮能久親王殿下御事蹟奉讚歌〉收錄於日治時期臺灣《島民歌謠》（社團法人臺灣放送協會選定・昭和十五至十六年版（國臺圖 0786-16，第 1、2、4、5、8、9、10 輯））（作詞：矢野峰人、作曲：古賀政男），調號拍號：G 4/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：竹（たけ）の園生（そのふ）に生（あ）れませど すめら皇國（みくに）のみんなみの…"
+description: "〈北白川宮能久親王殿下御事蹟奉讚歌〉收錄於日治時期臺灣《島民歌謠》（社團法人臺灣放送協會選定・昭和十五至十六年版（國臺圖 0786-16，第 1、2、4、5、8、9、10 輯））（作詞：矢野峰人、作曲：古賀政男），調號拍號：G 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：竹（たけ）の園生（そのふ）に生（あ）れませど すめら皇國（みくに）のみんなみの…"
 keywords: "北白川宮能久親王殿下御事蹟奉讚歌, 島民歌謠, 昭和十五至十六年（第 1、2、4、5、8、9、10 輯）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 矢野峰人, 古賀政男"
 schema_type: "MusicComposition"
 is_part_of: "《島民歌謠》 社團法人臺灣放送協會選定・昭和十五至十六年版（國臺圖 0786-16，第 1、2、4、5、8、9、10 輯）"
@@ -25,6 +25,9 @@ audio:
   - id: "kitashirakawanomiya_honsanka"
     label: "鋼琴伴奏版"
     file: "kitashirakawanomiya_honsanka.mp3"
+  - id: "kitashirakawanomiya_honsanka_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "kitashirakawanomiya_honsanka_neutrino.mp3"
 tmd_source:
   - "kitashirakawanomiya_honsanka.tmd"
   - "kitashirakawanomiya_honsanka_piano.tmd"
@@ -35,6 +38,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="kitashirakawanomiya_honsanka.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="kitashirakawanomiya_honsanka_neutrino.mp3"></audio>
 
 - 作詞：矢野峰人
 - 作曲：古賀政男

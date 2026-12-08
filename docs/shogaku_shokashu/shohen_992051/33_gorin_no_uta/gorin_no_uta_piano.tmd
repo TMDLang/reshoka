@@ -1,0 +1,41 @@
+::SCORE::
+~ "tag: collection:shogaku_shokashu"
+~ "tag: volume:shohen_992051"
+~ "tag: source:school_textbook"
+~ "tag: source_page:P033"
+~ "tag: provenance:printed_text"
+~ "tag: evidence:accompaniment"
+~ "tag: version:source_transcription"
+~ "tag: origin:monbusho"
+~ "tag: theme:family"
+~ "tag: theme:community"
+~ "tag: theme:school_life"
+** 五倫の歌（鋼琴伴奏版） **
+!= 84
+?= F
+<4/4>
+~ "文部省音樂取調掛《小學唱歌集 初編》（明治十四年十一月，NDL PID 992051）"
+
+GorinNoUta:PianoRH@|0|{
+    <4*>
+    /* 1-6 */
+    | 1 - 2 - | 3 2 1 7_ | 1 - - 0 | 4 3 2 3 | 4 - 3 - | 2 - - 0 |
+    L1| フ - シ - | シ ン ア ー | リ - - _ | ク ン シ ン | ギ - ア - | リ - - _ |
+
+    /* 7-9 */
+    | 3 4 5 5 | 5 5 4 3 | 2 - - 0 |
+    L1| フ ー ー フ | ベ ツ ア ー | リ - - _ |
+
+    /* 10-15 */
+    | 5 4 4 3 | 4 - 3 2 | 3 - - 0 | 1 - 2 - | 3 - 3 2 | 1 - - 0 |
+    L1| チョ オ ヨ オ | ジョ - ア ー | リ - - _ | ホ オ ユ ウ | シン - ア ー | リ - - _ |
+}
+
+GorinNoUta:PianoLH@|0|{
+    <4*>
+    | 1_ [1] 5__ [5_] | 1_ 5__ 1_ 5__ | 1_ [1] 1_ 0 | 4_ 1_ 5__ 1_ | 4_ [4_] 1_ [1] | 5__ [5_] 5__ 0 |
+    | 1_ 4_ 1_ [1] | 1_ [1] 4_ 1_ | 5__ [5_] 5__ 0 |
+    | 1_ 4_ 4_ 1_ | 4_ [4_] 1_ 5__ | 1_ [1] 1_ 0 | 1_ [1] 5__ [5_] | 1_ [1] 1_ 5__ | 1_ [1] 1_ 0 |
+}
+
+-> GorinNoUta[L1] -> #

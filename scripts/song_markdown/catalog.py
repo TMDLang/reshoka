@@ -12,6 +12,7 @@ DUPLICATE_INDEX_JSON = DOCS_ROOT / "duplicate_songs.json"
 DUPLICATE_INDEX_MD = DOCS_ROOT / "duplicate_songs.md"
 
 COLLECTIONS_ORDER: list[tuple[str, str]] = [
+    ("shogaku_shokashu", "小學唱歌集（文部省音樂取調掛／明治十四年至十七年／1881–1884）"),
     ("izawa_shogaku_shoka", "小學唱歌（伊澤修二編／明治二十五年至二十六年／1892–1893）"),
     ("kyoeki_shoka", "共益商社唱歌教科書（明治三十五年／1902）"),
     ("mankan_tetsudo_shoka", "滿韓鐵道唱歌（大和田建樹作・天谷秀曲／明治三十九年／1906）"),
@@ -48,6 +49,7 @@ COLLECTIONS_ORDER: list[tuple[str, str]] = [
 ]
 
 COLLECTION_TITLES: dict[str, str] = {
+    "shogaku_shokashu": "《小學唱歌集》（文部省音樂取調掛）",
     "izawa_shogaku_shoka": "《小學唱歌》（伊澤修二編）",
     "jinjo_shogaku_shoka": "《尋常小學唱歌》",
     "kogakko_shokashu_1915": "《公學校唱歌集》",
@@ -133,6 +135,9 @@ VOLUME_TITLES: dict[str, str] = {
     "kan_2_854863": "巻二・教師用（NDL PID 854863）",
     "kan_3_854864": "巻三・教師用（NDL PID 854864）",
     "kan_4_854865": "巻四・教師用（NDL PID 854865）",
+    "shohen_992051": "初編（NDL PID 992051，明治14年／1881）",
+    "dai2hen_992052": "第二編（NDL PID 992052，明治16年／1883）",
+    "dai3hen_992053": "第三編（NDL PID 992053，明治17年／1884）",
     "kan_1_855321": "巻一（NDL PID 855321，明治25年／1892）",
     "kan_4_3151": "巻四（廣島大學圖書館 ID 3151，明治26年／1893）",
     "kan_5_3152": "巻五（廣島大學圖書館 ID 3152，明治26年／1893）",
@@ -199,6 +204,9 @@ VOLUME_NAV_TITLES: dict[str, str] = {
     "kan_2_854863": "巻二（教師用）",
     "kan_3_854864": "巻三（教師用）",
     "kan_4_854865": "巻四（教師用）",
+    "shohen_992051": "初編（1881）",
+    "dai2hen_992052": "第二編（1883）",
+    "dai3hen_992053": "第三編（1884）",
     "kan_1_855321": "巻一",
     "kan_4_3151": "巻四",
     "kan_5_3152": "巻五",
@@ -742,7 +750,7 @@ TAIWAN_NO_UTA_NOTE = (
     "卷首第一曲**〈臺灣の歌〉**（内田隆作歌）特委託東京音樂學校教授**信時潔**譜曲並附雙手鋼琴伴奏；"
     "唱歌部更收錄臺灣本土音樂家**陳華提**作曲之**〈お祭日〉**與**郭明峯**作曲（附原版雙手鋼琴伴奏）之**〈水牛〉**，"
     "民謠部之**〈蓬萊小唄〉**（小松忠文作歌・北川義雄作曲）則附完整「三絃」（三味線）伴奏對照譜。"
-    "另見昭和 4 年（1929 年）2 月《臺灣教育》臨時增刊第 319 號[〈臺灣の歌 入選歌〉全 20 篇歌詞與評審感想](nyusen_1929/index.md)，以及昭和 5 年（1930 年）8 月《臺灣教育》第 337 號[〈臺灣の歌 審査員の作曲發表〉](../taiwan_no_uta_1930/index.md)（收錄赤尾寅吉、一條愼三郎為當選歌詞所作之三首曲譜）。"
+    "另見昭和 4 年（1929 年）2 月《臺灣教育》臨時增刊第 319 號[〈臺灣の歌 入選歌〉全 20 篇歌詞與評審感想](nyusen_1929/index.md)、昭和 4 年 7 月《第一教育》[木戶春市〈小公學校唱歌科唱謠教材の研究〉對本輯發表會與〈お祭日〉〈水牛〉〈これぞ臺灣〉之即時樂評](../archives/kido_haruichi_1928_1930/index.md)，以及昭和 5 年（1930 年）8 月《臺灣教育》第 337 號[〈臺灣の歌 審査員の作曲發表〉](../taiwan_no_uta_1930/index.md)（收錄赤尾寅吉、一條愼三郎為當選歌詞所作之三首曲譜）。"
 )
 
 TAIWAN_NO_UTA_BOOK_INFO_EXTRA = """## 館藏詮釋資料（國立臺灣圖書館）
@@ -821,7 +829,7 @@ KOGAKKO_SHOKA_GRADE_5_NOTE = (
     "昭和 11 年（1936 年）臺灣總督府著作兼發行。"
     "全冊共收錄 20 首曲目，包含 1933 年公學校唱歌歌詞懸賞募集入選作**〈一二　赤嵌城〉**（木村久作詞，原題〈赤崁城懷古〉，詠安平古堡夕照與赤榕木陰），"
     "並收錄描寫臺灣山地原住民族石板屋與杵歌之**〈六　山上の家〉**、描寫夏日午睡與賣仙草冰叫賣聲之**〈八　風鈴〉**、"
-    "詠阿里山紅檜巨木之**〈四　神木〉**、**〈一〇　鄭成功〉**（堀內泰吉作詞・一條慎三郎作曲）、**〈一四　新高山〉**與**〈一八　六氏先生〉**（宮島慎三郎作曲）等臺灣地方與歷史教材，"
+    "詠阿里山紅檜巨木之**〈四　神木〉**、**〈一〇　鄭成功〉**、**〈一四　新高山〉**與**〈一八　六氏先生〉**（宮島慎三郎作曲）等臺灣地方與歷史教材，"
     "以及四部輪唱**〈一七　船子〉**、**〈一六　敵は幾萬〉**（山田美妙作詞・小山作之助作曲）等曲。"
 )
 
@@ -964,6 +972,10 @@ KOGAKKO_SHOKASHU_1915_BOOK_INFO_EXTRA = """## 館藏詮釋資料（國立臺灣�
 # ---------------------------------------------------------------------------
 
 BOOK_INFO_SEO_TEMPLATES: dict[str, str] = {
+    "shogaku_shokashu": (
+        "明治時期文部省音樂取調掛編纂{col_title}（{vol_title}）"
+        "之封面、扉頁、緒言、音階圖、目次與版權頁等高解析度原書掃描圖檔（共 {img_count} 頁）。"
+    ),
     "izawa_shogaku_shoka": (
         "明治時期伊澤修二編纂、大日本圖書株式會社出版{col_title}（{vol_title}）"
         "之封面、扉頁、緒言、目次與版權頁等高解析度原書掃描圖檔（共 {img_count} 頁）。"
@@ -1180,6 +1192,15 @@ for _vol, _pid in KYOEKI_PID_BY_VOL.items():
     VOLUME_BLOCKQUOTES[("kyoeki_shoka", _vol)] = (
         f"{KYOEKI_COLLECTION_NOTE}（[NDL PID `{_pid}`](https://dl.ndl.go.jp/pid/{_pid})）"
     )
+VOLUME_BLOCKQUOTES[("shogaku_shokashu", "shohen_992051")] = (
+    "文部省音樂取調掛（伊澤修二・L. W. Mason 等）編纂、明治十四年（1881）十一月刊行之《小學唱歌集》初編，為日本近代最早官定小學唱歌教科書。收錄第 1–33 曲（含〈見わたせば〉、〈蝶々〉、〈螢〉、〈玉の宮居〉等），掃描影像取自日本國立國會圖書館 NDL Digital Collections（[NDL PID 992051](https://dl.ndl.go.jp/pid/992051)）。"
+)
+VOLUME_BLOCKQUOTES[("shogaku_shokashu", "dai2hen_992052")] = (
+    "文部省音樂取調掛編纂、明治十六年（1883）三月出版届・六月刊行之《小學唱歌集》第二編。收錄第 34–49 曲（含〈鳥の聲〉、〈霞か雲か〉、〈鏡なす〉、〈御寺の鐘の音〉等），掃描影像取自日本國立國會圖書館 NDL Digital Collections（[NDL PID 992052](https://dl.ndl.go.jp/pid/992052)）。"
+)
+VOLUME_BLOCKQUOTES[("shogaku_shokashu", "dai3hen_992053")] = (
+    "文部省音樂取調掛編纂、明治十七年（1884）三月出版届・六月刊行之《小學唱歌集》第三編。收錄第 50–91 曲（含〈あふげば尊し〉、〈才女〉、〈船子〉、〈菊〉、〈招魂祭〉等單聲部、輪唱與二／三部合唱曲），掃描影像取自日本國立國會圖書館 NDL Digital Collections（[NDL PID 992053](https://dl.ndl.go.jp/pid/992053)）。"
+)
 VOLUME_BLOCKQUOTES[("izawa_shogaku_shoka", "kan_1_855321")] = (
     "伊澤修二編纂、大日本圖書株式會社於明治二十五年（1892）出版之《小學唱歌》巻一。主為初學生徒口授唱歌之用，收錄〈おほわた〉、〈からす〉等 17 首歌曲，掃描影像取自日本國立國會圖書館 NDL Digital Collections（[NDL PID 855321](https://dl.ndl.go.jp/pid/855321)）。"
 )
@@ -1295,6 +1316,10 @@ VOLUME_SEO_OVERRIDES: dict[tuple[str, str], str] = {
 }
 
 VOLUME_SEO_TEMPLATES: dict[str, str] = {
+    "shogaku_shokashu": (
+        "明治時期文部省音樂取調掛編纂{col_title} {vol_title}全冊數位化曲目總覽"
+        "（共 {song_count} 首），提供五線譜、TMD 樂譜、歌詞檢索及 NDL 原書掃描圖檔。"
+    ),
     "izawa_shogaku_shoka": (
         "明治時期伊澤修二編纂{col_title} {vol_title}全冊數位化曲目總覽"
         "（共 {song_count} 首），提供五線譜、TMD 樂譜、歌詞檢索及原書掃描圖檔。"
@@ -1315,6 +1340,7 @@ DEFAULT_VOLUME_SEO_TEMPLATE = (
 )
 
 FLAT_TABLE_FIRST_COL: dict[str, str] = {
+    "shogaku_shokashu": "曲次",
     "izawa_shogaku_shoka": "曲次",
     "jinjo_shogaku_shoka": "課次",
     "kogakko_shoka": "課次",
@@ -1406,6 +1432,9 @@ KOTO_SPECIAL_SECTIONS: dict[tuple[str, str], str] = {
 }
 
 FLAT_NUMBER_FORMATTERS: dict[str, Callable[[str, list[str]], str]] = {
+    "shogaku_shokashu": lambda _, parts: (
+        f"第 {int(parts[0])} 曲" if parts[0].isdigit() else parts[0]
+    ),
     "izawa_shogaku_shoka": lambda _, parts: (
         f"第 {int(parts[0])} 曲" if parts[0].isdigit() else parts[0]
     ),

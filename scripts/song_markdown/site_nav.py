@@ -144,6 +144,10 @@ COLLECTION_EXTRA_NAV_ITEMS: dict[str, list[NavItem]] = {
     "kogakko_shokashu_1915": [
         ("專題統計", "kogakko_shokashu_1915/analysis.md"),
         (
+            "《臺灣教育》第141號先行曲譜（1914年1月）",
+            "kogakko_shokashu_1915/taiwan_kyoiku_1914_n141/index.md",
+        ),
+        (
             "1904年公學校唱歌制度起點公文全紀錄",
             [
                 (
@@ -468,7 +472,17 @@ def update_site_indexes_and_mkdocs(docs_dir: Path, mkdocs_path: Path) -> None:
 
     info_items.extend(
         [
-            ("《小學校唱歌教授書》", "archives/kogakko_shoka_kyoju/index.md"),
+            (
+                "《小學校唱歌教授書》",
+                [
+                    ("原始分卷 PDF 典藏", "archives/kogakko_shoka_kyoju/index.md"),
+                    (
+                        "《臺灣教育》第179號參考歌曲改作與正誤表（1917年5月）",
+                        "archives/kogakko_shoka_kyoju/taiwan_kyoiku_1917_n179/index.md",
+                    ),
+                ],
+            ),
+            ("《第一教育》木戶春市〈小公學校唱歌科唱謠教材の研究〉（1928–1930）", "archives/kido_haruichi_1928_1930/index.md"),
             ("赤尾寅吉編《拔萃兒童唱歌集》（1933）", "archives/akao_torakichi_1933/index.md"),
             ("延伸館藏與日本國會圖書館調查筆記", "archives/index.md"),
         ]
@@ -657,7 +671,17 @@ def update_site_indexes_and_mkdocs(docs_dir: Path, mkdocs_path: Path) -> None:
 
     archives_items: list[NavItem] = [
         ("《公學校唱歌》與《教育所用唱歌教材集》曲目對照", "archives/kogakko_vs_kyoyusho/index.md"),
-        ("《小學校唱歌教授書》", "archives/kogakko_shoka_kyoju/index.md"),
+        (
+            "《小學校唱歌教授書》",
+            [
+                ("原始分卷 PDF 典藏", "archives/kogakko_shoka_kyoju/index.md"),
+                (
+                    "《臺灣教育》第179號參考歌曲改作與正誤表（1917年5月）",
+                    "archives/kogakko_shoka_kyoju/taiwan_kyoiku_1917_n179/index.md",
+                ),
+            ],
+        ),
+        ("《第一教育》木戶春市〈小公學校唱歌科唱謠教材の研究〉（1928–1930）", "archives/kido_haruichi_1928_1930/index.md"),
         ("赤尾寅吉編《拔萃兒童唱歌集》（1933）", "archives/akao_torakichi_1933/index.md"),
         ("延伸館藏與日本國會圖書館調查筆記", "archives/index.md"),
     ]

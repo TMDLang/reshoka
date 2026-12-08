@@ -1,0 +1,45 @@
+::SCORE::
+~ "tag: collection:shogaku_shokashu"
+~ "tag: volume:shohen_992051"
+~ "tag: source:school_textbook"
+~ "tag: source_page:P033"
+~ "tag: provenance:printed_text"
+~ "tag: evidence:scan_verified"
+~ "tag: version:source_transcription"
+~ "tag: orthography:historical_kana"
+~ "tag: origin:monbusho"
+~ "tag: theme:family"
+~ "tag: theme:community"
+~ "tag: theme:school_life"
+** 五倫の歌 **
+!= 84
+?= F
+<4/4>
+~ "文部省音樂取調掛《小學唱歌集 初編》（明治十四年十一月，NDL PID 992051）"
+
+/* =========================================================================
+   原書資訊（NDL PID 992051《小學唱歌集 初編》第三十三曲，掃描 P033.jpg）：
+   調性與拍號：ヘ長調（F 大調）4/4 拍
+
+   【歌詞】
+   父子親（しん）あり。君臣義（ぎ）あり。
+   夫婦別（べつ）あり。長幼序（じよ）あり。
+   朋友信（しん）あり。
+   ========================================================================= */
+
+GorinNoUta:Piano@|0|{
+    <4*>
+    /* 1-6 */
+    | 1 - 2 - | 3 2 1 7_ | 1 - - 0 | 4 3 2 3 | 4 - 3 - | 2 - - 0 |
+    L1| フ - シ - | シ ン ア ー | リ - - _ | ク ン シ ン | ギ - ア - | リ - - _ |
+
+    /* 7-9 */
+    | 3 4 5 5 | 5 5 4 3 | 2 - - 0 |
+    L1| フ ー ー フ | ベ ツ ア ー | リ - - _ |
+
+    /* 10-15 */
+    | 5 4 4 3 | 4 - 3 2 | 3 - - 0 | 1 - 2 - | 3 - 3 2 | 1 - - 0 |
+    L1| チヤ ウ エ ウ | ジョ - ア ー | リ - - _ | ホウ - イウ - | シン - ア ー | リ - - _ |
+}
+
+-> GorinNoUta[L1] -> #

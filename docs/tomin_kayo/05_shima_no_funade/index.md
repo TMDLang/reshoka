@@ -4,7 +4,7 @@ song_title: "島の船出"
 song_id: "tomin_kayo_tomin_kayo_05_shima_no_funade"
 collection: "tomin_kayo"
 volume: "tomin_kayo"
-description: "〈島の船出〉收錄於日治時期臺灣《島民歌謠》（社團法人臺灣放送協會選定・昭和十五至十六年版（國臺圖 0786-16，第 1、2、4、5、8、9、10 輯））（作詞：久保田與市、作曲：上原げんと），調號拍號：A 2/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：原刊書目與樂譜標記： - 曲名：島の船出（島民歌謠 第五輯・臺灣放送協會撰定）…"
+description: "〈島の船出〉收錄於日治時期臺灣《島民歌謠》（社團法人臺灣放送協會選定・昭和十五至十六年版（國臺圖 0786-16，第 1、2、4、5、8、9、10 輯））（作詞：久保田與市、作曲：上原げんと），調號拍號：A 2/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：原刊書目與樂譜標記： - 曲名：島の船出（島民歌謠 第五輯・臺灣放送協會撰定）…"
 keywords: "島の船出, 島民歌謠, 昭和十五至十六年（第 1、2、4、5、8、9、10 輯）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 久保田與市, 上原げんと"
 schema_type: "MusicComposition"
 is_part_of: "《島民歌謠》 社團法人臺灣放送協會選定・昭和十五至十六年版（國臺圖 0786-16，第 1、2、4、5、8、9、10 輯）"
@@ -25,6 +25,9 @@ audio:
   - id: "shima_no_funade"
     label: "鋼琴伴奏版"
     file: "shima_no_funade.mp3"
+  - id: "shima_no_funade_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "shima_no_funade_neutrino.mp3"
 tmd_source:
   - "shima_no_funade.tmd"
   - "shima_no_funade_piano.tmd"
@@ -35,6 +38,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="shima_no_funade.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="shima_no_funade_neutrino.mp3"></audio>
 
 - 作詞：久保田與市
 - 作曲：上原げんと

@@ -1,0 +1,42 @@
+X:1
+T:招魂祭
+M:2/4
+L:1/16
+Q:1/4=76
+K:Eb
+V:V1 name="Piano" snm="Pia"
+V:V2 name="Piano2" snm="Pia"
+V:V3 name="Piano3" snm="Pia"
+[V:V1]
+|:G4 G2 A2 | B4 G4 | G8 | c4 c2 c2 |
+w: 1.~コ コ ニ | マ ツ | ル | キ ミ ガ
+w: 2.~こ こ に | ま つ | る | せ ん し
+B6 A2 | G8 | G4 G2 G2 | c2 c2 B2 B2 |
+w: 1.~ミ タ | マ | ラ ン ハ | ク ダ ケ テ
+w: 2.~の ひ | と | か ば ね | を く だ く
+c6 e2 | d2 c2 B2 =A2 | B8 | B4 B2 B2 |
+w: 1.~カ ニ | ニ ー ホ ー | ヒ | ホ ネ ハ
+w: 2.~も き | み ー が ー | た | く に の
+c4 B4 | G8 | G4 G2 G2 | A2 B2 c2 d2 |
+w: 1.~ク チ | テ | ナ ヲ ゾ | ノ ー コ ー
+w: 2.~ま も | り | よ よ の | か ー が ー
+e8 | e4 d2 c2 | B2 A2 G2 F2 | G6 A2 |
+w: 1.~ス | ツ ク エ | シ ロ モ ノ | ウ ケ
+w: 2.~み | ひ か り | た え せ じ | そ の
+G2 F2 G2 F2 | E8 :|
+w: 1.~ヨ ー キ ー | ミ
+w: 2.~ひ ー か ー | り
+[V:V2]
+|:E4 E2 F2 | E4 E4 | E8 | A4 A2 A2 |
+G6 F2 | E8 | E4 E2 E2 | E2 E2 =A2 A2 |
+F6 G2 | F2 E2 D2 C2 | D8 | E4 E2 G2 |
+F4 F4 | E8 | E4 E2 E2 | F2 G2 A2 B2 |
+G8 | c4 B2 A2 | G2 F2 E2 D2 | E6 F2 |
+E2 D2 E2 D2 | E8 :|
+[V:V3]
+|:E4 E2 E2 | B,4 B,4 | E8 | A4 A2 A2 |
+E6 E2 | B,8 | E4 E2 E2 | C2 C2 G2 G2 |
+C6 E2 | F4 F4 | B,8 | B,4 B,2 B,2 |
+E4 E4 | E8 | E4 E2 E2 | G2 F2 G2 A2 |
+E8 | A4 B2 A2 | G2 F2 E2 E2 | G6 G2 |
+B4 B,4 | E8 :|

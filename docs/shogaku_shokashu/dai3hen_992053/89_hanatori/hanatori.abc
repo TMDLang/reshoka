@@ -1,0 +1,32 @@
+X:1
+T:花鳥
+M:6/8
+L:1/16
+Q:3/8=64
+K:F
+V:V1 name="Piano" snm="Pia"
+V:V2 name="Piano2" snm="Pia"
+V:V3 name="Piano3" snm="Pia"
+[V:V1]
+|:A4 A2 B3 A A2 | G4 G2 G4 G2 | A4 A2 B2 c2 d2 | c4 c2 c4 z2 |
+w: 1.~ヤ マ ギ ー ハ | シ ラ ミ テ | ス ズ メ ー ハ | ナ キ ヌ
+w: 2.~ふ み よ ー む | ひ ま に は | は な と ー り | め で よ
+B4 B2 A4 A2 | G4 F2 F4 F2 | F4 F2 F2 G2 A2 | A4 G2 G6 |
+w: 1.~ハ ヤ ト ク | オ キ イ デ | フ ミ ヨ ー メ | ワ ガ コ
+w: 2.~と き な き | は な ざ き | た の し ー み | つ き ず
+A4 A2 B3 A A2 | G4 G2 G4 z2 | G4 B2 c4 c2 | B2 c2 d2 e4 f2 |
+w: 1.~フ ミ ヨ ー メ | ワ ガ コ | フ ミ ヨ ム | ヒ ー マ ニ ハ
+w: 2.~た の し ー み | つ き ず | あ め つ ち | ひ ー ら け し
+d4 c2 B4 A2 | G3 A G2 F4 z2 :|
+w: 1.~ハ ナ ト リ | メ ー デ ヨ
+w: 2.~は じ め も | あ ー ら ぞ
+[V:V2]
+|:F4 F2 G3 F F2 | E4 E2 E4 E2 | F4 F2 F4 G2 | A4 A2 A4 z2 |
+G4 E2 F4 F2 | E4 D2 D4 D2 | E4 E2 E2 F2 F2 | F4 E2 E6 |
+F4 F2 G3 F F2 | E4 E2 E4 z2 | E4 E2 F4 F2 | G4 G2 G4 G2 |
+B4 A2 G4 F2 | E3 F E2 F4 z2 :|
+[V:V3]
+|:F4 F2 F4 A,2 | C4 C2 C4 C2 | F4 _E2 D4 C2 | F4 F2 F4 z2 |
+C4 C2 F4 F2 | ^C4 D2 D4 D2 | C4 C2 C4 F2 | C4 C2 C6 |
+F4 F2 F4 A,2 | C4 C2 C4 z2 | F4 B,2 C4 C2 | C4 C2 F4 F2 |
+C4 F2 G4 G2 | C4 C2 F4 z2 :|

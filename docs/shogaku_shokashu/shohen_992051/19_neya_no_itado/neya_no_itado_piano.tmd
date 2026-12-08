@@ -1,0 +1,43 @@
+::SCORE::
+~ "tag: collection:shogaku_shokashu"
+~ "tag: volume:shohen_992051"
+~ "tag: source:school_textbook"
+~ "tag: source_page:P019"
+~ "tag: provenance:printed_text"
+~ "tag: evidence:accompaniment"
+~ "tag: version:source_transcription"
+~ "tag: origin:monbusho"
+~ "tag: theme:nature"
+~ "tag: theme:seasons"
+~ "tag: theme:time_of_day"
+~ "tag: theme:animal"
+** 閨の板戸（鋼琴伴奏版） **
+!= 92
+?= C
+<4/4>
+~ "文部省音樂取調掛《小學唱歌集 初編》（明治十四年十一月，NDL PID 992051）"
+
+NeyaNoItado:PianoRH@|0|{
+    <8*>
+    /* 1-4 */
+    | 3 - 3 - 4 - 3 - | 1^ - 7 6 5 - 3 - | 2 - 5 - 7 - 5 - | 6 - 6 4' 5 - - - |
+    L1| ネ - ヤ - ノ - - - | イ - タ - ド - ノ - | ア - ケ - ユ - ク - | ソ - ラ - ニ - - - |
+    L2| ネ - グ - ラ - オ - | イ - ズ - ル - - - | モ - モ - ヤ - ソ - | ト - リ - モ - - - |
+    L3| ユ - メ - ミ - ル - | チョ - オ - モ - - - | ト - ク - オ - キ - | イ - デ - テ - - - |
+    L4| ア - サ - イ - ネ - | ス - ル - ミ - ノ - | ソ - ノ - オ - コ - | タ - リ - オ - - - |
+
+    /* 5-8 */
+    | 5 - 1^ - 3^ - 2^ - | 1^ - 7 6 5 - 3 - | 2 - 3 4 5 1^ 6 2^ | 2^ - 7 - 1^ - - - |
+    L1| ア - サ - ヒ - ノ - | カ - ゲ - ノ - - - | サ - シ - ソ - メ - | ヌ - レ - バ - - - |
+    L2| カ - ス - ミ - ノ - | ウ - チ - ニ - - - | ト - モ - ヨ - ビ - | カ - ワ - シ - - - |
+    L3| ム - レ - ツ - ツ - | ハ - ナ - ニ - - - | マ - イ - ア - ソ - | ブ - ナ - リ - - - |
+    L4| イ - サ - ム - ル - | サ - マ - ナ - ル - | ハ - ル - ノ - ア - | ケ - ボ - ノ - - - |
+}
+
+NeyaNoItado:PianoLH@|0|{
+    <4*>
+    | 1_ [1] 4_ 1_ | 1_ 5__ 1_ [1] | 5__ [5_] 5__ [5_] | 2_ [2] 5__ [5_] |
+    | 1_ [1] 1_ 5__ | 1_ 5__ 1_ [1] | 5__ 1_ 1_ 2_ | 5__ [5_] 1_ [1] |
+}
+
+-> NeyaNoItado[L1] -> NeyaNoItado[L2] -> NeyaNoItado[L3] -> NeyaNoItado[L4] -> #

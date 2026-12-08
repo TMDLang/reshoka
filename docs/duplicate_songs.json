@@ -1,8 +1,8 @@
 {
-  "total_corpus_songs": 2137,
-  "unique_song_count": 1516,
-  "duplicate_group_count": 330,
-  "duplicate_occurrence_count": 951,
+  "total_corpus_songs": 2197,
+  "unique_song_count": 1571,
+  "duplicate_group_count": 335,
+  "duplicate_occurrence_count": 961,
   "theme_categories": [
     {
       "id": "ritual_and_commemoration",
@@ -52,7 +52,7 @@
     {
       "id": "other",
       "label": "其他",
-      "duplicate_group_count": 187
+      "duplicate_group_count": 192
     }
   ],
   "duplicate_groups": [
@@ -3741,6 +3741,26 @@
       ]
     },
     {
+      "id": "naranomiyako",
+      "title": "寧樂の都",
+      "theme_category": "other",
+      "theme_category_label": "其他",
+      "entries": [
+        {
+          "rel_dir": "shintei_jido_shoka/koto_girls_2020.006.0849/2_2_08_nara_no_miyako",
+          "md_file": "shintei_jido_shoka/koto_girls_2020.006.0849/2_2_08_nara_no_miyako/index.md",
+          "book_label": "《新定兒童唱歌》高等科女子用（2020.006.0849）",
+          "raw_title": "寧樂の都"
+        },
+        {
+          "rel_dir": "shogaku_shokashu/dai3hen_992053/55_nara_no_miyako",
+          "md_file": "shogaku_shokashu/dai3hen_992053/55_nara_no_miyako/index.md",
+          "book_label": "《小學唱歌集》（文部省音樂取調掛） 第三編（NDL PID 992053，明治17年／1884）",
+          "raw_title": "寧樂の都"
+        }
+      ]
+    },
+    {
       "id": "shonanko",
       "title": "小楠公",
       "theme_category": "history_and_legend",
@@ -4103,6 +4123,26 @@
           "md_file": "seinen_shokashu_1939/54_wagakuni_heishi/index.md",
           "book_label": "《臺中州下青年團用 青年唱歌集》",
           "raw_title": "我が國兵士"
+        }
+      ]
+    },
+    {
+      "id": "saijo",
+      "title": "才女",
+      "theme_category": "other",
+      "theme_category_label": "其他",
+      "entries": [
+        {
+          "rel_dir": "shintei_jido_shoka/koto_girls_2020.006.0849/1_3_04_saijo",
+          "md_file": "shintei_jido_shoka/koto_girls_2020.006.0849/1_3_04_saijo/index.md",
+          "book_label": "《新定兒童唱歌》高等科女子用（2020.006.0849）",
+          "raw_title": "才女"
+        },
+        {
+          "rel_dir": "shogaku_shokashu/dai3hen_992053/56_saijo",
+          "md_file": "shogaku_shokashu/dai3hen_992053/56_saijo/index.md",
+          "book_label": "《小學唱歌集》（文部省音樂取調掛） 第三編（NDL PID 992053，明治17年／1884）",
+          "raw_title": "才女"
         }
       ]
     },
@@ -6135,6 +6175,26 @@
       ]
     },
     {
+      "id": "tamanomiyai",
+      "title": "玉の宮居",
+      "theme_category": "other",
+      "theme_category_label": "其他",
+      "entries": [
+        {
+          "rel_dir": "kogakko_shokashu_1915/6_06_tama_no_miyai",
+          "md_file": "kogakko_shokashu_1915/6_06_tama_no_miyai/index.md",
+          "book_label": "《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）",
+          "raw_title": "玉の宮居"
+        },
+        {
+          "rel_dir": "shogaku_shokashu/shohen_992051/30_tama_no_miyai",
+          "md_file": "shogaku_shokashu/shohen_992051/30_tama_no_miyai/index.md",
+          "book_label": "《小學唱歌集》（文部省音樂取調掛） 初編（NDL PID 992051，明治14年／1881）",
+          "raw_title": "玉の宮居"
+        }
+      ]
+    },
+    {
       "id": "arahitogami",
       "title": "現人神",
       "theme_category": "other",
@@ -7079,6 +7139,26 @@
       ]
     },
     {
+      "id": "kiku",
+      "title": "菊",
+      "theme_category": "other",
+      "theme_category_label": "其他",
+      "entries": [
+        {
+          "rel_dir": "kogakko_shoka/koto_2/17_kiku",
+          "md_file": "kogakko_shoka/koto_2/17_kiku/index.md",
+          "book_label": "《公學校高等科唱歌》第二學年用（昭和11年／1936，國臺圖 0729 74）",
+          "raw_title": "菊"
+        },
+        {
+          "rel_dir": "shogaku_shokashu/dai3hen_992053/78_kiku",
+          "md_file": "shogaku_shokashu/dai3hen_992053/78_kiku/index.md",
+          "book_label": "《小學唱歌集》（文部省音樂取調掛） 第三編（NDL PID 992053，明治17年／1884）",
+          "raw_title": "菊"
+        }
+      ]
+    },
+    {
       "id": "rakujitsu",
       "title": "落日",
       "theme_category": "other",
@@ -7587,6 +7667,26 @@
           "md_file": "shokacho/vol_10/p195b_shingun/index.md",
           "book_label": "楊金土手抄《唱歌帖》第 10 冊・X（2020.006.0843）",
           "raw_title": "進軍（進軍）"
+        }
+      ]
+    },
+    {
+      "id": "yuryo",
+      "title": "遊獵",
+      "theme_category": "other",
+      "theme_category_label": "其他",
+      "entries": [
+        {
+          "rel_dir": "shintei_jido_shoka/koto_boys_2020.006.0848/1_2_07_yuryo",
+          "md_file": "shintei_jido_shoka/koto_boys_2020.006.0848/1_2_07_yuryo/index.md",
+          "book_label": "《新定兒童唱歌》高等科男子用（2020.006.0848）",
+          "raw_title": "遊獵"
+        },
+        {
+          "rel_dir": "shogaku_shokashu/dai2hen_992052/42_yuryo",
+          "md_file": "shogaku_shokashu/dai2hen_992052/42_yuryo/index.md",
+          "book_label": "《小學唱歌集》（文部省音樂取調掛） 第二編（NDL PID 992052，明治16年／1883）",
+          "raw_title": "遊獵"
         }
       ]
     },

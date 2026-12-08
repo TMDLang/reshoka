@@ -1,6 +1,6 @@
 {
-  "total_corpus_songs": 2137,
-  "same_title_group_count": 191,
+  "total_corpus_songs": 2197,
+  "same_title_group_count": 198,
   "groups": [
     {
       "title_key": "あさがお",
@@ -2368,6 +2368,157 @@
       ]
     },
     {
+      "title_key": "きみがよ",
+      "title": "君ガヨ／君がよ／君が代",
+      "versions": [
+        {
+          "id": "single:shogaku_shokashu/shohen_992051/23_kimigayo",
+          "year": 1881,
+          "occurrences": [
+            {
+              "rel_dir": "shogaku_shokashu/shohen_992051/23_kimigayo",
+              "md_file": "shogaku_shokashu/shohen_992051/23_kimigayo/index.md",
+              "book_label": "《小學唱歌集》（文部省音樂取調掛） 初編（NDL PID 992051，明治14年／1881）",
+              "raw_title": "君が代",
+              "year": 1881
+            }
+          ]
+        },
+        {
+          "id": "same-song:kimigayo:izawa_shogaku_shoka/kan_1_855321/8_kimigayo",
+          "year": 1892,
+          "occurrences": [
+            {
+              "rel_dir": "izawa_shogaku_shoka/kan_1_855321/8_kimigayo",
+              "md_file": "izawa_shogaku_shoka/kan_1_855321/8_kimigayo/index.md",
+              "book_label": "《小學唱歌》巻一（明治25年／1892）",
+              "raw_title": "君が代",
+              "year": 1892
+            },
+            {
+              "rel_dir": "kogakko_shokashu_1915/1_01_kimigayo",
+              "md_file": "kogakko_shokashu_1915/1_01_kimigayo/index.md",
+              "book_label": "《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）",
+              "raw_title": "君が代",
+              "year": 1915
+            },
+            {
+              "rel_dir": "futsu_gakko_shokasho/grade_1_1920/01_kimigayo",
+              "md_file": "futsu_gakko_shokasho/grade_1_1920/01_kimigayo/index.md",
+              "book_label": "《普通學校唱歌書》 第一學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+              "raw_title": "君ガヨ",
+              "year": 1920
+            },
+            {
+              "rel_dir": "futsu_gakko_shokasho/grade_3_1920/01_kimigayo",
+              "md_file": "futsu_gakko_shokasho/grade_3_1920/01_kimigayo/index.md",
+              "book_label": "《普通學校唱歌書》 第三學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+              "raw_title": "君がよ",
+              "year": 1920
+            },
+            {
+              "rel_dir": "futsu_gakko_shokasho/grade_2_1920/01_kimigayo",
+              "md_file": "futsu_gakko_shokasho/grade_2_1920/01_kimigayo/index.md",
+              "book_label": "《普通學校唱歌書》 第二學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+              "raw_title": "君ガヨ",
+              "year": 1920
+            },
+            {
+              "rel_dir": "futsu_gakko_shokasho/grade_4_1920/01_kimigayo",
+              "md_file": "futsu_gakko_shokasho/grade_4_1920/01_kimigayo/index.md",
+              "book_label": "《普通學校唱歌書》 第四學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+              "raw_title": "君がよ",
+              "year": 1920
+            },
+            {
+              "rel_dir": "shoka_kyozai_shu_1923/grade_1_2/05_kimigayo",
+              "md_file": "shoka_kyozai_shu_1923/grade_1_2/05_kimigayo/index.md",
+              "book_label": "《新編小公學校唱歌教材集》第一、二學年（大正12年／1923，國臺圖 0725-41）",
+              "raw_title": "君が代",
+              "year": 1923
+            },
+            {
+              "rel_dir": "shokacho/vol_01/p120_kimigayo",
+              "md_file": "shokacho/vol_01/p120_kimigayo/index.md",
+              "book_label": "楊金土手抄《唱歌帖》第 1 冊（2020.006.0843）",
+              "raw_title": "君が代",
+              "year": 1923
+            },
+            {
+              "rel_dir": "shokacho/vol_03/p048a_kimi_ga_yo",
+              "md_file": "shokacho/vol_03/p048a_kimi_ga_yo/index.md",
+              "book_label": "楊金土手抄《唱歌帖》第 3 冊・I（2020.006.0843）",
+              "raw_title": "君が代",
+              "year": 1923
+            },
+            {
+              "rel_dir": "hyojun_shoka_gakushucho/grade_1/12_kimigayo",
+              "md_file": "hyojun_shoka_gakushucho/grade_1/12_kimigayo/index.md",
+              "book_label": "《標準唱歌學習帖》第一學年 兒童用（昭和2年／1927，國臺圖 0729 47）",
+              "raw_title": "君が代",
+              "year": 1927
+            },
+            {
+              "rel_dir": "hyojun_shoka_gakushucho/grade_3/12_kimigayo",
+              "md_file": "hyojun_shoka_gakushucho/grade_3/12_kimigayo/index.md",
+              "book_label": "《標準唱歌學習帖》第三學年 兒童用（昭和2年／1927，國臺圖 0729 47）",
+              "raw_title": "君が代",
+              "year": 1927
+            },
+            {
+              "rel_dir": "hyojun_shoka_gakushucho/grade_2/12_kimigayo",
+              "md_file": "hyojun_shoka_gakushucho/grade_2/12_kimigayo/index.md",
+              "book_label": "《標準唱歌學習帖》第二學年 兒童用（昭和2年／1927，國臺圖 0729 47）",
+              "raw_title": "君が代",
+              "year": 1927
+            },
+            {
+              "rel_dir": "hyojun_shoka_gakushucho/grade_5/11_kimigayo",
+              "md_file": "hyojun_shoka_gakushucho/grade_5/11_kimigayo/index.md",
+              "book_label": "《標準唱歌學習帖》第五學年 兒童用（昭和2年／1927，國臺圖 0729 47）",
+              "raw_title": "君が代",
+              "year": 1927
+            },
+            {
+              "rel_dir": "hyojun_shoka_gakushucho/grade_6/12_kimigayo",
+              "md_file": "hyojun_shoka_gakushucho/grade_6/12_kimigayo/index.md",
+              "book_label": "《標準唱歌學習帖》第六學年 兒童用（昭和2年／1927，國臺圖 0729 47）",
+              "raw_title": "君が代",
+              "year": 1927
+            },
+            {
+              "rel_dir": "hyojun_shoka_gakushucho/grade_4/10_kimigayo",
+              "md_file": "hyojun_shoka_gakushucho/grade_4/10_kimigayo/index.md",
+              "book_label": "《標準唱歌學習帖》第四學年 兒童用（昭和2年／1927，國臺圖 0729 47）",
+              "raw_title": "君が代",
+              "year": 1927
+            },
+            {
+              "rel_dir": "shintei_jido_shoka/grade_1_2020.006.0847.0001/0_01_kimigayo",
+              "md_file": "shintei_jido_shoka/grade_1_2020.006.0847.0001/0_01_kimigayo/index.md",
+              "book_label": "《新定兒童唱歌》尋常科第一學年用（2020.006.0847.0001）",
+              "raw_title": "君が代",
+              "year": 1934
+            },
+            {
+              "rel_dir": "kyoyusho_shoka_1935/0_01_kimigayo",
+              "md_file": "kyoyusho_shoka_1935/0_01_kimigayo/index.md",
+              "book_label": "《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）",
+              "raw_title": "君が代",
+              "year": 1935
+            },
+            {
+              "rel_dir": "seinen_shokashu_1939/01_kimigayo",
+              "md_file": "seinen_shokashu_1939/01_kimigayo/index.md",
+              "book_label": "《臺中州下青年團用 青年唱歌集》",
+              "raw_title": "君が代",
+              "year": 9999
+            }
+          ]
+        }
+      ]
+    },
+    {
       "title_key": "くんこく",
       "title": "君國",
       "versions": [
@@ -2457,6 +2608,38 @@
               "md_file": "izawa_shogaku_shoka/kan_6_3153/23_aito/index.md",
               "book_label": "《小學唱歌》巻六（明治26年／1893）",
               "raw_title": "哀悼",
+              "year": 1892
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title_key": "よんのとき",
+      "title": "四の時",
+      "versions": [
+        {
+          "id": "single:shogaku_shokashu/dai3hen_992053/85_yotsu_no_toki",
+          "year": 1884,
+          "occurrences": [
+            {
+              "rel_dir": "shogaku_shokashu/dai3hen_992053/85_yotsu_no_toki",
+              "md_file": "shogaku_shokashu/dai3hen_992053/85_yotsu_no_toki/index.md",
+              "book_label": "《小學唱歌集》（文部省音樂取調掛） 第三編（NDL PID 992053，明治17年／1884）",
+              "raw_title": "四の時",
+              "year": 1884
+            }
+          ]
+        },
+        {
+          "id": "single:izawa_shogaku_shoka/kan_6_3153/12_shi_no_toki",
+          "year": 1892,
+          "occurrences": [
+            {
+              "rel_dir": "izawa_shogaku_shoka/kan_6_3153/12_shi_no_toki",
+              "md_file": "izawa_shogaku_shoka/kan_6_3153/12_shi_no_toki/index.md",
+              "book_label": "《小學唱歌》巻六（明治26年／1893）",
+              "raw_title": "四の時",
               "year": 1892
             }
           ]
@@ -2635,9 +2818,16 @@
       "title": "夕燒小燒／遊獵",
       "versions": [
         {
-          "id": "single:shintei_jido_shoka/koto_boys_2020.006.0848/1_2_07_yuryo",
-          "year": 1934,
+          "id": "same-song:yuryo:shintei_jido_shoka/koto_boys_2020.006.0848/1_2_07_yuryo",
+          "year": 1883,
           "occurrences": [
+            {
+              "rel_dir": "shogaku_shokashu/dai2hen_992052/42_yuryo",
+              "md_file": "shogaku_shokashu/dai2hen_992052/42_yuryo/index.md",
+              "book_label": "《小學唱歌集》（文部省音樂取調掛） 第二編（NDL PID 992052，明治16年／1883）",
+              "raw_title": "遊獵",
+              "year": 1883
+            },
             {
               "rel_dir": "shintei_jido_shoka/koto_boys_2020.006.0848/1_2_07_yuryo",
               "md_file": "shintei_jido_shoka/koto_boys_2020.006.0848/1_2_07_yuryo/index.md",
@@ -3072,6 +3262,19 @@
       "title": "富士山／フジサン／ふじ山",
       "versions": [
         {
+          "id": "single:shogaku_shokashu/shohen_992051/27_fujiyama",
+          "year": 1881,
+          "occurrences": [
+            {
+              "rel_dir": "shogaku_shokashu/shohen_992051/27_fujiyama",
+              "md_file": "shogaku_shokashu/shohen_992051/27_fujiyama/index.md",
+              "book_label": "《小學唱歌集》（文部省音樂取調掛） 初編（NDL PID 992051，明治14年／1881）",
+              "raw_title": "富士山",
+              "year": 1881
+            }
+          ]
+        },
+        {
           "id": "single:kyoeki_shoka/kan_4_854865/6_fujisan",
           "year": 1900,
           "occurrences": [
@@ -3308,6 +3511,77 @@
       ]
     },
     {
+      "title_key": "おてらのかねのおと",
+      "title": "御寺の鐘の音",
+      "versions": [
+        {
+          "id": "single:shogaku_shokashu/dai2hen_992052/49_mitera_no_kane_no_ne",
+          "year": 1883,
+          "occurrences": [
+            {
+              "rel_dir": "shogaku_shokashu/dai2hen_992052/49_mitera_no_kane_no_ne",
+              "md_file": "shogaku_shokashu/dai2hen_992052/49_mitera_no_kane_no_ne/index.md",
+              "book_label": "《小學唱歌集》（文部省音樂取調掛） 第二編（NDL PID 992052，明治16年／1883）",
+              "raw_title": "御寺の鐘の音",
+              "year": 1883
+            }
+          ]
+        },
+        {
+          "id": "single:shintei_jido_shoka/koto_girls_2020.006.0849/1_4_01_otera_no_kane",
+          "year": 1934,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jido_shoka/koto_girls_2020.006.0849/1_4_01_otera_no_kane",
+              "md_file": "shintei_jido_shoka/koto_girls_2020.006.0849/1_4_01_otera_no_kane/index.md",
+              "book_label": "《新定兒童唱歌》高等科女子用（2020.006.0849）",
+              "raw_title": "御寺の鐘の音",
+              "year": 1934
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title_key": "ちゅうしん",
+      "title": "忠臣",
+      "versions": [
+        {
+          "id": "single:shogaku_shokashu/dai3hen_992053/79_chushin",
+          "year": 1884,
+          "occurrences": [
+            {
+              "rel_dir": "shogaku_shokashu/dai3hen_992053/79_chushin",
+              "md_file": "shogaku_shokashu/dai3hen_992053/79_chushin/index.md",
+              "book_label": "《小學唱歌集》（文部省音樂取調掛） 第三編（NDL PID 992053，明治17年／1884）",
+              "raw_title": "忠臣",
+              "year": 1884
+            }
+          ]
+        },
+        {
+          "id": "same-song:chushin:shintei_jido_shoka/koto_boys_2020.006.0848/1_5_03_chushin",
+          "year": 1934,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jido_shoka/koto_girls_2020.006.0849/1_5_03_chushin",
+              "md_file": "shintei_jido_shoka/koto_girls_2020.006.0849/1_5_03_chushin/index.md",
+              "book_label": "《新定兒童唱歌》高等科女子用（2020.006.0849）",
+              "raw_title": "忠臣",
+              "year": 1934
+            },
+            {
+              "rel_dir": "shintei_jido_shoka/koto_boys_2020.006.0848/1_5_03_chushin",
+              "md_file": "shintei_jido_shoka/koto_boys_2020.006.0848/1_5_03_chushin/index.md",
+              "book_label": "《新定兒童唱歌》高等科男子用（2020.006.0848）",
+              "raw_title": "忠臣",
+              "year": 1934
+            }
+          ]
+        }
+      ]
+    },
+    {
       "title_key": "ふところとも",
       "title": "懐友／懷友",
       "versions": [
@@ -3380,6 +3654,38 @@
               "book_label": "《臺中州下青年團用 青年唱歌集》",
               "raw_title": "我が日本",
               "year": 9999
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title_key": "しょうこんさい",
+      "title": "招魂祭",
+      "versions": [
+        {
+          "id": "single:shogaku_shokashu/dai3hen_992053/91_shokonsai",
+          "year": 1884,
+          "occurrences": [
+            {
+              "rel_dir": "shogaku_shokashu/dai3hen_992053/91_shokonsai",
+              "md_file": "shogaku_shokashu/dai3hen_992053/91_shokonsai/index.md",
+              "book_label": "《小學唱歌集》（文部省音樂取調掛） 第三編（NDL PID 992053，明治17年／1884）",
+              "raw_title": "招魂祭",
+              "year": 1884
+            }
+          ]
+        },
+        {
+          "id": "single:shoka_kyozai_shu_1923/grade_5_6/40_shokonsai",
+          "year": 1923,
+          "occurrences": [
+            {
+              "rel_dir": "shoka_kyozai_shu_1923/grade_5_6/40_shokonsai",
+              "md_file": "shoka_kyozai_shu_1923/grade_5_6/40_shokonsai/index.md",
+              "book_label": "《新編小公學校唱歌教材集》第五、六學年（大正12年／1923，國臺圖 0725-41）",
+              "raw_title": "招魂祭",
+              "year": 1923
             }
           ]
         }
@@ -4676,6 +4982,19 @@
       "title": "母の思ひ／母のおもひ",
       "versions": [
         {
+          "id": "single:shogaku_shokashu/dai3hen_992053/57_haha_no_omoi",
+          "year": 1884,
+          "occurrences": [
+            {
+              "rel_dir": "shogaku_shokashu/dai3hen_992053/57_haha_no_omoi",
+              "md_file": "shogaku_shokashu/dai3hen_992053/57_haha_no_omoi/index.md",
+              "book_label": "《小學唱歌集》（文部省音樂取調掛） 第三編（NDL PID 992053，明治17年／1884）",
+              "raw_title": "母のおもひ",
+              "year": 1884
+            }
+          ]
+        },
+        {
           "id": "single:izawa_shogaku_shoka/kan_6_3153/8_ha_no_omohi",
           "year": 1892,
           "occurrences": [
@@ -5351,6 +5670,19 @@
       "title_key": "つばめ",
       "title": "燕／つばめ",
       "versions": [
+        {
+          "id": "single:shogaku_shokashu/dai2hen_992052/38_tsubame",
+          "year": 1883,
+          "occurrences": [
+            {
+              "rel_dir": "shogaku_shokashu/dai2hen_992052/38_tsubame",
+              "md_file": "shogaku_shokashu/dai2hen_992052/38_tsubame/index.md",
+              "book_label": "《小學唱歌集》（文部省音樂取調掛） 第二編（NDL PID 992052，明治16年／1883）",
+              "raw_title": "燕",
+              "year": 1883
+            }
+          ]
+        },
         {
           "id": "single:futsu_gakko_shokasho/grade_3_1920/11_tsubame",
           "year": 1920,
@@ -6675,6 +7007,38 @@
       ]
     },
     {
+      "title_key": "かちょう",
+      "title": "花鳥",
+      "versions": [
+        {
+          "id": "single:shogaku_shokashu/dai3hen_992053/89_hanatori",
+          "year": 1884,
+          "occurrences": [
+            {
+              "rel_dir": "shogaku_shokashu/dai3hen_992053/89_hanatori",
+              "md_file": "shogaku_shokashu/dai3hen_992053/89_hanatori/index.md",
+              "book_label": "《小學唱歌集》（文部省音樂取調掛） 第三編（NDL PID 992053，明治17年／1884）",
+              "raw_title": "花鳥",
+              "year": 1884
+            }
+          ]
+        },
+        {
+          "id": "single:kyoeki_shoka/kan_4_854865/16_hanatori",
+          "year": 1900,
+          "occurrences": [
+            {
+              "rel_dir": "kyoeki_shoka/kan_4_854865/16_hanatori",
+              "md_file": "kyoeki_shoka/kan_4_854865/16_hanatori/index.md",
+              "book_label": "《共益商社唱歌教科書》卷四・教師用（明治33年／1900）",
+              "raw_title": "花鳥",
+              "year": 1900
+            }
+          ]
+        }
+      ]
+    },
+    {
       "title_key": "はな",
       "title": "花／ハナ",
       "versions": [
@@ -6809,6 +7173,26 @@
       "title": "菊",
       "versions": [
         {
+          "id": "same-song:kiku:kogakko_shoka/koto_2/17_kiku",
+          "year": 1884,
+          "occurrences": [
+            {
+              "rel_dir": "shogaku_shokashu/dai3hen_992053/78_kiku",
+              "md_file": "shogaku_shokashu/dai3hen_992053/78_kiku/index.md",
+              "book_label": "《小學唱歌集》（文部省音樂取調掛） 第三編（NDL PID 992053，明治17年／1884）",
+              "raw_title": "菊",
+              "year": 1884
+            },
+            {
+              "rel_dir": "kogakko_shoka/koto_2/17_kiku",
+              "md_file": "kogakko_shoka/koto_2/17_kiku/index.md",
+              "book_label": "《公學校高等科唱歌》第二學年用（昭和11年／1936，國臺圖 0729 74）",
+              "raw_title": "菊",
+              "year": 1936
+            }
+          ]
+        },
+        {
           "id": "single:futsu_gakko_shokasho/grade_3_1920/16_kiku",
           "year": 1920,
           "occurrences": [
@@ -6844,19 +7228,6 @@
               "book_label": "《大正幼年唱歌》 合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580）",
               "raw_title": "菊",
               "year": 1925
-            }
-          ]
-        },
-        {
-          "id": "single:kogakko_shoka/koto_2/17_kiku",
-          "year": 1936,
-          "occurrences": [
-            {
-              "rel_dir": "kogakko_shoka/koto_2/17_kiku",
-              "md_file": "kogakko_shoka/koto_2/17_kiku/index.md",
-              "book_label": "《公學校高等科唱歌》第二學年用（昭和11年／1936，國臺圖 0729 74）",
-              "raw_title": "菊",
-              "year": 1936
             }
           ]
         }
@@ -7254,6 +7625,19 @@
       "title_key": "ほたる",
       "title": "螢／ほたる",
       "versions": [
+        {
+          "id": "single:shogaku_shokashu/shohen_992051/20_hotaru",
+          "year": 1881,
+          "occurrences": [
+            {
+              "rel_dir": "shogaku_shokashu/shohen_992051/20_hotaru",
+              "md_file": "shogaku_shokashu/shohen_992051/20_hotaru/index.md",
+              "book_label": "《小學唱歌集》（文部省音樂取調掛） 初編（NDL PID 992051，明治14年／1881）",
+              "raw_title": "螢",
+              "year": 1881
+            }
+          ]
+        },
         {
           "id": "single:kyoeki_shoka/kan_3_854864/6_hotaru",
           "year": 1900,
@@ -8884,6 +9268,19 @@
       "title": "雲／くも",
       "versions": [
         {
+          "id": "single:shogaku_shokashu/dai3hen_992053/54_kumo",
+          "year": 1884,
+          "occurrences": [
+            {
+              "rel_dir": "shogaku_shokashu/dai3hen_992053/54_kumo",
+              "md_file": "shogaku_shokashu/dai3hen_992053/54_kumo/index.md",
+              "book_label": "《小學唱歌集》（文部省音樂取調掛） 第三編（NDL PID 992053，明治17年／1884）",
+              "raw_title": "雲",
+              "year": 1884
+            }
+          ]
+        },
+        {
           "id": "same-song:kumo:jinjo_shogaku_shoka/grade_4_4080/9_kumo",
           "year": 1912,
           "occurrences": [
@@ -9192,6 +9589,45 @@
               "book_label": "《うたのほん》（唱歌課本）下卷（2006.006.0878）",
               "raw_title": "ひかうき（飛機）",
               "year": 1943
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title_key": "たかね",
+      "title": "高嶺",
+      "versions": [
+        {
+          "id": "single:shogaku_shokashu/dai3hen_992053/84_takane",
+          "year": 1884,
+          "occurrences": [
+            {
+              "rel_dir": "shogaku_shokashu/dai3hen_992053/84_takane",
+              "md_file": "shogaku_shokashu/dai3hen_992053/84_takane/index.md",
+              "book_label": "《小學唱歌集》（文部省音樂取調掛） 第三編（NDL PID 992053，明治17年／1884）",
+              "raw_title": "高嶺",
+              "year": 1884
+            }
+          ]
+        },
+        {
+          "id": "same-song:takane:shintei_jido_shoka/koto_girls_2020.006.0849/2_4_06_takane",
+          "year": 1934,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jido_shoka/koto_girls_2020.006.0849/2_4_06_takane",
+              "md_file": "shintei_jido_shoka/koto_girls_2020.006.0849/2_4_06_takane/index.md",
+              "book_label": "《新定兒童唱歌》高等科女子用（2020.006.0849）",
+              "raw_title": "高嶺",
+              "year": 1934
+            },
+            {
+              "rel_dir": "kogakko_shoka/koto_2/24_takane",
+              "md_file": "kogakko_shoka/koto_2/24_takane/index.md",
+              "book_label": "《公學校高等科唱歌》第二學年用（昭和11年／1936，國臺圖 0729 74）",
+              "raw_title": "高嶺",
+              "year": 1936
             }
           ]
         }

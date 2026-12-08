@@ -1,7 +1,85 @@
 {
-  "total_corpus_songs": 2137,
+  "total_corpus_songs": 2197,
   "same_melody_different_lyrics_group_count": 29,
   "groups": [
+    {
+      "versions": [
+        {
+          "id": "kyoyusho_shoka_1935/0_11_hotaru_no_hikari",
+          "lyrics": "ほたるのひかりまどのゆきふみよむつきひかさねつついつしかとしもすぎのとおあけてぞけさはわかれゆく",
+          "titles": [
+            "螢の光",
+            "螢"
+          ],
+          "year": 1881,
+          "occurrences": [
+            {
+              "rel_dir": "shogaku_shokashu/shohen_992051/20_hotaru",
+              "md_file": "shogaku_shokashu/shohen_992051/20_hotaru/index.md",
+              "book_label": "《小學唱歌集》（文部省音樂取調掛） 初編（NDL PID 992051，明治14年／1881）",
+              "raw_title": "螢",
+              "year": 1881
+            },
+            {
+              "rel_dir": "shokacho/vol_03/p042_hotaru_no_hikari",
+              "md_file": "shokacho/vol_03/p042_hotaru_no_hikari/index.md",
+              "book_label": "楊金土手抄《唱歌帖》第 3 冊・I（2020.006.0843）",
+              "raw_title": "螢の光",
+              "year": 1923
+            },
+            {
+              "rel_dir": "kyoyusho_shoka_1935/0_11_hotaru_no_hikari",
+              "md_file": "kyoyusho_shoka_1935/0_11_hotaru_no_hikari/index.md",
+              "book_label": "《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）",
+              "raw_title": "螢の光",
+              "year": 1935
+            }
+          ]
+        },
+        {
+          "id": "shoka_kyozai_shu_1923/koto_1_2/08_sobetsu_no_uta",
+          "lyrics": "あさなゆうなにおこたらずつとめはげみしそのいさおきょうあらはれてつきのかつらたおりえまししめでたさよ",
+          "titles": [
+            "送別の歌"
+          ],
+          "year": 1923,
+          "occurrences": [
+            {
+              "rel_dir": "shoka_kyozai_shu_1923/koto_1_2/08_sobetsu_no_uta",
+              "md_file": "shoka_kyozai_shu_1923/koto_1_2/08_sobetsu_no_uta/index.md",
+              "book_label": "《新編小公學校唱歌教材集》高等一、二學年（大正12年／1923，國臺圖 0725-41）",
+              "raw_title": "送別の歌",
+              "year": 1923
+            },
+            {
+              "rel_dir": "shokacho/vol_10/p197_sobetsu_no_uta",
+              "md_file": "shokacho/vol_10/p197_sobetsu_no_uta/index.md",
+              "book_label": "楊金土手抄《唱歌帖》第 10 冊・X（2020.006.0843）",
+              "raw_title": "送別の歌 (送別之歌)",
+              "year": 1923
+            }
+          ]
+        },
+        {
+          "id": "shintei_jido_shoka/grade_5_2020.006.0847.0005/4_19_kokubetsu",
+          "lyrics": "まなびのまどにとしおへてほたるもゆきももろともにあつめしともよいざさらばさらばわかれんおしけれど",
+          "titles": [
+            "告別"
+          ],
+          "year": 1934,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jido_shoka/grade_5_2020.006.0847.0005/4_19_kokubetsu",
+              "md_file": "shintei_jido_shoka/grade_5_2020.006.0847.0005/4_19_kokubetsu/index.md",
+              "book_label": "《新定兒童唱歌》尋常科第五學年用（2020.006.0847.0005）",
+              "raw_title": "告別",
+              "year": 1934
+            }
+          ]
+        }
+      ],
+      "id": "001_20_hotaru"
+    },
     {
       "versions": [
         {
@@ -68,7 +146,7 @@
           ]
         }
       ],
-      "id": "001_17_kazoeuta"
+      "id": "002_17_kazoeuta"
     },
     {
       "versions": [
@@ -107,7 +185,7 @@
           ]
         }
       ],
-      "id": "002_3_kari"
+      "id": "003_3_kari"
     },
     {
       "versions": [
@@ -146,7 +224,7 @@
           ]
         }
       ],
-      "id": "003_11_yasukuni_jinja"
+      "id": "004_11_yasukuni_jinja"
     },
     {
       "versions": [
@@ -185,7 +263,7 @@
           ]
         }
       ],
-      "id": "004_16_santo"
+      "id": "005_16_santo"
     },
     {
       "versions": [
@@ -246,7 +324,7 @@
           ]
         }
       ],
-      "id": "005_05_wagakuni_heishi"
+      "id": "006_05_wagakuni_heishi"
     },
     {
       "versions": [
@@ -285,7 +363,7 @@
           ]
         }
       ],
-      "id": "006_10_shingun"
+      "id": "007_10_shingun"
     },
     {
       "versions": [
@@ -331,7 +409,7 @@
           ]
         }
       ],
-      "id": "007_10_yaei_no_tsuki"
+      "id": "008_10_yaei_no_tsuki"
     },
     {
       "versions": [
@@ -385,7 +463,7 @@
           ]
         }
       ],
-      "id": "008_14_kiku_no_hana"
+      "id": "009_14_kiku_no_hana"
     },
     {
       "versions": [
@@ -455,7 +533,7 @@
           ]
         }
       ],
-      "id": "009_1_meiji_tenno_gyosei"
+      "id": "010_1_meiji_tenno_gyosei"
     },
     {
       "versions": [
@@ -494,7 +572,7 @@
           ]
         }
       ],
-      "id": "010_19_sotsugyo_no_uta"
+      "id": "011_19_sotsugyo_no_uta"
     },
     {
       "versions": [
@@ -541,7 +619,7 @@
           ]
         }
       ],
-      "id": "011_1_03_nawatobi"
+      "id": "012_1_03_nawatobi"
     },
     {
       "versions": [
@@ -615,7 +693,7 @@
           ]
         }
       ],
-      "id": "012_3_06_kigensetsu"
+      "id": "013_3_06_kigensetsu"
     },
     {
       "versions": [
@@ -654,7 +732,7 @@
           ]
         }
       ],
-      "id": "013_10_gakko"
+      "id": "014_10_gakko"
     },
     {
       "versions": [
@@ -693,7 +771,7 @@
           ]
         }
       ],
-      "id": "014_19_botandai"
+      "id": "015_19_botandai"
     },
     {
       "versions": [
@@ -732,7 +810,7 @@
           ]
         }
       ],
-      "id": "015_08_oryokko"
+      "id": "016_08_oryokko"
     },
     {
       "versions": [
@@ -771,7 +849,7 @@
           ]
         }
       ],
-      "id": "016_14_keijo"
+      "id": "017_14_keijo"
     },
     {
       "versions": [
@@ -810,7 +888,7 @@
           ]
         }
       ],
-      "id": "017_18_aki_no_yama"
+      "id": "018_18_aki_no_yama"
     },
     {
       "versions": [
@@ -856,7 +934,7 @@
           ]
         }
       ],
-      "id": "018_19_fusanko"
+      "id": "019_19_fusanko"
     },
     {
       "versions": [
@@ -919,7 +997,7 @@
           ]
         }
       ],
-      "id": "019_22_yuki_no_ashita"
+      "id": "020_22_yuki_no_ashita"
     },
     {
       "versions": [
@@ -965,77 +1043,7 @@
           ]
         }
       ],
-      "id": "020_18_kongosan"
-    },
-    {
-      "versions": [
-        {
-          "id": "kyoyusho_shoka_1935/0_11_hotaru_no_hikari",
-          "lyrics": "ほたるのひかりまどのゆきふみよむつきひかさねつついつしかとしもすぎのとおあけてぞけさはわかれゆく",
-          "titles": [
-            "螢の光"
-          ],
-          "year": 1923,
-          "occurrences": [
-            {
-              "rel_dir": "shokacho/vol_03/p042_hotaru_no_hikari",
-              "md_file": "shokacho/vol_03/p042_hotaru_no_hikari/index.md",
-              "book_label": "楊金土手抄《唱歌帖》第 3 冊・I（2020.006.0843）",
-              "raw_title": "螢の光",
-              "year": 1923
-            },
-            {
-              "rel_dir": "kyoyusho_shoka_1935/0_11_hotaru_no_hikari",
-              "md_file": "kyoyusho_shoka_1935/0_11_hotaru_no_hikari/index.md",
-              "book_label": "《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）",
-              "raw_title": "螢の光",
-              "year": 1935
-            }
-          ]
-        },
-        {
-          "id": "shoka_kyozai_shu_1923/koto_1_2/08_sobetsu_no_uta",
-          "lyrics": "あさなゆうなにおこたらずつとめはげみしそのいさおきょうあらはれてつきのかつらたおりえまししめでたさよ",
-          "titles": [
-            "送別の歌"
-          ],
-          "year": 1923,
-          "occurrences": [
-            {
-              "rel_dir": "shoka_kyozai_shu_1923/koto_1_2/08_sobetsu_no_uta",
-              "md_file": "shoka_kyozai_shu_1923/koto_1_2/08_sobetsu_no_uta/index.md",
-              "book_label": "《新編小公學校唱歌教材集》高等一、二學年（大正12年／1923，國臺圖 0725-41）",
-              "raw_title": "送別の歌",
-              "year": 1923
-            },
-            {
-              "rel_dir": "shokacho/vol_10/p197_sobetsu_no_uta",
-              "md_file": "shokacho/vol_10/p197_sobetsu_no_uta/index.md",
-              "book_label": "楊金土手抄《唱歌帖》第 10 冊・X（2020.006.0843）",
-              "raw_title": "送別の歌 (送別之歌)",
-              "year": 1923
-            }
-          ]
-        },
-        {
-          "id": "shintei_jido_shoka/grade_5_2020.006.0847.0005/4_19_kokubetsu",
-          "lyrics": "まなびのまどにとしおへてほたるもゆきももろともにあつめしともよいざさらばさらばわかれんおしけれど",
-          "titles": [
-            "告別"
-          ],
-          "year": 1934,
-          "occurrences": [
-            {
-              "rel_dir": "shintei_jido_shoka/grade_5_2020.006.0847.0005/4_19_kokubetsu",
-              "md_file": "shintei_jido_shoka/grade_5_2020.006.0847.0005/4_19_kokubetsu/index.md",
-              "book_label": "《新定兒童唱歌》尋常科第五學年用（2020.006.0847.0005）",
-              "raw_title": "告別",
-              "year": 1934
-            }
-          ]
-        }
-      ],
-      "id": "021_p042_hotaru_no_hikari"
+      "id": "021_18_kongosan"
     },
     {
       "versions": [

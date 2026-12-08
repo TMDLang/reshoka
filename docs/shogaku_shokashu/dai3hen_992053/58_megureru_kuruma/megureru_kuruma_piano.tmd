@@ -1,0 +1,40 @@
+::SCORE::
+~ "tag: collection:shogaku_shokashu"
+~ "tag: volume:dai3hen_992053"
+~ "tag: source:school_textbook"
+~ "tag: source_page:P016"
+~ "tag: provenance:printed_text"
+~ "tag: evidence:accompaniment"
+~ "tag: version:source_transcription"
+~ "tag: origin:monbusho"
+~ "tag: theme:water"
+~ "tag: theme:work"
+~ "tag: theme:nature"
+** めぐれる車（鋼琴伴奏版） **
+!= 88
+?= B,
+key= Gm
+<4/4>
+~ "文部省音樂取調掛《小學唱歌集 第三編》（明治十七年三月，NDL PID 992053）"
+~ "第五十八〈めぐれる車〉（鋼琴伴奏版）"
+
+MegureruKuruma:PianoRH@|0|{
+    <8*>
+    /* pickup + m.1-4 */
+    | 0 - 0 - 0 - 3_ - | 6_ - - 7_ 1 - 6_ - | 7_ - - 1 7_ - 6_ - | 7_ - - 6_ 6_ 1 7_ 1 | 3 - - - 0 - 3 - |
+    L1| 0 - 0 - 0 - メ - | グ - - レ ル - ク - | ル - - - マ - ナ - | ガ - - ル ル - ミ - | ズ - - - 0 - ワ - |
+    L2| 0 - 0 - 0 - イ - | ワ - - ネ オ - ツ - | タ - - - ウ - シ - | ズ - - ク ノ - ミ - | ズ - - - 0 - ツ - |
+
+    /* m.5-8 */
+    | 3 2 1 7_ 1 - 7_ - | 2 - - 1 7_ - 6_ - | 6_ - - 1 7_ - 5'_ - | 6_ - - - 0 - 0 - |
+    L1| レ - ラ - ワ - イ - | コ - - エ ド - ヤ - | ム - - マ ナ - - - | シ - - - 0 - 0 - |
+    L2| モ - レ - バ - ツ - | イ - - - ニ - ウ - | ミ - - ト ナ - - - | ル - - - 0 - 0 - |
+}
+
+MegureruKuruma:PianoLH@|0|{
+    <4*>
+    | 0 0 0 0 | 6__ 3_ 6__ 1_ | 3_ 5'_ 3_ 6__ | 3_ 3_ 3_ 3_ | 3_ 5'_ 0 3_ |
+    | 3_ 6__ 6__ 3_ | 2_ 4_ 3_ 6__ | 6__ 6__ 3_ 3_ | 6__ 1_ 6__ 0 |
+}
+
+-> MegureruKuruma[L1] -> MegureruKuruma[L2] -> #
