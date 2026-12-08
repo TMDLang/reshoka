@@ -4,7 +4,7 @@ song_title: "めぐれる車"
 song_id: "shogaku_shokashu_dai3hen_992053_58_megureru_kuruma"
 collection: "shogaku_shokashu"
 volume: "dai3hen_992053"
-description: "〈めぐれる車〉收錄於日治時期臺灣《小學唱歌集》（文部省音樂取調掛）（第三編（NDL PID 992053，明治17年／1884）），調號拍號：B, 4/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：めぐれるくるま。ながるゝみづ。 われらいこへど。やむまなし。…"
+description: "〈めぐれる車〉收錄於日治時期臺灣《小學唱歌集》（文部省音樂取調掛）（第三編（NDL PID 992053，明治17年／1884）），調號拍號：B, 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：めぐれるくるま。ながるゝみづ。 われらいこへど。やむまなし。…"
 keywords: "めぐれる車, 小學唱歌集》（文部省音樂取調掛）, 第三編（1884）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD"
 schema_type: "MusicComposition"
 is_part_of: "《小學唱歌集》（文部省音樂取調掛） 第三編（NDL PID 992053，明治17年／1884）"
@@ -20,6 +20,9 @@ audio:
   - id: "megureru_kuruma"
     label: "鋼琴伴奏版"
     file: "megureru_kuruma.mp3"
+  - id: "megureru_kuruma_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "megureru_kuruma_neutrino.mp3"
 tmd_source:
   - "megureru_kuruma.tmd"
   - "megureru_kuruma_piano.tmd"
@@ -30,6 +33,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="megureru_kuruma.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="megureru_kuruma_neutrino.mp3"></audio>
 
 - 文部省音樂取調掛《小學唱歌集 第三編》（明治十七年三月，NDL PID 992053）
 - 第五十八〈めぐれる車〉（掃描 P016.jpg）

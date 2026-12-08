@@ -1054,14 +1054,20 @@
 
       const activeGal = state.selectedGalaxy || state.hoverGalaxy;
       if (activeGal) {
+        const hasFilter =
+          state.filter !== "all" || !!state.originFilter || !!state.searchQuery;
+        const galNodePasses = (n) =>
+          hasFilter ? nodeMatchesFilter(n) : nodeVisible(n);
         for (const n of DATA.nodes) {
-          if (n.c === activeGal && nodeVisible(n)) focusNodes.add(n.i);
+          if (n.c === activeGal && galNodePasses(n)) focusNodes.add(n.i);
         }
         DATA.links.forEach((lk, idx) => {
           if (!linkVisible(lk)) return;
           const a = DATA.nodes[lk.s];
           const b = DATA.nodes[lk.t];
-          if (a.c === activeGal || b.c === activeGal) {
+          const aInGal = a.c === activeGal && galNodePasses(a);
+          const bInGal = b.c === activeGal && galNodePasses(b);
+          if (aInGal || bInGal) {
             focusLinks.add(idx);
             focusNodes.add(a.i);
             focusNodes.add(b.i);
@@ -1073,9 +1079,13 @@
       const activeGhost = state.selectedGhost || state.hoverGhost;
       if (activeGhost && state.showGhost && ghostMap[activeGhost]) {
         const gh = ghostMap[activeGhost];
+        const hasFilter =
+          state.filter !== "all" || !!state.originFilter || !!state.searchQuery;
         for (const tidx of gh.targets) {
           const tn = DATA.nodes[tidx];
-          if (tn && nodeVisible(tn)) focusNodes.add(tidx);
+          if (tn && (hasFilter ? nodeMatchesFilter(tn) : nodeVisible(tn))) {
+            focusNodes.add(tidx);
+          }
         }
         return { hasFocus: true, focusNodes, focusLinks };
       }
@@ -1463,6 +1473,7 @@
             const pb = nodeProjById[tidx];
             if (!pb) continue;
             const tn = DATA.nodes[tidx];
+            if (filterActive && !nodeMatchesFilter(tn)) continue;
             const mx = (gh.cx + tn.x) / 2;
             const my = (gh.cy + tn.py) / 2 - 42;
             const mz = ((tn.pz || 0) / 2) + 55;
@@ -1774,6 +1785,7 @@
             for (const tidx of gh.targets) {
               const tn = DATA.nodes[tidx];
               if (!tn || !nodeVisible(tn)) continue;
+              if (filterActive && !nodeMatchesFilter(tn)) continue;
               ctx.beginPath();
               drawCurve({ x: gh.cx, py: gh.cy }, tn, gh.region === "japan" ? -1 : 1);
               ctx.stroke();

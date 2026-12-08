@@ -4,7 +4,7 @@ song_title: "橘"
 song_id: "shogaku_shokashu_dai3hen_992053_65_tachibana"
 collection: "shogaku_shokashu"
 volume: "dai3hen_992053"
-description: "〈橘〉收錄於日治時期臺灣《小學唱歌集》（文部省音樂取調掛）（第三編（NDL PID 992053，明治17年／1884）），調號拍號：C 4/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：ちゝの實の。父やもゑし。 なつかしき。かにこそにほへ。…"
+description: "〈橘〉收錄於日治時期臺灣《小學唱歌集》（文部省音樂取調掛）（第三編（NDL PID 992053，明治17年／1884）），調號拍號：C 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：ちゝの實の。父やもゑし。 なつかしき。かにこそにほへ。…"
 keywords: "橘, 小學唱歌集》（文部省音樂取調掛）, 第三編（1884）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD"
 schema_type: "MusicComposition"
 is_part_of: "《小學唱歌集》（文部省音樂取調掛） 第三編（NDL PID 992053，明治17年／1884）"
@@ -20,6 +20,9 @@ audio:
   - id: "tachibana"
     label: "鋼琴伴奏版"
     file: "tachibana.mp3"
+  - id: "tachibana_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "tachibana_neutrino.mp3"
 tmd_source:
   - "tachibana.tmd"
   - "tachibana_piano.tmd"
@@ -30,6 +33,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="tachibana.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="tachibana_neutrino.mp3"></audio>
 
 - 文部省音樂取調掛《小學唱歌集 第三編》（明治十七年三月，NDL PID 992053）
 - 第六十五〈橘〉（掃描 P023.jpg）

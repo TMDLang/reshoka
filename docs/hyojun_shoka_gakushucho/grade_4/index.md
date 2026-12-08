@@ -17,7 +17,7 @@ image: "0_book_info/cp_01.jpg"
 | 第 3 課 | [**初夏の夜**](03_shoka_no_yoru/index.md) | 詞：國語讀本 / 曲：岡野貞一 | `?=F` `<4/4>` `!=100` | P010.jpg, P011.jpg |
 | 第 4 課 | [**航海**](04_kokai/index.md) | — | `?=D` `<2/4>` `!=92` | P012.jpg, P013.jpg |
 | 第 5 課 | [**村の鍛冶屋**](05_mura_no_kajiya/index.md) | — | `?=F` `<2/4>` `!=96` | P014.jpg, P015.jpg |
-| 第 6 課 | [**蟲なく野邊**](06_mushi_naku_nobe/index.md) | — | `?=G` `<2/4>` `!=84` | P016.jpg, P017.jpg |
+| 第 6 課 | [**蟲なく野邊**](06_mushi_naku_nobe/index.md) | 曲：歐美曲（依國立音樂大學《童謡・唱歌索引》確認：https://www.lib.kunitachi.ac.jp/songindex/detail/11039） / 詞：小松耕輔（依國立音樂大學《童謡・唱歌索引》確認：https://www.lib.kunitachi.ac.jp/songindex/detail/11039） | `?=G` `<2/4>` `!=84` | P016.jpg, P017.jpg |
 | 第 7 課 | [**飛行機**](07_hikoki/index.md) | — | `?=F` `<2/4>` `!=96` | P018.jpg, P019.jpg |
 | 第 8 課 | [**六氏先生**](08_rokushi_sensei/index.md) | 曲：宮島慎三郎 | `?=B,` `<4/4>` `!=96` | P020.jpg, P021.jpg |
 | 第 9 課 | [**神風**](09_kamikaze/index.md) | — | `?=D` `<3/4>` `!=100` | P022.jpg, P023.jpg |

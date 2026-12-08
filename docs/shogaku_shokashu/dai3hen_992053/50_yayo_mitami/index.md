@@ -4,7 +4,7 @@ song_title: "やよ御民"
 song_id: "shogaku_shokashu_dai3hen_992053_50_yayo_mitami"
 collection: "shogaku_shokashu"
 volume: "dai3hen_992053"
-description: "〈やよ御民〉收錄於日治時期臺灣《小學唱歌集》（文部省音樂取調掛）（第三編（NDL PID 992053，明治17年／1884）），調號拍號：G 6/8。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：やよみたみ。稻をうゑ。井の水たゝへ。 君が代は。腹つゞみうち。御世をいはへ。…"
+description: "〈やよ御民〉收錄於日治時期臺灣《小學唱歌集》（文部省音樂取調掛）（第三編（NDL PID 992053，明治17年／1884）），調號拍號：G 6/8。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：やよみたみ。稻をうゑ。井の水たゝへ。 君が代は。腹つゞみうち。御世をいはへ。…"
 keywords: "やよ御民, 小學唱歌集》（文部省音樂取調掛）, 第三編（1884）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD"
 schema_type: "MusicComposition"
 is_part_of: "《小學唱歌集》（文部省音樂取調掛） 第三編（NDL PID 992053，明治17年／1884）"
@@ -20,6 +20,9 @@ audio:
   - id: "yayo_mitami"
     label: "鋼琴伴奏版"
     file: "yayo_mitami.mp3"
+  - id: "yayo_mitami_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "yayo_mitami_neutrino.mp3"
 tmd_source:
   - "yayo_mitami.tmd"
   - "yayo_mitami_piano.tmd"
@@ -30,6 +33,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="yayo_mitami.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="yayo_mitami_neutrino.mp3"></audio>
 
 - 文部省音樂取調掛《小學唱歌集 第三編》（明治十七年三月，NDL PID 992053）
 - 第五十〈やよ御民〉（掃描 P006.jpg）

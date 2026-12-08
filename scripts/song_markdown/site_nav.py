@@ -104,6 +104,7 @@ MKDOCS_CONFIG_HEADER: list[str] = [
     "  - https://cdn.jsdelivr.net/npm/abcjs@6.4.4/dist/abcjs-basic-min.js",
     "  - javascripts/abc-render.js",
     "  - javascripts/random-song.js",
+    "  - javascripts/smart-search-bar.js",
     "",
     "nav:",
     "  - 首頁: index.md",

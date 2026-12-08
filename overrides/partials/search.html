@@ -1,0 +1,53 @@
+{#-
+  Custom Re:shoka smart search bar replacing MkDocs Material's built-in lunr search.
+  Uses data/song_search.json with hiragana/katakana & old/new kanji normalization,
+  live dropdown results, and Enter -> search/index.html?q=...
+-#}
+<div class="md-search" data-reshoka-search data-base-url="{{ base_url }}" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search" data-reshoka-search-form>
+      <input
+        type="text"
+        class="md-search__input"
+        name="query"
+        aria-label="智慧曲目搜尋"
+        placeholder="搜尋曲名、歌詞、作者（平片假名／新舊字體互通）"
+        autocapitalize="off"
+        autocorrect="off"
+        autocomplete="off"
+        spellcheck="false"
+        data-reshoka-search-input
+      >
+      <label class="md-search__icon md-icon" for="__search">
+        {% set icon = config.theme.icon.search or "material/magnify" %}
+        {% include ".icons/" ~ icon ~ ".svg" %}
+        {% set icon = config.theme.icon.previous or "material/arrow-left" %}
+        {% include ".icons/" ~ icon ~ ".svg" %}
+      </label>
+      <nav class="md-search__options" aria-label="搜尋選項">
+        <button
+          type="reset"
+          class="md-search__icon md-icon"
+          title="清除"
+          aria-label="清除"
+          tabindex="-1"
+          data-reshoka-search-reset
+        >
+          {% set icon = config.theme.icon.close or "material/close" %}
+          {% include ".icons/" ~ icon ~ ".svg" %}
+        </button>
+      </nav>
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-reshoka-search-result>
+          <div class="md-search-result__meta" data-reshoka-search-meta>
+            輸入關鍵字搜尋曲名、歌詞或詞曲作者（按 Enter 開啟完整智慧搜尋頁）
+          </div>
+          <ol class="md-search-result__list" role="presentation" data-reshoka-search-list></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

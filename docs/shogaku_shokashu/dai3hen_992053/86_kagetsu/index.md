@@ -4,7 +4,7 @@ song_title: "花月"
 song_id: "shogaku_shokashu_dai3hen_992053_86_kagetsu"
 collection: "shogaku_shokashu"
 volume: "dai3hen_992053"
-description: "〈花月〉收錄於日治時期臺灣《小學唱歌集》（文部省音樂取調掛）（第三編（NDL PID 992053，明治17年／1884）），調號拍號：E, 3/2。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：花を見る時は。こゝろいとなし。 こゝろたのしきは。花のめぐみなり。…"
+description: "〈花月〉收錄於日治時期臺灣《小學唱歌集》（文部省音樂取調掛）（第三編（NDL PID 992053，明治17年／1884）），調號拍號：E, 3/2。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：花を見る時は。こゝろいとなし。 こゝろたのしきは。花のめぐみなり。…"
 keywords: "花月, 小學唱歌集》（文部省音樂取調掛）, 第三編（1884）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD"
 schema_type: "MusicComposition"
 is_part_of: "《小學唱歌集》（文部省音樂取調掛） 第三編（NDL PID 992053，明治17年／1884）"
@@ -20,6 +20,9 @@ audio:
   - id: "kagetsu"
     label: "鋼琴伴奏版"
     file: "kagetsu.mp3"
+  - id: "kagetsu_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "kagetsu_neutrino.mp3"
 tmd_source:
   - "kagetsu.tmd"
   - "kagetsu_piano.tmd"
@@ -30,6 +33,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="kagetsu.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="kagetsu_neutrino.mp3"></audio>
 
 - 文部省音樂取調掛《小學唱歌集 第三編》（明治十七年三月，NDL PID 992053）
 - 第八十六 花月（三部合唱，掃描 P045.jpg）

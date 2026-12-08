@@ -4,7 +4,7 @@ song_title: "君が代"
 song_id: "chuto_shokashu_chuto_855558_01_kimi_ga_yo"
 collection: "chuto_shokashu"
 volume: "chuto_855558"
-description: "〈君が代〉收錄於日治時期臺灣《中等唱歌集》（東京音樂學校編）（全一冊（NDL PID 855558，明治22年／1889）），調號拍號：C 4/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：君が代は、ちよにやちよに、さゞれいしの、いはほとなりて、苔のむすまで。…"
+description: "〈君が代〉收錄於日治時期臺灣《中等唱歌集》（東京音樂學校編）（全一冊（NDL PID 855558，明治22年／1889）），調號拍號：C 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：君が代は、ちよにやちよに、さゞれいしの、いはほとなりて、苔のむすまで。…"
 keywords: "君が代, 中等唱歌集》（東京音樂學校編）, 全一冊（1889）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD"
 schema_type: "MusicComposition"
 is_part_of: "《中等唱歌集》（東京音樂學校編） 全一冊（NDL PID 855558，明治22年／1889）"
@@ -19,6 +19,9 @@ audio:
   - id: "kimi_ga_yo"
     label: "鋼琴伴奏版"
     file: "kimi_ga_yo.mp3"
+  - id: "kimi_ga_yo_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "kimi_ga_yo_neutrino.mp3"
 tmd_source:
   - "kimi_ga_yo.tmd"
   - "kimi_ga_yo_piano.tmd"
@@ -29,6 +32,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="kimi_ga_yo.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="kimi_ga_yo_neutrino.mp3"></audio>
 
 - 東京音樂學校編《中等唱歌集》（明治二十二年十二月二十二日，NDL PID 855558）
 

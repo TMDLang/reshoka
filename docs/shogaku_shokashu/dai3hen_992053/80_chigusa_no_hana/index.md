@@ -4,7 +4,7 @@ song_title: "千草の花"
 song_id: "shogaku_shokashu_dai3hen_992053_80_chigusa_no_hana"
 collection: "shogaku_shokashu"
 volume: "dai3hen_992053"
-description: "〈千草の花〉收錄於日治時期臺灣《小學唱歌集》（文部省音樂取調掛）（第三編（NDL PID 992053，明治17年／1884）），調號拍號：C 4/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：千草の花は。露をそめ。 野中の水は。月やどる。…"
+description: "〈千草の花〉收錄於日治時期臺灣《小學唱歌集》（文部省音樂取調掛）（第三編（NDL PID 992053，明治17年／1884）），調號拍號：C 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：千草の花は。露をそめ。 野中の水は。月やどる。…"
 keywords: "千草の花, 小學唱歌集》（文部省音樂取調掛）, 第三編（1884）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD"
 schema_type: "MusicComposition"
 is_part_of: "《小學唱歌集》（文部省音樂取調掛） 第三編（NDL PID 992053，明治17年／1884）"
@@ -20,6 +20,9 @@ audio:
   - id: "chigusa_no_hana"
     label: "鋼琴伴奏版"
     file: "chigusa_no_hana.mp3"
+  - id: "chigusa_no_hana_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "chigusa_no_hana_neutrino.mp3"
 tmd_source:
   - "chigusa_no_hana.tmd"
   - "chigusa_no_hana_piano.tmd"
@@ -30,6 +33,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="chigusa_no_hana.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="chigusa_no_hana_neutrino.mp3"></audio>
 
 - 文部省音樂取調掛《小學唱歌集 第三編》（明治十七年三月，NDL PID 992053）
 - 第八十 千草の花（二部合唱，掃描 P036.jpg）

@@ -228,6 +228,7 @@
 
     .results-list {
       display: grid;
+      grid-template-columns: minmax(0, 1fr);
       gap: 10px;
     }
     .song-card {
@@ -235,6 +236,8 @@
       border: 1px solid var(--border);
       border-radius: 12px;
       padding: 13px 16px;
+      min-width: 0;
+      overflow: hidden;
       transition: border-color 0.15s;
     }
     .song-card:hover { border-color: var(--accent); }
@@ -309,6 +312,7 @@
       margin-top: 7px;
       font-size: 12.5px;
       color: var(--text-soft);
+      max-width: 100%;
       white-space: nowrap;
       overflow: hidden;
       text-overflow: ellipsis;
@@ -372,7 +376,7 @@
           <option value="3/8">3/8 拍</option>
         </select>
         <label class="chk-lbl"><input type="checkbox" id="f-neu" /> 僅顯示 NEUTRINO 歌聲版</label>
-        <label class="chk-lbl"><input type="checkbox" id="f-nocer" checked /> 排除儀式歌</label>
+        <label class="chk-lbl"><input type="checkbox" id="f-nocer" /> 排除儀式歌</label>
       </div>
       <div class="quick-chips">
         <span>試試搜尋：</span>
@@ -541,7 +545,7 @@
             ${s.neu ? `<span class="tag-pill neu">NEUTRINO</span>` : ""}
             ${s.cer ? `<span class="tag-pill">儀式歌</span>` : ""}
           </div>
-          ${s.ly ? `<div class="card-lyric">歌詞：${esc(s.ly)}…</div>` : ""}
+          ${s.ly ? `<div class="card-lyric">歌詞：${esc(s.ly.length > 64 ? s.ly.slice(0, 64) + "…" : s.ly)}</div>` : ""}
           <div class="inline-audio">
             <div class="inline-audio-lbl">載入音訊中…</div>
             <audio controls></audio>

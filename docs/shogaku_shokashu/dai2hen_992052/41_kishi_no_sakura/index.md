@@ -4,7 +4,7 @@ song_title: "岸の櫻"
 song_id: "shogaku_shokashu_dai2hen_992052_41_kishi_no_sakura"
 collection: "shogaku_shokashu"
 volume: "dai2hen_992052"
-description: "〈岸の櫻〉收錄於日治時期臺灣《小學唱歌集》（文部省音樂取調掛）（第二編（NDL PID 992052，明治16年／1883）），調號拍號：G 3/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：きしのさくらの はなさくさかりは みづのそこにも しらくもかれり…"
+description: "〈岸の櫻〉收錄於日治時期臺灣《小學唱歌集》（文部省音樂取調掛）（第二編（NDL PID 992052，明治16年／1883）），調號拍號：G 3/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：きしのさくらの はなさくさかりは みづのそこにも しらくもかれり…"
 keywords: "岸の櫻, 小學唱歌集》（文部省音樂取調掛）, 第二編（1883）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD"
 schema_type: "MusicComposition"
 is_part_of: "《小學唱歌集》（文部省音樂取調掛） 第二編（NDL PID 992052，明治16年／1883）"
@@ -20,6 +20,9 @@ audio:
   - id: "kishi_no_sakura"
     label: "鋼琴伴奏版"
     file: "kishi_no_sakura.mp3"
+  - id: "kishi_no_sakura_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "kishi_no_sakura_neutrino.mp3"
 tmd_source:
   - "kishi_no_sakura.tmd"
   - "kishi_no_sakura_piano.tmd"
@@ -30,6 +33,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="kishi_no_sakura.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="kishi_no_sakura_neutrino.mp3"></audio>
 
 - 文部省音樂取調掛《小學唱歌集 第二編》（明治十六年三月，NDL PID 992052）
 - 第四十一 岸の櫻（掃描 P012.jpg）

@@ -4,7 +4,7 @@ song_title: "五常の歌"
 song_id: "shogaku_shokashu_shohen_992051_32_gojo_no_uta"
 collection: "shogaku_shokashu"
 volume: "shohen_992051"
-description: "〈五常の歌〉收錄於日治時期臺灣《小學唱歌集》（文部省音樂取調掛）（初編（NDL PID 992051，明治14年／1881）），調號拍號：D 4/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：野邊（のべ）のくさきも。雨露（あめつゆ）の。 めぐみにそだつ。さまみれば。…"
+description: "〈五常の歌〉收錄於日治時期臺灣《小學唱歌集》（文部省音樂取調掛）（初編（NDL PID 992051，明治14年／1881）），調號拍號：D 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：野邊（のべ）のくさきも。雨露（あめつゆ）の。 めぐみにそだつ。さまみれば。…"
 keywords: "五常の歌, 小學唱歌集》（文部省音樂取調掛）, 初編（1881）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD"
 schema_type: "MusicComposition"
 is_part_of: "《小學唱歌集》（文部省音樂取調掛） 初編（NDL PID 992051，明治14年／1881）"
@@ -20,6 +20,9 @@ audio:
   - id: "gojo_no_uta"
     label: "鋼琴伴奏版"
     file: "gojo_no_uta.mp3"
+  - id: "gojo_no_uta_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "gojo_no_uta_neutrino.mp3"
 tmd_source:
   - "gojo_no_uta.tmd"
   - "gojo_no_uta_piano.tmd"
@@ -30,6 +33,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="gojo_no_uta.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="gojo_no_uta_neutrino.mp3"></audio>
 
 - 文部省音樂取調掛《小學唱歌集 初編》（明治十四年十一月，NDL PID 992051）
 

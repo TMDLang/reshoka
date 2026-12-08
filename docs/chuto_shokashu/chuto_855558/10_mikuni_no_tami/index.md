@@ -4,7 +4,7 @@ song_title: "御國の民"
 song_id: "chuto_shokashu_chuto_855558_10_mikuni_no_tami"
 collection: "chuto_shokashu"
 volume: "chuto_855558"
-description: "〈御國の民〉收錄於日治時期臺灣《中等唱歌集》（東京音樂學校編）（全一冊（NDL PID 855558，明治22年／1889）），調號拍號：B, 4/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：御國の民よ、わがはらからよ、國の爲つくせ、君のためつくせ、 家のため身のためにつくせ。矢玉ふるなかをおそれずすゝめ、…"
+description: "〈御國の民〉收錄於日治時期臺灣《中等唱歌集》（東京音樂學校編）（全一冊（NDL PID 855558，明治22年／1889）），調號拍號：B, 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：御國の民よ、わがはらからよ、國の爲つくせ、君のためつくせ、 家のため身のためにつくせ。矢玉ふるなかをおそれずすゝめ、…"
 keywords: "御國の民, 中等唱歌集》（東京音樂學校編）, 全一冊（1889）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD"
 schema_type: "MusicComposition"
 is_part_of: "《中等唱歌集》（東京音樂學校編） 全一冊（NDL PID 855558，明治22年／1889）"
@@ -21,6 +21,9 @@ audio:
   - id: "mikuni_no_tami"
     label: "鋼琴伴奏版"
     file: "mikuni_no_tami.mp3"
+  - id: "mikuni_no_tami_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "mikuni_no_tami_neutrino.mp3"
 tmd_source:
   - "mikuni_no_tami.tmd"
   - "mikuni_no_tami_piano.tmd"
@@ -31,6 +34,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="mikuni_no_tami.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="mikuni_no_tami_neutrino.mp3"></audio>
 
 - 東京音樂學校編《中等唱歌集》（明治二十二年十二月二十二日，NDL PID 855558）
 - 第十〈御國の民〉（掃描 P013.jpg–P014.jpg，混聲三部合唱・主旋律）

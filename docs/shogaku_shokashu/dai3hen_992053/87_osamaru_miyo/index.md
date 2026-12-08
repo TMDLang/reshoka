@@ -4,7 +4,7 @@ song_title: "治る御代"
 song_id: "shogaku_shokashu_dai3hen_992053_87_osamaru_miyo"
 collection: "shogaku_shokashu"
 volume: "dai3hen_992053"
-description: "〈治る御代〉收錄於日治時期臺灣《小學唱歌集》（文部省音樂取調掛）（第三編（NDL PID 992053，明治17年／1884）），調號拍號：D 3/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：治る御代の春のそら。たゞよふ雲も。 はるかに晴るゝそらのその雲。…"
+description: "〈治る御代〉收錄於日治時期臺灣《小學唱歌集》（文部省音樂取調掛）（第三編（NDL PID 992053，明治17年／1884）），調號拍號：D 3/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：治る御代の春のそら。たゞよふ雲も。 はるかに晴るゝそらのその雲。…"
 keywords: "治る御代, 小學唱歌集》（文部省音樂取調掛）, 第三編（1884）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD"
 schema_type: "MusicComposition"
 is_part_of: "《小學唱歌集》（文部省音樂取調掛） 第三編（NDL PID 992053，明治17年／1884）"
@@ -20,6 +20,9 @@ audio:
   - id: "osamaru_miyo"
     label: "鋼琴伴奏版"
     file: "osamaru_miyo.mp3"
+  - id: "osamaru_miyo_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "osamaru_miyo_neutrino.mp3"
 tmd_source:
   - "osamaru_miyo.tmd"
   - "osamaru_miyo_piano.tmd"
@@ -30,6 +33,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="osamaru_miyo.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="osamaru_miyo_neutrino.mp3"></audio>
 
 - 文部省音樂取調掛《小學唱歌集 第三編》（明治十七年三月，NDL PID 992053）
 - 第八十七 治る御代（三部合唱，掃描 P046.jpg）

@@ -4,7 +4,7 @@ song_title: "矢玉ハ霰"
 song_id: "chuto_shokashu_chuto_855558_06_yadama_wa_arare"
 collection: "chuto_shokashu"
 volume: "chuto_855558"
-description: "〈矢玉ハ霰〉收錄於日治時期臺灣《中等唱歌集》（東京音樂學校編）（全一冊（NDL PID 855558，明治22年／1889）），調號拍號：G 4/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：矢玉ハあられとふるなかを、すゝめよますらを、おくるなよ。 たとひいのちはすつとても、御國の民のをゝしさを、みせよ、しめせ…"
+description: "〈矢玉ハ霰〉收錄於日治時期臺灣《中等唱歌集》（東京音樂學校編）（全一冊（NDL PID 855558，明治22年／1889）），調號拍號：G 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：矢玉ハあられとふるなかを、すゝめよますらを、おくるなよ。 たとひいのちはすつとても、御國の民のをゝしさを、みせよ、しめせ…"
 keywords: "矢玉ハ霰, 中等唱歌集》（東京音樂學校編）, 全一冊（1889）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD"
 schema_type: "MusicComposition"
 is_part_of: "《中等唱歌集》（東京音樂學校編） 全一冊（NDL PID 855558，明治22年／1889）"
@@ -19,6 +19,9 @@ audio:
   - id: "yadama_wa_arare"
     label: "鋼琴伴奏版"
     file: "yadama_wa_arare.mp3"
+  - id: "yadama_wa_arare_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "yadama_wa_arare_neutrino.mp3"
 tmd_source:
   - "yadama_wa_arare.tmd"
   - "yadama_wa_arare_piano.tmd"
@@ -29,6 +32,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="yadama_wa_arare.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="yadama_wa_arare_neutrino.mp3"></audio>
 
 - 東京音樂學校編《中等唱歌集》（明治二十二年十二月二十二日，NDL PID 855558）
 

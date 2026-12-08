@@ -4,7 +4,7 @@ song_title: "四の時"
 song_id: "shogaku_shokashu_dai3hen_992053_85_yotsu_no_toki"
 collection: "shogaku_shokashu"
 volume: "dai3hen_992053"
-description: "〈四の時〉收錄於日治時期臺灣《小學唱歌集》（文部省音樂取調掛）（第三編（NDL PID 992053，明治17年／1884）），調號拍號：D 2/2。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：よつのとき。ながめぞつきぬ。 春は花。おりなす錦。…"
+description: "〈四の時〉收錄於日治時期臺灣《小學唱歌集》（文部省音樂取調掛）（第三編（NDL PID 992053，明治17年／1884）），調號拍號：D 2/2。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：よつのとき。ながめぞつきぬ。 春は花。おりなす錦。…"
 keywords: "四の時, 小學唱歌集》（文部省音樂取調掛）, 第三編（1884）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD"
 schema_type: "MusicComposition"
 is_part_of: "《小學唱歌集》（文部省音樂取調掛） 第三編（NDL PID 992053，明治17年／1884）"
@@ -21,6 +21,9 @@ audio:
   - id: "yotsu_no_toki"
     label: "鋼琴伴奏版"
     file: "yotsu_no_toki.mp3"
+  - id: "yotsu_no_toki_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "yotsu_no_toki_neutrino.mp3"
 tmd_source:
   - "yotsu_no_toki.tmd"
   - "yotsu_no_toki_piano.tmd"
@@ -31,6 +34,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="yotsu_no_toki.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="yotsu_no_toki_neutrino.mp3"></audio>
 
 - 文部省音樂取調掛《小學唱歌集 第三編》（明治十七年三月，NDL PID 992053）
 - 第八十五 四の時（三部合唱，掃描 P043.jpg, P044.jpg）

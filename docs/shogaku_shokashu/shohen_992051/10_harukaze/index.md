@@ -4,7 +4,7 @@ song_title: "春風"
 song_id: "shogaku_shokashu_shohen_992051_10_harukaze"
 collection: "shogaku_shokashu"
 volume: "shohen_992051"
-description: "〈春風〉收錄於日治時期臺灣《小學唱歌集》（文部省音樂取調掛）（初編（NDL PID 992051，明治14年／1881）），調號拍號：C 2/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：一、春風そよふく。やよひのあした。あき風みにしむ。はづきのゆふべ。 二、弥生（やよひ）は。野山のはなさくさかり。はつきは…"
+description: "〈春風〉收錄於日治時期臺灣《小學唱歌集》（文部省音樂取調掛）（初編（NDL PID 992051，明治14年／1881）），調號拍號：C 2/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：一、春風そよふく。やよひのあした。あき風みにしむ。はづきのゆふべ。 二、弥生（やよひ）は。野山のはなさくさかり。はつきは…"
 keywords: "春風, 小學唱歌集》（文部省音樂取調掛）, 初編（1881）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD"
 schema_type: "MusicComposition"
 is_part_of: "《小學唱歌集》（文部省音樂取調掛） 初編（NDL PID 992051，明治14年／1881）"
@@ -19,6 +19,9 @@ audio:
   - id: "harukaze"
     label: "鋼琴伴奏版"
     file: "harukaze.mp3"
+  - id: "harukaze_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "harukaze_neutrino.mp3"
 tmd_source:
   - "harukaze.tmd"
   - "harukaze_piano.tmd"
@@ -29,6 +32,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="harukaze.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="harukaze_neutrino.mp3"></audio>
 
 - 文部省音樂取調掛《小學唱歌集 初編》（明治十四年十一月，NDL PID 992051）
 

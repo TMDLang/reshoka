@@ -32,18 +32,18 @@ image: "0_book_info/P113.jpg"
 | P139 | [**渡りやんせ**](p139_watariyanse/index.md) | 詞：野口雨情 / 曲：中山晋平 | `?=E,` `<2/4>` `!=84` | P139.jpg, P140.jpg |
 | P142 | [**圓い小山（顔あそび）**](p142_marui_koyama/index.md) | 詞：北原白秋 / 曲：中山晋平 | `?=F` `<2/4>` `!=84` | P142.jpg |
 | P143 | [**機織（手毬唄）**](p143_hataori/index.md) | 詞：野口雨情 / 曲：中山晋平 | `?=F` `<2/4>` `!=84` | P143.jpg |
-| P144 | [**虫なく野辺**](p144_mushi_naku_nobe/index.md) | — | `?=G` `<2/4>` `!=96` | P144.jpg |
-| P145 | [**お人形さん**](p145_oningyosan/index.md) | — | `?=F` `<4/4>` `!=92` | P145.jpg |
+| P144 | [**虫なく野辺**](p144_mushi_naku_nobe/index.md) | 曲：歐美曲（依國立音樂大學《童謡・唱歌索引》確認：https://www.lib.kunitachi.ac.jp/songindex/detail/11039） / 詞：小松耕輔（依國立音樂大學《童謡・唱歌索引》確認：https://www.lib.kunitachi.ac.jp/songindex/detail/11039） | `?=G` `<2/4>` `!=96` | P144.jpg |
+| P145 | [**お人形さん**](p145_oningyosan/index.md) | 曲：町田櫻園（依國立音樂大學《童謡・唱歌索引》確認：https://www.lib.kunitachi.ac.jp/songindex/detail/1975） / 詞：町田櫻園（依國立音樂大學《童謡・唱歌索引》確認：https://www.lib.kunitachi.ac.jp/songindex/detail/1975） | `?=F` `<4/4>` `!=92` | P145.jpg |
 | P146 | [**汽車と汽船**](p146_kisha_to_kisen/index.md) | — | `?=D` `<2/4>` `!=96` | P146.jpg |
 | P147 | [**お月さん**](p147_otsukisan/index.md) | — | `?=A,` `<4/4>` `!=96` | P147.jpg |
-| P148 | [**秋の風**](p148_aki_no_kaze/index.md) | — | `?=D` `<2/4>` `!=92` | P148.jpg |
-| P149 | [**みそらの鏡**](p149_misora_no_kagami/index.md) | — | `?=D,` `<4/4>` `!=108` | P149.jpg |
+| P148 | [**秋の風**](p148_aki_no_kaze/index.md) | 曲：俄國民謠（依國立音樂大學《童謡・唱歌索引》確認：https://www.lib.kunitachi.ac.jp/songindex/detail/274） / 詞：吉丸一昌（依國立音樂大學《童謡・唱歌索引》確認：https://www.lib.kunitachi.ac.jp/songindex/detail/274） | `?=D` `<2/4>` `!=92` | P148.jpg |
+| P149 | [**みそらの鏡**](p149_misora_no_kagami/index.md) | 曲：弘田龍太郎（依國立音樂大學《童謡・唱歌索引》確認：https://www.lib.kunitachi.ac.jp/songindex/detail/10828） / 詞：清水かつら（依國立音樂大學《童謡・唱歌索引》確認：https://www.lib.kunitachi.ac.jp/songindex/detail/10828） | `?=D,` `<4/4>` `!=108` | P149.jpg |
 | P150 | [**雲雀の歌**](p150_hibari_no_uta/index.md) | — | `?=A` `<4/4>` `!=100` | P150.jpg |
-| P151 | [**停車場の鈴**](p151_teishaba_no_suzu/index.md) | — | `?=G` `<4/4>` `!=118` | P151.jpg |
+| P151 | [**停車場の鈴**](p151_teishaba_no_suzu/index.md) | 作曲：J. Morris（大正10年《新作唱歌 第10輯》） / 作詞：吉丸一昌（大正10年《新作唱歌 第10輯》） | `?=G` `<4/4>` `!=118` | P151.jpg |
 | P152 | [**十五夜お月さん**](p152_jugoya_otsukisan/index.md) | 詞：野口雨情 / 曲：本居長世 | `?=C` `<4/4>` `!=88` | P152.jpg |
 | P153 | [**七里が濱（女子大學校歌）**](p153_shichirigahama/index.md) | 詞：三角錫子 / 曲：J. P. Webster（日本化旋律） | `?=C` `<4/4>` `!=92` | P153.jpg |
 | P154 | [**旅愁**](p154_ryoshu/index.md) | 詞：犬童球渓 / 曲：J. P. Ordway | `?=E,` `<6/8>` `!=72` | P154.jpg |
-| P155 | [**月**](p155_tsuki/index.md) | — | `?=C` `<2/2>` `!=128` | P155.jpg |
+| P155 | [**月**](p155_tsuki/index.md) | 曲：梁田貞（依國立音樂大學《童謡・唱歌索引》確認：https://www.lib.kunitachi.ac.jp/songindex/detail/6873） / 詞：田中末廣（依國立音樂大學《童謡・唱歌索引》確認：https://www.lib.kunitachi.ac.jp/songindex/detail/6873） | `?=C` `<2/2>` `!=128` | P155.jpg |
 | P156 | [**胡蝶**](p156_kocho/index.md) | — | `?=G` `<6/8>` `!=60` | P156.jpg |
 | P157 | [**羽衣**](p157_hagoromo/index.md) | — | `?=E,` `<4/4>` `!=88` | P157.jpg |
 | P158 | [**四季の散歩**](p158_shiki_no_sanpo/index.md) | — | `?=G` `<4/4>` `!=126` | P158.jpg |

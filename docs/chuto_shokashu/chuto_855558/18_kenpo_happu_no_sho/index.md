@@ -4,7 +4,7 @@ song_title: "憲法發布の頌"
 song_id: "chuto_shokashu_chuto_855558_18_kenpo_happu_no_sho"
 collection: "chuto_shokashu"
 volume: "chuto_855558"
-description: "〈憲法發布の頌〉收錄於日治時期臺灣《中等唱歌集》（東京音樂學校編）（全一冊（NDL PID 855558，明治22年／1889）），調號拍號：A 4/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：（第一段） 大和の御民よ、我國民よ、いはへやいはへや、この大御代を、…"
+description: "〈憲法發布の頌〉收錄於日治時期臺灣《中等唱歌集》（東京音樂學校編）（全一冊（NDL PID 855558，明治22年／1889）），調號拍號：A 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：（第一段） 大和の御民よ、我國民よ、いはへやいはへや、この大御代を、…"
 keywords: "憲法發布の頌, 中等唱歌集》（東京音樂學校編）, 全一冊（1889）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD"
 schema_type: "MusicComposition"
 is_part_of: "《中等唱歌集》（東京音樂學校編） 全一冊（NDL PID 855558，明治22年／1889）"
@@ -22,6 +22,9 @@ audio:
   - id: "kenpo_happu_no_sho"
     label: "鋼琴伴奏版"
     file: "kenpo_happu_no_sho.mp3"
+  - id: "kenpo_happu_no_sho_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "kenpo_happu_no_sho_neutrino.mp3"
 tmd_source:
   - "kenpo_happu_no_sho.tmd"
   - "kenpo_happu_no_sho_piano.tmd"
@@ -32,6 +35,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="kenpo_happu_no_sho.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="kenpo_happu_no_sho_neutrino.mp3"></audio>
 
 - 東京音樂學校編《中等唱歌集》（明治二十二年十二月二十二日，NDL PID 855558）
 - 第十八〈憲法發布の頌〉（掃描 P028.jpg 右頁～P026.jpg 右頁，歌詞 P028.jpg 左頁）

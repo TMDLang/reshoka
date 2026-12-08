@@ -4,7 +4,7 @@ song_title: "あふげば尊し"
 song_id: "shogaku_shokashu_dai3hen_992053_53_aogeba_toutoshi"
 collection: "shogaku_shokashu"
 volume: "dai3hen_992053"
-description: "〈あふげば尊し〉收錄於日治時期臺灣《小學唱歌集》（文部省音樂取調掛）（第三編（NDL PID 992053，明治17年／1884）），調號拍號：E 6/8。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：あふげばたふとし。わが師の恩。 をしへの庭にも。はやいくとせ。…"
+description: "〈あふげば尊し〉收錄於日治時期臺灣《小學唱歌集》（文部省音樂取調掛）（第三編（NDL PID 992053，明治17年／1884）），調號拍號：E 6/8。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：あふげばたふとし。わが師の恩。 をしへの庭にも。はやいくとせ。…"
 keywords: "あふげば尊し, 小學唱歌集》（文部省音樂取調掛）, 第三編（1884）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD"
 schema_type: "MusicComposition"
 is_part_of: "《小學唱歌集》（文部省音樂取調掛） 第三編（NDL PID 992053，明治17年／1884）"
@@ -20,6 +20,9 @@ audio:
   - id: "aogeba_toutoshi"
     label: "鋼琴伴奏版"
     file: "aogeba_toutoshi.mp3"
+  - id: "aogeba_toutoshi_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "aogeba_toutoshi_neutrino.mp3"
 tmd_source:
   - "aogeba_toutoshi.tmd"
   - "aogeba_toutoshi_piano.tmd"
@@ -30,6 +33,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="aogeba_toutoshi.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="aogeba_toutoshi_neutrino.mp3"></audio>
 
 - 文部省音樂取調掛《小學唱歌集 第三編》（明治十七年三月，NDL PID 992053）
 - 第五十三〈あふげば尊し〉（掃描 P010.jpg）

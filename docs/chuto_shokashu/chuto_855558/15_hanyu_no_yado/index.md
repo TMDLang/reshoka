@@ -4,7 +4,7 @@ song_title: "埴生の宿"
 song_id: "chuto_shokashu_chuto_855558_15_hanyu_no_yado"
 collection: "chuto_shokashu"
 volume: "chuto_855558"
-description: "〈埴生の宿〉收錄於日治時期臺灣《中等唱歌集》（東京音樂學校編）（全一冊（NDL PID 855558，明治22年／1889）），調號拍號：E, 4/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：埴生の宿も、わが宿、玉のよそひうらやまじ。 のどかなりや、春のそら、花はあるじ、鳥は友。…"
+description: "〈埴生の宿〉收錄於日治時期臺灣《中等唱歌集》（東京音樂學校編）（全一冊（NDL PID 855558，明治22年／1889）），調號拍號：E, 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：埴生の宿も、わが宿、玉のよそひうらやまじ。 のどかなりや、春のそら、花はあるじ、鳥は友。…"
 keywords: "埴生の宿, 中等唱歌集》（東京音樂學校編）, 全一冊（1889）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD"
 schema_type: "MusicComposition"
 is_part_of: "《中等唱歌集》（東京音樂學校編） 全一冊（NDL PID 855558，明治22年／1889）"
@@ -21,6 +21,9 @@ audio:
   - id: "hanyu_no_yado"
     label: "鋼琴伴奏版"
     file: "hanyu_no_yado.mp3"
+  - id: "hanyu_no_yado_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "hanyu_no_yado_neutrino.mp3"
 tmd_source:
   - "hanyu_no_yado.tmd"
   - "hanyu_no_yado_piano.tmd"
@@ -31,6 +34,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="hanyu_no_yado.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="hanyu_no_yado_neutrino.mp3"></audio>
 
 - 東京音樂學校編《中等唱歌集》（明治二十二年十二月二十二日，NDL PID 855558）
 - 第十五〈埴生の宿〉（原曲：H. R. Bishop〈Home! Sweet Home!〉，混聲四部合唱主旋律，P021–P022）

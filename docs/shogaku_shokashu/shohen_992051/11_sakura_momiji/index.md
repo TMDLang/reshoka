@@ -4,7 +4,7 @@ song_title: "櫻紅葉"
 song_id: "shogaku_shokashu_shohen_992051_11_sakura_momiji"
 collection: "shogaku_shokashu"
 volume: "shohen_992051"
-description: "〈櫻紅葉〉收錄於日治時期臺灣《小學唱歌集》（文部省音樂取調掛）（初編（NDL PID 992051，明治14年／1881）），調號拍號：C 4/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：一、春みに。ゆきませ。吉野（よしの）の櫻。あきみて。つげませ。龍田（たつた）のもみぢ。 二、よし野は。さくらの。花さくみ…"
+description: "〈櫻紅葉〉收錄於日治時期臺灣《小學唱歌集》（文部省音樂取調掛）（初編（NDL PID 992051，明治14年／1881）），調號拍號：C 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：一、春みに。ゆきませ。吉野（よしの）の櫻。あきみて。つげませ。龍田（たつた）のもみぢ。 二、よし野は。さくらの。花さくみ…"
 keywords: "櫻紅葉, 小學唱歌集》（文部省音樂取調掛）, 初編（1881）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD"
 schema_type: "MusicComposition"
 is_part_of: "《小學唱歌集》（文部省音樂取調掛） 初編（NDL PID 992051，明治14年／1881）"
@@ -19,6 +19,9 @@ audio:
   - id: "sakura_momiji"
     label: "鋼琴伴奏版"
     file: "sakura_momiji.mp3"
+  - id: "sakura_momiji_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "sakura_momiji_neutrino.mp3"
 tmd_source:
   - "sakura_momiji.tmd"
   - "sakura_momiji_piano.tmd"
@@ -29,6 +32,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="sakura_momiji.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="sakura_momiji_neutrino.mp3"></audio>
 
 - 文部省音樂取調掛《小學唱歌集 初編》（明治十四年十一月，NDL PID 992051）
 
