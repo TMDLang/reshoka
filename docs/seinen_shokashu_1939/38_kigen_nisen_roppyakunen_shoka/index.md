@@ -4,7 +4,7 @@ song_title: "紀元二千六百年頌歌"
 song_id: "seinen_shokashu_1939_seinen_shokashu_1939_38_kigen_nisen_roppyakunen_shoka"
 collection: "seinen_shokashu_1939"
 volume: "seinen_shokashu_1939"
-description: "〈紀元二千六百年頌歌〉收錄於日治時期臺灣《臺中州下青年團用 青年唱歌集》（臺中州教化聯合會發行・昭和十四年版（國臺圖 0728 117））（詞：東京音樂學校、曲：東京音樂學校），調號拍號：C 4/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：一、遠すめろぎの　かしこくも はじめたまひし　おほ大和…"
+description: "〈紀元二千六百年頌歌〉收錄於日治時期臺灣《臺中州下青年團用 青年唱歌集》（臺中州教化聯合會發行・昭和十四年版（國臺圖 0728 117））（詞：東京音樂學校、曲：東京音樂學校），調號拍號：C 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：一、遠すめろぎの　かしこくも はじめたまひし　おほ大和…"
 keywords: "紀元二千六百年頌歌, 臺中州下青年團用 青年唱歌集, 昭和十四年（全一冊）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 東京音樂學校"
 schema_type: "MusicComposition"
 is_part_of: "《臺中州下青年團用 青年唱歌集》 臺中州教化聯合會發行・昭和十四年版（國臺圖 0728 117）"
@@ -22,6 +22,9 @@ audio:
   - id: "kigen_nisen_roppyakunen_shoka"
     label: "鋼琴伴奏版"
     file: "kigen_nisen_roppyakunen_shoka.mp3"
+  - id: "kigen_nisen_roppyakunen_shoka_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "kigen_nisen_roppyakunen_shoka_neutrino.mp3"
 tmd_source:
   - "kigen_nisen_roppyakunen_shoka.tmd"
   - "kigen_nisen_roppyakunen_shoka_piano.tmd"
@@ -32,6 +35,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="kigen_nisen_roppyakunen_shoka.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="kigen_nisen_roppyakunen_shoka_neutrino.mp3"></audio>
 
 - 詞：東京音樂學校
 - 曲：東京音樂學校

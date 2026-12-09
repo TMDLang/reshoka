@@ -4,7 +4,7 @@ song_title: "我が國兵士"
 song_id: "seinen_shokashu_1939_seinen_shokashu_1939_54_wagakuni_heishi"
 collection: "seinen_shokashu_1939"
 volume: "seinen_shokashu_1939"
-description: "〈我が國兵士〉收錄於日治時期臺灣《臺中州下青年團用 青年唱歌集》（臺中州教化聯合會發行・昭和十四年版（國臺圖 0728 117））（詞：旗野十一郎、曲：ランゲ（獨）），調號拍號：B, 2/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：我が國兵士の 勇氣を見よや／＼…"
+description: "〈我が國兵士〉收錄於日治時期臺灣《臺中州下青年團用 青年唱歌集》（臺中州教化聯合會發行・昭和十四年版（國臺圖 0728 117））（詞：旗野十一郎、曲：ランゲ（獨）），調號拍號：B, 2/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：我が國兵士の 勇氣を見よや／＼…"
 keywords: "我が國兵士, 臺中州下青年團用 青年唱歌集, 昭和十四年（全一冊）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 旗野十一郎, ランゲ（獨）"
 schema_type: "MusicComposition"
 is_part_of: "《臺中州下青年團用 青年唱歌集》 臺中州教化聯合會發行・昭和十四年版（國臺圖 0728 117）"
@@ -22,6 +22,9 @@ audio:
   - id: "wagakuni_heishi"
     label: "鋼琴伴奏版"
     file: "wagakuni_heishi.mp3"
+  - id: "wagakuni_heishi_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "wagakuni_heishi_neutrino.mp3"
 tmd_source:
   - "wagakuni_heishi.tmd"
   - "wagakuni_heishi_piano.tmd"
@@ -32,6 +35,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="wagakuni_heishi.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="wagakuni_heishi_neutrino.mp3"></audio>
 
 - 詞：旗野十一郎
 - 曲：ランゲ（獨）

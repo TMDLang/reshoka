@@ -6,7 +6,7 @@ og_type: website
 image: img/index.png
 ---
 
-# Re:shōka — 日治時期唱歌教材數位重建資料集
+# Re:shōka — 日治時期唱歌教材數位重建
 
 
 <div class="action-title">
@@ -14,11 +14,11 @@ image: img/index.png
 <strong>Re:shōka 是：</strong>
   </div>
   <ul>
-  <li>一套可以用於重新創作的無版權音樂素材庫</li>
+  <li>一套可用於重新創作的公有領域歷史音樂素材庫</li>
   <li>一段聆聽阿公阿媽兒時經歷的聲音歷史</li>
   <li>一份日治時期音樂教育史研究材料</li>
   <li>一組對 AI 友善的結構化資料集</li>
-  <li>一項讓這塊土地上被遺忘的聲音，重返 AI 時代的數位人文工程</li>
+  <li>一項讓這塊土地上被遺忘的聲音，可以被聆聽、演奏、改編、搜尋、計算、比較，重返 AI 時代的數位人文工程</li>
   </ul>
 </div>
 
@@ -56,18 +56,11 @@ image: img/index.png
 
 ### AI Cover／翻唱
 
-Re:shōka 在每首歌曲上，都有已經轉成 MP3 的伴奏音訊，有些也已經加上合成人聲。許多音樂 AI 服務可以根據音訊產生指定風格的結果（audio-to-audio），您可以使用這邊提供的音檔，讓 AI 翻唱成屬於您心中風格的臺灣歷史旋律。參考 [Re:shōka 的 YouTube 歌單](https://www.youtube.com/watch?v=gR--jRtPbJY&list=PLFV7KDXbiWXs)。
-
-如果您想發展 AI 音樂，何不試試看，用這些曾經出現在這塊土地上，由音樂家寫出的旋律，當作素材呢？
+Re:shōka 在每首歌曲上，都有已經轉成 MP3 的伴奏音訊，有些也已經加上合成人聲。許多音樂 AI 服務可以根據音訊產生指定風格的結果（audio-to-audio），您可以使用這邊提供的音檔，讓 AI 翻唱成屬於您心中風格的臺灣歷史旋律，。換成新的歌詞、改編…。參考 [Re:shōka 的 YouTube 歌單](https://www.youtube.com/watch?v=gR--jRtPbJY&list=PLFV7KDXbiWXs)。
 
 !!! note
 
     Re:shōka 提供的歌詞中包含大量戰前的歷史假名遣，在 cover／翻唱時，可能會發音錯誤，建議 cover 前先用 AI 或各種工具校正成 AI 或是人聲樂器可以演唱的現代假名。
-
-!!! note
-
-    Suno 有禁止重複上傳其他人傳過的音檔的限制。如果您發現 Suno 回報已經有人上傳過，您可以用 Audacity 或其他音訊編輯工具稍微修改音檔（像是升降半音）後再上傳。
-
 
 當然，您也可以透過收聽這些音檔，認識這塊土地的聲音。
 
@@ -99,7 +92,7 @@ Re:shōka 的 git repo 中存放了容易解析的純文字樂譜，您可以在
 
 ### 與 AI 協作
 
-Re:shōka 當中都是純文字樂譜，AI 完全有解讀樂譜的能力。您可以在 Claude Code、Antigravity、Codex 等 AI 工具中，將專案目錄指向 Re:shōka 的 git repo，讓 AI 直接讀取樂譜資料。AI 便可以在對話中，告訴您某種歌曲的樂理／音樂學分析，或是關於某份教材的特定問題。
+Re:shōka 當中都是純文字樂譜，AI 可以直接讀取 TMD 純文字樂譜，並搭配專案工具進行音樂分析與改編。您可以在 Claude Code、Antigravity、Codex 等 AI 工具中，將專案目錄指向 Re:shōka 的 git repo，讓 AI 直接讀取樂譜資料。AI 便可以在對話中，告訴您某種歌曲的樂理／音樂學分析，或是關於某份教材的特定問題。
 
 就像很多人用 Obsidian 管理筆記，當成 AI 的延伸大腦，Re:shōka 就是一份關於日治時期臺灣唱歌的延伸大腦。
 

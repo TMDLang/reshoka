@@ -4,7 +4,7 @@ song_title: "日本陸軍"
 song_id: "seinen_shokashu_1939_seinen_shokashu_1939_09_nihon_rikugun"
 collection: "seinen_shokashu_1939"
 volume: "seinen_shokashu_1939"
-description: "〈日本陸軍〉收錄於日治時期臺灣《臺中州下青年團用 青年唱歌集》（臺中州教化聯合會發行・昭和十四年版（國臺圖 0728 117））（詞：大和田建樹歌），調號拍號：G 4/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：一、（出陣） 天に代りて不義を討つ…"
+description: "〈日本陸軍〉收錄於日治時期臺灣《臺中州下青年團用 青年唱歌集》（臺中州教化聯合會發行・昭和十四年版（國臺圖 0728 117））（詞：大和田建樹歌），調號拍號：G 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：一、（出陣） 天に代りて不義を討つ…"
 keywords: "日本陸軍, 臺中州下青年團用 青年唱歌集, 昭和十四年（全一冊）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 大和田建樹歌"
 schema_type: "MusicComposition"
 is_part_of: "《臺中州下青年團用 青年唱歌集》 臺中州教化聯合會發行・昭和十四年版（國臺圖 0728 117）"
@@ -21,6 +21,9 @@ audio:
   - id: "nihon_rikugun"
     label: "鋼琴伴奏版"
     file: "nihon_rikugun.mp3"
+  - id: "nihon_rikugun_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "nihon_rikugun_neutrino.mp3"
 tmd_source:
   - "nihon_rikugun.tmd"
   - "nihon_rikugun_piano.tmd"
@@ -31,6 +34,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="nihon_rikugun.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="nihon_rikugun_neutrino.mp3"></audio>
 
 - 詞：大和田建樹歌
 - 臺中州教化聯合會《臺中州下青年團用 青年唱歌集》（昭和十四年，索書號 jpli2011-bk-sxt_0728_117_1939）

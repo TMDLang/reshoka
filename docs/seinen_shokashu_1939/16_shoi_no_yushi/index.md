@@ -4,7 +4,7 @@ song_title: "傷痍の勇士"
 song_id: "seinen_shokashu_1939_seinen_shokashu_1939_16_shoi_no_yushi"
 collection: "seinen_shokashu_1939"
 volume: "seinen_shokashu_1939"
-description: "〈傷痍の勇士〉收錄於日治時期臺灣《臺中州下青年團用 青年唱歌集》（臺中州教化聯合會發行・昭和十四年版（國臺圖 0728 117））（lyricist: 土岐善麿、composer: 堀内敬三），調號拍號：C 2/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：雄たけび鋭く　血潮あびて 正義のいくさに　たてし勳…"
+description: "〈傷痍の勇士〉收錄於日治時期臺灣《臺中州下青年團用 青年唱歌集》（臺中州教化聯合會發行・昭和十四年版（國臺圖 0728 117））（lyricist: 土岐善麿、composer: 堀内敬三），調號拍號：C 2/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：雄たけび鋭く　血潮あびて 正義のいくさに　たてし勳…"
 keywords: "傷痍の勇士, 臺中州下青年團用 青年唱歌集, 昭和十四年（全一冊）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, lyricist: 土岐善麿, composer: 堀内敬三"
 schema_type: "MusicComposition"
 is_part_of: "《臺中州下青年團用 青年唱歌集》 臺中州教化聯合會發行・昭和十四年版（國臺圖 0728 117）"
@@ -22,6 +22,9 @@ audio:
   - id: "shoi_no_yushi"
     label: "鋼琴伴奏版"
     file: "shoi_no_yushi.mp3"
+  - id: "shoi_no_yushi_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "shoi_no_yushi_neutrino.mp3"
 tmd_source:
   - "shoi_no_yushi.tmd"
   - "shoi_no_yushi_piano.tmd"
@@ -32,6 +35,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="shoi_no_yushi.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="shoi_no_yushi_neutrino.mp3"></audio>
 
 - lyricist: 土岐善麿
 - composer: 堀内敬三

@@ -4,7 +4,7 @@ song_title: "婦人愛國の歌"
 song_id: "seinen_shokashu_1939_seinen_shokashu_1939_52_fujin_aikoku_no_uta"
 collection: "seinen_shokashu_1939"
 volume: "seinen_shokashu_1939"
-description: "〈婦人愛國の歌〉收錄於日治時期臺灣《臺中州下青年團用 青年唱歌集》（臺中州教化聯合會發行・昭和十四年版（國臺圖 0728 117）），調號拍號：B, 2/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：抱いた坊やの小さい手に 手を持ち添へて出征の…"
+description: "〈婦人愛國の歌〉收錄於日治時期臺灣《臺中州下青年團用 青年唱歌集》（臺中州教化聯合會發行・昭和十四年版（國臺圖 0728 117）），調號拍號：B, 2/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：抱いた坊やの小さい手に 手を持ち添へて出征の…"
 keywords: "婦人愛國の歌, 臺中州下青年團用 青年唱歌集, 昭和十四年（全一冊）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD"
 schema_type: "MusicComposition"
 is_part_of: "《臺中州下青年團用 青年唱歌集》 臺中州教化聯合會發行・昭和十四年版（國臺圖 0728 117）"
@@ -19,6 +19,9 @@ audio:
   - id: "fujin_aikoku_no_uta"
     label: "鋼琴伴奏版"
     file: "fujin_aikoku_no_uta.mp3"
+  - id: "fujin_aikoku_no_uta_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "fujin_aikoku_no_uta_neutrino.mp3"
 tmd_source:
   - "fujin_aikoku_no_uta.tmd"
   - "fujin_aikoku_no_uta_piano.tmd"
@@ -29,6 +32,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="fujin_aikoku_no_uta.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="fujin_aikoku_no_uta_neutrino.mp3"></audio>
 
 - 臺中州教化聯合會《臺中州下青年團用 青年唱歌集》（昭和十四年，索書號 0728 117）
 

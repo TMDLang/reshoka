@@ -4,7 +4,7 @@ song_title: "進軍の曲"
 song_id: "seinen_shokashu_1939_seinen_shokashu_1939_14_shingun_no_kyoku"
 collection: "seinen_shokashu_1939"
 volume: "seinen_shokashu_1939"
-description: "〈進軍の曲〉收錄於日治時期臺灣《臺中州下青年團用 青年唱歌集》（臺中州教化聯合會發行・昭和十四年版（國臺圖 0728 117））（詞：兒玉花外歌、曲：陸軍戸山學校軍樂隊曲），調號拍號：C 2/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：日出づる國のますらをが 今戰ひに出でて行く…"
+description: "〈進軍の曲〉收錄於日治時期臺灣《臺中州下青年團用 青年唱歌集》（臺中州教化聯合會發行・昭和十四年版（國臺圖 0728 117））（詞：兒玉花外歌、曲：陸軍戸山學校軍樂隊曲），調號拍號：C 2/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：日出づる國のますらをが 今戰ひに出でて行く…"
 keywords: "進軍の曲, 臺中州下青年團用 青年唱歌集, 昭和十四年（全一冊）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 兒玉花外歌, 陸軍戸山學校軍樂隊曲"
 schema_type: "MusicComposition"
 is_part_of: "《臺中州下青年團用 青年唱歌集》 臺中州教化聯合會發行・昭和十四年版（國臺圖 0728 117）"
@@ -22,6 +22,9 @@ audio:
   - id: "shingun_no_kyoku"
     label: "鋼琴伴奏版"
     file: "shingun_no_kyoku.mp3"
+  - id: "shingun_no_kyoku_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "shingun_no_kyoku_neutrino.mp3"
 tmd_source:
   - "shingun_no_kyoku.tmd"
   - "shingun_no_kyoku_piano.tmd"
@@ -32,6 +35,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="shingun_no_kyoku.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="shingun_no_kyoku_neutrino.mp3"></audio>
 
 - 詞：兒玉花外歌
 - 曲：陸軍戸山學校軍樂隊曲

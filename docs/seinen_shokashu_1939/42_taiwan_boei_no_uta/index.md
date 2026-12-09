@@ -4,7 +4,7 @@ song_title: "臺灣防衛の歌"
 song_id: "seinen_shokashu_1939_seinen_shokashu_1939_42_taiwan_boei_no_uta"
 collection: "seinen_shokashu_1939"
 volume: "seinen_shokashu_1939"
-description: "〈臺灣防衛の歌〉收錄於日治時期臺灣《臺中州下青年團用 青年唱歌集》（臺中州教化聯合會發行・昭和十四年版（國臺圖 0728 117）），調號拍號：G 2/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：一、南支那海波荒れて 妖雲空を覆ふとさ…"
+description: "〈臺灣防衛の歌〉收錄於日治時期臺灣《臺中州下青年團用 青年唱歌集》（臺中州教化聯合會發行・昭和十四年版（國臺圖 0728 117）），調號拍號：G 2/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：一、南支那海波荒れて 妖雲空を覆ふとさ…"
 keywords: "臺灣防衛の歌, 臺中州下青年團用 青年唱歌集, 昭和十四年（全一冊）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD"
 schema_type: "MusicComposition"
 is_part_of: "《臺中州下青年團用 青年唱歌集》 臺中州教化聯合會發行・昭和十四年版（國臺圖 0728 117）"
@@ -19,6 +19,9 @@ audio:
   - id: "taiwan_boei_no_uta"
     label: "鋼琴伴奏版"
     file: "taiwan_boei_no_uta.mp3"
+  - id: "taiwan_boei_no_uta_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "taiwan_boei_no_uta_neutrino.mp3"
 tmd_source:
   - "taiwan_boei_no_uta.tmd"
   - "taiwan_boei_no_uta_piano.tmd"
@@ -29,6 +32,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="taiwan_boei_no_uta.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="taiwan_boei_no_uta_neutrino.mp3"></audio>
 
 - 臺中州教化聯合會《臺中州下青年團用 青年唱歌集》（昭和十四年，索書號 0728-117）
 

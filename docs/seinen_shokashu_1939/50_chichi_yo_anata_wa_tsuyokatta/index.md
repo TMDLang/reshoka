@@ -4,7 +4,7 @@ song_title: "父よあなたは強かつた"
 song_id: "seinen_shokashu_1939_seinen_shokashu_1939_50_chichi_yo_anata_wa_tsuyokatta"
 collection: "seinen_shokashu_1939"
 volume: "seinen_shokashu_1939"
-description: "〈父よあなたは強かつた〉收錄於日治時期臺灣《臺中州下青年團用 青年唱歌集》（臺中州教化聯合會發行・昭和十四年版（國臺圖 0728 117））（作詞：福田節、作曲：明本京靜），調號拍號：A, 6/8。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：父よあなたは強かつた 兜も焦す炎熱を…"
+description: "〈父よあなたは強かつた〉收錄於日治時期臺灣《臺中州下青年團用 青年唱歌集》（臺中州教化聯合會發行・昭和十四年版（國臺圖 0728 117））（作詞：福田節、作曲：明本京靜），調號拍號：A, 6/8。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：父よあなたは強かつた 兜も焦す炎熱を…"
 keywords: "父よあなたは強かつた, 臺中州下青年團用 青年唱歌集, 昭和十四年（全一冊）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 福田節, 明本京靜"
 schema_type: "MusicComposition"
 is_part_of: "《臺中州下青年團用 青年唱歌集》 臺中州教化聯合會發行・昭和十四年版（國臺圖 0728 117）"
@@ -22,6 +22,9 @@ audio:
   - id: "chichi_yo_anata_wa_tsuyokatta"
     label: "鋼琴伴奏版"
     file: "chichi_yo_anata_wa_tsuyokatta.mp3"
+  - id: "chichi_yo_anata_wa_tsuyokatta_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "chichi_yo_anata_wa_tsuyokatta_neutrino.mp3"
 tmd_source:
   - "chichi_yo_anata_wa_tsuyokatta.tmd"
   - "chichi_yo_anata_wa_tsuyokatta_piano.tmd"
@@ -32,6 +35,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="chichi_yo_anata_wa_tsuyokatta.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="chichi_yo_anata_wa_tsuyokatta_neutrino.mp3"></audio>
 
 - 作詞：福田節
 - 作曲：明本京靜
