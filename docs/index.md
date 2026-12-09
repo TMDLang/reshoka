@@ -133,6 +133,7 @@ Re:shōka 當中都是純文字樂譜，AI 可以直接讀取 TMD 純文字樂�
 - 🧭 [資料來源與各冊導覽](sources.md)
 - ⚙️ [內容產生過程](workflow.md)
 - 🧭 [日治時期臺灣公學校唱歌教材的流動與變化](shoka_genealogy.md)
+- 🎼 [全庫常用樂句主題與作曲家旋律指紋分析](melodic_motifs.md)
 - 🔍 [全站歌曲去重統計](duplicate_songs.md)
 - 🎶 [同曲異詞歌曲（同一旋律、不同歌詞）](same_melody_songs.md)
 - ✍️ [同詞異曲歌曲（同一歌詞、不同旋律）](same_lyrics_songs.md)
