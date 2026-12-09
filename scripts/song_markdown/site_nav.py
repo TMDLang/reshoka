@@ -103,6 +103,7 @@ MKDOCS_CONFIG_HEADER: list[str] = [
     "extra_javascript:",
     "  - https://cdn.jsdelivr.net/npm/abcjs@6.4.4/dist/abcjs-basic-min.js",
     "  - javascripts/abc-render.js",
+    "  - javascripts/site-stats.js",
     "  - javascripts/random-song.js",
     "  - javascripts/smart-search-bar.js",
     "",

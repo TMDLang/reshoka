@@ -8,6 +8,7 @@ image: img/index.png
 
 # Re:shōka — 日治時期唱歌教材數位重建
 
+<div class="home-stats-bar" data-home-stats aria-label="收錄曲目統計"></div>
 
 <div class="action-title">
   <div class="action-card-head">
@@ -28,7 +29,7 @@ image: img/index.png
       <strong>🌌 歌謠星圖（1881–1945）</strong>
       <a class="action-btn action-btn--primary" href="starmap/index.html" target="_blank" rel="noopener">進入星圖 →</a>
     </div>
-    <p>以 35 種書目為星系、8 大曲源為光譜，支援 2D／3D 檢視跨時代存活軌跡與試聽。</p>
+    <p>以 <span data-stat="collections"></span> 種書目為星系、8 大曲源為光譜，支援 2D／3D 檢視跨時代存活軌跡與試聽。</p>
   </div>
 
   <div class="action-card lucky-song" data-lucky-song>
@@ -36,7 +37,7 @@ image: img/index.png
       <strong>🎵 隨機聽見一段歷史</strong>
       <button type="button" class="action-btn" data-lucky-song-button>挑選一首</button>
     </div>
-    <p data-lucky-song-result>從 2,031 首歷史曲目中隨機探索（已排除重複收錄之儀式歌）。</p>
+    <p data-lucky-song-result>從 <span data-stat="luckySongs"></span> 首歷史曲目中隨機探索（已排除重複收錄之儀式歌）。</p>
   </div>
 </div>
 
@@ -50,7 +51,13 @@ image: img/index.png
 
 臺灣許多教材來自日本，因此也蒐集了日本文部省《小學唱歌集》、《尋常小學唱歌》等日本核心教材，以及 1920 年代臺灣基層教師常用的《大正幼年唱歌》等歌本。
 
+### 資料來源
+
 主要典藏來源包括：國立臺灣歷史博物館、國立臺灣圖書館、日本國立國會圖書館等。請參見[資料來源與各冊導覽](sources.md)。
+
+### 歌曲總數與去重後總數
+
+在這些教材之間，原本就有大量歌曲重複，像是幾乎必備的儀式歌〈君が代〉、〈始政紀念日〉、〈天長節〉等，一份新教材也往往沿用不少前一版教材的歌曲。本專案保留這些重複歌曲，甚至，透過調查哪些歌曲重複，可以了解每首歌曲在歷史中的流傳與使用情況。
 
 ## 您可以怎樣使用 Re:shōka？
 

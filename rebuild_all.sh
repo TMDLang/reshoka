@@ -8,6 +8,7 @@ python3 scripts/generate_same_melody_songs.py
 python3 scripts/generate_same_lyrics_songs.py
 python3 scripts/generate_starmap_data.py
 python3 scripts/generate_search_index.py
+python3 scripts/generate_site_stats.py
 python3 scripts/generate_proofreading.py
 python3 scripts/generate_kogakko_vs_kyoyusho.py
 

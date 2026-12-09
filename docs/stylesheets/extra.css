@@ -215,3 +215,79 @@ a.action-btn--primary:hover {
 [data-reshoka-search] .rs-more-link.rs-active {
   background-color: var(--md-accent-fg-color--transparent, rgba(63, 81, 181, 0.1));
 }
+
+/* Homepage live corpus stats bar (injected by javascripts/site-stats.js) */
+.home-stats-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1.4rem;
+  margin: 0.6rem 0 1.25rem;
+  padding: 0.75rem 1.1rem;
+  border-radius: 10px;
+  border: 1px solid rgba(63, 81, 181, 0.18);
+  background: linear-gradient(
+    135deg,
+    rgba(63, 81, 181, 0.05) 0%,
+    rgba(181, 128, 30, 0.05) 100%
+  );
+}
+
+.home-stats-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+}
+
+.home-stats-value {
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--md-default-fg-color);
+  font-variant-numeric: tabular-nums;
+}
+
+.home-stats-value small {
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: var(--md-default-fg-color--light);
+}
+
+.home-stats-label {
+  font-size: 0.72rem;
+  color: var(--md-default-fg-color--light);
+}
+
+.home-stats-label a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.home-stats-divider {
+  width: 1px;
+  height: 2rem;
+  background: rgba(63, 81, 181, 0.18);
+}
+
+[data-md-color-scheme="slate"] .home-stats-bar {
+  border-color: rgba(165, 180, 252, 0.24);
+  background: linear-gradient(
+    135deg,
+    rgba(49, 66, 128, 0.24) 0%,
+    rgba(235, 194, 107, 0.08) 100%
+  );
+}
+
+[data-md-color-scheme="slate"] .home-stats-divider {
+  background: rgba(165, 180, 252, 0.22);
+}
+
+@media screen and (max-width: 600px) {
+  .home-stats-divider {
+    display: none;
+  }
+  .home-stats-bar {
+    gap: 0.85rem 1.25rem;
+  }
+}
