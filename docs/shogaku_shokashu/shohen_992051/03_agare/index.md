@@ -4,10 +4,13 @@ song_title: "あがれ"
 song_id: "shogaku_shokashu_shohen_992051_03_agare"
 collection: "shogaku_shokashu"
 volume: "shohen_992051"
-description: "〈あがれ〉收錄於日治時期臺灣《小學唱歌集》（文部省音樂取調掛）（初編（NDL PID 992051，明治14年／1881）），調號拍號：C 2/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：一、あがれ。あがれ。廣野のひばり。 二、のぼれ。のぼれ。川瀬の若鮎（わかゆ）。…"
-keywords: "あがれ, 小學唱歌集》（文部省音樂取調掛）, 初編（1881）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD"
+description: "〈あがれ〉收錄於日治時期臺灣《小學唱歌集》（文部省音樂取調掛）（初編（NDL PID 992051，明治14年／1881））（詞：文部省《小學唱歌集》、曲：文部省《小學唱歌集》），調號拍號：C 2/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：一、あがれ。あがれ。廣野のひばり。 二、のぼれ。のぼれ。川瀬の若鮎（わかゆ）。…"
+keywords: "あがれ, 小學唱歌集》（文部省音樂取調掛）, 初編（1881）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 文部省《小學唱歌集》"
 schema_type: "MusicComposition"
 is_part_of: "《小學唱歌集》（文部省音樂取調掛） 初編（NDL PID 992051，明治14年／1881）"
+credits:
+  - "詞：文部省《小學唱歌集》"
+  - "曲：文部省《小學唱歌集》"
 sources:
   - "文部省音樂取調掛《小學唱歌集 初編》（明治十四年十一月，NDL PID 992051）"
 musical_key: "C"
@@ -34,6 +37,8 @@ tmd_source:
 - **鋼琴伴奏版**：<br><audio controls src="agare.mp3"></audio>
 - **NEUTRINO 歌聲合成版**：<br><audio controls src="agare_neutrino.mp3"></audio>
 
+- 詞：文部省《小學唱歌集》
+- 曲：文部省《小學唱歌集》
 - 文部省音樂取調掛《小學唱歌集 初編》（明治十四年十一月，NDL PID 992051）
 
 ## 說明
@@ -57,7 +62,7 @@ tmd_source:
 
 ## TMD 檔案連結
 
-- [主旋律 TMD 檔案](agare.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqzshPT8wujQfS2YnFGaVKcEVl-TmluakgBRmpefGWlkYGpoYI2eL80qJkoGxyRn5-TnxJakVJUn5-Nrp8fEFieqpVgIGBBUKmoCi_LDUvMQ-ou6AoM68kNQWsHaEgtSwzJRUkXZycmBdfllqUmZaZmoLksNSiYrDTIVaUFCXmFScXZRaA_INQlV9UAvRaUWJBRqVVRmZxSX5RZnJiTnx2Yl4isqLM9Mw8q9z8vKRSoEcREiUZqUC_5yWWlBaloosm5mXmJuYocWlpKTxubHrc2PO4qUdBS4tL0VbB0ojL3lbBmcvGSN_EDqTt2bT2l80rns9pfDl_87MVTU_7p71Ytf9Z3-zHDV1PN_Q_Xbvj6ZSNz9b2vJzdpvC0Y-7z7SseN3S_39PxbEbfs027n_Y2Pp09--nOLUDGkx0Nz-Z0vN_T4-fioxDg6aIAiZD3ezqVuLj0tRRsqQW4FBQUnvbNfzZ7x4vN7S9WdL3oaAc68MXKeU9bVwB9A3Qcqgvw-eT5mjVPdnQ-m70J6O5nfc3P-vsVQGlBL6sgHejw93tmgSwDBUjDcpA13b0vZs4Hij5u7gcKAm1yVni6ZDmY2flkVw9Q_unaCUBhYOCCtfcADQeGKwjN6gMp13XRdQXKPN--5fn-SUBruUDmP26YAPHA44aJID4wJB83NMJj7nEDkIFgP929-GV73-PGdY8bNz1u3PC4qQsoCNa2CygN1AaU2APThmA_3T73ecMaoMiL7qUv14Ec87ip_3Fj9-OmNqCDoEZQHjlQoKClz8XlmJ5YBMxbmYl5-Q41BjXVIBsUbEy07MAMYJIw1LUAKQTxahQMgbBGwVjBAEgaASGMbQxlg2Qh4oYgcbAuH8MahcdNi4B4DVD8cfMasA4sIs2TgHgtmNUHxjCxCWDWKoSJRkB-4zog3gM2qQeiH4tINxCvB7Nmg-VBcv1gcRCrDWxiLReXrp0COByifQxjFRAcIzBHmQsA)]
+- [主旋律 TMD 檔案](agare.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqzshPT8wujQfS2YnFGaVKcEVl-TmluakgBRmpefGWlkYGpoYI2eL80qJkoGxyRn5-TnxJakVJUn5-Nrp8fEFieqpVgIGBBUKmoCi_LDUvMQ-ou6AoM68kNQWsHaEgtSwzJRUkXZycmBdfllqUmZaZmoLksNSiYrDTIVaUFCXmFScXZRaA_INQlV9UAvRaUWJBRqVVRmZxSX5RZnJiTnx2Yl4isqLM9Mw8q9z8vKRSoEcREiUZqUC_5yWWlBaloosm5mXmJuYocWlpKTxubHrc2PO4qUdBS4tL0VbB0ojL3lbBmcvGSN_EDqTtxcp57_fMejat_WXziudzGh83dD3d0P907Y6nUzY-W9vzcnbb44ZusPnPZm8iUiFMycv5m5-taHraP-3Fqv3P-mZj6lB42jH3-fYVQI3v93Q8m9H3bNPup72NT2fPfrpzC5DxZEfDszkd7_f0-Ln4KAR4uihAovj9nk4lLi59LQVbagEuBQWFp33zn83e8WJz-4sVXS862oEOBIbM09YVQN8AHYfqAnw-eb5mzZMdneDA6nnW1_ysv18BlLr0sgrSgQ4HhiDIMlCANCwHWdPd-2LmfKDo4-Z-oCDQJmeFp0uWg5mdT3b1AOWfrp0AFAZGF1h7D9BwYLiC0Kw-kHJdF11XoMzz7Vue758EtJYLZP7jhgkQDzxumAjiA0PycUMjPC08bgAyEOynuxe_bO973LjuceOmx40bHjd1AQXB2nYBpYHagBJ7YNoQ7Kfb5z5vWAMUedG99OU6kGMeN_U_bux-3NQGdBDUCMojBwoUtPS5uBzTE4uAuTUzMS_focagphpkg4KNiZYdmAFMEoa6FiCFIF6NgiEQ1igYKxgASSMghLGNoWyQLETcECQO1uVjWKPwuGkREK8Bij9uXgPWgUWkeRIQrwWz-sAYJjYBzFqFMNEIyG9cB8R7wCb1QPRjEekG4vVg1mywPEiuHywOYrWBTazl4tK1UwCHQ7SPYawCgmME5ihzAQA)]
 - [鋼琴伴奏 TMD 檔案](agare_piano.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqzshPT8wujQfS2YnFGaVKcEVl-TmluakgBRmpefGWlkYGpoYI2eL80qJkoGxyRn5-TnxJakVJUn5-Nrp8fEFieqpVgIGBBUKmoCi_LDUvMQ-ou6AoM68kNQWsHaEgtSwzJRUknZicnJ9bkJiXmZuahyRfllpUDHY6xIqSosS84uSizAKQfxCq8otKgF4rSizIqLTKyCwuyS_KTE7Mic9OzEtEVpSZnplnlZufl1QK9ChCoiQjFej3vMSS0qJUdFGQgxJzlLi0tBQeNzY9bux53NTzfk_Hy-49zydsebJny9Ol_c87O97v6VTQ0uJStFWwNOKyt1Vw5rIx0jexA5n1bFr7y-YVz-c0vpy_-dmKpqf9016s2v-sb_bjhq6nG_qfrt3xdMrGZ2t7Xs5uU3jaMff59hWPG7qBFjyb0fds0-6nvY1PZ89-unMLkPFkR8OzOUCbevxcfBQCPF0UILEEtFqJi8sxPbEIGPaZiXn5QR4ONQY11VwKQGBjomUHZtQoGAJhjYKxggGQNAJCGNsYygbJQsQNQeJgXT6GNQqPmxYB8Rqg-OPmNWAdWESaJwHxWjCrD4xhYhPArFUIE41gauag6McQaVoNZK8Hs3bDTVwPFgexloFNrEXxuA8Oj8crRBvGIjNM44Es03gUMSADJIxTFdQ6XTsFsI3RPkA1CI4RmKPMBQA)]
 
 ## 分析

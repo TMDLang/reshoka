@@ -4,10 +4,13 @@ song_title: "かをれ"
 song_id: "shogaku_shokashu_shohen_992051_01_kaore"
 collection: "shogaku_shokashu"
 volume: "shohen_992051"
-description: "〈かをれ〉收錄於日治時期臺灣《小學唱歌集》（文部省音樂取調掛）（初編（NDL PID 992051，明治14年／1881）），調號拍號：C 2/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：一、かをれ。にほへ。そのふのさくら。 二、とまれ。やどれ。ちぐさのほたる。…"
-keywords: "かをれ, 小學唱歌集》（文部省音樂取調掛）, 初編（1881）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD"
+description: "〈かをれ〉收錄於日治時期臺灣《小學唱歌集》（文部省音樂取調掛）（初編（NDL PID 992051，明治14年／1881））（詞：文部省《小學唱歌集》、曲：文部省《小學唱歌集》），調號拍號：C 2/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：一、かをれ。にほへ。そのふのさくら。 二、とまれ。やどれ。ちぐさのほたる。…"
+keywords: "かをれ, 小學唱歌集》（文部省音樂取調掛）, 初編（1881）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 文部省《小學唱歌集》"
 schema_type: "MusicComposition"
 is_part_of: "《小學唱歌集》（文部省音樂取調掛） 初編（NDL PID 992051，明治14年／1881）"
+credits:
+  - "詞：文部省《小學唱歌集》"
+  - "曲：文部省《小學唱歌集》"
 sources:
   - "文部省音樂取調掛《小學唱歌集 初編》（明治十四年十一月，NDL PID 992051）"
 musical_key: "C"
@@ -34,6 +37,8 @@ tmd_source:
 - **鋼琴伴奏版**：<br><audio controls src="kaore.mp3"></audio>
 - **NEUTRINO 歌聲合成版**：<br><audio controls src="kaore_neutrino.mp3"></audio>
 
+- 詞：文部省《小學唱歌集》
+- 曲：文部省《小學唱歌集》
 - 文部省音樂取調掛《小學唱歌集 初編》（明治十四年十一月，NDL PID 992051）
 
 ## 說明
@@ -60,7 +65,7 @@ tmd_source:
 
 ## TMD 檔案連結
 
-- [主旋律 TMD 檔案](kaore.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqzshPT8wujQfS2YnFGaVKcEVl-TmluakgBRmpefGWlkYGpoYI2eL80qJkoGxyRn5-TnxJakVJUn5-Nrp8fEFieqpVgIGBOUKmoCi_LDUvMQ-ou6AoM68kNQWsHaEgtSwzJRUkXZycmBdfllqUmZaZmoLksNSiYrDTIVaUFCXmFScXZRaA_INQlV9UAvRaUWJBRqVVRmZxSX5RZnJiTnx2Yl4isqLM9Mw8q9z8vKRSoEcREiUZqUC_5yWWlBaloosW5CTmITkXIpiYl5mbmIMuWpyaWJyfV6zEpaWl8Lix-3HTpMdNPQpaWlyKtgoWFlz2tgrOXDZG-iZ2IH3PprW_bF7xfE7jy_mbn61oeto_7cWq_c_6Zj9u6Hq6of_p2h1Pp2x8trbn5ew2hacdc59vX_G4ofv9no5nM_qebdr9tLfx6ezZT3duATKe7Gh4Nqfj_Z4ePxcfhQBPFwVI5L3f06nExaWvpWBLLcCloKDwtG_-s9k7Xmxuf7Gi60VHO9CBL1bOe9q6AugboONQXYDPJ8_XrAG5e_YmoLuf9TU_6-9XAKUbvayCdKDD3--ZBbIMFCANy0HWdPe-mDkfKPq4uR8oCLTJWeHpkuVgZueTXT1A-adrJwCFgYEL1t7zZEcnMFxBaFYfSLmui64rUOb59i3P908CWgsy_vnWCc-WA8N0FtQx67YCVULYj5t3A419vr4BaJSFAtAXYGYn0CkgeaCFCLWdQLXAuMBQ-7xp15MdvU8n9Dyb3v10XzcXyMbHDRMgIfa4YSKID7KpoRGeVB43ND1uXP24cffjxh1g9tzHjeseN24Fk1MfN_Y_buoEioN17gKqBupc8bhxH1RnU8vjxpUwUxY-bpwA1gPUCTRu_uOmbphOoItBOvc9blz7uHEiWPWqx42bIeyX7X2PG9eD7AHpnPm4CeiEXqhOoC_BOoGqJz5u6gDrnP-4cRmM3Q3U-bxhDVgn0H6gW7qgOilPe1CgoKXPxeWdmF-U6mgVkJmYl-9QY1BTDbJCwcZEyw7MACZ5Q10LkEoQr0bBUMEISBorGIBJENsQzIaJI0iwOFiXj2GNwuOm1QqPmzcBxR83rwHreNzcDcSzwawZEJGmvUB2H1hkKozVtBWI14PFViJMNALyG1cA8T6wmh6o_hagyEpkkcaFQDwBzAKa2LgOzNoNxPPBqrrBJtZCQ8EJXyhY6hqaIYIBm9eRgwRnMDTPA-JesOUbocHQBcSTUUT6gLgf6mVYMOwEYxBrLVowrALiiWCZDqin5wPxMhQRYFA3ggOxcTY8GEBBAwmsLlgw6NopQNJDtI9hrAISzwjBc0KRA_IgcspcAA)]
+- [主旋律 TMD 檔案](kaore.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqzshPT8wujQfS2YnFGaVKcEVl-TmluakgBRmpefGWlkYGpoYI2eL80qJkoGxyRn5-TnxJakVJUn5-Nrp8fEFieqpVgIGBOUKmoCi_LDUvMQ-ou6AoM68kNQWsHaEgtSwzJRUkXZycmBdfllqUmZaZmoLksNSiYrDTIVaUFCXmFScXZRaA_INQlV9UAvRaUWJBRqVVRmZxSX5RZnJiTnx2Yl4isqLM9Mw8q9z8vKRSoEcREiUZqUC_5yWWlBaloosW5CTmITkXIpiYl5mbmIMuWpyaWJyfV6zEpaWl8Lix-3HTpMdNPQpaWlyKtgoWFlz2tgrOXDZG-iZ2IH0vVs57v2fWs2ntL5tXPJ_T-Lih6-mG_qdrdzydsvHZ2p6Xs9seN3SDLXg2exORCmFKXs7f_GxF09P-aS9W7X_WNxtTh8LTjrnPt68Aany_p-PZjL5nm3Y_7W18Onv2051bgIwnOxqezel4v6fHz8VHIcDTRQGSHN7v6VTi4tLXUrClFuBSUFB42jf_2ewdLza3v1jR9aKjHehAYMg8bV0B9A3QcaguwOeT52vWgNwNCqyeZ33Nz_r7FUApUS-rIB3ocGAIgiwDBUjDcpA13b0vZs4Hij5u7gcKAm1yVni6ZDmY2flkVw9Q_unaCUBhYHSBtfc82dEJDFcQmtUHUq7rousKlHm-fcvz_ZOA1oKMf751wrPlwDCdBXXMuq1AlRD24-bdQGOfr28AGmWhAPQFmNkJdApIHmghQm0nUC0wLjDUPm_a9WRH79MJPc-mdz_d180FsvFxwwRIiD1umAjig2xqaIQnvscNTY8bVz9u3P24cQeYPfdx47rHjVvB5NTHjf2PmzqB4mCdu4CqgTpXPG7cB9XZ1PK4cSXMlIWPGyeA9QB1Ao2b_7ipG6YT6GKQzn2PG9c-bpwIVr3qceNmCPtle9_jxvUge0A6Zz5uAjqhF6oT6EuwTqDqiY-bOsA65z9uXAZjdwN1Pm9YA9YJtB_oli6oTsrTHhQoaOlzcXkn5helOloFZCbm5TvUGNRUg6xQsDHRsgMzgEneUNcCpBLEq1EwVDACksYKBmASxDYEs2HiCBIsDtblY1ij8LhptcLj5k1A8cfNa8A6Hjd3A_FsMGsGRKRpL5DdBxaZCmM1bQXi9WCxlQgTjYD8xhVAvA-spgeqvwUoshJZpHEhEE8As4AmNq4Ds3YD8Xywqm6wibXQUHDCFwqWuoZmiGDA5nXkIMEZDM3zgLgXbPlGaDB0AfFkFJE-IO6HehkWDDvBGMRaixYMq4B4IlimA-rp-UC8DEUEGNSN4EBsnA0PBlDQQAKrCxYMunYKkPQQ7WMYq4DEM0LwnFDkgDyInDIXAA)]
 - [鋼琴伴奏 TMD 檔案](kaore_piano.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqzshPT8wujQfS2YnFGaVKcEVl-TmluakgBRmpefGWlkYGpoYI2eL80qJkoGxyRn5-TnxJakVJUn5-Nrp8fEFieqpVgIGBOUKmoCi_LDUvMQ-ou6AoM68kNQWsHaEgtSwzJRUknZicnJ9bkJiXmZuahyRfllpUDHY6xIqSosS84uSizAKQfxCq8otKgF4rSizIqLTKyCwuyS_KTE7Mic9OzEtEVpSZnplnlZufl1QK9ChCoiQjFej3vMSS0qJUdNGCnERk50AEQa5MzEEXLU5NLM7PK1bi0tJSeNzY_bhp0uOmnvd7Ol5273k-YcuTPVueLu1_3tnxfk-ngpYWl6KtgoUFl72tgjOXjZG-iR3IsGfT2l82r3g-p_Hl_M3PVjQ97Z_2YtX-Z32zHzd0Pd3Q_3TtjqdTNj5b2_NydpvC0465z7eveNzQDbTg2Yy-Z5t2P-1tfDp79tOdW4CMJzsans0B2tTj5-KjEODpogCJUaDVSlxc3on5RamOVgGZiXn5QR4ONQY11VwKQGBjomUHZtQoGCoYAUljBQMwCWIbgtkwcQQJFgfr8jGsUXjctBqIVwHFHzevAet43NwNE2laARFp2gsU7QOzlsFZW4F4PVj9SoSJRiB-BxDPQzFxCRB3oog0AnVvgJkDMbF5NpC3H8xaDTaxFtXnPjh8Hq9gGh8PYUQbxhIUwWQg2-WEN5SxhSxyiOMMZWB4PG7uBft3IzQEuoB4MopIHxD3Q0MUFso7wRjEWosWykD9QJ0gFiyW9gPZbSgiwLhtBsdR0254KANDHhoXq7D5nNahrGunAInUaB-gJiSeEYLnhCIH5EHklLkA)]
 
 ## 分析

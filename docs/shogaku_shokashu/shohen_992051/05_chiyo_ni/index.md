@@ -4,10 +4,13 @@ song_title: "千代に"
 song_id: "shogaku_shokashu_shohen_992051_05_chiyo_ni"
 collection: "shogaku_shokashu"
 volume: "shohen_992051"
-description: "〈千代に〉收錄於日治時期臺灣《小學唱歌集》（文部省音樂取調掛）（初編（NDL PID 992051，明治14年／1881）），調號拍號：C 2/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：一、ちよに。ちよに。ち代ませきみは。 二、いませ。いませ。わが君ちよに。…"
-keywords: "千代に, 小學唱歌集》（文部省音樂取調掛）, 初編（1881）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD"
+description: "〈千代に〉收錄於日治時期臺灣《小學唱歌集》（文部省音樂取調掛）（初編（NDL PID 992051，明治14年／1881））（詞：文部省《小學唱歌集》、曲：文部省《小學唱歌集》），調號拍號：C 2/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：一、ちよに。ちよに。ち代ませきみは。 二、いませ。いませ。わが君ちよに。…"
+keywords: "千代に, 小學唱歌集》（文部省音樂取調掛）, 初編（1881）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 文部省《小學唱歌集》"
 schema_type: "MusicComposition"
 is_part_of: "《小學唱歌集》（文部省音樂取調掛） 初編（NDL PID 992051，明治14年／1881）"
+credits:
+  - "詞：文部省《小學唱歌集》"
+  - "曲：文部省《小學唱歌集》"
 sources:
   - "文部省音樂取調掛《小學唱歌集 初編》（明治十四年十一月，NDL PID 992051）"
 musical_key: "C"
@@ -34,6 +37,8 @@ tmd_source:
 - **鋼琴伴奏版**：<br><audio controls src="chiyo_ni.mp3"></audio>
 - **NEUTRINO 歌聲合成版**：<br><audio controls src="chiyo_ni_neutrino.mp3"></audio>
 
+- 詞：文部省《小學唱歌集》
+- 曲：文部省《小學唱歌集》
 - 文部省音樂取調掛《小學唱歌集 初編》（明治十四年十一月，NDL PID 992051）
 
 ## 說明
@@ -57,7 +62,7 @@ tmd_source:
 
 ## TMD 檔案連結
 
-- [主旋律 TMD 檔案](chiyo_ni.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqzshPT8wujQfS2YnFGaVKcEVl-TmluakgBRmpefGWlkYGpoYI2eL80qJkoGxyRn5-TnxJakVJUn5-Nrp8fEFieqpVgIGBBUKmoCi_LDUvMQ-ou6AoM68kNQWsHaEgtSwzJRUkXZycmBdfllqUmZaZmoLksNSiYrDTIVaUFCXmFScXZRaA_INQlV9UAvRaUWJBRqVVRmZxSX5RZnJiTnx2Yl4isqLM9Mw8q9z8vKRSoEcREiUZqUC_Z-YWAG1PzEEXT04tSgXqActoaSk87W1-snvx48bVClpaXIq2ChYWXPa2Cs5cNkb6JnYgrc-mtb9sXvF8TuPL-ZufrWh62j_txar9z_pmP27oerqh_-naHU-nbHy2tufl7DaFpx1zn29f8bih-_2ejmcz-p5t2v20t_Hp7NlPd24BMp7saHg2p-P9nh4_Fx-FAE8XBUi0vN_TqcTFpa-lYEstwKWgoPC0b_6z2TtebG5_saLrRUc70IEvVs572roC6Bug41BdgM8nz9esebJryrPZm4DuftbX_Ky_XwGUIvSyCtKBDn-_ZxbIMlCANCwHWdPd-2LmfKDo4-Z-oCDQJmeFp0uWg5mdT3b1AOWfrp0AFAYGLlh7DzB0gOEKQrP6QMp1XXRddd2Acs-3b3m-fxLQYi6QDY8bJkC88LhhIogPDMvHDY2PGxc-buoAxt3jhiY0NjhO9z1unP24sfdx4_7HjeuB4mCdu3rAOlug0iDVSOym_seNPU8nALUhjANpozxWoEBBS5-LyzkjszLfL9MqIDMxL9-hxqCmGmSHgo2Jlh2YAUwNhroWIKUgXo2CoYIxmDQAkkYKJmASxDYGitUA-SBZIyCEqgHr8jGsUXjc3AjEK4Dij5u7wTrwi8xTeNy0G8RqWgvkzQeL9SNMNALyG1uAeB9IpnE2RD-mSFM_kN0DFukF4v1g1kKgeAeYtRpsYi0Xl66dAjQkon0MYxWQuUZgrjIXAA)]
+- [主旋律 TMD 檔案](chiyo_ni.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqzshPT8wujQfS2YnFGaVKcEVl-TmluakgBRmpefGWlkYGpoYI2eL80qJkoGxyRn5-TnxJakVJUn5-Nrp8fEFieqpVgIGBBUKmoCi_LDUvMQ-ou6AoM68kNQWsHaEgtSwzJRUkXZycmBdfllqUmZaZmoLksNSiYrDTIVaUFCXmFScXZRaA_INQlV9UAvRaUWJBRqVVRmZxSX5RZnJiTnx2Yl4isqLM9Mw8q9z8vKRSoEcREiUZqUC_Z-YWAG1PzEEXT04tSgXqActoaSk87W1-snvx48bVClpaXIq2ChYWXPa2Cs5cNkb6JnYgrS9Wznu_Z9azae0vm1c8n9P4uKHr6Yb-p2t3PJ2y8dnanpez2x43dIPteDZ7E5EKYUpezt_8bEXT0_5pL1btf9Y3G1OHwtOOuc-3rwBqfL-n49mMvmebdj_tbXw6e_bTnVuAjCc7Gp7N6Xi_p8fPxUchwNNFARLR7_d0KnFx6Wsp2FILcCkoKDztm_9s9o4Xm9tfrOh60dEOdCAwZJ62rgD6Bug4VBfg88nzNWue7JoCDqyeZ33Nz_r7FUBpTC-rIB3ocGAIgiwDBUjDcpA13b0vZs4Hij5u7gcKAm1yVni6ZDmY2flkVw9Q_unaCUBhYHSBtfcAQwcYriA0qw-kXNdF11XXDSj3fPuW5_snAS3mAtnwuGECxAuPGyaC-MCwfNzQ-Lhx4eOmDmBqeNzQhMYGp5J9jxtnP27sfdy4_3HjeqA4WOeuHrDOFqg0SDUSu6n_cWPP0wlAbQjjQNoojxUoUNDS5-JyzsiszPfLtArITMzLd6gxqKkG2aFgY6JlB2YAU4OhrgVIKYhXo2CoYAwmDYCkkYIJmASxjYFiNUA-SNYICKFqwLp8DGsUHjc3AvEKoPjj5m6wDvwi8xQeN-0GsZrWAnnzwWL9CBONgPzGFiDeB5JpnA3RjynS1A9k94BFeoF4P5i1ECjeAWatBptYy8Wla6cADYloH8NYBWSuEZirzAUA)]
 - [鋼琴伴奏 TMD 檔案](chiyo_ni_piano.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqzshPT8wujQfS2YnFGaVKcEVl-TmluakgBRmpefGWlkYGpoYI2eL80qJkoGxyRn5-TnxJakVJUn5-Nrp8fEFieqpVgIGBBUKmoCi_LDUvMQ-ou6AoM68kNQWsHaEgtSwzJRUknZicnJ9bkJiXmZuahyRfllpUDHY6xIqSosS84uSizAKQfxCq8otKgF4rSizIqLTKyCwuyS_KTE7Mic9OzEtEVpSZnplnlZufl1QK9ChCoiQjFej3zNyC1KLMxBx08eTUolSgHrCMlpbC097mJ7sXP25c_X5Px8vuPc8nbHmyZ8vTpf3POzve7-lU0NLiUrRVsLDgsrdVcOayMdI3sQOZ92xa-8vmFc_nNL6cv_nZiqan_dNerNr_rG_244aupxv6n67d8XTKxmdre17OblN42jH3-fYVjxu6gRY8m9H3bNPup72NT2fPfrpzC5DxZEfDszlAm3r8XHwUAjxdFCBxBbRaiYvLOSOzMt8v0yogMzEvP8jDocagpppLAQhsTLTswIwaBUMFYzBpACSNFEzAJIhtDBSrAfJBskZACFUD1uVjWKPwuLkRiFcAxR83d4N14BeZp_C4aTeI1bQWyJsPFluPMNEIJLMErA7E2g3RjykC1PO4aQ2aOWj2ctWied0Hh9fjFaINY5EZpvHxCibxUEa0aTyKJFACyEaXg9qna6cAtTLaB6gamWsE5ipzAQA)]
 
 ## 分析

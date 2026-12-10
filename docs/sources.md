@@ -5,14 +5,15 @@ description: Re:shōka 收錄的日治時期臺灣、日本與朝鮮唱歌教材
 
 # 資料來源與各冊導覽
 
-本專案目前已收錄日治時期臺灣、日本與朝鮮唱歌教材、公學校與小學校教科書、手抄筆記本、原住民族音樂文獻、校歌、民間出版歌集及期刊所載歌曲，共計 **35 套書目、83 冊、2,246 首（次）曲目**。
+本專案目前已收錄日治時期臺灣、日本與朝鮮唱歌教材、公學校與小學校教科書、手抄筆記本、原住民族音樂文獻、校歌、民間出版歌集及期刊所載歌曲，共計 **36 套書目、89 冊、2,409 首（次）曲目**。
 
 ## 資料索引與延伸閱讀
 
 - 🧭 [日治時期臺灣公學校唱歌教材的流動與變化](shoka_genealogy.md)
-- 🔍 [全站歌曲去重統計（1,614 首不重複歌曲、337 組重複歌曲）](duplicate_songs.md)
-- 🔍 [同一歌名的多個版本（206 組）](same_title_songs.md)
-- 🔍 [同詞異曲歌曲（39 組）](same_lyrics_songs.md)
+- 🗺️ [臺灣題材歌曲專題索引](taiwan_themed_songs.md)
+- 🔍 [全站歌曲去重統計（1,705 首不重複歌曲、352 組重複歌曲）](duplicate_songs.md)
+- 🔍 [同一歌名的多個版本（234 組）](same_title_songs.md)
+- 🔍 [同詞異曲歌曲（82 組）](same_lyrics_songs.md)
 - 🔍 [同曲異詞歌曲（32 組）](same_melody_songs.md)
 - ✍️ [全站作詞者、作曲者與採譜者人名索引](credits_index.md)
 - 📜 [〈懸賞募集 公學校唱歌教材入選歌詞〉與作詞者名單](kogakko_shoka/lyrics_contest/index.md)
@@ -91,6 +92,12 @@ description: Re:shōka 收錄的日治時期臺灣、日本與朝鮮唱歌教材
 | 《新定兒童唱歌》 | [尋常科第六學年用](shintei_jido_shoka/grade_6_2020.006.0847.0006/index.md) | 臺灣教育會公認（1930） | 臺史博 `2020.006.0847.0006` | 45 首 | [書訊與掃描頁](shintei_jido_shoka/grade_6_2020.006.0847.0006/0_book_info/index.md) |
 | 《新定兒童唱歌》 | [高等科男子一二年用](shintei_jido_shoka/koto_boys_2020.006.0848/index.md) | 臺灣教育會公認（1930） | 臺史博 `2020.006.0848` | 62 首 | [書訊與掃描頁](shintei_jido_shoka/koto_boys_2020.006.0848/0_book_info/index.md) |
 | 《新定兒童唱歌》 | [高等科女子一二年用](shintei_jido_shoka/koto_girls_2020.006.0849/index.md) | 臺灣教育會公認（1930） | 臺史博 `2020.006.0849` | 62 首 | [書訊與掃描頁](shintei_jido_shoka/koto_girls_2020.006.0849/0_book_info/index.md) |
+| 《新訂尋常小學唱歌 伴奏附》 | [第一學年用](shintei_jinjo_shoka/grade_1_4085/index.md) | 文部省編・大日本圖書發行（1932） | 廣島大學圖書館 `4085` | 27 首 | [書訊與掃描頁](shintei_jinjo_shoka/grade_1_4085/0_book_info/index.md) |
+| 《新訂尋常小學唱歌 伴奏附》 | [第二學年用](shintei_jinjo_shoka/grade_2_4086/index.md) | 文部省編・大日本圖書發行（1932） | 廣島大學圖書館 `4086` | 27 首 | [書訊與掃描頁](shintei_jinjo_shoka/grade_2_4086/0_book_info/index.md) |
+| 《新訂尋常小學唱歌 伴奏附》 | [第三學年用](shintei_jinjo_shoka/grade_3_4087/index.md) | 文部省編・大日本圖書發行（1932） | 廣島大學圖書館 `4087` | 27 首 | [書訊與掃描頁](shintei_jinjo_shoka/grade_3_4087/0_book_info/index.md) |
+| 《新訂尋常小學唱歌 伴奏附》 | [第四學年用](shintei_jinjo_shoka/grade_4_4088/index.md) | 文部省編・大日本圖書發行（1933） | 廣島大學圖書館 `4088` | 27 首 | [書訊與掃描頁](shintei_jinjo_shoka/grade_4_4088/0_book_info/index.md) |
+| 《新訂尋常小學唱歌 伴奏附》 | [第五學年用](shintei_jinjo_shoka/grade_5_4081/index.md) | 文部省編・大日本圖書發行（1933） | 廣島大學圖書館 `4081` | 27 首 | [書訊與掃描頁](shintei_jinjo_shoka/grade_5_4081/0_book_info/index.md) |
+| 《新訂尋常小學唱歌 伴奏附》 | [第六學年用](shintei_jinjo_shoka/grade_6_4082/index.md) | 文部省編・大日本圖書發行（1933） | 廣島大學圖書館 `4082` | 27 首 | [書訊與掃描頁](shintei_jinjo_shoka/grade_6_4082/0_book_info/index.md) |
 | 《公學校唱歌》 | [第一學年用](kogakko_shoka/grade_1/index.md) | 臺灣總督府編（1936） | 國臺圖 `0729 73` | 15 首 | [書訊與掃描頁](kogakko_shoka/grade_1/0_book_info/index.md) |
 | 《公學校唱歌》 | [第二學年用](kogakko_shoka/grade_2/index.md) | 臺灣總督府編（1937） | 國臺圖 `523.37 4322-4` | 15 首 | [書訊與掃描頁](kogakko_shoka/grade_2/0_book_info/index.md) |
 | 《公學校唱歌》 | [第三學年用](kogakko_shoka/grade_3/index.md) | 臺灣總督府編（1942） | 臺史博 `2020.006.0855` | 15 首 | [書訊與掃描頁](kogakko_shoka/grade_3/0_book_info/index.md) |

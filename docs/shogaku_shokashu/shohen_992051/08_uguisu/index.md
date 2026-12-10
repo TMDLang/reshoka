@@ -4,10 +4,13 @@ song_title: "鶯"
 song_id: "shogaku_shokashu_shohen_992051_08_uguisu"
 collection: "shogaku_shokashu"
 volume: "shohen_992051"
-description: "〈鶯〉收錄於日治時期臺灣《小學唱歌集》（文部省音樂取調掛）（初編（NDL PID 992051，明治14年／1881）），調號拍號：C 2/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：一、うぐひす。きなけ。うめさく。そのに。 二、かりがね。わたれ。霧（きり）たつ。そらに。…"
-keywords: "鶯, 小學唱歌集》（文部省音樂取調掛）, 初編（1881）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD"
+description: "〈鶯〉收錄於日治時期臺灣《小學唱歌集》（文部省音樂取調掛）（初編（NDL PID 992051，明治14年／1881））（詞：文部省《小學唱歌集》、曲：文部省《小學唱歌集》），調號拍號：C 2/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：一、うぐひす。きなけ。うめさく。そのに。 二、かりがね。わたれ。霧（きり）たつ。そらに。…"
+keywords: "鶯, 小學唱歌集》（文部省音樂取調掛）, 初編（1881）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 文部省《小學唱歌集》"
 schema_type: "MusicComposition"
 is_part_of: "《小學唱歌集》（文部省音樂取調掛） 初編（NDL PID 992051，明治14年／1881）"
+credits:
+  - "詞：文部省《小學唱歌集》"
+  - "曲：文部省《小學唱歌集》"
 sources:
   - "文部省音樂取調掛《小學唱歌集 初編》（明治十四年十一月，NDL PID 992051）"
 musical_key: "C"
@@ -34,6 +37,8 @@ tmd_source:
 - **鋼琴伴奏版**：<br><audio controls src="uguisu.mp3"></audio>
 - **NEUTRINO 歌聲合成版**：<br><audio controls src="uguisu_neutrino.mp3"></audio>
 
+- 詞：文部省《小學唱歌集》
+- 曲：文部省《小學唱歌集》
 - 文部省音樂取調掛《小學唱歌集 初編》（明治十四年十一月，NDL PID 992051）
 
 ## 說明
@@ -57,7 +62,7 @@ tmd_source:
 
 ## TMD 檔案連結
 
-- [主旋律 TMD 檔案](uguisu.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqzshPT8wujQfS2YnFGaVKcEVl-TmluakgBRmpefGWlkYGpoYI2eL80qJkoGxyRn5-TnxJakVJUn5-Nrp8fEFieqpVgIGBJUKmoCi_LDUvMQ-ou6AoM68kNQWsHaEgtSwzJRUkXZycmBdfllqUmZaZmoLksNSiYrDTIVaUFCXmFScXZRaA_INQlV9UAvRaUWJBRqVVRmZxSX5RZnJiTnx2Yl4isqLM9Mw8q9z8vKRSoEcREiUZqUC_5yWWlBaloosm5mXmJuagixbkJOYheQIiWJyaWJyfV6zEpaWl8HLbegUtLS5FWwULCy57WwVnLhsjfRM7kI5n09pfNq94Pqfx5fzNz1Y0Pe2f9mLV_md9sx83dD3d0P907Y6nUzY-W9vzcnabwtOOuc-3r3jc0P1-T8ezGX3PNu1-2tv4dPbspzu3ABlPdjQ8m9Pxfk-Pn4uPQoCniwIk2t7v6VTi4tLXUrClFuBSUFB42jf_2ewdLza3v1jR9aKjHejAFyvnPW1dAfQN0HGoLsDnk-dr1jxtXf1s9iagu5_1NT_r71cApRi9rIJ0oMPf75kFsgwUIA3LQdZ0976YOR8o-ri5HygItMlZ4emS5WBm55NdPUD5p2snAIWBgQvW3vNk1xRguILQrD6Qcl0XXVddN113oOzz7Vue758EtJoLZMfjhgkQTzxumAjiA0PzcUPj48a2x40THjduetw483FD0-PG3seNqx43TgSz2x43ARVMfdzYD-bOfdy47nHjaiAbrH9XD1h_9-OmrseNPY8b14IUNfU_bpz_uAko1fRyznKgg0AmNnUBXQMSb1wCNagJyIUZRHl8QYGClj4XV2h6aWZxqVVAZmJevkONQU01yAoFGxMtOzADmEwMdU1AKkG8GgVDBSMgaaxgAiRNwaSxgq5CDVjWx7BG4XHTMiDeABR_3DwJyNoJYjWtBfK6wKyNCNVGQH5jN1AMLNPYA8RrwWr6gaz5YFYPWDXMIaa6FgiHoDoB5ChDTIc0LwQbsxWI14NZe4FifWDHdaM5pBfukPlAvATMmgsU6wSzVoNV13Jx6dopQEIs2scwVgGJZwTmKXMBAA)]
+- [主旋律 TMD 檔案](uguisu.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqzshPT8wujQfS2YnFGaVKcEVl-TmluakgBRmpefGWlkYGpoYI2eL80qJkoGxyRn5-TnxJakVJUn5-Nrp8fEFieqpVgIGBJUKmoCi_LDUvMQ-ou6AoM68kNQWsHaEgtSwzJRUkXZycmBdfllqUmZaZmoLksNSiYrDTIVaUFCXmFScXZRaA_INQlV9UAvRaUWJBRqVVRmZxSX5RZnJiTnx2Yl4isqLM9Mw8q9z8vKRSoEcREiUZqUC_5yWWlBaloosm5mXmJuagixbkJOYheQIiWJyaWJyfV6zEpaWl8HLbegUtLS5FWwULCy57WwVnLhsjfRM7kI4XK-e93zPr2bT2l80rns9pfNzQ9XRD_9O1O55O2fhsbc_L2W2PG7rBRj-bvYlIhTAlL-dvfrai6Wn_tBer9j_rm42pQ-Fpx9zn21cANb7f0_FsRt-zTbuf9jY-nT376c4tQMaTHQ3P5nS839Pj5-KjEODpogBJCO_3dCpxcelrKdhSC3ApKCg87Zv_bPaOF5vbX6zoetHRDnQgMGSetq4A-gboOFQX4PPJ8zVrnrauBgdWz7O-5mf9_QqgNKiXVZAOdDgwBEGWgQKkYTnImu7eFzPnA0UfN_cDBYE2OSs8XbIczOx8sqsHKP907QSgMDC6wNp7nuyaAgxXEJrVB1Ku66Lrquum6w6Ufb59y_P9k4BWc4HseNwwAeKJxw0TQXxgaD5uaHzc2Pa4ccLjxk2PG2c-bmh63Nj7uHHV48aJYHbb4yaggqmPG_vB3LmPG9c9blwNZIP17-oB6-9-3NT1uLHnceNakKKm_seN8x83AaWaXs5ZDnQQyMSmLqBrQOKNS6AGNQG5MIMojy8oUNDS5-IKTS_NLC61CshMzMt3qDGoqQZZoWBjomUHZgCTiaGuCUgliFejYKhgBCSNFUyApCmYNFbQVagBy_oY1ig8bloGxBuA4o-bJwFZO0GsprVAXheYtRGh2gjIb-wGioFlGnuAeC1YTT-QNR_M6gGrhjnEVNcC4RBUJ4AcZYjpkOaFYGO2AvF6MGsvUKwP7LhuNIf0wh0yH4iXgFlzgWKdYNZqsOpaLi5dOwVIiEX7GMYqIPGMwDxlLgA)]
 - [鋼琴伴奏 TMD 檔案](uguisu_piano.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqzshPT8wujQfS2YnFGaVKcEVl-TmluakgBRmpefGWlkYGpoYI2eL80qJkoGxyRn5-TnxJakVJUn5-Nrp8fEFieqpVgIGBJUKmoCi_LDUvMQ-ou6AoM68kNQWsHaEgtSwzJRUknZicnJ9bkJiXmZuahyRfllpUDHY6xIqSosS84uSizAKQfxCq8otKgF4rSizIqLTKyCwuyS_KTE7Mic9OzEtEVpSZnplnlZufl1QK9ChCoiQjFej3vMSS0qJUdFGQgxJz0EULchKRHQkRLE5NLM7PK1bi0tJSeLlt_fs9HS-79zyfsOXJni1Pl_Y_7-x4v6dTQUuLS9FWwcKCy95WwZnLxkjfxA5kzLNp7S-bVzyf0_hy_uZnK5qe9k97sWr_s77Zjxu6nm7of7p2x9MpG5-t7Xk5u03hacfc59tXPG7oBlrwbEbfs027n_Y2Pp09--nOLUDGkx0Nz-YAberxc_FRCPB0UYDEJdBqJS6u0PTSzOJSq4DMxLz8IA-HGoOaai4FILAx0bIDM2oUDBWMgKSxggmQNAWTxgq6CjVgWR_DGoXHTcuAeANQ_HHTEiDeCWatVXjc3AVmbUSoNgLxVwNlVoFl1gBZvSBW83ogbz-YtQasGmo1qqUgZxhiWt28EGzYViBeD2btBYr1gQ3rRrMa5CiI1fuBrBa46pVIqmtRA8UHR6DEK5jGx0MYJmh0tGEs1Fas0nB9UNt07RQgFkb7ADUi8YzAPGUuAA)]
 
 ## 分析

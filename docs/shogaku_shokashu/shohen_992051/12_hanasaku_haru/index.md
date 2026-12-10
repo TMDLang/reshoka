@@ -4,10 +4,13 @@ song_title: "花さく春"
 song_id: "shogaku_shokashu_shohen_992051_12_hanasaku_haru"
 collection: "shogaku_shokashu"
 volume: "shohen_992051"
-description: "〈花さく春〉收錄於日治時期臺灣《小學唱歌集》（文部省音樂取調掛）（初編（NDL PID 992051，明治14年／1881）），調號拍號：C 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：一、花さく。はるの。あしたのけしき。かをる。雲の。たつこゝちして。 二、あき萩（はぎ）。をばな。はなさきみだれ。もそも。…"
-keywords: "花さく春, 小學唱歌集》（文部省音樂取調掛）, 初編（1881）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD"
+description: "〈花さく春〉收錄於日治時期臺灣《小學唱歌集》（文部省音樂取調掛）（初編（NDL PID 992051，明治14年／1881））（詞：文部省《小學唱歌集》、曲：文部省《小學唱歌集》），調號拍號：C 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：一、花さく。はるの。あしたのけしき。かをる。雲の。たつこゝちして。 二、あき萩（はぎ）。をばな。はなさきみだれ。もそも。…"
+keywords: "花さく春, 小學唱歌集》（文部省音樂取調掛）, 初編（1881）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 文部省《小學唱歌集》"
 schema_type: "MusicComposition"
 is_part_of: "《小學唱歌集》（文部省音樂取調掛） 初編（NDL PID 992051，明治14年／1881）"
+credits:
+  - "詞：文部省《小學唱歌集》"
+  - "曲：文部省《小學唱歌集》"
 sources:
   - "文部省音樂取調掛《小學唱歌集 初編》（明治十四年十一月，NDL PID 992051）"
 musical_key: "C"
@@ -34,6 +37,8 @@ tmd_source:
 - **鋼琴伴奏版**：<br><audio controls src="hanasaku_haru.mp3"></audio>
 - **NEUTRINO 歌聲合成版**：<br><audio controls src="hanasaku_haru_neutrino.mp3"></audio>
 
+- 詞：文部省《小學唱歌集》
+- 曲：文部省《小學唱歌集》
 - 文部省音樂取調掛《小學唱歌集 初編》（明治十四年十一月，NDL PID 992051）
 
 ## 說明
@@ -57,7 +62,7 @@ tmd_source:
 
 ## TMD 檔案連結
 
-- [主旋律 TMD 檔案](hanasaku_haru.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqzshPT8wujQfS2YnFGaVKcEVl-TmluakgBRmpefGWlkYGpoYI2eL80qJkoGxyRn5-TnxJakVJUn5-Nrp8fEFieqpVgIEhks6Covyy1LzEPKDugqLMvJLUFLB2hILUssyUVJB0cXJiXnxZalFmWmZqCpLDUouKwU6HWFFSlJhXnFyUWQDyD0JVflEJ0GtFiQUZlVYZmcUl-UWZyYk58dmJeYnIijLTM_OscvPzkkqBHkVIlGSkAv2el1hSWpSKLlqcmlicn1eMLlyQk5iH5AuIYHlqIpBRpMSlpaXwomvj48apjxv7n81YqqClxaVoq2BpxGVvq-DMZWOib2IH0vpsWvvL5hXP5zS-nL_52Yqmp_3TXqza_6xv9uOGrqcb-p-u3fF0ysZna3tezm5TeNox9_n2FY8but_v6Xg2o-_Zpt1Pexufzp79dOcWIOPJjoZnczre7-nxc_FRCPB0UYBE4Ps9nUpcXPpaCrbUAlwKCgpP--Y_m73jxeb2Fyu6XnS0Ax34YuW8p60rgL4BOg7VBfh88nzNGpDTd_U8m70J6PRnfc3P-vsVQMlHL6sgHej293tmgewDhUnDcpBN3b0vZs4Hij5u7gcKAi1zVni6ZDmY2QkMC6D807UTgMLA8AVr73myawowaEFoVh9Iua6Lrquum647UPb59i3P908CWs0FsuNxwwSIPx43TATxgQH6uKERHoePG5oeN65_3NT9uHEdmA1E0x83zgdxGyeC2b1g8e7HTZNAyhqaXs7eBFMMVLbkcePkx01zHzcuBCteBhQHW7OrB2gN2LjeFxNWAp0IsqYR6NZOkE6gWY0bHjeugloPZIBc0_u4cf_jxgWPm4B6gWqAUnNBJEjNTDj75RxgmAJNW_K4qQ1kGkgL0O7VIOc2dUGtpzw9QIGClj4XlwcwsxUDSxePxKJSq4DMxLx8hxqDmmqQRQo2Jlp2YAYwMRrqmoDUg3g1CoYKxgqmCkZAFog2UTAAixkBWcbIYmDVPoY1CsCoB-IuhcdNW4F4PVANRGQ1EPeBdT9uWgTE24F4P1gMJLIRKrIWYZYRULyxCYh7gXg9EENUTgKyNgDxKohZYJlVQDwVrBIkAjS1cQFQZQ_YLJinTHUtEJ4yBTrcCGyACZA2BLNANAiDPGUMEUN4qgnk_E1gb0C8ALS2GegNuJdAXmkB0pvBGOTpRoiXmttQvdQE8tJcMA3xwEw0_hIguw3qjYVgEaDdjROBol1gk2q5uHTtFJDjMtrHMFYBQ8wILKbMBQA)]
+- [主旋律 TMD 檔案](hanasaku_haru.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqzshPT8wujQfS2YnFGaVKcEVl-TmluakgBRmpefGWlkYGpoYI2eL80qJkoGxyRn5-TnxJakVJUn5-Nrp8fEFieqpVgIEhks6Covyy1LzEPKDugqLMvJLUFLB2hILUssyUVJB0cXJiXnxZalFmWmZqCpLDUouKwU6HWFFSlJhXnFyUWQDyD0JVflEJ0GtFiQUZlVYZmcUl-UWZyYk58dmJeYnIijLTM_OscvPzkkqBHkVIlGSkAv2el1hSWpSKLlqcmlicn1eMLlyQk5iH5AuIYHlqIpBRpMSlpaXwomvj48apjxv7n81YqqClxaVoq2BpxGVvq-DMZWOib2IH0vpi5bz3e2Y9m9b-snnF8zmNjxu6nm7of7p2x9MpG5-t7Xk5u-1xQzfYjmezNxGpEKbk5fzNz1Y0Pe2f9mLV_md9szF1KDztmPt8-wqgxvd7Op7N6Hu2affT3sans2c_3bkFyHiyo-HZnI73e3r8XHwUAjxdFCBJ4v2eTiUuLn0tBVtqAS4FBYWnffOfzd7xYnP7ixVdLzragQ4EhszT1hVA3wAdh-oCfD55vmYNyOm7esDh1fOsr_lZf78CKEHqZRWkA90ODESQfaAwaVgOsqm798XM-UDRx839QEGgZc4KT5csBzM7gWEBlH-6dgJQGBhjYO09T3ZNAQYtCM3qAynXddF11XXTdQfKPt--5fn-SUCruUB2PG6YAPHH44aJID4wQB83NMJTxeOGpseN6x83dT9uXAdmA9H0x43zQdzGiWB2L1i8-3HTJJCyhqaXszfBFAOVLXncOPlx09zHjQvBipcBxcHW7OoBWgM2rvfFhJVAJ4KsaQS6tROkE2hW44bHjaug1gMZINf0Pm7c_7hxweMmoF6gGqDUXBAJUjMTzn45BximQNOWPG5qA5kG0gK0ezXIuU1dUOspTw9QoKClz8XlAcy-xcDyyiOxqNQqIDMxL9-hxqCmGmSRgo2Jlh2YAUyMhromIPUgXo2CoYKxgqmCEZAFok0UDMBiRkCWMbIYWLWPYY0CMOqBuEvhcdNWIF4PVAMRWQ3EfWDdj5sWAfF2IN4PFgOJbISKrEWYZQQUb2wC4l4gXg_EEJWTgKwNQLwKYhZYZhUQTwWrBIkATW1cAFTZAzYL5ilTXQuEp0yBDjcCG2ACpA3BLBANwiBPGUPEEJ5qAjl_E9gbEC8ArW0GegPuJZBXWoD0ZjAGeboR4qXmNlQvNYG8NBdMQzwwE42_BMhug3pjIVgEaHfjRKBoF9ikWi4uXTsF5LiM9jGMVcAQMwKLKXMBAA)]
 - [鋼琴伴奏 TMD 檔案](hanasaku_haru_piano.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqzshPT8wujQfS2YnFGaVKcEVl-TmluakgBRmpefGWlkYGpoYI2eL80qJkoGxyRn5-TnxJakVJUn5-Nrp8fEFieqpVgIEhks6Covyy1LzEPKDugqLMvJLUFLB2hILUssyUVJB0YnJyfm5BYl5mbmoeknxZalEx2OkQK0qKEvOKk4syC0D-QajKLyoBeq0osSCj0iojs7gkvygzOTEnPjsxLxFZUWZ6Zp5Vbn5eUinQowiJkoxUoN_zEktKi1LRRYtTE4vz84rRhQtyEpFdCREsT00EMoqUuLS0FF50bXzcOPVxY_-zGUvf7-l42b3n-YQtT_Zsebq0_3lnx_s9nQpaWlyKtgqWRlz2tgrOXDYm-iZ2IPOeTWt_2bzi-ZzGl_M3P1vR9LR_2otV-5_1zX7c0PV0Q__TtTueTtn4bG3Py9ltCk875j7fvuJxQzfQgmcz-p5t2v20t_Hp7NlPd24BMp7saHg2B2hTj5-Lj0KAp4sCJFaBVitxcXkAQ6YYmBQ8EotKrQIyE_PygzwcagxqqrkUgMDGRMsOzKhRMFQwVjBVMAKyQLSJggFYzAjIMkYWA6v2MaxReNzcD8RdCo-btgLxeqAaiMhqIO4D637ctAiItwPxfrAYSGQjVGQtwiwjmMq1EBOa1oFVrgLyJoBtAJuFYttasMh8IG4A4jVgs6DeMAU61QisxQRIG4JZIBqEQd4whoghvNEEdDDYstVQR68HsoHOgXsC5PgWIL0ZjEEWN0I80dyG6gmQrqa9YBqicycqH2RK8zKowxvBIt2QIGleBTapFlt0-eCIrniFaMNYEGUaH4_gm8RDIg4iDOQBWWiSqAaAlIFDC6IDKAriQZlQCm4eRBbkTl07BWSnRvsAjcIQMwKLKXMBAA)]
 
 ## 分析

@@ -78,57 +78,57 @@ description: "以數據與圖表比較臺灣總督府文教局《公學校唱歌
   <rect x="331.6" y="52" width="11" height="11" rx="2" fill="#65A30D"/><text x="347.6" y="62" font-size="11.5" fill="currentColor">總督府他作</text>
   <rect x="424.6" y="52" width="11" height="11" rx="2" fill="#94A3B8"/><text x="440.6" y="62" font-size="11.5" fill="currentColor">待考</text>
   <text x="183" y="107" text-anchor="end" font-size="12.5" font-weight="600" fill="currentColor">《公學校唱歌》全集</text><text x="183" y="121" text-anchor="end" font-size="11" fill="currentColor" opacity="0.7">N = 155</text>
-  <rect x="195.0" y="94" width="222.6" height="30" fill="#2563EB"><title>《公學校唱歌》全集 — 文部省唱歌: 67 首 (43.2%)</title></rect>
-  <text x="306.3" y="113" text-anchor="middle" font-size="11" font-weight="600" fill="#FFFFFF">43.2%</text>
-  <rect x="417.6" y="94" width="69.8" height="30" fill="#D97706"><title>《公學校唱歌》全集 — 1933/35年徵稿: 21 首 (13.5%)</title></rect>
-  <text x="452.5" y="113" text-anchor="middle" font-size="11" font-weight="600" fill="#FFFFFF">13.5%</text>
-  <rect x="487.4" y="94" width="10.0" height="30" fill="#059669"><title>《公學校唱歌》全集 — 1929臺灣之歌: 3 首 (1.9%)</title></rect>
-  <rect x="497.4" y="94" width="36.5" height="30" fill="#7C3AED"><title>《公學校唱歌》全集 — 大正唱歌: 11 首 (7.1%)</title></rect>
-  <rect x="533.9" y="94" width="10.0" height="30" fill="#DC2626"><title>《公學校唱歌》全集 — 一條慎三郎＋赤尾創作: 3 首 (1.9%)</title></rect>
-  <rect x="543.9" y="94" width="6.6" height="30" fill="#EA580C"><title>《公學校唱歌》全集 — 1915公學校唱歌集: 2 首 (1.3%)</title></rect>
-  <rect x="550.5" y="94" width="33.2" height="30" fill="#0891B2"><title>《公學校唱歌》全集 — 明治教科書: 10 首 (6.5%)</title></rect>
-  <rect x="583.7" y="94" width="10.0" height="30" fill="#DB2777"><title>《公學校唱歌》全集 — 西洋曲: 3 首 (1.9%)</title></rect>
-  <rect x="593.7" y="94" width="86.4" height="30" fill="#65A30D"><title>《公學校唱歌》全集 — 總督府他作: 26 首 (16.8%)</title></rect>
-  <text x="636.9" y="113" text-anchor="middle" font-size="11" font-weight="600" fill="#FFFFFF">16.8%</text>
+  <rect x="195.0" y="94" width="235.9" height="30" fill="#2563EB"><title>《公學校唱歌》全集 — 文部省唱歌: 71 首 (45.8%)</title></rect>
+  <text x="313.0" y="113" text-anchor="middle" font-size="11" font-weight="600" fill="#FFFFFF">45.8%</text>
+  <rect x="430.9" y="94" width="69.8" height="30" fill="#D97706"><title>《公學校唱歌》全集 — 1933/35年徵稿: 21 首 (13.5%)</title></rect>
+  <text x="465.8" y="113" text-anchor="middle" font-size="11" font-weight="600" fill="#FFFFFF">13.5%</text>
+  <rect x="500.7" y="94" width="10.0" height="30" fill="#059669"><title>《公學校唱歌》全集 — 1929臺灣之歌: 3 首 (1.9%)</title></rect>
+  <rect x="510.6" y="94" width="36.5" height="30" fill="#7C3AED"><title>《公學校唱歌》全集 — 大正唱歌: 11 首 (7.1%)</title></rect>
+  <rect x="547.2" y="94" width="10.0" height="30" fill="#DC2626"><title>《公學校唱歌》全集 — 一條慎三郎＋赤尾創作: 3 首 (1.9%)</title></rect>
+  <rect x="557.2" y="94" width="6.6" height="30" fill="#EA580C"><title>《公學校唱歌》全集 — 1915公學校唱歌集: 2 首 (1.3%)</title></rect>
+  <rect x="563.8" y="94" width="33.2" height="30" fill="#0891B2"><title>《公學校唱歌》全集 — 明治教科書: 10 首 (6.5%)</title></rect>
+  <rect x="597.0" y="94" width="10.0" height="30" fill="#DB2777"><title>《公學校唱歌》全集 — 西洋曲: 3 首 (1.9%)</title></rect>
+  <rect x="607.0" y="94" width="73.1" height="30" fill="#65A30D"><title>《公學校唱歌》全集 — 總督府他作: 22 首 (14.2%)</title></rect>
+  <text x="643.5" y="113" text-anchor="middle" font-size="11" font-weight="600" fill="#FFFFFF">14.2%</text>
   <rect x="680.1" y="94" width="29.9" height="30" fill="#94A3B8"><title>《公學校唱歌》全集 — 待考: 9 首 (5.8%)</title></rect>
   <text x="183" y="153" text-anchor="end" font-size="12.5" font-weight="600" fill="currentColor">《教育所用》全集</text><text x="183" y="167" text-anchor="end" font-size="11" fill="currentColor" opacity="0.7">N = 195</text>
-  <rect x="195.0" y="140" width="73.9" height="30" fill="#2563EB"><title>《教育所用》全集 — 文部省唱歌: 28 首 (14.4%)</title></rect>
-  <text x="232.0" y="159" text-anchor="middle" font-size="11" font-weight="600" fill="#FFFFFF">14.4%</text>
-  <rect x="268.9" y="140" width="15.8" height="30" fill="#D97706"><title>《教育所用》全集 — 1933/35年徵稿: 6 首 (3.1%)</title></rect>
-  <rect x="284.8" y="140" width="15.8" height="30" fill="#059669"><title>《教育所用》全集 — 1929臺灣之歌: 6 首 (3.1%)</title></rect>
-  <rect x="300.6" y="140" width="235.1" height="30" fill="#7C3AED"><title>《教育所用》全集 — 大正唱歌: 89 首 (45.6%)</title></rect>
-  <text x="418.2" y="159" text-anchor="middle" font-size="11" font-weight="600" fill="#FFFFFF">45.6%</text>
-  <rect x="535.7" y="140" width="26.4" height="30" fill="#DC2626"><title>《教育所用》全集 — 一條慎三郎＋赤尾創作: 10 首 (5.1%)</title></rect>
-  <rect x="562.1" y="140" width="5.3" height="30" fill="#EA580C"><title>《教育所用》全集 — 1915公學校唱歌集: 2 首 (1.0%)</title></rect>
-  <rect x="567.4" y="140" width="39.6" height="30" fill="#0891B2"><title>《教育所用》全集 — 明治教科書: 15 首 (7.7%)</title></rect>
-  <rect x="607.0" y="140" width="13.2" height="30" fill="#DB2777"><title>《教育所用》全集 — 西洋曲: 5 首 (2.6%)</title></rect>
-  <rect x="620.2" y="140" width="63.4" height="30" fill="#65A30D"><title>《教育所用》全集 — 總督府他作: 24 首 (12.3%)</title></rect>
-  <text x="651.9" y="159" text-anchor="middle" font-size="11" font-weight="600" fill="#FFFFFF">12.3%</text>
+  <rect x="195.0" y="140" width="76.6" height="30" fill="#2563EB"><title>《教育所用》全集 — 文部省唱歌: 29 首 (14.9%)</title></rect>
+  <text x="233.3" y="159" text-anchor="middle" font-size="11" font-weight="600" fill="#FFFFFF">14.9%</text>
+  <rect x="271.6" y="140" width="15.8" height="30" fill="#D97706"><title>《教育所用》全集 — 1933/35年徵稿: 6 首 (3.1%)</title></rect>
+  <rect x="287.4" y="140" width="15.8" height="30" fill="#059669"><title>《教育所用》全集 — 1929臺灣之歌: 6 首 (3.1%)</title></rect>
+  <rect x="303.3" y="140" width="235.1" height="30" fill="#7C3AED"><title>《教育所用》全集 — 大正唱歌: 89 首 (45.6%)</title></rect>
+  <text x="420.8" y="159" text-anchor="middle" font-size="11" font-weight="600" fill="#FFFFFF">45.6%</text>
+  <rect x="538.3" y="140" width="26.4" height="30" fill="#DC2626"><title>《教育所用》全集 — 一條慎三郎＋赤尾創作: 10 首 (5.1%)</title></rect>
+  <rect x="564.7" y="140" width="5.3" height="30" fill="#EA580C"><title>《教育所用》全集 — 1915公學校唱歌集: 2 首 (1.0%)</title></rect>
+  <rect x="570.0" y="140" width="39.6" height="30" fill="#0891B2"><title>《教育所用》全集 — 明治教科書: 15 首 (7.7%)</title></rect>
+  <rect x="609.6" y="140" width="13.2" height="30" fill="#DB2777"><title>《教育所用》全集 — 西洋曲: 5 首 (2.6%)</title></rect>
+  <rect x="622.8" y="140" width="60.7" height="30" fill="#65A30D"><title>《教育所用》全集 — 總督府他作: 23 首 (11.8%)</title></rect>
+  <text x="653.2" y="159" text-anchor="middle" font-size="11" font-weight="600" fill="#FFFFFF">11.8%</text>
   <rect x="683.6" y="140" width="26.4" height="30" fill="#94A3B8"><title>《教育所用》全集 — 待考: 10 首 (5.1%)</title></rect>
   <text x="183" y="199" text-anchor="end" font-size="12.5" font-weight="600" fill="currentColor">兩書重複曲</text><text x="183" y="213" text-anchor="end" font-size="11" fill="currentColor" opacity="0.7">N = 31</text>
-  <rect x="195.0" y="186" width="249.2" height="30" fill="#2563EB"><title>兩書重複曲 — 文部省唱歌: 15 首 (48.4%)</title></rect>
-  <text x="319.6" y="205" text-anchor="middle" font-size="11" font-weight="600" fill="#FFFFFF">48.4%</text>
-  <rect x="444.2" y="186" width="99.7" height="30" fill="#D97706"><title>兩書重複曲 — 1933/35年徵稿: 6 首 (19.4%)</title></rect>
-  <text x="494.0" y="205" text-anchor="middle" font-size="11" font-weight="600" fill="#FFFFFF">19.4%</text>
-  <rect x="543.9" y="186" width="33.2" height="30" fill="#059669"><title>兩書重複曲 — 1929臺灣之歌: 2 首 (6.5%)</title></rect>
-  <rect x="577.1" y="186" width="49.8" height="30" fill="#7C3AED"><title>兩書重複曲 — 大正唱歌: 3 首 (9.7%)</title></rect>
-  <text x="602.0" y="205" text-anchor="middle" font-size="11" font-weight="600" fill="#FFFFFF">9.7%</text>
-  <rect x="626.9" y="186" width="33.2" height="30" fill="#EA580C"><title>兩書重複曲 — 1915公學校唱歌集: 2 首 (6.5%)</title></rect>
-  <rect x="660.2" y="186" width="16.6" height="30" fill="#0891B2"><title>兩書重複曲 — 明治教科書: 1 首 (3.2%)</title></rect>
-  <rect x="676.8" y="186" width="33.2" height="30" fill="#65A30D"><title>兩書重複曲 — 總督府他作: 2 首 (6.5%)</title></rect>
+  <rect x="195.0" y="186" width="265.8" height="30" fill="#2563EB"><title>兩書重複曲 — 文部省唱歌: 16 首 (51.6%)</title></rect>
+  <text x="327.9" y="205" text-anchor="middle" font-size="11" font-weight="600" fill="#FFFFFF">51.6%</text>
+  <rect x="460.8" y="186" width="99.7" height="30" fill="#D97706"><title>兩書重複曲 — 1933/35年徵稿: 6 首 (19.4%)</title></rect>
+  <text x="510.6" y="205" text-anchor="middle" font-size="11" font-weight="600" fill="#FFFFFF">19.4%</text>
+  <rect x="560.5" y="186" width="33.2" height="30" fill="#059669"><title>兩書重複曲 — 1929臺灣之歌: 2 首 (6.5%)</title></rect>
+  <rect x="593.7" y="186" width="49.8" height="30" fill="#7C3AED"><title>兩書重複曲 — 大正唱歌: 3 首 (9.7%)</title></rect>
+  <text x="618.6" y="205" text-anchor="middle" font-size="11" font-weight="600" fill="#FFFFFF">9.7%</text>
+  <rect x="643.5" y="186" width="33.2" height="30" fill="#EA580C"><title>兩書重複曲 — 1915公學校唱歌集: 2 首 (6.5%)</title></rect>
+  <rect x="676.8" y="186" width="16.6" height="30" fill="#0891B2"><title>兩書重複曲 — 明治教科書: 1 首 (3.2%)</title></rect>
+  <rect x="693.4" y="186" width="16.6" height="30" fill="#65A30D"><title>兩書重複曲 — 總督府他作: 1 首 (3.2%)</title></rect>
   <text x="183" y="245" text-anchor="end" font-size="12.5" font-weight="600" fill="currentColor">《公學校唱歌》獨有</text><text x="183" y="259" text-anchor="end" font-size="11" fill="currentColor" opacity="0.7">N = 124</text>
-  <rect x="195.0" y="232" width="220.1" height="30" fill="#2563EB"><title>《公學校唱歌》獨有 — 文部省唱歌: 53 首 (42.7%)</title></rect>
-  <text x="305.1" y="251" text-anchor="middle" font-size="11" font-weight="600" fill="#FFFFFF">42.7%</text>
-  <rect x="415.1" y="232" width="62.3" height="30" fill="#D97706"><title>《公學校唱歌》獨有 — 1933/35年徵稿: 15 首 (12.1%)</title></rect>
-  <text x="446.3" y="251" text-anchor="middle" font-size="11" font-weight="600" fill="#FFFFFF">12.1%</text>
-  <rect x="477.4" y="232" width="4.2" height="30" fill="#059669"><title>《公學校唱歌》獨有 — 1929臺灣之歌: 1 首 (0.8%)</title></rect>
-  <rect x="481.6" y="232" width="33.2" height="30" fill="#7C3AED"><title>《公學校唱歌》獨有 — 大正唱歌: 8 首 (6.5%)</title></rect>
-  <rect x="514.8" y="232" width="8.3" height="30" fill="#DC2626"><title>《公學校唱歌》獨有 — 一條慎三郎＋赤尾創作: 2 首 (1.6%)</title></rect>
-  <rect x="523.1" y="232" width="4.2" height="30" fill="#EA580C"><title>《公學校唱歌》獨有 — 1915公學校唱歌集: 1 首 (0.8%)</title></rect>
-  <rect x="527.3" y="232" width="37.4" height="30" fill="#0891B2"><title>《公學校唱歌》獨有 — 明治教科書: 9 首 (7.3%)</title></rect>
-  <rect x="564.6" y="232" width="12.5" height="30" fill="#DB2777"><title>《公學校唱歌》獨有 — 西洋曲: 3 首 (2.4%)</title></rect>
-  <rect x="577.1" y="232" width="95.5" height="30" fill="#65A30D"><title>《公學校唱歌》獨有 — 總督府他作: 23 首 (18.5%)</title></rect>
-  <text x="624.9" y="251" text-anchor="middle" font-size="11" font-weight="600" fill="#FFFFFF">18.5%</text>
+  <rect x="195.0" y="232" width="232.6" height="30" fill="#2563EB"><title>《公學校唱歌》獨有 — 文部省唱歌: 56 首 (45.2%)</title></rect>
+  <text x="311.3" y="251" text-anchor="middle" font-size="11" font-weight="600" fill="#FFFFFF">45.2%</text>
+  <rect x="427.6" y="232" width="62.3" height="30" fill="#D97706"><title>《公學校唱歌》獨有 — 1933/35年徵稿: 15 首 (12.1%)</title></rect>
+  <text x="458.7" y="251" text-anchor="middle" font-size="11" font-weight="600" fill="#FFFFFF">12.1%</text>
+  <rect x="489.9" y="232" width="4.2" height="30" fill="#059669"><title>《公學校唱歌》獨有 — 1929臺灣之歌: 1 首 (0.8%)</title></rect>
+  <rect x="494.0" y="232" width="33.2" height="30" fill="#7C3AED"><title>《公學校唱歌》獨有 — 大正唱歌: 8 首 (6.5%)</title></rect>
+  <rect x="527.3" y="232" width="8.3" height="30" fill="#DC2626"><title>《公學校唱歌》獨有 — 一條慎三郎＋赤尾創作: 2 首 (1.6%)</title></rect>
+  <rect x="535.6" y="232" width="4.2" height="30" fill="#EA580C"><title>《公學校唱歌》獨有 — 1915公學校唱歌集: 1 首 (0.8%)</title></rect>
+  <rect x="539.7" y="232" width="37.4" height="30" fill="#0891B2"><title>《公學校唱歌》獨有 — 明治教科書: 9 首 (7.3%)</title></rect>
+  <rect x="577.1" y="232" width="12.5" height="30" fill="#DB2777"><title>《公學校唱歌》獨有 — 西洋曲: 3 首 (2.4%)</title></rect>
+  <rect x="589.6" y="232" width="83.1" height="30" fill="#65A30D"><title>《公學校唱歌》獨有 — 總督府他作: 20 首 (16.1%)</title></rect>
+  <text x="631.1" y="251" text-anchor="middle" font-size="11" font-weight="600" fill="#FFFFFF">16.1%</text>
   <rect x="672.6" y="232" width="37.4" height="30" fill="#94A3B8"><title>《公學校唱歌》獨有 — 待考: 9 首 (7.3%)</title></rect>
   <text x="183" y="291" text-anchor="end" font-size="12.5" font-weight="600" fill="currentColor">《教育所用》獨有</text><text x="183" y="305" text-anchor="end" font-size="11" fill="currentColor" opacity="0.7">N = 164</text>
   <rect x="195.0" y="278" width="40.8" height="30" fill="#2563EB"><title>《教育所用》獨有 — 文部省唱歌: 13 首 (7.9%)</title></rect>
@@ -164,8 +164,8 @@ description: "以數據與圖表比較臺灣總督府文教局《公學校唱歌
   <line x1="655.0" y1="60" x2="655.0" y2="502" stroke="currentColor" stroke-opacity="0.15" stroke-dasharray="3,3"/>
   <text x="655.0" y="520" text-anchor="middle" font-size="11" fill="currentColor" opacity="0.7">50%</text>
   <text x="163" y="88" text-anchor="end" font-size="12.5" font-weight="600" fill="currentColor">文部省唱歌</text>
-  <rect x="175" y="70" width="421.2" height="14" rx="2" fill="#3B82F6"/>  <text x="602.2" y="81" font-size="11" fill="currentColor">68 首 (43.9%)</text>
-  <rect x="175" y="87" width="137.8" height="14" rx="2" fill="#8B5CF6"/>  <text x="318.8" y="98" font-size="11" fill="currentColor">28 首 (14.4%)</text>
+  <rect x="175" y="70" width="445.9" height="14" rx="2" fill="#3B82F6"/>  <text x="626.9" y="81" font-size="11" fill="currentColor">72 首 (46.5%)</text>
+  <rect x="175" y="87" width="142.8" height="14" rx="2" fill="#8B5CF6"/>  <text x="323.8" y="98" font-size="11" fill="currentColor">29 首 (14.9%)</text>
   <text x="163" y="132" text-anchor="end" font-size="12.5" font-weight="600" fill="currentColor">1933/35年徵稿</text>
   <rect x="175" y="114" width="130.1" height="14" rx="2" fill="#3B82F6"/>  <text x="311.1" y="125" font-size="11" fill="currentColor">21 首 (13.5%)</text>
   <rect x="175" y="131" width="29.5" height="14" rx="2" fill="#8B5CF6"/>  <text x="210.5" y="142" font-size="11" fill="currentColor">6 首 (3.1%)</text>
@@ -188,8 +188,8 @@ description: "以數據與圖表比較臺灣總督府文教局《公學校唱歌
   <rect x="175" y="378" width="43.4" height="14" rx="2" fill="#3B82F6"/>  <text x="224.4" y="389" font-size="11" fill="currentColor">7 首 (4.5%)</text>
   <rect x="175" y="395" width="44.3" height="14" rx="2" fill="#8B5CF6"/>  <text x="225.3" y="406" font-size="11" fill="currentColor">9 首 (4.6%)</text>
   <text x="163" y="440" text-anchor="end" font-size="12.5" font-weight="600" fill="currentColor">總督府他作</text>
-  <rect x="175" y="422" width="167.2" height="14" rx="2" fill="#3B82F6"/>  <text x="348.2" y="433" font-size="11" fill="currentColor">27 首 (17.4%)</text>
-  <rect x="175" y="439" width="123.1" height="14" rx="2" fill="#8B5CF6"/>  <text x="304.1" y="450" font-size="11" fill="currentColor">25 首 (12.8%)</text>
+  <rect x="175" y="422" width="142.5" height="14" rx="2" fill="#3B82F6"/>  <text x="323.5" y="433" font-size="11" fill="currentColor">23 首 (14.8%)</text>
+  <rect x="175" y="439" width="118.2" height="14" rx="2" fill="#8B5CF6"/>  <text x="299.2" y="450" font-size="11" fill="currentColor">24 首 (12.3%)</text>
   <text x="163" y="484" text-anchor="end" font-size="12.5" font-weight="600" fill="currentColor">待考</text>
   <rect x="175" y="466" width="55.7" height="14" rx="2" fill="#3B82F6"/>  <text x="236.7" y="477" font-size="11" fill="currentColor">9 首 (5.8%)</text>
   <rect x="175" y="483" width="49.2" height="14" rx="2" fill="#8B5CF6"/>  <text x="230.2" y="494" font-size="11" fill="currentColor">10 首 (5.1%)</text>
@@ -199,7 +199,7 @@ description: "以數據與圖表比較臺灣總督府文教局《公學校唱歌
 
 | 曲源分類 | 《公學校唱歌》互斥主歸類 | 《公學校唱歌》多重來源 | 《教育所用》互斥主歸類 | 《教育所用》多重來源 | 兩書重複曲（31 筆） |
 | :--- | ---: | ---: | ---: | ---: | ---: |
-| **文部省唱歌** | 67 (43.2%) | 68 (43.9%) | 28 (14.4%) | 28 (14.4%) | 15 (48.4%) |
+| **文部省唱歌** | 71 (45.8%) | 72 (46.5%) | 29 (14.9%) | 29 (14.9%) | 16 (51.6%) |
 | **1933/35年徵稿** | 21 (13.5%) | 21 (13.5%) | 6 (3.1%) | 6 (3.1%) | 6 (19.4%) |
 | **1929臺灣之歌** | 3 (1.9%) | 3 (1.9%) | 6 (3.1%) | 6 (3.1%) | 2 (6.5%) |
 | **大正唱歌** | 11 (7.1%) | 18 (11.6%) | 89 (45.6%) | 95 (48.7%) | 3 (9.7%) |
@@ -207,14 +207,14 @@ description: "以數據與圖表比較臺灣總督府文教局《公學校唱歌
 | **1915公學校唱歌集** | 2 (1.3%) | 14 (9.0%) | 2 (1.0%) | 13 (6.7%) | 2 (6.5%) |
 | **明治教科書** | 10 (6.5%) | 26 (16.8%) | 15 (7.7%) | 25 (12.8%) | 1 (3.2%) |
 | **西洋曲** | 3 (1.9%) | 7 (4.5%) | 5 (2.6%) | 9 (4.6%) | 0 (0.0%) |
-| **總督府他作** | 26 (16.8%) | 27 (17.4%) | 24 (12.3%) | 25 (12.8%) | 2 (6.5%) |
+| **總督府他作** | 22 (14.2%) | 23 (14.8%) | 23 (11.8%) | 24 (12.3%) | 1 (3.2%) |
 | **待考** | 9 (5.8%) | 9 (5.8%) | 10 (5.1%) | 10 (5.1%) | 0 (0.0%) |
 
 ### 數據觀察
 
-- **《公學校唱歌》偏向文部省官定骨幹與總督府懸賞徵稿**：文部省唱歌占 **43.9%**（68 首），1933/35 年總督府徵稿占 **13.5%**（21 首：普通科 16 首＋高等科 5 首），大正內地童謠僅占 **11.6%**（18 首）。
-- **《教育所用 唱歌教材集》大量採用大正新童謠與在臺教諭創作**：大正唱歌涵蓋 **48.7%**（95 首，互斥主歸類 89 首／45.6%），遠高於文部省唱歌（28 首／14.4%）；此外並收錄 **10 首**一條慎三郎與赤尾寅吉作品（5.1%）及 **6 首** 1929《臺灣の歌》曲目（3.1%）。
-- **兩書交集集中於共通核心教材**：31 筆重複曲中，文部省唱歌占 **15 筆（48.4%）**、1933/35 年徵稿占 **6 筆（19.4%）**、1929《臺灣の歌》占 **2 筆**（〈水牛〉、〈おまつり日〉）。
+- **《公學校唱歌》偏向文部省官定骨幹與總督府懸賞徵稿**：文部省唱歌占 **46.5%**（72 首），1933/35 年總督府徵稿占 **13.5%**（21 首：普通科 16 首＋高等科 5 首），大正內地童謠僅占 **11.6%**（18 首）。
+- **《教育所用 唱歌教材集》大量採用大正新童謠與在臺教諭創作**：大正唱歌涵蓋 **48.7%**（95 首，互斥主歸類 89 首／45.6%），遠高於文部省唱歌（29 首／14.9%）；此外並收錄 **10 首**一條慎三郎與赤尾寅吉作品（5.1%）及 **6 首** 1929《臺灣の歌》曲目（3.1%）。
+- **兩書交集集中於共通核心教材**：31 筆重複曲中，文部省唱歌占 **16 筆（51.6%）**、1933/35 年徵稿占 **6 筆（19.4%）**、1929《臺灣の歌》占 **2 筆**（〈水牛〉、〈おまつり日〉）。
 
 ---
 
@@ -235,28 +235,28 @@ description: "以數據與圖表比較臺灣總督府文教局《公學校唱歌
   <rect x="331.6" y="52" width="11" height="11" rx="2" fill="#65A30D"/><text x="347.6" y="62" font-size="11.5" fill="currentColor">總督府他作</text>
   <rect x="424.6" y="52" width="11" height="11" rx="2" fill="#94A3B8"/><text x="440.6" y="62" font-size="11.5" fill="currentColor">待考</text>
   <text x="183" y="107" text-anchor="end" font-size="12.5" font-weight="600" fill="currentColor">公學校 尋常科 1–4年</text><text x="183" y="121" text-anchor="end" font-size="11" fill="currentColor" opacity="0.7">N = 65</text>
-  <rect x="195.0" y="94" width="221.8" height="30" fill="#2563EB"><title>公學校 尋常科 1–4年 — 文部省唱歌: 28 首 (43.1%)</title></rect>
-  <text x="305.9" y="113" text-anchor="middle" font-size="11" font-weight="600" fill="#FFFFFF">43.1%</text>
-  <rect x="416.8" y="94" width="103.0" height="30" fill="#D97706"><title>公學校 尋常科 1–4年 — 1933/35年徵稿: 13 首 (20.0%)</title></rect>
-  <text x="468.3" y="113" text-anchor="middle" font-size="11" font-weight="600" fill="#FFFFFF">20.0%</text>
-  <rect x="519.8" y="94" width="15.8" height="30" fill="#059669"><title>公學校 尋常科 1–4年 — 1929臺灣之歌: 2 首 (3.1%)</title></rect>
-  <rect x="535.7" y="94" width="31.7" height="30" fill="#7C3AED"><title>公學校 尋常科 1–4年 — 大正唱歌: 4 首 (6.2%)</title></rect>
-  <rect x="567.4" y="94" width="7.9" height="30" fill="#DC2626"><title>公學校 尋常科 1–4年 — 一條慎三郎＋赤尾創作: 1 首 (1.5%)</title></rect>
-  <rect x="575.3" y="94" width="7.9" height="30" fill="#EA580C"><title>公學校 尋常科 1–4年 — 1915公學校唱歌集: 1 首 (1.5%)</title></rect>
-  <rect x="583.2" y="94" width="7.9" height="30" fill="#0891B2"><title>公學校 尋常科 1–4年 — 明治教科書: 1 首 (1.5%)</title></rect>
-  <rect x="591.2" y="94" width="118.8" height="30" fill="#65A30D"><title>公學校 尋常科 1–4年 — 總督府他作: 15 首 (23.1%)</title></rect>
-  <text x="650.6" y="113" text-anchor="middle" font-size="11" font-weight="600" fill="#FFFFFF">23.1%</text>
+  <rect x="195.0" y="94" width="229.8" height="30" fill="#2563EB"><title>公學校 尋常科 1–4年 — 文部省唱歌: 29 首 (44.6%)</title></rect>
+  <text x="309.9" y="113" text-anchor="middle" font-size="11" font-weight="600" fill="#FFFFFF">44.6%</text>
+  <rect x="424.8" y="94" width="103.0" height="30" fill="#D97706"><title>公學校 尋常科 1–4年 — 1933/35年徵稿: 13 首 (20.0%)</title></rect>
+  <text x="476.3" y="113" text-anchor="middle" font-size="11" font-weight="600" fill="#FFFFFF">20.0%</text>
+  <rect x="527.8" y="94" width="15.8" height="30" fill="#059669"><title>公學校 尋常科 1–4年 — 1929臺灣之歌: 2 首 (3.1%)</title></rect>
+  <rect x="543.6" y="94" width="31.7" height="30" fill="#7C3AED"><title>公學校 尋常科 1–4年 — 大正唱歌: 4 首 (6.2%)</title></rect>
+  <rect x="575.3" y="94" width="7.9" height="30" fill="#DC2626"><title>公學校 尋常科 1–4年 — 一條慎三郎＋赤尾創作: 1 首 (1.5%)</title></rect>
+  <rect x="583.2" y="94" width="7.9" height="30" fill="#EA580C"><title>公學校 尋常科 1–4年 — 1915公學校唱歌集: 1 首 (1.5%)</title></rect>
+  <rect x="591.2" y="94" width="7.9" height="30" fill="#0891B2"><title>公學校 尋常科 1–4年 — 明治教科書: 1 首 (1.5%)</title></rect>
+  <rect x="599.1" y="94" width="110.9" height="30" fill="#65A30D"><title>公學校 尋常科 1–4年 — 總督府他作: 14 首 (21.5%)</title></rect>
+  <text x="654.5" y="113" text-anchor="middle" font-size="11" font-weight="600" fill="#FFFFFF">21.5%</text>
   <text x="183" y="153" text-anchor="end" font-size="12.5" font-weight="600" fill="currentColor">公學校 尋常科 5–6年</text><text x="183" y="167" text-anchor="end" font-size="11" fill="currentColor" opacity="0.7">N = 40</text>
-  <rect x="195.0" y="140" width="218.9" height="30" fill="#2563EB"><title>公學校 尋常科 5–6年 — 文部省唱歌: 17 首 (42.5%)</title></rect>
-  <text x="304.4" y="159" text-anchor="middle" font-size="11" font-weight="600" fill="#FFFFFF">42.5%</text>
-  <rect x="413.9" y="140" width="38.6" height="30" fill="#D97706"><title>公學校 尋常科 5–6年 — 1933/35年徵稿: 3 首 (7.5%)</title></rect>
-  <rect x="452.5" y="140" width="38.6" height="30" fill="#7C3AED"><title>公學校 尋常科 5–6年 — 大正唱歌: 3 首 (7.5%)</title></rect>
-  <rect x="491.1" y="140" width="25.8" height="30" fill="#DC2626"><title>公學校 尋常科 5–6年 — 一條慎三郎＋赤尾創作: 2 首 (5.0%)</title></rect>
-  <rect x="516.9" y="140" width="12.9" height="30" fill="#EA580C"><title>公學校 尋常科 5–6年 — 1915公學校唱歌集: 1 首 (2.5%)</title></rect>
-  <rect x="529.8" y="140" width="64.4" height="30" fill="#0891B2"><title>公學校 尋常科 5–6年 — 明治教科書: 5 首 (12.5%)</title></rect>
-  <text x="561.9" y="159" text-anchor="middle" font-size="11" font-weight="600" fill="#FFFFFF">12.5%</text>
-  <rect x="594.1" y="140" width="115.9" height="30" fill="#65A30D"><title>公學校 尋常科 5–6年 — 總督府他作: 9 首 (22.5%)</title></rect>
-  <text x="652.1" y="159" text-anchor="middle" font-size="11" font-weight="600" fill="#FFFFFF">22.5%</text>
+  <rect x="195.0" y="140" width="257.5" height="30" fill="#2563EB"><title>公學校 尋常科 5–6年 — 文部省唱歌: 20 首 (50.0%)</title></rect>
+  <text x="323.8" y="159" text-anchor="middle" font-size="11" font-weight="600" fill="#FFFFFF">50.0%</text>
+  <rect x="452.5" y="140" width="38.6" height="30" fill="#D97706"><title>公學校 尋常科 5–6年 — 1933/35年徵稿: 3 首 (7.5%)</title></rect>
+  <rect x="491.1" y="140" width="38.6" height="30" fill="#7C3AED"><title>公學校 尋常科 5–6年 — 大正唱歌: 3 首 (7.5%)</title></rect>
+  <rect x="529.8" y="140" width="25.8" height="30" fill="#DC2626"><title>公學校 尋常科 5–6年 — 一條慎三郎＋赤尾創作: 2 首 (5.0%)</title></rect>
+  <rect x="555.5" y="140" width="12.9" height="30" fill="#EA580C"><title>公學校 尋常科 5–6年 — 1915公學校唱歌集: 1 首 (2.5%)</title></rect>
+  <rect x="568.4" y="140" width="64.4" height="30" fill="#0891B2"><title>公學校 尋常科 5–6年 — 明治教科書: 5 首 (12.5%)</title></rect>
+  <text x="600.6" y="159" text-anchor="middle" font-size="11" font-weight="600" fill="#FFFFFF">12.5%</text>
+  <rect x="632.8" y="140" width="77.2" height="30" fill="#65A30D"><title>公學校 尋常科 5–6年 — 總督府他作: 6 首 (15.0%)</title></rect>
+  <text x="671.4" y="159" text-anchor="middle" font-size="11" font-weight="600" fill="#FFFFFF">15.0%</text>
   <text x="183" y="199" text-anchor="end" font-size="12.5" font-weight="600" fill="currentColor">公學校 高等科 1–2年</text><text x="183" y="213" text-anchor="end" font-size="11" fill="currentColor" opacity="0.7">N = 50</text>
   <rect x="195.0" y="186" width="226.6" height="30" fill="#2563EB"><title>公學校 高等科 1–2年 — 文部省唱歌: 22 首 (44.0%)</title></rect>
   <text x="308.3" y="205" text-anchor="middle" font-size="11" font-weight="600" fill="#FFFFFF">44.0%</text>
@@ -272,18 +272,18 @@ description: "以數據與圖表比較臺灣總督府文教局《公學校唱歌
   <rect x="617.3" y="186" width="92.7" height="30" fill="#94A3B8"><title>公學校 高等科 1–2年 — 待考: 9 首 (18.0%)</title></rect>
   <text x="663.7" y="205" text-anchor="middle" font-size="11" font-weight="600" fill="#FFFFFF">18.0%</text>
   <text x="183" y="245" text-anchor="end" font-size="12.5" font-weight="600" fill="currentColor">教育所 1–4學年</text><text x="183" y="259" text-anchor="end" font-size="11" fill="currentColor" opacity="0.7">N = 128</text>
-  <rect x="195.0" y="232" width="104.6" height="30" fill="#2563EB"><title>教育所 1–4學年 — 文部省唱歌: 26 首 (20.3%)</title></rect>
-  <text x="247.3" y="251" text-anchor="middle" font-size="11" font-weight="600" fill="#FFFFFF">20.3%</text>
-  <rect x="299.6" y="232" width="24.1" height="30" fill="#D97706"><title>教育所 1–4學年 — 1933/35年徵稿: 6 首 (4.7%)</title></rect>
-  <rect x="323.8" y="232" width="8.0" height="30" fill="#059669"><title>教育所 1–4學年 — 1929臺灣之歌: 2 首 (1.6%)</title></rect>
-  <rect x="331.8" y="232" width="245.4" height="30" fill="#7C3AED"><title>教育所 1–4學年 — 大正唱歌: 61 首 (47.7%)</title></rect>
-  <text x="454.5" y="251" text-anchor="middle" font-size="11" font-weight="600" fill="#FFFFFF">47.7%</text>
-  <rect x="577.2" y="232" width="8.0" height="30" fill="#DC2626"><title>教育所 1–4學年 — 一條慎三郎＋赤尾創作: 2 首 (1.6%)</title></rect>
-  <rect x="585.3" y="232" width="8.0" height="30" fill="#EA580C"><title>教育所 1–4學年 — 1915公學校唱歌集: 2 首 (1.6%)</title></rect>
-  <rect x="593.3" y="232" width="52.3" height="30" fill="#0891B2"><title>教育所 1–4學年 — 明治教科書: 13 首 (10.2%)</title></rect>
-  <text x="619.5" y="251" text-anchor="middle" font-size="11" font-weight="600" fill="#FFFFFF">10.2%</text>
-  <rect x="645.6" y="232" width="4.0" height="30" fill="#DB2777"><title>教育所 1–4學年 — 西洋曲: 1 首 (0.8%)</title></rect>
-  <rect x="649.6" y="232" width="28.2" height="30" fill="#65A30D"><title>教育所 1–4學年 — 總督府他作: 7 首 (5.5%)</title></rect>
+  <rect x="195.0" y="232" width="108.6" height="30" fill="#2563EB"><title>教育所 1–4學年 — 文部省唱歌: 27 首 (21.1%)</title></rect>
+  <text x="249.3" y="251" text-anchor="middle" font-size="11" font-weight="600" fill="#FFFFFF">21.1%</text>
+  <rect x="303.6" y="232" width="24.1" height="30" fill="#D97706"><title>教育所 1–4學年 — 1933/35年徵稿: 6 首 (4.7%)</title></rect>
+  <rect x="327.8" y="232" width="8.0" height="30" fill="#059669"><title>教育所 1–4學年 — 1929臺灣之歌: 2 首 (1.6%)</title></rect>
+  <rect x="335.8" y="232" width="245.4" height="30" fill="#7C3AED"><title>教育所 1–4學年 — 大正唱歌: 61 首 (47.7%)</title></rect>
+  <text x="458.5" y="251" text-anchor="middle" font-size="11" font-weight="600" fill="#FFFFFF">47.7%</text>
+  <rect x="581.2" y="232" width="8.0" height="30" fill="#DC2626"><title>教育所 1–4學年 — 一條慎三郎＋赤尾創作: 2 首 (1.6%)</title></rect>
+  <rect x="589.3" y="232" width="8.0" height="30" fill="#EA580C"><title>教育所 1–4學年 — 1915公學校唱歌集: 2 首 (1.6%)</title></rect>
+  <rect x="597.3" y="232" width="52.3" height="30" fill="#0891B2"><title>教育所 1–4學年 — 明治教科書: 13 首 (10.2%)</title></rect>
+  <text x="623.5" y="251" text-anchor="middle" font-size="11" font-weight="600" fill="#FFFFFF">10.2%</text>
+  <rect x="649.6" y="232" width="4.0" height="30" fill="#DB2777"><title>教育所 1–4學年 — 西洋曲: 1 首 (0.8%)</title></rect>
+  <rect x="653.7" y="232" width="24.1" height="30" fill="#65A30D"><title>教育所 1–4學年 — 總督府他作: 6 首 (4.7%)</title></rect>
   <rect x="677.8" y="232" width="32.2" height="30" fill="#94A3B8"><title>教育所 1–4學年 — 待考: 8 首 (6.2%)</title></rect>
   <text x="183" y="291" text-anchor="end" font-size="12.5" font-weight="600" fill="currentColor">教育所 男女青年用</text><text x="183" y="305" text-anchor="end" font-size="11" fill="currentColor" opacity="0.7">N = 60</text>
   <rect x="195.0" y="278" width="17.2" height="30" fill="#2563EB"><title>教育所 男女青年用 — 文部省唱歌: 2 首 (3.3%)</title></rect>
@@ -308,10 +308,10 @@ description: "以數據與圖表比較臺灣總督府文教局《公學校唱歌
 
 | 學段 | 曲數 | 文部省 | 1933/35徵稿 | 1929臺灣之歌 | 大正唱歌 | 一條＋赤尾 | 1915唱歌集 | 明治教科書 | 西洋曲 | 總督府他作 | 待考 |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| **公學校 尋常科 1–4年** | 65 | 28 (43%) | 13 (20%) | 2 (3%) | 4 (6%) | 1 (2%) | 1 (2%) | 1 (2%) | — | 15 (23%) | — |
-| **公學校 尋常科 5–6年** | 40 | 17 (42%) | 3 (8%) | — | 3 (8%) | 2 (5%) | 1 (2%) | 5 (12%) | — | 9 (22%) | — |
+| **公學校 尋常科 1–4年** | 65 | 29 (45%) | 13 (20%) | 2 (3%) | 4 (6%) | 1 (2%) | 1 (2%) | 1 (2%) | — | 14 (22%) | — |
+| **公學校 尋常科 5–6年** | 40 | 20 (50%) | 3 (8%) | — | 3 (8%) | 2 (5%) | 1 (2%) | 5 (12%) | — | 6 (15%) | — |
 | **公學校 高等科 1–2年** | 50 | 22 (44%) | 5 (10%) | 1 (2%) | 4 (8%) | — | — | 4 (8%) | 3 (6%) | 2 (4%) | 9 (18%) |
-| **教育所 1–4學年** | 128 | 26 (20%) | 6 (5%) | 2 (2%) | 61 (48%) | 2 (2%) | 2 (2%) | 13 (10%) | 1 (1%) | 7 (5%) | 8 (6%) |
+| **教育所 1–4學年** | 128 | 27 (21%) | 6 (5%) | 2 (2%) | 61 (48%) | 2 (2%) | 2 (2%) | 13 (10%) | 1 (1%) | 6 (5%) | 8 (6%) |
 | **教育所 男女青年用** | 60 | 2 (3%) | — | 4 (7%) | 28 (47%) | 6 (10%) | — | 2 (3%) | 4 (7%) | 12 (20%) | 2 (3%) |
 | **教育所 國語夜學會** | 7 | — | — | — | — | 2 (29%) | — | — | — | 5 (71%) | — |
 
@@ -368,11 +368,11 @@ description: "以數據與圖表比較臺灣總督府文教局《公學校唱歌
   <line x1="640.0" y1="60" x2="640.0" y2="414" stroke="currentColor" stroke-opacity="0.15" stroke-dasharray="3,3"/>
   <text x="640.0" y="432" text-anchor="middle" font-size="11" fill="currentColor" opacity="0.7">70%</text>
   <text x="173" y="88" text-anchor="end" font-size="12" font-weight="600" fill="currentColor">純童謠</text>
-  <rect x="185" y="70" width="268.4" height="14" rx="2" fill="#3B82F6"/>  <text x="459.4" y="81" font-size="11" fill="currentColor">64 首 (41.3%)</text>
-  <rect x="185" y="87" width="383.3" height="14" rx="2" fill="#8B5CF6"/>  <text x="574.3" y="98" font-size="11" fill="currentColor">115 首 (59.0%)</text>
+  <rect x="185" y="70" width="264.2" height="14" rx="2" fill="#3B82F6"/>  <text x="455.2" y="81" font-size="11" fill="currentColor">63 首 (40.6%)</text>
+  <rect x="185" y="87" width="380.0" height="14" rx="2" fill="#8B5CF6"/>  <text x="571.0" y="98" font-size="11" fill="currentColor">114 首 (58.5%)</text>
   <text x="173" y="132" text-anchor="end" font-size="12" font-weight="600" fill="currentColor">語文教學延伸</text>
-  <rect x="185" y="114" width="297.7" height="14" rx="2" fill="#3B82F6"/>  <text x="488.7" y="125" font-size="11" fill="currentColor">71 首 (45.8%)</text>
-  <rect x="185" y="131" width="126.7" height="14" rx="2" fill="#8B5CF6"/>  <text x="317.7" y="142" font-size="11" fill="currentColor">38 首 (19.5%)</text>
+  <rect x="185" y="114" width="306.1" height="14" rx="2" fill="#3B82F6"/>  <text x="497.1" y="125" font-size="11" fill="currentColor">73 首 (47.1%)</text>
+  <rect x="185" y="131" width="130.0" height="14" rx="2" fill="#8B5CF6"/>  <text x="321.0" y="142" font-size="11" fill="currentColor">39 首 (20.0%)</text>
   <text x="173" y="176" text-anchor="end" font-size="12" font-weight="600" fill="currentColor">運動／遊戲類</text>
   <rect x="185" y="158" width="16.8" height="14" rx="2" fill="#3B82F6"/>  <text x="207.8" y="169" font-size="11" fill="currentColor">4 首 (2.6%)</text>
   <rect x="185" y="175" width="73.3" height="14" rx="2" fill="#8B5CF6"/>  <text x="264.3" y="186" font-size="11" fill="currentColor">22 首 (11.3%)</text>
@@ -395,18 +395,18 @@ description: "以數據與圖表比較臺灣總督府文教局《公學校唱歌
 
 | 教材／學段 | 曲數 | 純童謠 | 語文延伸 | 運動遊戲 | 愛國教育 | 歷史 | 團歌 | 輪唱合唱 | 鄉土教育 |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| **《公學校唱歌》全集** | 155 | 64 (41.3%) | 71 (45.8%) | 4 (2.6%) | 28 (18.1%) | 11 (7.1%) | 1 (0.6%) | 14 (9.0%) | 32 (20.6%) |
-| **《教育所用》全集** | 195 | 115 (59.0%) | 38 (19.5%) | 22 (11.3%) | 32 (16.4%) | 1 (0.5%) | 10 (5.1%) | 2 (1.0%) | 34 (17.4%) |
-| **公學校 尋常科 1–4年** | 65 | 38 (58.5%) | 15 (23.1%) | 3 (4.6%) | 6 (9.2%) | 1 (1.5%) | — | — | 18 (27.7%) |
+| **《公學校唱歌》全集** | 155 | 63 (40.6%) | 73 (47.1%) | 4 (2.6%) | 28 (18.1%) | 11 (7.1%) | 1 (0.6%) | 14 (9.0%) | 32 (20.6%) |
+| **《教育所用》全集** | 195 | 114 (58.5%) | 39 (20.0%) | 22 (11.3%) | 32 (16.4%) | 1 (0.5%) | 10 (5.1%) | 2 (1.0%) | 34 (17.4%) |
+| **公學校 尋常科 1–4年** | 65 | 37 (56.9%) | 16 (24.6%) | 3 (4.6%) | 6 (9.2%) | 1 (1.5%) | — | — | 18 (27.7%) |
 | **公學校 尋常科 5–6年** | 40 | 11 (27.5%) | 24 (60.0%) | — | 11 (27.5%) | 7 (17.5%) | — | 3 (7.5%) | 6 (15.0%) |
-| **公學校 高等科 1–2年** | 50 | 15 (30.0%) | 32 (64.0%) | 1 (2.0%) | 11 (22.0%) | 3 (6.0%) | 1 (2.0%) | 11 (22.0%) | 8 (16.0%) |
-| **教育所 1–4學年** | 128 | 88 (68.8%) | 12 (9.4%) | 13 (10.2%) | 10 (7.8%) | — | — | 2 (1.6%) | 12 (9.4%) |
+| **公學校 高等科 1–2年** | 50 | 15 (30.0%) | 33 (66.0%) | 1 (2.0%) | 11 (22.0%) | 3 (6.0%) | 1 (2.0%) | 11 (22.0%) | 8 (16.0%) |
+| **教育所 1–4學年** | 128 | 87 (68.0%) | 13 (10.2%) | 13 (10.2%) | 10 (7.8%) | — | — | 2 (1.6%) | 12 (9.4%) |
 | **教育所 男女青年用** | 60 | 23 (38.3%) | 25 (41.7%) | 9 (15.0%) | 22 (36.7%) | 1 (1.7%) | 9 (15.0%) | — | 19 (31.7%) |
 | **教育所 國語夜學會** | 7 | 4 (57.1%) | 1 (14.3%) | — | — | — | 1 (14.3%) | — | 3 (42.9%) |
 
 ### 教學功能差異觀察
 
-- **純童謠與語文延伸的結構反轉**：《教育所用》（不含式日用）純童謠高達 **115 首（59.0%）**（1–4 學年達 69.5%），語文延伸僅 **38 首（19.5%）**；反觀《公學校唱歌》隨年級強化語文延伸（尋常科 5–6 年 60.0%、高等科 64.0%），純童謠在 5–6 年降至 27.5%。
+- **純童謠與語文延伸的結構反轉**：《教育所用》（不含式日用）純童謠高達 **114 首（58.5%）**（1–4 學年達 69.5%），語文延伸僅 **39 首（20.0%）**；反觀《公學校唱歌》隨年級強化語文延伸（尋常科 5–6 年 60.0%、高等科 64.0%），純童謠在 5–6 年降至 27.5%。
 - **音樂技巧（輪唱／合唱）vs 運動遊戲與團歌**：《公學校唱歌》高度重視多聲部音樂訓練（輪唱／合唱 **14 首／9.0%**，高等科高達 **22.0%**），但運動遊戲僅 4 首、團歌僅 1 首；《教育所用》幾乎不練多聲部（輪唱／合唱僅 **2 首／1.0%**，男女青年用 0 首），改以運動／遊戲／盆踊（**22 首／11.3%**）與青年團／夜學會團歌（**10 首／5.1%**，男女青年用占 15.0%）為主。
 - **歷史清零與鄉土教育學段倒掛**：《公學校唱歌》歷史類 **11 首（7.1%）**、鄉土教育集中於低中年級 1–4 年；《教育所用》歷史類僅 **1 首（0.5%）**，鄉土教育反而在低年級偏低，到了**男女青年用**與**國語夜學會**才大幅拉高。
 - **愛國教育結構**：兩書總比例接近（18.1% vs 16.4%），但《公學校唱歌》結合歷史典故分布於高年級與高等科，《教育所用》則高度集中於**男女青年用（36.7%，22 首）**。
@@ -437,7 +437,7 @@ description: "以數據與圖表比較臺灣總督府文教局《公學校唱歌
 | 18 | [運動會](../../kyoyusho_shoka_1935/3_10_undokai/index.md) | [うんどうくわい（運動會）](../../kogakko_shoka/grade_3/10_undokai/index.md) | 1915公學校唱歌集 |
 | 19 | [おまつり日](../../kyoyusho_shoka_1935/3_20_omatsuribi/index.md) | [おまつり日（祭典之日）](../../kogakko_shoka/grade_3/8_omatsuribi/index.md) | 1929臺灣之歌 |
 | 20 | [桃太郎](../../kyoyusho_shoka_1935/3_21_momotaro/index.md) | [モモタラウ（桃太郎）](../../kogakko_shoka/grade_1/15_momotaro/index.md) | 文部省唱歌 |
-| 21 | [ラヂオ](../../kyoyusho_shoka_1935/3_29_rajio/index.md) | [ラヂオ（ラジオ）](../../kogakko_shoka/grade_2/11_rajio/index.md) | 總督府他作 |
+| 21 | [ラヂオ](../../kyoyusho_shoka_1935/3_29_rajio/index.md) | [ラヂオ（ラジオ）](../../kogakko_shoka/grade_2/11_rajio/index.md) | 文部省唱歌 |
 | 22 | [臺車](../../kyoyusho_shoka_1935/4_03_daisha/index.md) | [だいしゃ（台車）](../../kogakko_shoka/grade_3/2_daisha/index.md) | 1933/35年徵稿 |
 | 23 | [日の丸の旗](../../kyoyusho_shoka_1935/4_08_hinomaru_no_hata/index.md) | [ヒノマル ノ ハタ（日之丸旗）](../../kogakko_shoka/grade_1/1_hinomaru_no_hata/index.md) | 文部省唱歌 |
 | 24 | [かかし](../../kyoyusho_shoka_1935/4_16_kakashi/index.md) | [カカシ（案山子）](../../kogakko_shoka/grade_2/9_kakashi/index.md) | 文部省唱歌 |

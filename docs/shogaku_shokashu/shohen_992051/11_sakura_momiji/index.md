@@ -4,10 +4,13 @@ song_title: "櫻紅葉"
 song_id: "shogaku_shokashu_shohen_992051_11_sakura_momiji"
 collection: "shogaku_shokashu"
 volume: "shohen_992051"
-description: "〈櫻紅葉〉收錄於日治時期臺灣《小學唱歌集》（文部省音樂取調掛）（初編（NDL PID 992051，明治14年／1881）），調號拍號：C 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：一、春みに。ゆきませ。吉野（よしの）の櫻。あきみて。つげませ。龍田（たつた）のもみぢ。 二、よし野は。さくらの。花さくみ…"
-keywords: "櫻紅葉, 小學唱歌集》（文部省音樂取調掛）, 初編（1881）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD"
+description: "〈櫻紅葉〉收錄於日治時期臺灣《小學唱歌集》（文部省音樂取調掛）（初編（NDL PID 992051，明治14年／1881））（詞：文部省《小學唱歌集》、曲：文部省《小學唱歌集》），調號拍號：C 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：一、春みに。ゆきませ。吉野（よしの）の櫻。あきみて。つげませ。龍田（たつた）のもみぢ。 二、よし野は。さくらの。花さくみ…"
+keywords: "櫻紅葉, 小學唱歌集》（文部省音樂取調掛）, 初編（1881）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 文部省《小學唱歌集》"
 schema_type: "MusicComposition"
 is_part_of: "《小學唱歌集》（文部省音樂取調掛） 初編（NDL PID 992051，明治14年／1881）"
+credits:
+  - "詞：文部省《小學唱歌集》"
+  - "曲：文部省《小學唱歌集》"
 sources:
   - "文部省音樂取調掛《小學唱歌集 初編》（明治十四年十一月，NDL PID 992051）"
 musical_key: "C"
@@ -34,6 +37,8 @@ tmd_source:
 - **鋼琴伴奏版**：<br><audio controls src="sakura_momiji.mp3"></audio>
 - **NEUTRINO 歌聲合成版**：<br><audio controls src="sakura_momiji_neutrino.mp3"></audio>
 
+- 詞：文部省《小學唱歌集》
+- 曲：文部省《小學唱歌集》
 - 文部省音樂取調掛《小學唱歌集 初編》（明治十四年十一月，NDL PID 992051）
 
 ## 說明
@@ -57,7 +62,7 @@ tmd_source:
 
 ## TMD 檔案連結
 
-- [主旋律 TMD 檔案](sakura_momiji.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqzshPT8wujQfS2YnFGaVKcEVl-TmluakgBRmpefGWlkYGpoYI2eL80qJkoGxyRn5-TnxJakVJUn5-Nrp8fEFieqpVgIEhks6Covyy1LzEPKDugqLMvJLUFLB2hILUssyUVJB0cXJiXnxZalFmWmZqCpLDUouKwU6HWFFSlJhXnFyUWQDyD0JVflEJ0GtFiQUZlVYZmcUl-UWZyYk58dmJeYnIijLTM_OscvPzkkqBHkVIlGSkAv2el1hSWpSKLlqcmlicn1eMLlyQk5iH5Au4YDLQAC0thWerdz_f0vpiYqeClhaXoq2CpRGXva2CM5eNib6JHUjXs2ntL5tXPJ_T-HL-5mcrmp72T3uxav-zvtmPG7qebuh_unbH0ykbn63teTm7TeFpx9zn21c8buh-v6fj2Yy-Z5t2P-1tfDp79tOdW4CMJzsans3peL-nx8_FRyHA00UBEnfv93QqcXHpaynYUgtwKSgoPO2b_2z2jheb21-s6HrR0Q504IuV8562rgD6Bug4VBfg88nzNWugTp-9Cej0Z33Nz_r7FUApRy-rIB3o9vd7ZoHsA4VJw3KQTd29L2bOB4o-bu4HCgItc1Z4umQ5mNkJDAug_NO1E4DCwPAFa-95smsKMGhBaFYfSLmui66rrpuuO1D2-fYtz_dPAlrNBbLjccMEiD8eN0wE8YGuetzQ-GzG0seN-x83rn7c0PS4qe1xY-_jxn2PG4Hx0_R0QufLdpCZj5s6HjdOf9y4DmgmkATGOUhxIxABFQP1LgNzlzxunATX-3Jf7_MpG0B6G-eDpYB-Aul93ARUCdSyCKgG7IhdPUBHQCwAWva4cT3YrKmPG_sfN4E1NDS96NoIFQHqbGoB2QFSAzUXogWSCMFuhVoAtQ-kcuHjpi6wB4AmrHrc2PO4CWgp2HrKUwsUKGjpc3EFA4ucokTf_NzMrEyrgMzEvHyHGoOaapBFCjYmWnZgBjCpGuqagNSDeDUKhgpGCsYKJkCWKRTWAHnGQFFDIMsIDA0UasCqfQxrFIAJA4hXA_F8IO4GqnncvEzhcdNaID0PSO8Gi6wAsrYD6T4wBoo0bQXi9UDeSoRpRiDxDgVg0ADxOiBeD1LZOBWIgXY0dYJFQSJAfY2r4DIgkf1A-RYgvQ9sGsxjproWyB4DeQvkHVweM0T1WNMiqDdAHmsDewNoRdMmZI81AS0Gi4JosMeagbrAOppQPdYIFGtcAqXBHmtqgji8EagD6rGFQNEuaABAPAbyZg9QtAdsWi0Xl66dAnK8RvsYxipgiBmBxZS5AA)]
+- [主旋律 TMD 檔案](sakura_momiji.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqzshPT8wujQfS2YnFGaVKcEVl-TmluakgBRmpefGWlkYGpoYI2eL80qJkoGxyRn5-TnxJakVJUn5-Nrp8fEFieqpVgIEhks6Covyy1LzEPKDugqLMvJLUFLB2hILUssyUVJB0cXJiXnxZalFmWmZqCpLDUouKwU6HWFFSlJhXnFyUWQDyD0JVflEJ0GtFiQUZlVYZmcUl-UWZyYk58dmJeYnIijLTM_OscvPzkkqBHkVIlGSkAv2el1hSWpSKLlqcmlicn1eMLlyQk5iH5Au4YDLQAC0thWerdz_f0vpiYqeClhaXoq2CpRGXva2CM5eNib6JHUjXi5Xz3u-Z9Wxa-8vmFc_nND5u6Hq6of_p2h1Pp2x8trbn5ey2xw3dYOOfzd5EpEKYkpfzNz9b0fS0f9qLVfuf9c3G1KHwtGPu8-0rgBrf7-l4NqPv2abdT3sbn86e_XTnFiDjyY6GZ3M63u_p8XPxUQjwdFGApIb3ezqVuLj0tRRsqQW4FBQUnvbNfzZ7x4vN7S9WdL3oaAc6EBgyT1tXAH0DdByqC_D55PmaNVCng8Kr51lf87P-fgVQWtTLKkgHuh0YiCD7QGHSsBxkU3fvi5nzgaKPm_uBgkDLnBWeLlkOZnYCwwIo_3TtBKAwMMbA2nue7JoCDFoQmtUHUq7rouuq66brDpR9vn3L8_2TgFZzgex43DAB4o_HDRNBfKCrHjc0Ppux9HHj_seNqx83ND1uanvc2Pu4cd_jRmD8ND2d0PmyHWTm46aOx43THzeuA5oJJIGpCKS4EYiAioF6l4G5Sx43ToLrfbmv9_mUDSC9jfPBUkA_gfQ-bgKqBGpZBFQDdsSuHqAjIBYALXvcuB5s1tTHjf2Pm8AaGppedG2EigB1NrWA7ACpgZoL0QJJ1mC3Qi2A2gdSufBxUxfYA0ATVj1u7HncBLQUbD3lqQUKFLT0ubiCgYVYUaJvfm5mVqZVQGZiXr5DjUFNNcgiBRsTLTswA5hUDXVNQOpBvBoFQwUjBWMFEyDLFAprgDxjoKghkGUEhgYKNWDVPoY1CsCEAcSrgXg-EHcD1TxuXqbwuGktkJ4HpHeDRVYAWduBdB8YA0WatgLxeiBvJcI0I5B4hwIwaIB4HRCvB6lsnArEQDuaOsGiIBGgvsZVcBmQyH6gfAuQ3gc2DeYxU10LZI-BvAXyDi6PGaJ6rGkR1Bsgj7WBvQG0omkTsseagBaDRUE02GPNQF1gHU2oHmsEijUugdJgjzU1QRzeCNQB9dhCoGgXNAAgHgN5swco2gM2rZaLS9dOATleo30MYxUwxIzAYspcAA)]
 - [鋼琴伴奏 TMD 檔案](sakura_momiji_piano.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqzshPT8wujQfS2YnFGaVKcEVl-TmluakgBRmpefGWlkYGpoYI2eL80qJkoGxyRn5-TnxJakVJUn5-Nrp8fEFieqpVgIEhks6Covyy1LzEPKDugqLMvJLUFLB2hILUssyUVJB0YnJyfm5BYl5mbmoeknxZalEx2OkQK0qKEvOKk4syC0D-QajKLyoBeq0osSCj0iojs7gkvygzOTEnPjsxLxFZUWZ6Zp5Vbn5eUinQowiJkoxUoN_zEktKi1LRRYtTE4vz84rRhQtyEpFdCRdMBhqgpaXwbPXu51taX0zsfL-n42X3nucTtjzZs-Xp0v7nnR3v93QqaGlxKdoqWBpx2dsqOHPZmOib2IGMejat_WXziudzGl_O3_xsRdPT_mkvVu1_1jf7cUPX0w39T9fueDpl47O1PS9ntyk87Zj7fPuKxw3dQAuezeh7tmn3097Gp7NnP925Bch4sqPh2RygTT1-Lj4KAZ4uCpAIBVqtxMUVDEwBRYm--bmZWZlWAZmJeflBHg41BjXVXApAYGOiZQdm1CgYKhgpGCuYAFmmUFgD5BkDRQ2BLCMwNFCoAav2MaxReNzcD8SrgXg-EHcD1TxuXqbwuGktkJ4HpHeDRVYAWduBdB8YA0WatgLxeiBvJcI0I3SV69FUQvWCbeyCy4BEQHYvAdsIMg3uFZBHQB7A5RVDVK80LYI6HGRcG9jgFqDIJmSvNO2HioJoiHOAukA6mnagegVFJcSZCJUwvY1AvAriZahXQB5bA6TXgE2rxRZ1PjiiLl7BND4eRJnEQ7jRhrFgoWjT-FiQ58GSUDXAUIHJgBgwp8P1QRSTYgyQB3Wyrp0CsqujfYAGYIgZgcWUuQA)]
 
 ## 分析

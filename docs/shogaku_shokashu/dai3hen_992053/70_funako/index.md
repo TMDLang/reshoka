@@ -4,10 +4,12 @@ song_title: "船子"
 song_id: "shogaku_shokashu_dai3hen_992053_70_funako"
 collection: "shogaku_shokashu"
 volume: "dai3hen_992053"
-description: "〈船子〉收錄於日治時期臺灣《小學唱歌集》（文部省音樂取調掛）（第三編（NDL PID 992053，明治17年／1884）），調號拍號：D 6/8。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：やよふな子。こげ船を。 こげよゝ。ゝゝゝ。…"
-keywords: "船子, 小學唱歌集》（文部省音樂取調掛）, 第三編（1884）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD"
+description: "〈船子〉收錄於日治時期臺灣《小學唱歌集》（文部省音樂取調掛）（第三編（NDL PID 992053，明治17年／1884））（詞：文部省《小學唱歌集》），調號拍號：D 6/8。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：やよふな子。こげ船を。 こげよゝ。ゝゝゝ。…"
+keywords: "船子, 小學唱歌集》（文部省音樂取調掛）, 第三編（1884）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 文部省《小學唱歌集》"
 schema_type: "MusicComposition"
 is_part_of: "《小學唱歌集》（文部省音樂取調掛） 第三編（NDL PID 992053，明治17年／1884）"
+credits:
+  - "詞：文部省《小學唱歌集》"
 sources:
   - "文部省音樂取調掛《小學唱歌集 第三編》（明治十七年三月，NDL PID 992053）"
   - "第七十〈船子〉四部輪唱（掃描 P028.jpg）"
@@ -35,6 +37,7 @@ tmd_source:
 - **鋼琴伴奏版**：<br><audio controls src="funako.mp3"></audio>
 - **NEUTRINO 歌聲合成版**：<br><audio controls src="funako_neutrino.mp3"></audio>
 
+- 詞：文部省《小學唱歌集》
 - 文部省音樂取調掛《小學唱歌集 第三編》（明治十七年三月，NDL PID 992053）
 - 第七十〈船子〉四部輪唱（掃描 P028.jpg）
 
@@ -67,7 +70,7 @@ tmd_source:
 
 ## TMD 檔案連結
 
-- [主旋律 TMD 檔案](funako.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqzshPT8wujQfS2YnFGaVKcEVl-TmlualWKYmZxhmpefGWlkYGpsYI6eL80qLkVKvi5Iz8_Jz4ktSKkqT8_Gx0-fiCxPRUqwADIwuETEFRfllqXmIeUHdBUWZeSWoKWDtCQWpZZkoqSLo4OTEvviy1KDMtMzUFyWWpRcVgt0OsKClKzCtOLsosAHkIoSq_qATot6LEgoxKq4zM4pL8oszkxJz47MS8RGRFmemZeVa5-XlJpcAgwJAoTy0uSS3Ki89NzclPqURIl2SkAsOmPBEoiSGYXwQMBi0thRcdO5-unaCgpcWlaKtgaGDBZW-r4MJlY6ZvYQfS8mxa-8vmFc_nNL6cv_nZiqan_dNerNr_rG_244aupxv6n67d8XTKxmdre17OblN4vmbNkx2dz7eveNzQ_X5Px7MZfc827X7a2_hkR_PTnVuAUs_mdLzf0-Pn4qMQ4OmiAImq93s6wU4Da24Gqn7c0AFx0uOGzqezZwMtf7FnFdASkIl9zc_6-xVA8aSXVZAO1sqlr6VgSy3ApaCg8LRv_rPZO15sbn-xoutFRzvQby9WznvaugIYEEAnoDqeQCDA_QT0NZKj3--ZBbIIFI4Ny0FWdPe-mDkfKPq4uRsoCLTFReHpkuVgJlBx_9PW1U872h439z1tXQtUCwwaoBLUoOl5OqHl2bqtT3b1AN3zfH0DUCPcL5ueTe9-uq_7edOuF90bn-_re7Zh4os1C4BOD8ov11GAEQqRwGSq4JSfWAJ0-OOGJi6Q_scNEyD-f9wwEcR_sqPhcUMjWKap5XFTx-PGrY8bV4Hjqulx4-THjZOAUfe4aRJIP0gRWAikrmkuSAWQhCCoNIYZYEuBnoBZ0jj9cePux437HzcufNy4DKjg5aIVQMWPG_seN64h2xKgKOVJBQoUtPS5uNxK8xKz860CMhPz8h1qDGqqQVYo2Fho2YEZwBQakFhUomAIUgwSqAEydYEQQkJ4RgrGEB5YhY9hjcLj5iVgkcfNK6DqHjdPBfO7gL7ajKzaCCjXOB2iunE3THXjfjB_IRAvg6pGcY8Rwj0guyEuMAHyTMGqIRDJPWA7HzdtgrujF-ymTZiqwe7pBts-B4hXgVl9YDetQVGN4h5jpPCJgyJTMAQ5EAQNwRDVSRAHrUBh45FBcuBkIJ4ElOlAYeORQXWuCcK5oAAzgQYiLHIxgg8cnWD3wKMRFqhYgq-pBRzYIBdsBQffKqjLkFXXcnHp2ilAkl-0j2GsAhLPCMxT5gIA)]
+- [主旋律 TMD 檔案](funako.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqzshPT8wujQfS2YnFGaVKcEVl-TmlualWKYmZxhmpefGWlkYGpsYI6eL80qLkVKvi5Iz8_Jz4ktSKkqT8_Gx0-fiCxPRUqwADIwuETEFRfllqXmIeUHdBUWZeSWoKWDtCQWpZZkoqSLo4OTEvviy1KDMtMzUFyWWpRcVgt0OsKClKzCtOLsosAHkIoSq_qATot6LEgoxKq4zM4pL8oszkxJz47MS8RGRFmemZeVa5-XlJpcAgwJAoTy0uSS3Ki89NzclPqURIl2SkAsOmPBEoiSGYXwQMBi0thRcdO5-unaCgpcWlaKtgaGDBZW-r4MJlY6ZvYQfS8mLlvPd7Zj2b1v6yecXzOY2PG7qebuh_unbH0ykbn63teTm77XFDN9hsuJKX8zc_W9H0tH_ai1X7n_XNxtSh8HzNmic7Op9vXwHU-35Px7MZfc827X7a2_hkR_PTnVuAUs_mdLzf0-Pn4qMQ4OmiAInT93s6wfaANTcDVT9u6IC4_XFD59PZs4GWv9izCmgJyMS-5mf9_QqgCNXLKkgHa-XS11KwpRbgUlBQeNo3_9nsHS82t79Y0fWiox3oN2BYPW1dAQwIoBNQHU8gEOB-AvoaydHAgAdZBArHhuUgK7p7X8ycDxR93NwNFATa4qLwdMlyMBOouP9p6-qnHW2Pm_uetq4FqgUGDVAJatD0PJ3Q8mzd1ie7eoDueb6-AagR7pdNz6Z3P93X_bxp14vujc_39T3bMPHFmgVApwfll-sowAiFSGB6VnDKTywBOvxxQxMXSP_jhgkQ_z9umAjiP9nR8LihESzT1PK4qeNx49bHjavAcdX0uHHy48ZJwKh73DQJpB-kCCwEUtc0F6QCSEIQVBrDDLClQE_ALGmc_rhx9-PG_Y8bFz5uXAZU8HLRCqDix419jxvXkG0JUJTypAIFClr6XFxupXmJ2flWAZmJefkONQY11SArFGwstOzADGAKDUgsKlEwBCkGCdQAmbpACCEhPCMFYwgPrMLHsEbhcfMSsMjj5hVQdY-bp4L5XUBfbUZWbQSUa5wOUd24G6a6cT-YvxCIl0FVo7jHCOEekN0QF5gAeaZg1RCI5B6wnY-bNsHd0Qt20yZM1WD3dINtnwPEq8CsPrCb1qCoRnGPMVL4xEGRKRiCHAiChmCI6iSIg1agsPHIIDlwMhBPAsp0oLDxyKA61wThXFCAmUADERa5GMEHjk6we-DRCAtULMHX1AIObJALtoKDbxXUZciqa7m4dO0UIMkv2scwVgGJZwTmKXMBAA)]
 - [鋼琴伴奏 TMD 檔案](funako_piano.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqzshPT8wujQfS2YnFGaVKcEVl-TmlualWKYmZxhmpefGWlkYGpsYI6eL80qLkVKvi5Iz8_Jz4ktSKkqT8_Gx0-fiCxPRUqwADIwuETEFRfllqXmIeUHdBUWZeSWoKWDtCQWpZZkoqSDoxOTk_tyAxLzM3NQ9Jviy1qBjsdogVJUWJecXJRZkFIA8hVOUXZaZn5lnl5ucllQJ9hyFRnlpcklqUF5-bmpOfUomQLslIBXq7PBEoiSGYXwT0oZaWwouOnU_XTni_p-Nl957nE7Y82bPl6dL-550d7_d0KmhpcSnaKhgaWHDZ2yq4cNmY6VvYgcx5Nq39ZfOK53MaX87f_GxF09P-aS9W7X_WN_txQ9fTDf1P1-54OmXjs7U9L2e3KTxfs-bJjs7n21c8bugGWvJsRt-zTbuf9jY-2dH8dOcWoNSzOUCrevxcfBQCPF0UIFEDtBvsXrDmZqDqxw0dEHc-buhEcef2Fc9mbwKa-7x_35Pdi5_P3AN00dPG9qcTeiFeUOLicivNS8zOtwrITMzLD_JwqDGoqeZSAAIbCy07MENfSyEgsahEwVBBSx8sUANk6gIhhITwjBSMITywCh_DGoXHzUvAIo-bV0DVPW6eCuZ3KTxu2oys2ggo17QdorppFVz1fLDqRiBug6pGcY8Rwj0guyEuMAHyTMGqIRDJPWA7HzdtgrujF2QL1D4U1WD3rAar3gN2L4i1DuymHhTVKO4xRgqfOCgyBUOQA0HQEAxRnQRx0AoUNh4ZJAeSrhfFuSYI54ICzAQaiLDIxQg-cHSCzYRHIyxQsQQfUaprUVOfD7bUB3RPPFh5tGEsLL2hCaCqA1Mm8QTVETTPNB5qElgexMOiFOgFXTsFiC-ifUDCCJ4RmKfMBQA)]
 
 ## 分析

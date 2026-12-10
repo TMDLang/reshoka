@@ -4,10 +4,13 @@ song_title: "春風"
 song_id: "shogaku_shokashu_shohen_992051_10_harukaze"
 collection: "shogaku_shokashu"
 volume: "shohen_992051"
-description: "〈春風〉收錄於日治時期臺灣《小學唱歌集》（文部省音樂取調掛）（初編（NDL PID 992051，明治14年／1881）），調號拍號：C 2/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：一、春風そよふく。やよひのあした。あき風みにしむ。はづきのゆふべ。 二、弥生（やよひ）は。野山のはなさくさかり。はつきは…"
-keywords: "春風, 小學唱歌集》（文部省音樂取調掛）, 初編（1881）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD"
+description: "〈春風〉收錄於日治時期臺灣《小學唱歌集》（文部省音樂取調掛）（初編（NDL PID 992051，明治14年／1881））（詞：文部省《小學唱歌集》、曲：文部省《小學唱歌集》），調號拍號：C 2/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：一、春風そよふく。やよひのあした。あき風みにしむ。はづきのゆふべ。 二、弥生（やよひ）は。野山のはなさくさかり。はつきは…"
+keywords: "春風, 小學唱歌集》（文部省音樂取調掛）, 初編（1881）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 文部省《小學唱歌集》"
 schema_type: "MusicComposition"
 is_part_of: "《小學唱歌集》（文部省音樂取調掛） 初編（NDL PID 992051，明治14年／1881）"
+credits:
+  - "詞：文部省《小學唱歌集》"
+  - "曲：文部省《小學唱歌集》"
 sources:
   - "文部省音樂取調掛《小學唱歌集 初編》（明治十四年十一月，NDL PID 992051）"
 musical_key: "C"
@@ -34,6 +37,8 @@ tmd_source:
 - **鋼琴伴奏版**：<br><audio controls src="harukaze.mp3"></audio>
 - **NEUTRINO 歌聲合成版**：<br><audio controls src="harukaze_neutrino.mp3"></audio>
 
+- 詞：文部省《小學唱歌集》
+- 曲：文部省《小學唱歌集》
 - 文部省音樂取調掛《小學唱歌集 初編》（明治十四年十一月，NDL PID 992051）
 
 ## 說明
@@ -57,7 +62,7 @@ tmd_source:
 
 ## TMD 檔案連結
 
-- [主旋律 TMD 檔案](harukaze.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqzshPT8wujQfS2YnFGaVKcEVl-TmluakgBRmpefGWlkYGpoYI2eL80qJkoGxyRn5-TnxJakVJUn5-Nrp8fEFieqpVgIGhAUKmoCi_LDUvMQ-ou6AoM68kNQWsHaEgtSwzJRUkXZycmBdfllqUmZaZmoLksNSiYrDTIVaUFCXmFScXZRaA_INQlV9UAvRaUWJBRqVVRmZxSX5RZnJiTnx2Yl4isqLM9Mw8q9z8vKRSoEcREiUZqUC_5yWWlBaloosWpyYW5-cVowuXpyYCGUXowiWZuanx-WnxKYmVSlxaWgrPZix9uWiFgpYWl6KtgqURl72tgjOXjZG-iR1I47Np7S-bVzyf0_hy_uZnK5qe9k97sWr_s77Zjxu6nm7of7p2x9MpG5-t7Xk5u03hacfc59tXPG7ofr-n49mMvmebdj_tbXw6e_bTnVuAjCc7Gp7N6Xi_p8fPxUchwNNFARKB7_d0KnFx6Wsp2FILcCkoKDztm_9s9o4Xm9tfrOh60dEOdOCLlfOetq4A-gboOFQX4PPJ8zVrgE5_NnsT0N3P-pqf9fcrgNKOXlZBOtDh7_fMAlkGCpCG5SBruntfzJwPFH3c3A8UBNrkrPB0yXIws_PJrh6g_NO1E4DCwMAFa-95smsKMFxBaFYfSLmui66rrpuuO1D2-fYtz_dPAlrNBbLjccMEiCceN0wE8YGh-bihERJ1jxvnPm7qeNy49XFj_-OGpsdNLWDupseN6x43Nj1unP64cT5IHMTuBavf_7hxNUi8CWgIUHD948alQCmQ-qY2sDk7geJga3b1AK15umfp8ylAf3XAjQa6D6Stoelle9_TjRvBNgFNWfW4cSrIESCy-3FTF8z0JWDTQerBdgOdC9S-DpgcHjfOBDkCZOaUx029UFspTwNQoKClz8XlkVhUmp1YBcz1mYl5-Q41BjXVIEsUbEy07MAMYOIz1LUAqQXxahQMFYyApDEQ1gBZILYhEIJETICkKRAiZA0UasC6fAxrFICxDsSrgeKPm1YD8R4way9QbAWI1TwVyFsPZi2Bi00C4j6wukVAvB3M2o8w1QjEbwHiDpBM4yYgBpvQuA4sDmLtA_NArPVAvArMAtrU2A9ndYNN7QKbCvOwpa6hGS4fg0gTJL-aoIQEio_Brl6L6uPm-UAMsXM7kLUALAYKGbB7gaqhPm5eBg4TEGsmqo_BPlkCdn8v3Mf7gXgu2IROuI-B4QhUAWLNBIo3gGU7gLwpYFYv2NRaLi5dOwVYIoj2MYxVQOEbgfnKXAA)]
+- [主旋律 TMD 檔案](harukaze.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqzshPT8wujQfS2YnFGaVKcEVl-TmluakgBRmpefGWlkYGpoYI2eL80qJkoGxyRn5-TnxJakVJUn5-Nrp8fEFieqpVgIGhAUKmoCi_LDUvMQ-ou6AoM68kNQWsHaEgtSwzJRUkXZycmBdfllqUmZaZmoLksNSiYrDTIVaUFCXmFScXZRaA_INQlV9UAvRaUWJBRqVVRmZxSX5RZnJiTnx2Yl4isqLM9Mw8q9z8vKRSoEcREiUZqUC_5yWWlBaloosWpyYW5-cVowuXpyYCGUXowiWZuanx-WnxKYmVSlxaWgrPZix9uWiFgpYWl6KtgqURl72tgjOXjZG-iR1I44uV897vmfVsWvvL5hXP5zQ-buh6uqH_6dodT6dsfLa25-XstscN3WAbns3eRKRCmJKX8zc_W9H0tH_ai1X7n_XNxtSh8LRj7vPtK4Aa3-_peDaj79mm3U97G5_Onv105xYg48mOhmdzOt7v6fFz8VEI8HRRgCSJ93s6lbi49LUUbKkFuBQUFJ72zX82e8eLze0vVnS96GgHOhAYMk9bVwB9A3Qcqgvw-eT5mjVAp4MDq-dZX_Oz_n4FUGrUyypIBzocGIIgy0AB0rAcZE1374uZ84Gij5v7gYJAm5wVni5ZDmZ2PtnVA5R_unYCUBgYXWDtPU92TQGGKwjN6gMp13XRddV103UHyj7fvuX5_klAq7lAdjxumADxxOOGiSA-MDQfNzRCEsPjxrmPmzoeN2593Nj_uKHpcVMLmLvpceO6x41NjxunP26cDxIHsXvB6vc_blwNEm8CGgIUXP-4cSlQCqS-qQ1szk6gONiaXT1Aa57uWfp8CtBfHXCjge4DaWtoetne93TjRrBNQFNWPW6cCnIEiOx-3NQFM30J2HSQerDdQOcCta8DJofHjTNBjgCZOeVxUy_UVsrTABQoaOlzcXkkFpVmJ1YBy5HMxLx8hxqDmmqQJQo2Jlp2YAYw8RnqWoDUgng1CoYKRkDSGAhrgCwQ2xAIQSImQNIUCBGyBgo1YF0-hjUKwFgH4tVA8cdNq4F4D5i1Fyi2AsRqngrkrQezlsDFJgFxH1jdIiDeDmbtR5hqBOK3AHEHSKZxExCDTWhcBxYHsfaBeSDWeiBeBWYBbWrsh7O6waZ2gU2FedhS19AMl49BpAmSX01QQgLFx2BXr0X1cfN8IIbYuR3IWgAWA4UM2L1A1VAfNy8DhwmINRPVx2CfLAG7vxfu4_1APBdsQifcx8BwBKoAsWYCxRvAsh1A3hQwqxdsai0Xl66dAiwRRPsYxiqg8I3AfGUuAA)]
 - [鋼琴伴奏 TMD 檔案](harukaze_piano.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqzshPT8wujQfS2YnFGaVKcEVl-TmluakgBRmpefGWlkYGpoYI2eL80qJkoGxyRn5-TnxJakVJUn5-Nrp8fEFieqpVgIGhAUKmoCi_LDUvMQ-ou6AoM68kNQWsHaEgtSwzJRUknZicnJ9bkJiXmZuahyRfllpUDHY6xIqSosS84uSizAKQfxCq8otKgF4rSizIqLTKyCwuyS_KTE7Mic9OzEtEVpSZnplnlZufl1QK9ChCoiQjFej3vMSS0qJUdNHi1MTi_LxidOHy1EQgowhduATo-vj8tPiUxEolLi0thWczlr5ctOL9no6X3XueT9jyZM-Wp0v7n3d2vN_TqaClxaVoq2BpxGVvq-DMZWOkb2IHMu3ZtPaXzSuez2l8OX_zsxVNT_unvVi1_1nf7McNXU839D9du-PplI3P1va8nN2m8LRj7vPtKx43dAMteDaj79mm3U97G5_Onv105xYg48mOhmdzgDb1-Ln4KAR4uihAYhVotRIXl0diUWl2YhUwujIT8_KDPBxqDGqquRSAwMZEyw7MqFEwVDACksZAWANkgdiGQAgSMQGSpkCIkDVQqAHr8jGsUXjc3A_Eq4Hij5tWA_EeMGsvUGwFiNU8FchbD2YtgYk1gVh9YNYiIN4OZu1HmGqEqRpiQh9YHMSaBzMBbHsXWN1WmE1gFthFzavApmL1Iog0QfKcCYrXUbwIduZaVC82zwfibrDYdiBrAcwxTbvAYmvhDlwG5C0Ds2aieRFVNcSLQFOBgQdirYSb0AK3fSfcphVA3hYway3Y1Fr0aPbBEc3xCqbx8RBGtGEsyPdAbrRpPIgJFwMyTFAUoaiG-QKXaUAOMDiBIiYoWoEiYBlUC6GO17VTgLk_2geoHIVvBOYrcwEA)]
 
 ## 分析

@@ -4,10 +4,13 @@ song_title: "玉の宮居"
 song_id: "shogaku_shokashu_shohen_992051_30_tama_no_miyai"
 collection: "shogaku_shokashu"
 volume: "shohen_992051"
-description: "〈玉の宮居〉收錄於日治時期臺灣《小學唱歌集》（文部省音樂取調掛）（初編（NDL PID 992051，明治14年／1881）），調號拍號：G 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：玉のみやゐは。あれはてゝ。 雨さへ露さへ。いとしげけれど。…"
-keywords: "玉の宮居, 小學唱歌集》（文部省音樂取調掛）, 初編（1881）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD"
+description: "〈玉の宮居〉收錄於日治時期臺灣《小學唱歌集》（文部省音樂取調掛）（初編（NDL PID 992051，明治14年／1881））（詞：文部省《小學唱歌集》、曲：文部省《小學唱歌集》），調號拍號：G 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：玉のみやゐは。あれはてゝ。 雨さへ露さへ。いとしげけれど。…"
+keywords: "玉の宮居, 小學唱歌集》（文部省音樂取調掛）, 初編（1881）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 文部省《小學唱歌集》"
 schema_type: "MusicComposition"
 is_part_of: "《小學唱歌集》（文部省音樂取調掛） 初編（NDL PID 992051，明治14年／1881）"
+credits:
+  - "詞：文部省《小學唱歌集》"
+  - "曲：文部省《小學唱歌集》"
 sources:
   - "文部省音樂取調掛《小學唱歌集 初編》（明治十四年十一月，NDL PID 992051）"
 musical_key: "G"
@@ -34,6 +37,8 @@ tmd_source:
 - **鋼琴伴奏版**：<br><audio controls src="tama_no_miyai.mp3"></audio>
 - **NEUTRINO 歌聲合成版**：<br><audio controls src="tama_no_miyai_neutrino.mp3"></audio>
 
+- 詞：文部省《小學唱歌集》
+- 曲：文部省《小學唱歌集》
 - 文部省音樂取調掛《小學唱歌集 初編》（明治十四年十一月，NDL PID 992051）
 
 ## 說明
@@ -60,7 +65,7 @@ tmd_source:
 
 ## TMD 檔案連結
 
-- [主旋律 TMD 檔案](tama_no_miyai.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqzshPT8wujQfS2YnFGaVKcEVl-TmluakgBRmpefGWlkYGpoYI2eL80qJkoGxyRn5-TnxJakVJUn5-Nrp8fEFieqpVgIGRJUKmoCi_LDUvMQ-ou6AoM68kNQWsHaEgtSwzJRUkXZycmBdfllqUmZaZmoLksNSiYrDTIVaUFCXmFScXZRaA_INQlV9UAvRaUWJBRqVVRmZxSX5RZnJiTnx2Yl4isqLM9Mw8q9z8vKRSoEcREiUZqUC_Z-YWAG1PzEEXh5hXqcSlpaXwvK_zceO6p-vWPd3YqqClxaVoq2BhwmVvq-DOZWOib2IH0vpsWvvL5hXP5zS-nL_52Yqmp_3TXqza_6xv9uOGrqcb-p-u3fF0ysZna3tezm5TeNox9_n2FY8but_v6Xg2o-_Zpt1Pexufzp79dOcWIOPJjoZnczre7-nxc_FRCPB0UYBEy_s9nUpcXPpaCrbUAlwKCgpP--Y_m73jxeb2Fyu6gK5BtRKf05-vWfNkRyfQuc9mbwK69Vlf87P-fgVQKtDLKkgHOvb9nlkgC0CB0LD8RUf7s-7eFzPnA0UfN89-Pn8tUBxon6HC016g1TPAMj2gAAVST3bsBoahgquJrVk80CBgACsANXOBTHvcMAHokBcr5z1umAjiA8PqcUMjiAWJoseN-x83tTxumvC4cf3jhqbHjU2Pm3pA7MZlj5vmAkVASl_OXvG4cerjxh0v52yCMMBKWx43AsWnP26c9LhxIljbSqiGZxsmgs3ufty4DyQKZIM0rH7c2Ac2G2gKyDawAxvnP25c8rx1JtBzIGMatz1uAgYs0G1A1UBXQ5wE5K4H2wAUBFrVDdVMeZRCgYKWPhdXSGJuol--b2ZlYqZVQGZiXr5DjUFNNcgeBRsTLTswA5icDHVNQMpBvBoFs3gFXRBhHA_kmMYrGAKhOYgNFIMgoCBUmaGCkUINWJ-PYY3C46b9QLHHzfOAuA-o5HHzfCBeAsQbgLgfJNK0CMhaA-Y9bm4Dq2kD6QGLLwSaBXOSqa4FwknGQGgEtKwGbCGIDWIZorpFV8EAxS1bgSbOAOIWIF4Gthsq0gRyUQdYZDsQbwLijWBXgVzTCTYJaCjcJZa6hkbITtGFOsBYwRQIjYEsIzAEOc8ILGuKJUxAIQEOk6bV0BDqhIdSN1B0HTRMJoFF-sFhsh_seoRLDI11Dc0QTgFZDgsLokMF5NNpQLwKbC9IZB-QtQcaAyuhtkPiCOSujWCR1fBQqeXi0rVTQEpX0T6GsQpAIWUuAA)]
+- [主旋律 TMD 檔案](tama_no_miyai.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqzshPT8wujQfS2YnFGaVKcEVl-TmluakgBRmpefGWlkYGpoYI2eL80qJkoGxyRn5-TnxJakVJUn5-Nrp8fEFieqpVgIGRJUKmoCi_LDUvMQ-ou6AoM68kNQWsHaEgtSwzJRUkXZycmBdfllqUmZaZmoLksNSiYrDTIVaUFCXmFScXZRaA_INQlV9UAvRaUWJBRqVVRmZxSX5RZnJiTnx2Yl4isqLM9Mw8q9z8vKRSoEcREiUZqUC_Z-YWAG1PzEEXh5hXqcSlpaXwvK_zceO6p-vWPd3YqqClxaVoq2BhwmVvq-DOZWOib2IH0vpi5bz3e2Y9m9b-snnF8zmNjxu6nm7of7p2x9MpG5-t7Xk5u-1xQzfYjmezNxGpEKbk5fzNz1Y0Pe2f9mLV_md9szF1KDztmPt8-wqgxvd7Op7N6Hu2affT3sans2c_3bkFyHiyo-HZnI73e3r8XHwUAjxdFCAR_X5PpxIXl76Wgi21AJeCgsLTvvnPZu94sbn9xYouoGtQrcTn9Odr1jzZ0Ql0LjiAep71NT_r71cApSu9rIJ0oGOBoQayABQIDctfdLQ_6-59MXM-UPRx8-zn89cCxYH2GSo87QVaPQMs0wOKIiD1ZMduYBgquJrYmsUDDQJGmQJQMxfItMcNE4AOAUbe44aJID4wrB43NIJYkEh_3Lj_cVPL46YJjxvXP25oetzY9LipB8RuXPa4aS5QBKT05ewVjxunPm7c8XLOJggDrLTlcSNQfPrjxkmPGyeCta2Eani2YSLY7O7HjftAokA2SMPqx419YLOBpoBsAzuwcf7jxiXPW2cCPQcypnHb4yZgwALdBlQNdDXESUDuerANQEGgVd1QzZRHKRQoaOlzcYUk5ib65ftmViZmWgVkJublO9QY1FSD7FGwMdGyAzOAyclQ1wSkHMSrUTCLV9AFEcbxQI5pvIIhEJqD2EAxCAIKQpUZKhgp1ID1-RjWKDxu2g8Ue9w8D4j7gEoeN88H4iVAvAGI-0EiTYuArDVg3uPmNrCaNpAesPhCoFkwJ5nqWiCcZAyERkDLasAWgtggliGqW3QVDFDcshVo4gwgbgHiZWC7oSJNIBd1gEW2A_EmIN4IdhXINZ1gk4CGwl1iqWtohOwUXagDjBVMgdAYyDICQ5DzjMCypljCBBQS4DBpWg0NoU54KHUDRddBw2QSWKQfHCb7wa5HuMTQWNfQDOEUkOWwsCA6VEA-nQbEq8D2gkT2AVl7oDGwEmo7JI5A7toIFlkND5VaLi5dOwWkdBXtYxirABRS5gIA)]
 - [鋼琴伴奏 TMD 檔案](tama_no_miyai_piano.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqzshPT8wujQfS2YnFGaVKcEVl-TmluakgBRmpefGWlkYGpoYI2eL80qJkoGxyRn5-TnxJakVJUn5-Nrp8fEFieqpVgIGRJUKmoCi_LDUvMQ-ou6AoM68kNQWsHaEgtSwzJRUknZicnJ9bkJiXmZuahyRfllpUDHY6xIqSosS84uSizAKQfxCq8osy0zPzrHLz85JKgX5ASJRkpAK9lZlbkFqUmZiDLp6RWVySX1SpxKWlpfC8r_Nx47qn69Y93dj6fk_Hy-49zydsebJny9Ol_c87O97v6VTQ0uJStFWwMOGyt1Vw57Ix0TexA5n3bFr7y-YVz-c0vpy_-dmKpqf9016s2v-sb_bjhq6nG_qfrt3xdMrGZ2t7Xs5uU3jaMff59hWPG7qBFjyb0fds0-6nvY1PZ89-unMLkPFkR8OzOUCbevxcfBQCPF0UINEAtFqJiyskMTfRL983szIx0yogMzEvP8jDocagpppLAQhsTLTswAx9LQVDXRMFLX0wr0bBLF5BF0QYxwM5pvEKhkBoDmIDxSAIKAhVZqhgpFAD1udjWKPwuGk_UOxx8zwg7gMqedw8H4iXAMWBuHk9SKRpEZC1Boj7gbgNrKYNpAcsvhBoFsxJproWCCcZA6ER0LIasIUgNohliOoWXQUDFLdsBeIVQFNbgHgZ2G6oCNg1HWCR7UC8CYg3gl0Fck0n2CSgoXCXWOoaGiE7RRfqAGMFUyA0BrKMwBDkPCOwrCmWMAGFBDhMmlZDQ6gTHkrdQNF14BACuQ0ksh4cJvvBrke4xNBY19AM4RSQ5bCwIDpUQD6dBsSrwPaCRPYBWXugMbASajskjkDu2ggWWQ0PlVosycoHW7IC2R-vEG2WGwtmGAMxKDkB0xMYgVhoStCEYIrQTYOaAfQrRAFCK1Ag2hCrWSAGLByw2grVCqUgDo02jUeyDS4CUwM1DMNSMpwFDFRdOwWkcI32AWoACilzAQA)]
 
 ## 分析
