@@ -2704,6 +2704,11 @@ nav:
       - "02 大詔奉戴日の歌": shinkensetsu_1943_1944/02_taisho_hotaibi_no_uta/index.md
       - "03 全島民總蹶起の歌": shinkensetsu_1943_1944/03_zentomin_sokekki_no_uta/index.md
   - 校歌:
+      - 曲調調查中的歌曲:
+          - 總覽: koka/melody_investigation/index.md
+          - 基隆高等女學校校歌: koka/melody_investigation/keelung_koto_jogakko_koka/index.md
+          - 臺北第二高等女學校校歌: koka/melody_investigation/taihoku_daini_koto_jogakko_koka/index.md
+          - 豐原公學校校歌: koka/melody_investigation/toyohara_kogakko_koka/index.md
       - 總覽: koka/index.md
       - "01 太平公學校校歌": koka/01_taihei_kogakko_koka/index.md
       - "01b 臺北市太平國民小學校歌（F 大調伴奏手抄譜）": koka/01b_taiping_guoxiao_koka/index.md

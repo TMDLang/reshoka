@@ -1266,6 +1266,12 @@ _KAYOCHO_JOURNAL_NOTES_LINK = (
 )
 
 VOLUME_EXTRA_LINKS: dict[tuple[str, str], list[tuple[str, str]]] = {
+    ("koka", "koka"): [
+        (
+            "- 🔍 **[曲調調查中的歌曲（已見歌詞文獻、尚待尋獲曲譜之校歌）](melody_investigation/index.md)**",
+            "melody_investigation/index.md",
+        ),
+    ],
     ("kayocho_taiwan_angya", "kayocho_taiwan_angya"): [
         _KAYOCHO_JOURNAL_NOTES_LINK,
     ],

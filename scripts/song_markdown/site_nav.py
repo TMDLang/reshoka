@@ -322,6 +322,26 @@ COLLECTION_EXTRA_NAV_ITEMS: dict[str, list[NavItem]] = {
     "kayocho_taiwan_angya": [
         ("期刊考錄與四首無譜歌詞", "kayocho_taiwan_angya/journal_notes.md"),
     ],
+    "koka": [
+        (
+            "曲調調查中的歌曲",
+            [
+                ("總覽", "koka/melody_investigation/index.md"),
+                (
+                    "基隆高等女學校校歌",
+                    "koka/melody_investigation/keelung_koto_jogakko_koka/index.md",
+                ),
+                (
+                    "臺北第二高等女學校校歌",
+                    "koka/melody_investigation/taihoku_daini_koto_jogakko_koka/index.md",
+                ),
+                (
+                    "豐原公學校校歌",
+                    "koka/melody_investigation/toyohara_kogakko_koka/index.md",
+                ),
+            ],
+        ),
+    ],
 }
 
 
