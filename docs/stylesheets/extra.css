@@ -291,3 +291,24 @@ a.action-btn--primary:hover {
     gap: 0.85rem 1.25rem;
   }
 }
+
+/* Song page footer copyright & AI audio notice */
+.song-copyright-notice {
+  margin-top: 2rem;
+  padding: 0.85rem 1.05rem;
+  border-radius: 0.5rem;
+  border: 1px solid var(--md-default-fg-color--lightest, rgba(0, 0, 0, 0.08));
+  background-color: var(--md-code-bg-color, #f8f9fa);
+  font-size: 0.78rem;
+  line-height: 1.65;
+  color: var(--md-default-fg-color--light);
+}
+
+.song-copyright-notice p {
+  margin: 0;
+}
+
+.song-copyright-notice__title {
+  margin-bottom: 0.35rem !important;
+  color: var(--md-default-fg-color);
+}

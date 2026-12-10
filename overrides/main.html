@@ -233,3 +233,13 @@
 </script>
 
 {% endblock %}
+
+{% block content %}
+{{ super() }}
+{% if page and page.meta and page.meta.schema_type == "MusicComposition" %}
+<aside class="song-copyright-notice" aria-label="版權與音檔說明">
+  <p class="song-copyright-notice__title"><strong>版權與音檔說明</strong></p>
+  <p>本曲為 1945 年以前公開發表之歷史歌曲（涵蓋臺灣日治時期與同期教材），原詞曲原則上已進入公共領域（Public Domain），可供公開播放、演奏、教學研究與改作；實際商用或公開發行前，仍建議依各別詞曲作者卒年再次確認權利狀態。本頁提供之試聽音檔皆由電腦音源及 AI 歌聲技術純機械合成，並非歷史原聲錄音，亦無真人演奏或演唱。詳見<a href="{{ base_url }}/#copyright">首頁授權說明</a>。</p>
+</aside>
+{% endif %}
+{% endblock %}
