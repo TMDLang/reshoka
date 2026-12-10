@@ -1,0 +1,19 @@
+X:1
+T:夢
+C:曲：文部省《新訂尋常小學唱歌》
+M:2/4
+L:1/16
+Q:1/4=84
+K:C
+V:V1 name="Piano" snm="Pia"
+[V:V1]
+!p! E2 G2 A2 E2 | c3 A G2 A2 | z2 G G A2 E2 | G6 z2 |
+w: キ ン ノ ジ | ドウ ー シヤ ニ | ト ビ ノ ル | ト
+A A A2 A2 z2 | B B B2 B2 z2 | z c B A c2 c2 | !mf! d6 z2 |
+w: ハ シ ル ヨ | ハ シ ル ヨ | ド コ ー マ デ | モ
+A B A G E2 E E | E2 E E E2 z2 | !f! e4 d4 | d6 c2 |
+w: オ ホ キ ナ ミ チ ヲ | マツ シ ク ラ | トウ ー | トウ ー
+A2 A2 A2 G2 | F F F F G2 z2 | !mp! e2 d2 c2 c2 | d2 c d A2 B2 |
+w: ガ ケ カ ラ | サ カ サ マ ニ | オ チ タ ト | オ モ ー ヘ バ
+!p! z4 G G E2 | E2 z2 z4 |]
+w: ユ メ ダツ | タ

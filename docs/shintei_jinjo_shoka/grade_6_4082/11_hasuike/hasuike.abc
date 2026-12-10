@@ -1,0 +1,31 @@
+X:1
+T:蓮池
+C:曲：文部省《新訂尋常小學唱歌》
+M:6/8
+L:1/16
+Q:3/8=53
+K:G
+V:V1 name="Piano" snm="Pia"
+[V:V1]
+!p! z2 z2 z2 z2 z2 B2 | B4 A2 G4 d2 | !mf! !p! d4 c2 B4 B2 | B4 A2 G4 A2 |
+w: マ | ル ー ハ マ | キ バ ヲ ソ | ヨ ー ガ セ
+!mf! B8 z2 B2 | d4 c2 B4 A2 | B4 A2 E4 E2 | G4 B2 A4 F2 |
+w: テ ア | サ カ ゼ ワ | タ ー ル イ | ケ ー ノ オ
+!p! G8 z2 D2 | D4 E2 D4 D2 | !mf! G4 B2 A4 D2 | G4 A2 B4 c2 |
+w: モ タ | ツ ー ヤ サ | ザ ナ ミ ウ | キ ハ ヲ コ
+!mf! d4 e2 d4 B2 | d4 c2 B4 A2 | B4 A2 E4 E2 | G4 B2 A4 F2 |
+w: エ ー テ マ | ロ ー ビ マ | ロ ー ブ ツ | ユ ー ノ タ
+!mf! G8 z2 D2 | !mf! d10 B2 | G4 A2 B4 c2 | !p! d4 e2 d4 B2 |
+w: マ ア | ア ス | ズ ー シ ス | ズ ー シ ア
+c6 A6 | G8 z2 z2 | !p! z2 z2 z2 z2 z2 B2 | B4 A2 G4 d2 |
+w: ケ ボ | ノ | い | け ー の ほ
+!mf! !p! d4 c2 B4 B2 | B4 A2 G4 A2 | !mf! B8 z2 B2 | d4 c2 B4 A2 |
+w: と り に た | た ー ず め | ば は | な の か お
+B4 A2 E4 E2 | G4 B2 A4 F2 | !p! G8 z2 D2 | D4 E2 D4 D2 |
+w: そ ー ふ そ | で ー た も | と そ | ら ー は つ
+!mf! G4 B2 A4 D2 | G4 A2 B4 c2 | !mf! d4 e2 d4 B2 | d4 c2 B4 A2 |
+w: き し ろ ほ | の か に み | え ー て み | づ ー に し
+B4 A2 E4 E2 | G4 B2 A4 F2 | !mf! G8 z2 D2 | !mf! d10 B2 |
+w: ろ ー し は | な ー は ち | す あ | あ す
+G4 A2 B4 c2 | !p! d4 e2 d4 B2 | c6 A6 | G8 z2 z2 |]
+w: ず ー し す | ず ー し ゆ | ふ ぐ | れ

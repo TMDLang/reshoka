@@ -1,0 +1,953 @@
+{
+  "@context": "http://iiif.io/api/presentation/2/context.json",
+  "@type": "sc:Manifest",
+  "@id": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/manifest",
+  "label": "新訂尋常小学唱歌 伴奏附 第一学年用",
+  "metadata": [
+    {
+      "label": "資料番号",
+      "value": "[登録ID]0130449422 [スリップ番号]40957 [請求記号]教科書文庫/4/760/31-1932/0130449422"
+    },
+    {
+      "label": "標題",
+      "value": [
+        {
+          "@value": "新訂尋常小学唱歌 伴奏附 第一学年用",
+          "@language": "ja"
+        }
+      ]
+    }
+  ],
+  "description": "[時期]国定教科書期 1903（明治36年）～1945（昭和20年） [学科]音楽・唱歌 [学校制度]尋常小学校",
+  "attribution": "広島大学",
+  "logo": "",
+  "license": "https://dc.lib.hiroshima-u.ac.jp/da/page/license1",
+  "viewingHint": "paged",
+  "sequences": [
+    {
+      "@id": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/sequences/nomal",
+      "@type": "sc:Sequence",
+      "label": "Current Page Order",
+      "canvases": [
+        {
+          "@id": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/canvas/p1",
+          "@type": "sc:Canvas",
+          "label": "1 page",
+          "height": 4611,
+          "width": 6236,
+          "images": [
+            {
+              "@id": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/annotation/p1",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://dc.lib.hiroshima-u.ac.jp/da/images/text40957/1.tif/full/full/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://dc.lib.hiroshima-u.ac.jp/da/images/text40957/1.tif",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                },
+                "height": 4611,
+                "width": 6236
+              },
+              "on": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/canvas/p1"
+            }
+          ]
+        },
+        {
+          "@id": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/canvas/p2",
+          "@type": "sc:Canvas",
+          "label": "2 page",
+          "height": 4611,
+          "width": 6236,
+          "images": [
+            {
+              "@id": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/annotation/p2",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://dc.lib.hiroshima-u.ac.jp/da/images/text40957/2.tif/full/full/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://dc.lib.hiroshima-u.ac.jp/da/images/text40957/2.tif",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                },
+                "height": 4611,
+                "width": 6236
+              },
+              "on": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/canvas/p2"
+            }
+          ]
+        },
+        {
+          "@id": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/canvas/p3",
+          "@type": "sc:Canvas",
+          "label": "3 page",
+          "height": 4611,
+          "width": 6236,
+          "images": [
+            {
+              "@id": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/annotation/p3",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://dc.lib.hiroshima-u.ac.jp/da/images/text40957/3.tif/full/full/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://dc.lib.hiroshima-u.ac.jp/da/images/text40957/3.tif",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                },
+                "height": 4611,
+                "width": 6236
+              },
+              "on": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/canvas/p3"
+            }
+          ]
+        },
+        {
+          "@id": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/canvas/p4",
+          "@type": "sc:Canvas",
+          "label": "4 page",
+          "height": 4611,
+          "width": 6236,
+          "images": [
+            {
+              "@id": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/annotation/p4",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://dc.lib.hiroshima-u.ac.jp/da/images/text40957/4.tif/full/full/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://dc.lib.hiroshima-u.ac.jp/da/images/text40957/4.tif",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                },
+                "height": 4611,
+                "width": 6236
+              },
+              "on": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/canvas/p4"
+            }
+          ]
+        },
+        {
+          "@id": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/canvas/p5",
+          "@type": "sc:Canvas",
+          "label": "5 page",
+          "height": 4611,
+          "width": 6236,
+          "images": [
+            {
+              "@id": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/annotation/p5",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://dc.lib.hiroshima-u.ac.jp/da/images/text40957/5.tif/full/full/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://dc.lib.hiroshima-u.ac.jp/da/images/text40957/5.tif",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                },
+                "height": 4611,
+                "width": 6236
+              },
+              "on": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/canvas/p5"
+            }
+          ]
+        },
+        {
+          "@id": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/canvas/p6",
+          "@type": "sc:Canvas",
+          "label": "6 page",
+          "height": 4611,
+          "width": 6236,
+          "images": [
+            {
+              "@id": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/annotation/p6",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://dc.lib.hiroshima-u.ac.jp/da/images/text40957/6.tif/full/full/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://dc.lib.hiroshima-u.ac.jp/da/images/text40957/6.tif",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                },
+                "height": 4611,
+                "width": 6236
+              },
+              "on": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/canvas/p6"
+            }
+          ]
+        },
+        {
+          "@id": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/canvas/p7",
+          "@type": "sc:Canvas",
+          "label": "7 page",
+          "height": 4611,
+          "width": 6236,
+          "images": [
+            {
+              "@id": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/annotation/p7",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://dc.lib.hiroshima-u.ac.jp/da/images/text40957/7.tif/full/full/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://dc.lib.hiroshima-u.ac.jp/da/images/text40957/7.tif",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                },
+                "height": 4611,
+                "width": 6236
+              },
+              "on": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/canvas/p7"
+            }
+          ]
+        },
+        {
+          "@id": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/canvas/p8",
+          "@type": "sc:Canvas",
+          "label": "8 page",
+          "height": 4611,
+          "width": 6236,
+          "images": [
+            {
+              "@id": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/annotation/p8",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://dc.lib.hiroshima-u.ac.jp/da/images/text40957/8.tif/full/full/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://dc.lib.hiroshima-u.ac.jp/da/images/text40957/8.tif",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                },
+                "height": 4611,
+                "width": 6236
+              },
+              "on": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/canvas/p8"
+            }
+          ]
+        },
+        {
+          "@id": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/canvas/p9",
+          "@type": "sc:Canvas",
+          "label": "9 page",
+          "height": 4611,
+          "width": 6236,
+          "images": [
+            {
+              "@id": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/annotation/p9",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://dc.lib.hiroshima-u.ac.jp/da/images/text40957/9.tif/full/full/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://dc.lib.hiroshima-u.ac.jp/da/images/text40957/9.tif",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                },
+                "height": 4611,
+                "width": 6236
+              },
+              "on": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/canvas/p9"
+            }
+          ]
+        },
+        {
+          "@id": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/canvas/p10",
+          "@type": "sc:Canvas",
+          "label": "10 page",
+          "height": 4611,
+          "width": 6236,
+          "images": [
+            {
+              "@id": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/annotation/p10",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://dc.lib.hiroshima-u.ac.jp/da/images/text40957/10.tif/full/full/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://dc.lib.hiroshima-u.ac.jp/da/images/text40957/10.tif",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                },
+                "height": 4611,
+                "width": 6236
+              },
+              "on": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/canvas/p10"
+            }
+          ]
+        },
+        {
+          "@id": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/canvas/p11",
+          "@type": "sc:Canvas",
+          "label": "11 page",
+          "height": 4611,
+          "width": 6236,
+          "images": [
+            {
+              "@id": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/annotation/p11",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://dc.lib.hiroshima-u.ac.jp/da/images/text40957/11.tif/full/full/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://dc.lib.hiroshima-u.ac.jp/da/images/text40957/11.tif",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                },
+                "height": 4611,
+                "width": 6236
+              },
+              "on": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/canvas/p11"
+            }
+          ]
+        },
+        {
+          "@id": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/canvas/p12",
+          "@type": "sc:Canvas",
+          "label": "12 page",
+          "height": 4611,
+          "width": 6236,
+          "images": [
+            {
+              "@id": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/annotation/p12",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://dc.lib.hiroshima-u.ac.jp/da/images/text40957/12.tif/full/full/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://dc.lib.hiroshima-u.ac.jp/da/images/text40957/12.tif",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                },
+                "height": 4611,
+                "width": 6236
+              },
+              "on": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/canvas/p12"
+            }
+          ]
+        },
+        {
+          "@id": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/canvas/p13",
+          "@type": "sc:Canvas",
+          "label": "13 page",
+          "height": 4611,
+          "width": 6236,
+          "images": [
+            {
+              "@id": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/annotation/p13",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://dc.lib.hiroshima-u.ac.jp/da/images/text40957/13.tif/full/full/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://dc.lib.hiroshima-u.ac.jp/da/images/text40957/13.tif",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                },
+                "height": 4611,
+                "width": 6236
+              },
+              "on": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/canvas/p13"
+            }
+          ]
+        },
+        {
+          "@id": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/canvas/p14",
+          "@type": "sc:Canvas",
+          "label": "14 page",
+          "height": 4611,
+          "width": 6236,
+          "images": [
+            {
+              "@id": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/annotation/p14",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://dc.lib.hiroshima-u.ac.jp/da/images/text40957/14.tif/full/full/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://dc.lib.hiroshima-u.ac.jp/da/images/text40957/14.tif",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                },
+                "height": 4611,
+                "width": 6236
+              },
+              "on": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/canvas/p14"
+            }
+          ]
+        },
+        {
+          "@id": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/canvas/p15",
+          "@type": "sc:Canvas",
+          "label": "15 page",
+          "height": 4611,
+          "width": 6236,
+          "images": [
+            {
+              "@id": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/annotation/p15",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://dc.lib.hiroshima-u.ac.jp/da/images/text40957/15.tif/full/full/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://dc.lib.hiroshima-u.ac.jp/da/images/text40957/15.tif",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                },
+                "height": 4611,
+                "width": 6236
+              },
+              "on": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/canvas/p15"
+            }
+          ]
+        },
+        {
+          "@id": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/canvas/p16",
+          "@type": "sc:Canvas",
+          "label": "16 page",
+          "height": 4611,
+          "width": 6236,
+          "images": [
+            {
+              "@id": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/annotation/p16",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://dc.lib.hiroshima-u.ac.jp/da/images/text40957/16.tif/full/full/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://dc.lib.hiroshima-u.ac.jp/da/images/text40957/16.tif",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                },
+                "height": 4611,
+                "width": 6236
+              },
+              "on": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/canvas/p16"
+            }
+          ]
+        },
+        {
+          "@id": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/canvas/p17",
+          "@type": "sc:Canvas",
+          "label": "17 page",
+          "height": 4611,
+          "width": 6236,
+          "images": [
+            {
+              "@id": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/annotation/p17",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://dc.lib.hiroshima-u.ac.jp/da/images/text40957/17.tif/full/full/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://dc.lib.hiroshima-u.ac.jp/da/images/text40957/17.tif",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                },
+                "height": 4611,
+                "width": 6236
+              },
+              "on": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/canvas/p17"
+            }
+          ]
+        },
+        {
+          "@id": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/canvas/p18",
+          "@type": "sc:Canvas",
+          "label": "18 page",
+          "height": 4611,
+          "width": 6236,
+          "images": [
+            {
+              "@id": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/annotation/p18",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://dc.lib.hiroshima-u.ac.jp/da/images/text40957/18.tif/full/full/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://dc.lib.hiroshima-u.ac.jp/da/images/text40957/18.tif",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                },
+                "height": 4611,
+                "width": 6236
+              },
+              "on": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/canvas/p18"
+            }
+          ]
+        },
+        {
+          "@id": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/canvas/p19",
+          "@type": "sc:Canvas",
+          "label": "19 page",
+          "height": 4611,
+          "width": 6236,
+          "images": [
+            {
+              "@id": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/annotation/p19",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://dc.lib.hiroshima-u.ac.jp/da/images/text40957/19.tif/full/full/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://dc.lib.hiroshima-u.ac.jp/da/images/text40957/19.tif",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                },
+                "height": 4611,
+                "width": 6236
+              },
+              "on": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/canvas/p19"
+            }
+          ]
+        },
+        {
+          "@id": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/canvas/p20",
+          "@type": "sc:Canvas",
+          "label": "20 page",
+          "height": 4611,
+          "width": 6236,
+          "images": [
+            {
+              "@id": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/annotation/p20",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://dc.lib.hiroshima-u.ac.jp/da/images/text40957/20.tif/full/full/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://dc.lib.hiroshima-u.ac.jp/da/images/text40957/20.tif",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                },
+                "height": 4611,
+                "width": 6236
+              },
+              "on": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/canvas/p20"
+            }
+          ]
+        },
+        {
+          "@id": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/canvas/p21",
+          "@type": "sc:Canvas",
+          "label": "21 page",
+          "height": 4611,
+          "width": 6236,
+          "images": [
+            {
+              "@id": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/annotation/p21",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://dc.lib.hiroshima-u.ac.jp/da/images/text40957/21.tif/full/full/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://dc.lib.hiroshima-u.ac.jp/da/images/text40957/21.tif",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                },
+                "height": 4611,
+                "width": 6236
+              },
+              "on": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/canvas/p21"
+            }
+          ]
+        },
+        {
+          "@id": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/canvas/p22",
+          "@type": "sc:Canvas",
+          "label": "22 page",
+          "height": 4611,
+          "width": 6236,
+          "images": [
+            {
+              "@id": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/annotation/p22",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://dc.lib.hiroshima-u.ac.jp/da/images/text40957/22.tif/full/full/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://dc.lib.hiroshima-u.ac.jp/da/images/text40957/22.tif",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                },
+                "height": 4611,
+                "width": 6236
+              },
+              "on": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/canvas/p22"
+            }
+          ]
+        },
+        {
+          "@id": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/canvas/p23",
+          "@type": "sc:Canvas",
+          "label": "23 page",
+          "height": 4611,
+          "width": 6236,
+          "images": [
+            {
+              "@id": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/annotation/p23",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://dc.lib.hiroshima-u.ac.jp/da/images/text40957/23.tif/full/full/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://dc.lib.hiroshima-u.ac.jp/da/images/text40957/23.tif",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                },
+                "height": 4611,
+                "width": 6236
+              },
+              "on": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/canvas/p23"
+            }
+          ]
+        },
+        {
+          "@id": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/canvas/p24",
+          "@type": "sc:Canvas",
+          "label": "24 page",
+          "height": 4611,
+          "width": 6236,
+          "images": [
+            {
+              "@id": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/annotation/p24",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://dc.lib.hiroshima-u.ac.jp/da/images/text40957/24.tif/full/full/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://dc.lib.hiroshima-u.ac.jp/da/images/text40957/24.tif",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                },
+                "height": 4611,
+                "width": 6236
+              },
+              "on": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/canvas/p24"
+            }
+          ]
+        },
+        {
+          "@id": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/canvas/p25",
+          "@type": "sc:Canvas",
+          "label": "25 page",
+          "height": 4611,
+          "width": 6236,
+          "images": [
+            {
+              "@id": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/annotation/p25",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://dc.lib.hiroshima-u.ac.jp/da/images/text40957/25.tif/full/full/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://dc.lib.hiroshima-u.ac.jp/da/images/text40957/25.tif",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                },
+                "height": 4611,
+                "width": 6236
+              },
+              "on": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/canvas/p25"
+            }
+          ]
+        },
+        {
+          "@id": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/canvas/p26",
+          "@type": "sc:Canvas",
+          "label": "26 page",
+          "height": 4611,
+          "width": 6236,
+          "images": [
+            {
+              "@id": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/annotation/p26",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://dc.lib.hiroshima-u.ac.jp/da/images/text40957/26.tif/full/full/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://dc.lib.hiroshima-u.ac.jp/da/images/text40957/26.tif",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                },
+                "height": 4611,
+                "width": 6236
+              },
+              "on": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/canvas/p26"
+            }
+          ]
+        },
+        {
+          "@id": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/canvas/p27",
+          "@type": "sc:Canvas",
+          "label": "27 page",
+          "height": 4611,
+          "width": 6236,
+          "images": [
+            {
+              "@id": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/annotation/p27",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://dc.lib.hiroshima-u.ac.jp/da/images/text40957/27.tif/full/full/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://dc.lib.hiroshima-u.ac.jp/da/images/text40957/27.tif",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                },
+                "height": 4611,
+                "width": 6236
+              },
+              "on": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/canvas/p27"
+            }
+          ]
+        },
+        {
+          "@id": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/canvas/p28",
+          "@type": "sc:Canvas",
+          "label": "28 page",
+          "height": 4611,
+          "width": 6236,
+          "images": [
+            {
+              "@id": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/annotation/p28",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://dc.lib.hiroshima-u.ac.jp/da/images/text40957/28.tif/full/full/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://dc.lib.hiroshima-u.ac.jp/da/images/text40957/28.tif",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                },
+                "height": 4611,
+                "width": 6236
+              },
+              "on": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/canvas/p28"
+            }
+          ]
+        },
+        {
+          "@id": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/canvas/p29",
+          "@type": "sc:Canvas",
+          "label": "29 page",
+          "height": 4611,
+          "width": 6236,
+          "images": [
+            {
+              "@id": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/annotation/p29",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://dc.lib.hiroshima-u.ac.jp/da/images/text40957/29.tif/full/full/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://dc.lib.hiroshima-u.ac.jp/da/images/text40957/29.tif",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                },
+                "height": 4611,
+                "width": 6236
+              },
+              "on": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/canvas/p29"
+            }
+          ]
+        },
+        {
+          "@id": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/canvas/p30",
+          "@type": "sc:Canvas",
+          "label": "30 page",
+          "height": 4611,
+          "width": 6236,
+          "images": [
+            {
+              "@id": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/annotation/p30",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://dc.lib.hiroshima-u.ac.jp/da/images/text40957/30.tif/full/full/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://dc.lib.hiroshima-u.ac.jp/da/images/text40957/30.tif",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                },
+                "height": 4611,
+                "width": 6236
+              },
+              "on": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/canvas/p30"
+            }
+          ]
+        },
+        {
+          "@id": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/canvas/p31",
+          "@type": "sc:Canvas",
+          "label": "31 page",
+          "height": 4611,
+          "width": 6236,
+          "images": [
+            {
+              "@id": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/annotation/p31",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://dc.lib.hiroshima-u.ac.jp/da/images/text40957/31.tif/full/full/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://dc.lib.hiroshima-u.ac.jp/da/images/text40957/31.tif",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                },
+                "height": 4611,
+                "width": 6236
+              },
+              "on": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/canvas/p31"
+            }
+          ]
+        },
+        {
+          "@id": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/canvas/p32",
+          "@type": "sc:Canvas",
+          "label": "32 page",
+          "height": 4611,
+          "width": 6236,
+          "images": [
+            {
+              "@id": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/annotation/p32",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://dc.lib.hiroshima-u.ac.jp/da/images/text40957/32.tif/full/full/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://dc.lib.hiroshima-u.ac.jp/da/images/text40957/32.tif",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                },
+                "height": 4611,
+                "width": 6236
+              },
+              "on": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/canvas/p32"
+            }
+          ]
+        },
+        {
+          "@id": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/canvas/p33",
+          "@type": "sc:Canvas",
+          "label": "33 page",
+          "height": 4611,
+          "width": 6236,
+          "images": [
+            {
+              "@id": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/annotation/p33",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://dc.lib.hiroshima-u.ac.jp/da/images/text40957/33.tif/full/full/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://dc.lib.hiroshima-u.ac.jp/da/images/text40957/33.tif",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                },
+                "height": 4611,
+                "width": 6236
+              },
+              "on": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/canvas/p33"
+            }
+          ]
+        },
+        {
+          "@id": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/canvas/p34",
+          "@type": "sc:Canvas",
+          "label": "34 page",
+          "height": 4611,
+          "width": 6236,
+          "images": [
+            {
+              "@id": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/annotation/p34",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://dc.lib.hiroshima-u.ac.jp/da/images/text40957/34.tif/full/full/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://dc.lib.hiroshima-u.ac.jp/da/images/text40957/34.tif",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                },
+                "height": 4611,
+                "width": 6236
+              },
+              "on": "https://dc.lib.hiroshima-u.ac.jp/da/iiif/4085/canvas/p34"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

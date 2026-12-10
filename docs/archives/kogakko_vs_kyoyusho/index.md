@@ -188,7 +188,7 @@ description: "以數據與圖表比較臺灣總督府文教局《公學校唱歌
   <rect x="175" y="378" width="43.4" height="14" rx="2" fill="#3B82F6"/>  <text x="224.4" y="389" font-size="11" fill="currentColor">7 首 (4.5%)</text>
   <rect x="175" y="395" width="44.3" height="14" rx="2" fill="#8B5CF6"/>  <text x="225.3" y="406" font-size="11" fill="currentColor">9 首 (4.6%)</text>
   <text x="163" y="440" text-anchor="end" font-size="12.5" font-weight="600" fill="currentColor">總督府他作</text>
-  <rect x="175" y="422" width="173.4" height="14" rx="2" fill="#3B82F6"/>  <text x="354.4" y="433" font-size="11" fill="currentColor">28 首 (18.1%)</text>
+  <rect x="175" y="422" width="167.2" height="14" rx="2" fill="#3B82F6"/>  <text x="348.2" y="433" font-size="11" fill="currentColor">27 首 (17.4%)</text>
   <rect x="175" y="439" width="123.1" height="14" rx="2" fill="#8B5CF6"/>  <text x="304.1" y="450" font-size="11" fill="currentColor">25 首 (12.8%)</text>
   <text x="163" y="484" text-anchor="end" font-size="12.5" font-weight="600" fill="currentColor">待考</text>
   <rect x="175" y="466" width="55.7" height="14" rx="2" fill="#3B82F6"/>  <text x="236.7" y="477" font-size="11" fill="currentColor">9 首 (5.8%)</text>
@@ -207,7 +207,7 @@ description: "以數據與圖表比較臺灣總督府文教局《公學校唱歌
 | **1915公學校唱歌集** | 2 (1.3%) | 14 (9.0%) | 2 (1.0%) | 13 (6.7%) | 2 (6.5%) |
 | **明治教科書** | 10 (6.5%) | 26 (16.8%) | 15 (7.7%) | 25 (12.8%) | 1 (3.2%) |
 | **西洋曲** | 3 (1.9%) | 7 (4.5%) | 5 (2.6%) | 9 (4.6%) | 0 (0.0%) |
-| **總督府他作** | 26 (16.8%) | 28 (18.1%) | 24 (12.3%) | 25 (12.8%) | 2 (6.5%) |
+| **總督府他作** | 26 (16.8%) | 27 (17.4%) | 24 (12.3%) | 25 (12.8%) | 2 (6.5%) |
 | **待考** | 9 (5.8%) | 9 (5.8%) | 10 (5.1%) | 10 (5.1%) | 0 (0.0%) |
 
 ### 數據觀察

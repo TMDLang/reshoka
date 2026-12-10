@@ -4,7 +4,7 @@ song_title: "龍山公學校校歌"
 song_id: "koka_koka_20_ryuzan_kogakko_koka"
 collection: "koka"
 volume: "koka"
-description: "〈龍山公學校校歌〉收錄於日治時期臺灣《校歌》（日治時期臺灣各校校歌）（作詞：大欣鐵馬、作曲：赤尾寅吉），調號拍號：C 4/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：原譜資訊與歌詞全文（對應 ryuzan_kogakko_koka.jpg）： ・原譜標記：題「校歌（大正十五年四月制定）…"
+description: "〈龍山公學校校歌〉收錄於日治時期臺灣《校歌》（日治時期臺灣各校校歌）（作詞：大欣鐵馬、作曲：赤尾寅吉），調號拍號：C 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：原譜資訊與歌詞全文（對應 ryuzan_kogakko_koka.jpg）： ・原譜標記：題「校歌（大正十五年四月制定）…"
 keywords: "龍山公學校校歌, 校歌, koka, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 大欣鐵馬, 赤尾寅吉"
 schema_type: "MusicComposition"
 is_part_of: "《校歌》 日治時期臺灣各校校歌"
@@ -22,6 +22,9 @@ audio:
   - id: "ryuzan_kogakko_koka"
     label: "鋼琴伴奏版"
     file: "ryuzan_kogakko_koka.mp3"
+  - id: "ryuzan_kogakko_koka_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "ryuzan_kogakko_koka_neutrino.mp3"
 tmd_source:
   - "ryuzan_kogakko_koka.tmd"
   - "ryuzan_kogakko_koka_piano.tmd"
@@ -32,6 +35,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="ryuzan_kogakko_koka.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="ryuzan_kogakko_koka_neutrino.mp3"></audio>
 
 - 作詞：大欣鐵馬
 - 作曲：赤尾寅吉

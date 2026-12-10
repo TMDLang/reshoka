@@ -54,6 +54,8 @@ EXPLICIT_WESTERN_RELS = {
     "shintei_jido_shoka/grade_6_2020.006.0847.0006/2_01_kokyo_no_sora",
     "shoka_kyozai_shu_1923/grade_5_6/35_tasukebune",
     "kogakko_shoka/grade_5/15_tasukebune",
+    "shoka_kyozai_shu_1923/koto_1_2/14_jinei_no_tsuki",
+    "shokacho/vol_08/p019_jinei_no_tsuki",
 }
 
 EXPLICIT_CONTEST_1933_RELS = {
@@ -139,7 +141,6 @@ VERIFIED_TAIWAN_OFFICIAL_RELS = {
     "shoka_kyozai_shu_1923/grade_1_2/20_karensan",
     "shoka_kyozai_shu_1923/grade_3_4/44_suigyu",
     "shoka_kyozai_shu_1923/grade_3_4/49_kyabetsu",
-    "shoka_kyozai_shu_1923/grade_3_4/50_hikoki",
     "shoka_kyozai_shu_1923/grade_5_6/43_nanyo_no_uta",
     "shoka_kyozai_shu_1923/koto_1_2/12_shizangan",
     "shoka_kyozai_shu_1923/koto_1_2/17_niitakayama",
@@ -156,12 +157,8 @@ VERIFIED_TAIWAN_OFFICIAL_RELS = {
     "shintei_jido_shoka/grade_3_2020.006.0847.0003/4_21_kyabetsu",
     "shintei_jido_shoka/grade_4_2020.006.0847.0004/2_06_tsuyu_to_mushi",
     "shintei_jido_shoka/grade_4_2020.006.0847.0004/2_09_noka_no_aki",
-    "shintei_jido_shoka/grade_5_2020.006.0847.0005/1_01_haru_no_no",
-    "shintei_jido_shoka/grade_5_2020.006.0847.0005/1_10_noryo",
-    "shintei_jido_shoka/grade_5_2020.006.0847.0005/2_01_asa_no_uta",
     "shintei_jido_shoka/grade_5_2020.006.0847.0005/2_02_shukei",
     "shintei_jido_shoka/grade_6_2020.006.0847.0006/4_03_nanyo_no_uta",
-    "shintei_jido_shoka/koto_boys_2020.006.0848/1_4_02_funako",
     "kogakko_shoka/grade_1/12_hikoki",
     "kogakko_shoka/grade_2/1_mizuguruma",
     "kogakko_shoka/grade_2/2_tori_no_su",
@@ -192,7 +189,6 @@ VERIFIED_TAIWAN_OFFICIAL_RELS = {
     "utanohon/ge_2006.006.0878/19_obaasan",
     "shokacho/vol_03/p044_kotaishi_denka_hogei_no_uta",
     "shokacho/vol_03/p057_chichibunomiya_denka_hogei_koshinka",
-    "shokacho/vol_10/p195b_shingun",
     "shokacho/vol_10/p204_aki_no_minori",
     "shokacho/vol_10/p205_nami_to_iso_no_ishi",
     "shokacho/vol_10/p208_tsubame",

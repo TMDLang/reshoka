@@ -1,0 +1,19 @@
+X:1
+T:牧場の朝
+C:曲：文部省《新訂尋常小學唱歌》
+M:4/8
+L:1/16
+Q:1/8=132
+K:D
+V:V1 name="Piano" snm="Pia"
+[V:V1]
+!mf! F2 D E F2 G2 | F3 F F2 z2 | A2 A B c2 d2 | !p! A4 z2 F2 |
+w: タ ダ ー イ チ | メ ン ニ | タ チ ー コ メ | タ マ
+B3 B A2 B2 | d4 A2 F2 | G3 A G2 E2 | D4 z4 |
+w: キ バ ノ ア | サ ノ キ | リ ー ノ ウ | ミ
+!p! D3 D E2 F2 | !mf! F A G E F2 G2 | A4 B2 B2 | !p! A4 z2 A2 |
+w: ポ プ ラ ナ | ミ ー キ ー ノ ウ | ツ ス リ | ト ク
+d4 A2 A2 | !mf! B2 B2 A2 F2 | G4 E3 E | D4 z2 D2 |
+w: ロ イ ソ | コ カ ラ イ | サ マ シ | ク カ
+D3 E F A B2 | d4 A4 | !p! F4 E4 | D6 z2 |]
+w: ネ ガ ナ ー ル | ナ ル | カン カン | ト

@@ -1,5 +1,5 @@
 {
-  "total_corpus_songs": 2247,
+  "total_corpus_songs": 2409,
   "same_melody_different_lyrics_group_count": 32,
   "groups": [
     {
@@ -335,6 +335,13 @@
               "year": 1923
             },
             {
+              "rel_dir": "shintei_jinjo_shoka/grade_3_4087/27_kazoe_uta",
+              "md_file": "shintei_jinjo_shoka/grade_3_4087/27_kazoe_uta/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第三學年用（廣島大學圖書館 ID 4087，昭和7年／1932）",
+              "raw_title": "かぞへ歌",
+              "year": 1932
+            },
+            {
               "rel_dir": "kyoyusho_shoka_1935/4_35_kazoeuta",
               "md_file": "kyoyusho_shoka_1935/4_35_kazoeuta/index.md",
               "book_label": "《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）",
@@ -625,6 +632,13 @@
               "book_label": "文部省《尋常小學唱歌》第一學年用（明治44年／1911）",
               "raw_title": "菊の花",
               "year": 1911
+            },
+            {
+              "rel_dir": "shintei_jinjo_shoka/grade_1_4085/19_kiku_no_hana",
+              "md_file": "shintei_jinjo_shoka/grade_1_4085/19_kiku_no_hana/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第一學年用（廣島大學圖書館 ID 4085，昭和7年／1932）",
+              "raw_title": "菊の花",
+              "year": 1932
             }
           ]
         },
@@ -686,6 +700,13 @@
               "book_label": "《普通學校唱歌書》 第四學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
               "raw_title": "明治天皇御製",
               "year": 1920
+            },
+            {
+              "rel_dir": "shintei_jinjo_shoka/grade_6_4082/1_meiji_tenno_gyosei",
+              "md_file": "shintei_jinjo_shoka/grade_6_4082/1_meiji_tenno_gyosei/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第六學年用（廣島大學圖書館 ID 4082，昭和8年／1933）",
+              "raw_title": "明治天皇御製",
+              "year": 1933
             },
             {
               "rel_dir": "shintei_jido_shoka/grade_6_2020.006.0847.0006/2_10_meiji_tenno_gyosei",

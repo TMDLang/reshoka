@@ -4,7 +4,7 @@ song_title: "臺北第二師範學校校歌"
 song_id: "koka_koka_16_taihoku_daini_shihan_koka"
 collection: "koka"
 volume: "koka"
-description: "〈臺北第二師範學校校歌〉收錄於日治時期臺灣《校歌》（日治時期臺灣各校校歌）（作詞：高野辰之、作曲：岡野貞一），調號拍號：G 2/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：芳蘭丘上 礎固く 威容の嚴たる 我等の學校…"
+description: "〈臺北第二師範學校校歌〉收錄於日治時期臺灣《校歌》（日治時期臺灣各校校歌）（作詞：高野辰之、作曲：岡野貞一），調號拍號：G 2/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：芳蘭丘上 礎固く 威容の嚴たる 我等の學校…"
 keywords: "臺北第二師範學校校歌, 校歌, koka, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 高野辰之, 岡野貞一"
 schema_type: "MusicComposition"
 is_part_of: "《校歌》 日治時期臺灣各校校歌"
@@ -23,6 +23,9 @@ audio:
   - id: "taihoku_daini_shihan_koka"
     label: "鋼琴伴奏版"
     file: "taihoku_daini_shihan_koka.mp3"
+  - id: "taihoku_daini_shihan_koka_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "taihoku_daini_shihan_koka_neutrino.mp3"
 tmd_source:
   - "taihoku_daini_shihan_koka.tmd"
   - "taihoku_daini_shihan_koka_piano.tmd"
@@ -33,6 +36,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="taihoku_daini_shihan_koka.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="taihoku_daini_shihan_koka_neutrino.mp3"></audio>
 
 - 作詞：高野辰之
 - 作曲：岡野貞一

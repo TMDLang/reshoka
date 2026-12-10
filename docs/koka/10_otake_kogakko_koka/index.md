@@ -4,7 +4,7 @@ song_title: "大竹公學校校歌"
 song_id: "koka_koka_10_otake_kogakko_koka"
 collection: "koka"
 volume: "koka"
-description: "〈大竹公學校校歌〉收錄於日治時期臺灣《校歌》（日治時期臺灣各校校歌）（作詞：松村逸雄、作曲：庄野敏包），調號拍號：G 2/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：原譜資訊與歌詞全文（對應 otake_kogakko_koka.jpg）： ・原譜標記：題「大竹公學校々歌」、大竹公學校…"
+description: "〈大竹公學校校歌〉收錄於日治時期臺灣《校歌》（日治時期臺灣各校校歌）（作詞：松村逸雄、作曲：庄野敏包），調號拍號：G 2/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：原譜資訊與歌詞全文（對應 otake_kogakko_koka.jpg）： ・原譜標記：題「大竹公學校々歌」、大竹公學校…"
 keywords: "大竹公學校校歌, 校歌, koka, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 松村逸雄, 庄野敏包"
 schema_type: "MusicComposition"
 is_part_of: "《校歌》 日治時期臺灣各校校歌"
@@ -22,6 +22,9 @@ audio:
   - id: "otake_kogakko_koka"
     label: "鋼琴伴奏版"
     file: "otake_kogakko_koka.mp3"
+  - id: "otake_kogakko_koka_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "otake_kogakko_koka_neutrino.mp3"
 tmd_source:
   - "otake_kogakko_koka.tmd"
   - "otake_kogakko_koka_piano.tmd"
@@ -32,6 +35,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="otake_kogakko_koka.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="otake_kogakko_koka_neutrino.mp3"></audio>
 
 - 作詞：松村逸雄
 - 作曲：庄野敏包

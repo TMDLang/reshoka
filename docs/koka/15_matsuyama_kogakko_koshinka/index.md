@@ -4,7 +4,7 @@ song_title: "松山公學校行進歌"
 song_id: "koka_koka_15_matsuyama_kogakko_koshinka"
 collection: "koka"
 volume: "koka"
-description: "〈松山公學校行進歌〉收錄於日治時期臺灣《校歌》（日治時期臺灣各校校歌），調號拍號：D 2/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：暴風（アラシ）吹く日も雨の日も たゆまず努めて一すぢに…"
+description: "〈松山公學校行進歌〉收錄於日治時期臺灣《校歌》（日治時期臺灣各校校歌），調號拍號：D 2/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：暴風（アラシ）吹く日も雨の日も たゆまず努めて一すぢに…"
 keywords: "松山公學校行進歌, 校歌, koka, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD"
 schema_type: "MusicComposition"
 is_part_of: "《校歌》 日治時期臺灣各校校歌"
@@ -19,6 +19,9 @@ audio:
   - id: "matsuyama_kogakko_koshinka"
     label: "鋼琴伴奏版"
     file: "matsuyama_kogakko_koshinka.mp3"
+  - id: "matsuyama_kogakko_koshinka_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "matsuyama_kogakko_koshinka_neutrino.mp3"
 tmd_source:
   - "matsuyama_kogakko_koshinka.tmd"
   - "matsuyama_kogakko_koshinka_piano.tmd"
@@ -29,6 +32,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="matsuyama_kogakko_koshinka.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="matsuyama_kogakko_koshinka_neutrino.mp3"></audio>
 
 - 出處：《臺北市松山公學校》（昭和十四年／1939，國臺圖 0725 202）
 

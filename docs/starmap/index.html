@@ -2835,7 +2835,7 @@
     resize();
     initBgStars();
 
-    fetch("../starmap_data.json")
+    fetch("../starmap_data.json", { cache: "no-cache" })
       .then((r) => r.json())
       .then((json) => {
         DATA = json;

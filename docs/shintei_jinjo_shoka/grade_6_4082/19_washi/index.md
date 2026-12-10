@@ -1,0 +1,144 @@
+---
+title: "鷲 — 《新訂尋常小學唱歌 伴奏附》 第六學年用"
+song_title: "鷲"
+song_id: "shintei_jinjo_shoka_grade_6_4082_19_washi"
+collection: "shintei_jinjo_shoka"
+volume: "grade_6_4082"
+description: "〈鷲〉收錄於日治時期臺灣《新訂尋常小學唱歌 伴奏附》（第六學年用（廣島大學圖書館 ID 4082，昭和8年／1933））（詞：文部省《新訂尋常小學唱歌》、曲：文部省《新訂尋常小學唱歌》），調號拍號：G 3/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：一九、鷲 一、雲（くも）を凌（しの）げる老木（らうぼく）の…"
+keywords: "鷲, 新訂尋常小學唱歌 伴奏附, 第六學年用, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 文部省《新訂尋常小學唱歌》"
+schema_type: "MusicComposition"
+is_part_of: "《新訂尋常小學唱歌 伴奏附》 第六學年用（廣島大學圖書館 ID 4082，昭和8年／1933）"
+credits:
+  - "詞：文部省《新訂尋常小學唱歌》"
+  - "曲：文部省《新訂尋常小學唱歌》"
+sources:
+  - "文部省《新訂尋常小學唱歌 伴奏附 第六學年用》（昭和八年二月十五日發行，大日本圖書，廣島大學圖書館 ID 4082）"
+musical_key: "G"
+meter: "3/4"
+tempo: "108"
+image:
+  - file: "P033.jpg"
+  - file: "P034.jpg"
+audio:
+  - id: "washi"
+    label: "鋼琴伴奏版"
+    file: "washi.mp3"
+tmd_source:
+  - "washi.tmd"
+  - "washi_piano.tmd"
+---
+
+# 鷲
+
+> Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
+
+- **鋼琴伴奏版**：<br><audio controls src="washi.mp3"></audio>
+
+- 詞：文部省《新訂尋常小學唱歌》
+- 曲：文部省《新訂尋常小學唱歌》
+- 文部省《新訂尋常小學唱歌 伴奏附 第六學年用》（昭和八年二月十五日發行，大日本圖書，廣島大學圖書館 ID 4082）
+
+## 說明
+
+原書資訊與歌詞全文（對應 P033.jpg–P034.jpg，原書 p. 58–61，第六學年第 19 首）：
+調性與拍號：ト長調（1♯） 3/4 拍子，♩=108
+
+編曲說明：
+- 忠實轉錄原書 p. 58–59（P033.jpg）所印文部省官方三行大譜表鋼琴伴奏譜。
+- PianoRH 為歌唱主旋律並附現代純發音假名歌詞（供 NEUTRINO 合成）；Piano2 為原版印刷鋼琴右手，PianoLH 為原版印刷鋼琴左手。
+
+
+## 歌詞
+
+```text
+一九、鷲
+
+一、雲（くも）を凌（しの）げる老木（らうぼく）の
+梢（こずゑ）の上（うへ）の荒鷲（あらわし）は、
+廣（ひろ）き宇宙（うちう）を睥睨（へいげい）す、
+み空（そら）の君主（くんしゆ）さながらに。
+氣高（けだか）く、雄雄（をを）し、
+鳥（とり）の王（わう）、鷲（わし）の姿（すがた）。
+
+二、怒濤（どたう）逆卷（さかま）く絕海（ぜつかい）の
+孤島（こたう）に巢（す）くふ荒鷲（あらわし）は、
+暴風雨（あらし）をついて天翔（あまかけ）り、
+育（はぐく）む雛（ひな）に餌（ゑ）を運（はこ）ぶ。
+やさしく、つよし、
+鳥（とり）の王（わう）、鷲（わし）の心（こころ）。
+```
+
+## ABC
+
+<div class="abc-score" data-abc-src="washi.abc" aria-label="五線譜載入中"></div>
+
+[下載 ABC 原始檔](washi.abc)
+
+## TMD 檔案連結
+
+- [主旋律 TMD 檔案](washi.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqzsjMK0nNjM_KzMvKjy_OyM9OVIKrK8vPKc1NtUovSkxJjTeLNzGwMEJIFueXFiWnWhUnZ-Tn58SXpFaUJOXnZ6PLxxckpqdaBRgYG-sCCROEdEFRfllqXmIe0IiCIpAbUsBmIBSklmWmpIKki5MT8-LLUosy0zJTU5Acl1pUDPYBxJ6SosS84uSizAKQtxCq8otKMvKBHijIqLTKyCwuyS_KTE7Mic9OzEPyZ0lGKtCbiXmZuYk56KJ5iSWlRanIBmamZ-ZZ5ebnJZUCg0uJS0tL4eX2TQpaWlyKtgqGBhZc9rYK7lw2xvomdiBNL1bOe79n1rNp7S-bVzyf0_i4oevZtA0vVjQ93dD9dMeOpxv6n67d8XTKxmdrex43dIOteTZ7E6k6iFCr8GTPlqdL-1_ObFF4vmbN09a1IJmdW55PWQE05f2ejmcz1j6d1PO0dTVQ8MmunmdzOp72Nj7ZNeXZ9KXPZ-55sbDn_Z6ep0uWA7nP5qx5Omfas9k7QCK7Fz_dvA0oDjINLPhyyQoFTxcFUFp5v6dTiYtLX0vBllqAS0FB4WnffKA1Lza3v1jR9aKjHeg1YBA_bV0BDASgN55u6H3W3qkASnB6WQXpjxomg5IdiAlyLVirQoGegqkFUMbMECiGEhhr1igYWiq8XDYN6HRgHICse7Fq_7OG5SCLuntfzJwPFH3c3PFy6nagONA6w0cz1wPVKgBjWwGo4OnaCUAjH81caQtKCCDtT3Y0PNk593FDIzCNwARAPFAcdzxu7H_c1ATU_7hp0tN2YAgDRaY_blwHEmmc9Lip-0VD47M5K0DiTUCRtseNe4BawLLrQGY9W7QIrGfy48ZZj5smQiSe7OgCCwJVA2MIJPKidxLQdrBgE8igpn6gNWCp9UCngMN092Kw9KbHTb1gid6n69qfrpsJM2ghkIQ48_ncpc_ngl3UuONxYwvImY0tYC0zoWY9btz_fOUusIq5QNsgTng6YfaTHbthXga6d_rjJrCJjVMfN6563NgD9uDqxw1NYH9tWPxy9Qyw6omPGxc8bgQmUKB0PzjgWoAIHCLAAJoEFp8Otfnl5qVgPSseNwGDAGTt8z5Q0gZ7GGwbOBpgIpAgWPd0OSgiQe4HuqIRGMFAZU2QqNoFzGGNzxomPdu_BKxkJVAeYtLLhranvdvBgkAPdD9u3Adx4fOtU59thYjPedy4BCwFCR5whD1duwSYXWBxBjUL6O-n2yERCQxwsD8btxKOs2eztrxctOLlbEhkgBVBVAADBmQzMG6WPV2y8vn-KVAFjfvAzgEnk6YuqCkvmiCWrH_cOAGatpoaXs6eDU0OjasgDny5BJw6IWmsadJLUIxAdE0GK9gGjbnHTUBrgSECTMWg2AI5pAmcqCmKof3NsCCbDE2gENsoL1CgQEFLn4srPBFYGVoFZCbm5TvUGNRUg2xQsDE007IDs7CVY6CiFJihn63bqqCRq2cILFNMdOBlD7CcMbXQxKIJaBnIwBqF6ty0WgXTeAVdMDSE0mYwgRqokJGCMZoSmAxIDpWuQZgHgwYwKbCtPoY1wFhaDxV73LwIztoEN-Jx03aoWB-QDRN_3LwaoaJ55eOmZXCJOTAW3GCQkj40h8D9BXGIEVBN40qYTnBugBu4B2FM41Sogm4g3gdX3o-kApTV4BLdcFYLkpJ1ON2CP3KBNSEkck2BkWtBSuRCYsgQHlOwOATGEJRlBqVh_BoFE6hKWGwi4hsmAoPYInUzxN9Nu4ABuBEWCvBYAKlAxNgMrPKQxACMXCCGJxFoYoDEKSzYMcMREaeTIfogMYqIS2AxgjCocSZcFGYksNRDkm-CWt4JxAgV05FUwByI6RQC-bUTGqWWwCg1NCIpw4LyK9QaGA2JV2MscYQZe7A0AOEbAmXgmR0GsURs8ySY_5vXwlhNEBYoSkEqGhFxC4MoGRoR303wnALN2CARUNzvRNOPLWYhkQKJFigLGiXASgEcKaCKB90hjTCnoRiBlJchWRZYNYEd0oXTIXjj9ens2bBy2BgUsWaoEWuJN2KhhSYwNnBnV9TIwx2toKQAMwUGscXqfIivm_aCMxw0LFCyI6KUhmRtcGZ83IwUnE2wLPO4GRZsj5vWQEVWgmMeVh5iBiciXiEWAZsAyNmxqQFhTyO8EmhcBWchZeemiXBd8MQKN3Uy2IRtON1BoASeAotWc2C0GhmQEq3gChY5LkAxBYpPEAZmPiQZkAgiziEFMUIGpBKEa9A8gb0ghhW-kGgABePjJlBgQWIUFCmw4ISoAPFQi9kOFHlQkENSBrBYhuR0TIdgidcm5KwIqUgh-RUSy-D8iqyiCWQtaiG7AkUelMYgdSmkxUbAIfjza-taaMQagRpORsYkRSxSQYxZjcLiEQYROZaYfIlZ8aHmSvSCEpbhILL7cYYGIlow6zNEAwVRgSLZABcB6e7FaUMtF5eunQK4HRvtYxirgOAYgTnKXAA)]
+- [鋼琴伴奏 TMD 檔案](washi_piano.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqzsjMK0nNjM_KzMvKjy_OyM9OVIKrK8vPKc1NtUovSkxJjTeLNzGwMEJIFueXFiWnWhUnZ-Tn58SXpFaUJOXnZ6PLxxckpqdaBRgYG-sCCROEdEFRfllqXmIe0IiCIpAbUsBmIBSklmWmpIKkE5OT83MLEvMyc1PzkOTLUouKQT4oyEzMy49PLCpKzEtPRVWSX1SSkQ90fUFGpVVGZnFJflFmcmJOfHZiHpInSzKAuqxAxifmoIvmJZaUFqUiG5iZnplnlZufl1QKDCslLi0thZfbN73f0_G0b_7zzo6X3XueT9jyZM-Wp0v7X6yd835Pp4KWFpeirYKhgQWXva2CO5eNsb6JHci8Fyvnvd8z69m09pfNK57PaXzc0PVs2oYXK5qebuh-umPH0w39T9fueDpl47O1PY8busEueDZ70-Pm3RDDSdVKhFoFiMkvZ7YoPF-z5mnrWpDMzi3Pp6wAmgL04bMZa59O6nnauhoo-GRXz7M5HU97G5_smvJs-tLnM_e8WNjzfk_P0yXLgdxnc9Y8nTPt2ewdIJHdi59u3gYUB5kGFny5ZIWCp4sCKDEBw0eJi0tfi-v59hVA371YterZjD6g17iA_ny6f8HT9cte7O182dMCDFygRoUCPQVTi0cNk00tgc4BJSm9rIJ0oBnPOhue9m6A-_HpuhnPpu18sqMT6CagxcB4eLFwBVrMPG5oAlkSAEo7QR4Kz5t2AUMAGA5Pdux-Nr376b7uJzuWAUPief--J7sXP98yBejDl_M3P21sfzqhF6gSHHkdT_bNVvBzDQ0J8vTzV3g6oeNZxwSga97vmQ021ghkKiRZAF33tGM7xAlP-zc_6wSGZw9YkQ_Ybiyqti8DqgK5Ukufiys8EZhNraCOdagxqKnmUgACG0MzLTswq0ahOjetVsE0XkEXDA2htBlMoAYqZKRgjKYEJgOSQ6VrEObBoAFMCmyrj2GNwuPGfqjY46YmGKuxC27E48bpULF1QDwJrrYboaKpF6HhceMeOAtmMMiQdWgOgfsL4hAjkJqVcJ0rkAxshhkIUjIVqqAbiPdhtWjO48bFcAmYIx83thDlFmhcQALUEB6wsCAHBiiUZQalYfwaBROoSljgI6IHJgKD2OJgMtSZs4C4A-5omENBKtrgotjlIXH3uKkTiOExCo07SCzBRDG9jYgCmDvAEYAI-seNq5GsmgkXRVgEcx6lToHlBlBmgArCaEgsGGMJUcywhsUYhG8IlIHnJBjEFg2bYK5t6oW7G8IC-RCkYuHjplY0g1Bzyw64KCzJwXINSAQ5-DA9j4gHeE4EBiLMFFg-7AKbsgRhAcIhy5AcgsjMiIwCyQ-PGyeCYwHmbEyHQGMBWnwAgw53TkANadxxAIo3mCkwiC0K9kOdOBfF78gpHVFeQVIrOGwQ0YIoJkASq-CsHqimTrAKWHrG9DsiEtZDdU5AsbQByR54ekGyBzmnILIqonyEmToZrGIbTncg1wvIAQcKVlDggzAwWSPJgEQQEQQpkBAyIJUgXINmI_ZomIgk_7hxAZgEpR5ISIBUIKceCA8ljzeuQJYHpzVINALVQpRjOgRLJDQhJ3JIxEKsQThkCYpFoCCnokOwlEeYZT8s0GEQkReISPFYikjU9I5eXsCSMkR2Pk6nI8KQkA2wfISwASYCrt1x2lCL0rIxwtOwMY7XhrdFwGxteImCJAMqcaASQIZ5vLYRWEAbFr6oOsGqzSF6wcJAAhbyMO0IlVCmCdw6CMsYNbxQXYBoASDcAIxTbVjMG2nD0gJCDFTTaEPyHpBhrIDkDKDzgUJozofLwiBqEoEmPaAyuA3oHJjboEx0c4H-xOMGoCyQD5MFSaGEtjqSZlAtagj0EkgHATdDgxgcvshRhhKbkLDG5hOIH-HKkBwIFIcpAbocIgoWA2ZChDU4gxK9LIVYaAx2A4QEhgg8UsGBABZFdrQRNHZhJoDkgWJgXTAarArFHKzOAbkG7n9w2MPLFuSQASU59CIGFCtwh4A9jxTMmBai5lQffH0Qw3h4JwTBQORQYyjbFEhjVWACZ5vHAx0J4wDVIzigqEfiArXAOFAm0BZgQkMLL3Dig5mtg6zCDEU5KtdEHd0ZSCqh4kAK1UFAPbAgALsVoRvue7AWNBeCYhToa6go3B5oOKEbBrME7H4kJ2GGKtBMzBhAaAPRCFGYY0BhiCWG4EIgFehioFBAeAAYmRiBh8JBVgq0AWEdzJcoqQQ1G6K6DlSsIHq_qFw0s0lVDC7isHNJMxmlQEaSAKVZE0SkoyQwFDlg1KKGHy5X4wg-YC7WtVMAZ-RoH8NYBQTHCMxR5gIA)]
+
+## 分析
+
+```text
+================================================================================
+📊 TMD Song Profile: [ 鷲 ]
+================================================================================
+⏱  Duration:       1:16 (76.7s), 46 measures total
+🎼 Key & Tempo:    首調基準 G, != 108.0 BPM, <3/4>
+   - 分析範圍：      由實際發聲的音符與和弦推測調性；播放脈絡另行呈現
+🎤 人聲音域:    D4 (MIDI 62) – E5 (MIDI 76) [跨度: 14 個半音 / 1.2 個八度, 難度: moderate]
+   - 最低音:  D4 in [Washi[L1] #1 @ m.1, 0:00]
+   - 最高音: E5 in [Washi[L1] #1 @ m.6, 0:08]
+   - 適合: soprano, mezzo-soprano, contralto, tenor, baritone, bass
+🏛  結構:      Washi[L1] (38.3s) -> Washi[L2] (38.3s)
+⚡ 編曲密度:        Peak 1 軌道同時演奏
+🗝  調性診斷：       G 大調（純淨自然大調，未偵測到可信轉調）
+   - 風格氣質:    純淨自然大調（陽光明朗、易唱易記，無明顯調外色彩）
+   - 轉調歷程:    全曲維持單一推測調性（未偵測到可信轉調）
+   - 核心骨幹音:  G, D, A, B, E
+   - 調性數值:    G 大調 [相關度: 0.84, 穩定度: Moderate, 自然音純度: 100.0%]
+   - 候選調性 (K-S): G 大調 (0.84), D 大調 (0.74), E 小調 (0.66)
+   - 五度圈歷程:   +1 -> +1
+   - 各段落調性細節:
+     • [Washi[L1] #1]: G 大調 (r: 0.84, 自然音純度: 100.0%)
+     • [Washi[L2] #1]: G 大調 (r: 0.84, 自然音純度: 100.0%)
+
+  [ 五度圈游移軌跡 ]
+               C  
+         F           [G ]*
+      Bb               D  
+      Eb               A  
+         Ab           E  
+            Db       B  
+               F# 
+     (* = active key center)
+
+  [ 十二半音累積音高分佈 ]
+     C  : ████                       3.6%
+     C# :                            0.0%
+     D  : █████████████████████     20.2%
+     D# :                            0.0%
+     E  : ████████████████          15.5%
+     F  :                            0.0%
+     F# :                            0.0%
+     G  : ████████████████████████  23.0%
+     G# :                            0.0%
+     A  : █████████████████████     20.2%
+     A# :                            0.0%
+     B  : ██████████████████        17.5%
+--------------------------------------------------------------------------------
+Assignment 軌道音域：
+  - Piano         : D4 – E5 (14 個半音 / 1.2 個八度, 126 個音符)
+================================================================================
+```
+
+
+## 原書掃描頁
+
+![鷲 — 《新訂尋常小學唱歌 伴奏附》 第六學年用 原書掃描頁 P033.jpg](P033.jpg)
+
+![鷲 — 《新訂尋常小學唱歌 伴奏附》 第六學年用 原書掃描頁 P034.jpg](P034.jpg)
+
+

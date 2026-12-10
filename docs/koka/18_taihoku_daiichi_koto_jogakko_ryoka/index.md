@@ -4,7 +4,7 @@ song_title: "臺北第一高等女學校寮歌"
 song_id: "koka_koka_18_taihoku_daiichi_koto_jogakko_ryoka"
 collection: "koka"
 volume: "koka"
-description: "〈臺北第一高等女學校寮歌〉收錄於日治時期臺灣《校歌》（日治時期臺灣各校校歌）（作詞：大村民子、作曲：小川研一），調號拍號：E 4/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：原譜資訊與歌詞全文（對應 p01.jpg、p02.jpg）： ・原譜標記：題「寮歌（大正十四年一月制定）」、大村民子作歌…"
+description: "〈臺北第一高等女學校寮歌〉收錄於日治時期臺灣《校歌》（日治時期臺灣各校校歌）（作詞：大村民子、作曲：小川研一），調號拍號：E 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：原譜資訊與歌詞全文（對應 p01.jpg、p02.jpg）： ・原譜標記：題「寮歌（大正十四年一月制定）」、大村民子作歌…"
 keywords: "臺北第一高等女學校寮歌, 校歌, koka, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 大村民子, 小川研一"
 schema_type: "MusicComposition"
 is_part_of: "《校歌》 日治時期臺灣各校校歌"
@@ -23,6 +23,9 @@ audio:
   - id: "taihoku_daiichi_koto_jogakko_ryoka"
     label: "鋼琴伴奏版"
     file: "taihoku_daiichi_koto_jogakko_ryoka.mp3"
+  - id: "taihoku_daiichi_koto_jogakko_ryoka_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "taihoku_daiichi_koto_jogakko_ryoka_neutrino.mp3"
 tmd_source:
   - "taihoku_daiichi_koto_jogakko_ryoka.tmd"
   - "taihoku_daiichi_koto_jogakko_ryoka_piano.tmd"
@@ -33,6 +36,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="taihoku_daiichi_koto_jogakko_ryoka.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="taihoku_daiichi_koto_jogakko_ryoka_neutrino.mp3"></audio>
 
 - 作詞：大村民子
 - 作曲：小川研一

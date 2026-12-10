@@ -4,7 +4,7 @@ song_title: "臺中高等女學校校歌"
 song_id: "koka_koka_05_taichu_koto_jogakko_koka"
 collection: "koka"
 volume: "koka"
-description: "〈臺中高等女學校校歌〉收錄於日治時期臺灣《校歌》（日治時期臺灣各校校歌）（作詞：葛原𦱳），調號拍號：C 4/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：原譜資訊與歌詞全文（對應 taichu_koto_jogakko_koka.jpg）： ・原譜標記：題「臺中高等女學校々…"
+description: "〈臺中高等女學校校歌〉收錄於日治時期臺灣《校歌》（日治時期臺灣各校校歌）（作詞：葛原𦱳），調號拍號：C 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：原譜資訊與歌詞全文（對應 taichu_koto_jogakko_koka.jpg）： ・原譜標記：題「臺中高等女學校々…"
 keywords: "臺中高等女學校校歌, 校歌, koka, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 葛原𦱳"
 schema_type: "MusicComposition"
 is_part_of: "《校歌》 日治時期臺灣各校校歌"
@@ -21,6 +21,9 @@ audio:
   - id: "taichu_koto_jogakko_koka"
     label: "鋼琴伴奏版"
     file: "taichu_koto_jogakko_koka.mp3"
+  - id: "taichu_koto_jogakko_koka_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "taichu_koto_jogakko_koka_neutrino.mp3"
 tmd_source:
   - "taichu_koto_jogakko_koka.tmd"
   - "taichu_koto_jogakko_koka_piano.tmd"
@@ -31,6 +34,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="taichu_koto_jogakko_koka.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="taichu_koto_jogakko_koka_neutrino.mp3"></audio>
 
 - 作詞：葛原𦱳
 - 出處：《臺中高等女學校》紀念冊（昭和十五年／1940，國臺圖 524 83341 1131）

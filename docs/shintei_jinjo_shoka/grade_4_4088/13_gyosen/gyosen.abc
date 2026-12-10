@@ -1,0 +1,17 @@
+X:1
+T:漁船
+C:曲：文部省《新訂尋常小學唱歌》
+M:2/4
+L:1/16
+Q:1/4=76
+K:D
+V:V1 name="Piano" snm="Pia"
+[V:V1]
+!f! A3 A F2 A2 | d3 d c2 B2 | A3 A F2 E2 | D2 E F E2 z2 |
+w: エ ン ヤ ラ | エ ン ヤ ラ | ロ ビヤウ ー シ | ソ ロ ヘ テ
+A3 A F2 A2 | d3 d c2 B2 | A3 A F2 D2 | E2 F E D2 z2 |
+w: ア サ ヒ ノ | ミ ナ ト ヲ | コ ギ ダ ス | レフ ー セ ン
+!mp! B3 A G2 F2 | E2 F G E2 z2 | !mf! A3 G F2 E2 | D2 E F E2 z2 |
+w: ミ ヨ ミ ヨ | ア ノ ク モ | ケフ ー コ ソ | タ イ レフ ー
+!f! A3 A B2 A2 | B3 B A2 F2 | A3 A F2 D2 | E2 F E D2 z2 |]
+w: ソ レ コ ゲ | ソ レ コ ゲ | オ モ カ ヂ | ト リ カ ヂ

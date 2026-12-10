@@ -35,6 +35,7 @@ COLLECTIONS_ORDER: list[tuple[str, str]] = [
     ("taiwan_seinen_ka_1930", "新作臺灣青年歌（《社會教育》昭和五年／1930）"),
     ("koto_shogaku_shoka", "高等小學唱歌（文部省／昭和五年／1930）"),
     ("shintei_jido_shoka", "新定兒童唱歌（昭和五年／1930）"),
+    ("shintei_jinjo_shoka", "新訂尋常小學唱歌 伴奏附（文部省／昭和七至八年／1932–1933）"),
     ("kogakko_shoka", "公學校唱歌（昭和九年至昭和十七年／1934–1942）"),
     ("kyoyusho_shoka_1935", "教育所用唱歌教材集（昭和十年／1935）"),
     ("taiwan_banzoku_no_uta_1935", "台灣蕃族の歌（竹中重雄著／昭和十年／1935）"),
@@ -77,6 +78,7 @@ COLLECTION_TITLES: dict[str, str] = {
     "taihoku_koko_kashu_1940": "《臺北高等學校 歌曲集》",
     "tomin_kayo": "《島民歌謠》",
     "shintei_jido_shoka": "《新定兒童唱歌》",
+    "shintei_jinjo_shoka": "《新訂尋常小學唱歌 伴奏附》",
     "utanohon": "《うたのほん》（唱歌課本）",
     "kyoeki_shoka": "《共益商社唱歌教科書》",
     "shokacho": "《楊金土手抄唱歌帖》",
@@ -94,6 +96,12 @@ VOLUME_TITLES: dict[str, str] = {
     "grade_4_4080": "第四學年用（廣島大學圖書館 ID 4080，大正元年／1912）",
     "grade_5_4100": "第五學年用（廣島大學圖書館 ID 4100，大正2年／1913）",
     "grade_6_4078": "第六學年用（廣島大學圖書館 ID 4078，大正3年／1914）",
+    "grade_1_4085": "第一學年用（廣島大學圖書館 ID 4085，昭和7年／1932）",
+    "grade_2_4086": "第二學年用（廣島大學圖書館 ID 4086，昭和7年／1932）",
+    "grade_3_4087": "第三學年用（廣島大學圖書館 ID 4087，昭和7年／1932）",
+    "grade_4_4088": "第四學年用（廣島大學圖書館 ID 4088，昭和8年／1933）",
+    "grade_5_4081": "第五學年用（廣島大學圖書館 ID 4081，昭和8年／1933）",
+    "grade_6_4082": "第六學年用（廣島大學圖書館 ID 4082，昭和8年／1933）",
     "kogakko_shokashu_1915": "大正四年版（國臺圖 0725 26）",
     "grade_1_2": "尋常科 第一、二學年（國臺圖 0725-41，pp. 2–121）",
     "grade_3_4": "尋常科 第三、四學年（國臺圖 0725-41，pp. 122–221）",
@@ -171,6 +179,12 @@ VOLUME_NAV_TITLES: dict[str, str] = {
     "grade_4_4080": "第四學年用",
     "grade_5_4100": "第五學年用",
     "grade_6_4078": "第六學年用",
+    "grade_1_4085": "第一學年用",
+    "grade_2_4086": "第二學年用",
+    "grade_3_4087": "第三學年用",
+    "grade_4_4088": "第四學年用",
+    "grade_5_4081": "第五學年用",
+    "grade_6_4082": "第六學年用",
     "kogakko_shokashu_1915": "大正四年（全一冊）",
     "grade_1_2": "尋常科 第一、二學年",
     "grade_3_4": "尋常科 第三、四學年",
@@ -1200,7 +1214,25 @@ JINJO_COLLECTION_NOTE = (
 
 for _vol, _hid in JINJO_HID_BY_VOL.items():
     VOLUME_BLOCKQUOTES[("jinjo_shogaku_shoka", _vol)] = (
-        f"{JINJO_COLLECTION_NOTE}（[廣島大學圖書館 ID `{_hid}`](https://dc.lib.hiroshima-u.ac.jp/text/metadata/{_hid})）"
+        f"{JINJO_COLLECTION_NOTE}（[廣島大學圖書館 ID `{_hid}`](https://dc.lib.hiroshima-u.ac.jp/da/ja/{_hid})）"
+    )
+SHINTEI_JINJO_HID_BY_VOL: dict[str, str] = {
+    "grade_1_4085": "4085",
+    "grade_2_4086": "4086",
+    "grade_3_4087": "4087",
+    "grade_4_4088": "4088",
+    "grade_5_4081": "4081",
+    "grade_6_4082": "4082",
+}
+SHINTEI_JINJO_COLLECTION_NOTE = (
+    "日本文部省於昭和 7 至 8 年（1932–1933）發行之《新訂尋常小學唱歌 伴奏附》（大日本圖書株式會社發行，全六冊，每冊 27 首、共 162 首），"
+    "為《尋常小學唱歌》（1911–1914）刊行二十年後之全面改訂版，除沿用舊版經典曲目外並增補信時潔、片山穎太郎等人之新作（如〈一番星みつけた〉、〈牧場の朝〉、〈スキーの歌〉等），"
+    "且為文部省史上首度正式發行附有完整鋼琴／風琴伴奏譜之國定唱歌教科書。"
+    "掃描影像取自廣島大學圖書館數位典藏「教科書コレクション」（公開資料）。"
+)
+for _vol, _hid in SHINTEI_JINJO_HID_BY_VOL.items():
+    VOLUME_BLOCKQUOTES[("shintei_jinjo_shoka", _vol)] = (
+        f"{SHINTEI_JINJO_COLLECTION_NOTE}（[廣島大學圖書館 ID `{_hid}`](https://dc.lib.hiroshima-u.ac.jp/da/ja/{_hid})）"
     )
 for _vol, _note in SHOKACHO_VOL_NOTES.items():
     VOLUME_BLOCKQUOTES[("shokacho", _vol)] = _note
@@ -1373,6 +1405,7 @@ FLAT_TABLE_FIRST_COL: dict[str, str] = {
     "chuto_shokashu": "曲次",
     "izawa_shogaku_shoka": "曲次",
     "jinjo_shogaku_shoka": "課次",
+    "shintei_jinjo_shoka": "課次",
     "kogakko_shoka": "課次",
     "shoka_kyozai_shu_1923": "曲次",
     "utanohon": "課次",
@@ -1473,6 +1506,9 @@ FLAT_NUMBER_FORMATTERS: dict[str, Callable[[str, list[str]], str]] = {
     ),
     "jinjo_shogaku_shoka": lambda _, parts: (
         "卷首" if parts[0].startswith("0") else (f"第 {int(parts[0])} 課" if parts[0].isdigit() else parts[0])
+    ),
+    "shintei_jinjo_shoka": lambda _, parts: (
+        f"第 {int(parts[0])} 課" if parts[0].isdigit() else parts[0]
     ),
     "kogakko_shoka": lambda _, parts: (
         f"第 {int(parts[0])} 課" if parts[0].isdigit() else parts[0]

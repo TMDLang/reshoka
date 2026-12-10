@@ -1,0 +1,35 @@
+X:1
+T:霧
+C:曲：文部省《新訂尋常小學唱歌》
+M:4/4
+L:1/16
+Q:1/4=84
+K:Bb
+V:V1 name="Piano" snm="Pia"
+[V:V1]
+!mf! z14 F2 | d8 d2 c2 B4 | G2 A2 B4 F4 F4 | c4 B4 A4 A2 G2 |
+w: シ | ラ ジ ラ ト | ア ー サ ギ リ | ノ ヤ マ ヲ ー
+A4 A2 G2 F4 z2 G2 | G6 G2 A4 G4 | F2 G2 B2 A2 A4 G4 | c4 B4 A6 G2 |
+w: コ メ ー テ ツ | キ ノ ゴ ト | ニ ー チ ー リ ン | ホ ノ カ ニ
+!mp! G4 A2 B2 c4 z2 d2 | d4 d3 e d4 z2 B2 | d6 e2 d4 z2 d2 | d6 c2 B4 A4 |
+w: ウ カ ー ブ ノ | ヂ ヲ ユ ク ヒ | ト カ ゲ タ | ダ ー チ ニ
+!mf! G4 A4 B4 z2 F2 | B6 B2 A4 G4 | c4 B2 B2 A6 z2 | !f! B2 B2 B2 c2 d6 A2 |
+w: キ エ テ ケ | タ タ マ シ | モ ズ ノ ネ | コ ズ ヱ ハ イ ヅ
+!mf! c8 z4 F4 | d8 d2 c2 B4 | G2 A2 B4 F4 F4 | c4 B4 A4 A2 G2 |
+w: コ タ | ニ マ ヨ リ | ハ ー ヒ イ デ | キ ノ ミ キ ー
+A4 A2 G2 F4 z2 G2 | G6 G2 F4 F4 | E2 F2 G2 A2 A4 G4 | !f! G4 B4 A6 A2 |
+w: ヌ ラ ー シ シ | ラ ジ ラ ト | オ ー ボ ー ロ ニ | ア サ ギ リ
+c4 d4 B4 z4 | !mf! z14 F2 | d8 d2 c2 B4 | G2 A2 B4 F4 F4 |
+w: ナ ガ ル | し | め や か に | よ ー の き り
+c4 B4 A4 A2 G2 | A4 A2 G2 F4 z2 G2 | G6 G2 A4 G4 | F2 G2 B2 A2 A4 G4 |
+w: ち ま た を ー | つ つ ー み た | ち な ら ぶ | い ー へ ー い へ
+c4 B4 A6 G2 | !mp! G4 A2 B2 c4 z2 d2 | d4 d3 e d4 z2 B2 | d6 e2 d4 z2 d2 |
+w: と も し び | う る ー む か | げ の ご と ひ | と さ り ひ
+d6 c2 B4 A4 | !mf! G4 A4 B4 z2 F2 | B6 B2 A4 G4 | c4 B2 B2 A6 z2 |
+w: と ー く る | お ほ ぢ ほ | ろ ほ ろ と | き こ ゆ る
+!f! B2 B2 B2 c2 d6 A2 | !mf! c8 z4 F4 | d8 d2 c2 B4 | G2 A2 B4 F4 F4 |
+w: ふ え の ね い づ | こ ま | ど ぎ は に | は ー ひ よ り
+c4 B4 A4 A2 G2 | A4 A2 G2 F4 z2 G2 | G6 G2 F4 F4 | E2 F2 G2 A2 A4 G4 |
+w: が ら す ど ー | ぬ ら ー し し | め や か に | ひ ー そ ー か に
+!f! G4 B4 A6 A2 | c4 d4 B4 z4 |]
+w: よ の き り | な が る

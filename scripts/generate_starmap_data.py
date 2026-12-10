@@ -604,9 +604,13 @@ def is_ceremonial(col_id: str, song_dir_name: str, title: str, raw_header: str) 
 
 def resolve_origin(raw_header: str) -> str:
     tags = re.findall(r"tag:\s*origin:([a-z0-9_]+)", raw_header)
-    # Priority: tw_local > tw_official > monbusho > western > east_asian > taisho > meiji > unidentified
+    # Priority: tw_local > monbusho > western > meiji > tw_official > east_asian > taisho > unidentified
+    # Keep mainland/Western musical origins (monbusho, western, meiji) ahead of tw_official
+    # so Japan-origin songs reprinted or lightly adapted in Taiwan textbooks are not miscolored
+    # as Taiwan-composed official songs, while Taiwan-commissioned works with mainland composers
+    # (tw_official + taisho, e.g. 《臺灣の歌》) still resolve to tw_official.
     mapped = [ORIGIN_MAP.get(t, "unidentified") for t in tags]
-    priority = ["tw_local", "tw_official", "monbusho", "western", "east_asian", "taisho", "meiji", "unidentified"]
+    priority = ["tw_local", "monbusho", "western", "meiji", "tw_official", "east_asian", "taisho", "unidentified"]
     for p in priority:
         if p in mapped:
             return p
@@ -904,8 +908,15 @@ def main() -> None:
     dup_path = DOCS_ROOT / "duplicate_songs.json"
     if dup_path.is_file():
         dup_data = json.loads(dup_path.read_text(encoding="utf-8"))
+        used_gids: set[str] = set()
         for g in dup_data.get("duplicate_groups", []):
-            gid = g["id"]
+            base_gid = g["id"]
+            gid = base_gid
+            suffix = 2
+            while gid in used_gids:
+                gid = f"{base_gid}_{suffix}"
+                suffix += 1
+            used_gids.add(gid)
             member_idxs = []
             seen = set()
             for entry in g.get("entries", []):

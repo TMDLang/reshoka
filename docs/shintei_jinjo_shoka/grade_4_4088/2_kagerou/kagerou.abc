@@ -1,0 +1,31 @@
+X:1
+T:かげろふ
+C:曲：文部省《新訂尋常小學唱歌》
+M:6/8
+L:1/16
+Q:3/8=46
+K:D
+V:V1 name="Piano" snm="Pia"
+[V:V1]
+!mp! F6 E2 z2 F2 | E2 z2 F2 E2 z2 z2 | F6 E2 z2 F2 | E2 z2 F2 E2 z2 z2 |
+w: ユ ラ ユ | ラ ユ ラ | キ ラ キ | ラ キ ラ
+!mp! E6 D4 E2 | F6 E4 z2 | !mf! F4 G2 A4 F2 | B4 A G A4 z2 |
+w: ハ ル ノ | ヒ ノ | ヒ カ リ ヲ | ウ ケ ー テ
+F4 A2 B4 B2 | d4 d2 A6 | B6 d4 d2 | A4 B2 F6 |
+w: イ シ ノ ホ | ト リ ニ | ハ シ ノ | ウ ヘ ニ
+!mf! E4 F2 G4 A2 | ^G4 G2/3 A2/3 B2/3 A6 | !f! d4 d2 c4 B2 | A4 B2 F6 |
+w: モ ユ ル カ | ゲ ロ フ ー ー | ミ チ ユ ク | ヒ ト ノ
+!p! d4 d2 c4 B2 | A2 F2 A2 B4 z2 | !mp! A4 A2 d4 B2 | A4 F2 A6 |
+w: タ モ ト ニ | モ ー ツ レ | ト ビ カ フ | テフ ー ノ
+F4 G A G4 F2 | E4 F2 D6 | !mp! F6 E2 z2 F2 | E2 z2 F2 E2 z2 z2 |
+w: ハ カ ー ゼ ニ | ユ レ テ | ゆ ら ゆ | ら ゆ ら
+F6 E2 z2 F2 | E2 z2 F2 E2 z2 z2 | !mp! E6 D4 E2 | F6 E4 z2 |
+w: き ら き | ら き ら | は る の | ひ の
+!mf! F4 G2 A4 F2 | B4 A G A4 z2 | F4 A2 B4 B2 | d4 d2 A6 |
+w: の ど け さ | み せ ー て | く さ の は | ず ゑ に
+B6 d4 d2 | A4 B2 F6 | !mf! E4 F2 G4 A2 | ^G4 G2/3 A2/3 B2/3 A6 |
+w: は な の | う へ に | も ゆ る か | げ ろ ふ ー ー
+!f! d4 d2 c4 B2 | A4 B2 F6 | !p! d4 d2 c4 B2 | A2 F2 A2 B4 z2 |
+w: く づ れ て | た ち て | み だ れ て | ゆ ー れ て
+!mp! A4 A2 d4 B2 | A4 F2 A6 | F4 G A G4 F2 | E4 F2 D6 |]
+w: あ る か と | み れ ば | は や ー か げ | も な く

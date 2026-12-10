@@ -4,7 +4,7 @@ song_title: "長榮中學校校歌"
 song_id: "koka_koka_19_choei_chugakko_koka"
 collection: "koka"
 volume: "koka"
-description: "〈長榮中學校校歌〉收錄於日治時期臺灣《校歌》（日治時期臺灣各校校歌）（作詞：粟津瀧藏、作曲：大中寅二），調號拍號：E, 4/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：原譜資訊與歌詞全文（對應 choei_chugakko_koka.jpg）： ・原譜標記：題「長榮中學校々歌（昭和十五年…"
+description: "〈長榮中學校校歌〉收錄於日治時期臺灣《校歌》（日治時期臺灣各校校歌）（作詞：粟津瀧藏、作曲：大中寅二），調號拍號：E, 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：原譜資訊與歌詞全文（對應 choei_chugakko_koka.jpg）： ・原譜標記：題「長榮中學校々歌（昭和十五年…"
 keywords: "長榮中學校校歌, 校歌, koka, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 粟津瀧藏, 大中寅二"
 schema_type: "MusicComposition"
 is_part_of: "《校歌》 日治時期臺灣各校校歌"
@@ -22,6 +22,9 @@ audio:
   - id: "choei_chugakko_koka"
     label: "鋼琴伴奏版"
     file: "choei_chugakko_koka.mp3"
+  - id: "choei_chugakko_koka_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "choei_chugakko_koka_neutrino.mp3"
 tmd_source:
   - "choei_chugakko_koka.tmd"
   - "choei_chugakko_koka_piano.tmd"
@@ -32,6 +35,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="choei_chugakko_koka.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="choei_chugakko_koka_neutrino.mp3"></audio>
 
 - 作詞：粟津瀧藏
 - 作曲：大中寅二

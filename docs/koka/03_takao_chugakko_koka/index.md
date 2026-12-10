@@ -4,7 +4,7 @@ song_title: "高雄州立高雄中學校校歌"
 song_id: "koka_koka_03_takao_chugakko_koka"
 collection: "koka"
 volume: "koka"
-description: "〈高雄州立高雄中學校校歌〉收錄於日治時期臺灣《校歌》（日治時期臺灣各校校歌），調號拍號：C 4/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：原譜資訊與歌詞全文（對應 takao_chugakko_koka.jpg）： ・原譜標記：題「校歌」、C 大調（無升降記…"
+description: "〈高雄州立高雄中學校校歌〉收錄於日治時期臺灣《校歌》（日治時期臺灣各校校歌），調號拍號：C 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：原譜資訊與歌詞全文（對應 takao_chugakko_koka.jpg）： ・原譜標記：題「校歌」、C 大調（無升降記…"
 keywords: "高雄州立高雄中學校校歌, 校歌, koka, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD"
 schema_type: "MusicComposition"
 is_part_of: "《校歌》 日治時期臺灣各校校歌"
@@ -19,6 +19,9 @@ audio:
   - id: "takao_chugakko_koka"
     label: "鋼琴伴奏版"
     file: "takao_chugakko_koka.mp3"
+  - id: "takao_chugakko_koka_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "takao_chugakko_koka_neutrino.mp3"
 tmd_source:
   - "takao_chugakko_koka.tmd"
   - "takao_chugakko_koka_piano.tmd"
@@ -29,6 +32,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="takao_chugakko_koka.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="takao_chugakko_koka_neutrino.mp3"></audio>
 
 - 出處：高雄州立高雄中學校（雄中）《校歌》印刷樂譜
 

@@ -1,6 +1,6 @@
 {
-  "total_corpus_songs": 2247,
-  "same_title_group_count": 206,
+  "total_corpus_songs": 2409,
+  "same_title_group_count": 234,
   "groups": [
     {
       "title_key": "あさがお",
@@ -37,6 +37,13 @@
               "book_label": "《標準唱歌學習帖》第一學年 兒童用（昭和2年／1927，國臺圖 0729 47）",
               "raw_title": "朝顏",
               "year": 1927
+            },
+            {
+              "rel_dir": "shintei_jinjo_shoka/grade_1_4085/11_asagao",
+              "md_file": "shintei_jinjo_shoka/grade_1_4085/11_asagao/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第一學年用（廣島大學圖書館 ID 4085，昭和7年／1932）",
+              "raw_title": "朝顔",
+              "year": 1932
             },
             {
               "rel_dir": "shintei_jido_shoka/grade_1_2020.006.0847.0001/1_07_asagao",
@@ -103,6 +110,38 @@
               "book_label": "《公學校唱歌》第四學年用（昭和12年／1937）",
               "raw_title": "いかだかづら",
               "year": 1937
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title_key": "おきやがりこぼし",
+      "title": "おきやがりこぼし",
+      "versions": [
+        {
+          "id": "single:jinjo_shogaku_shoka/grade_1_4103/3_okiyagarikoboshi",
+          "year": 1911,
+          "occurrences": [
+            {
+              "rel_dir": "jinjo_shogaku_shoka/grade_1_4103/3_okiyagarikoboshi",
+              "md_file": "jinjo_shogaku_shoka/grade_1_4103/3_okiyagarikoboshi/index.md",
+              "book_label": "文部省《尋常小學唱歌》第一學年用（明治44年／1911）",
+              "raw_title": "おきやがりこぼし",
+              "year": 1911
+            }
+          ]
+        },
+        {
+          "id": "single:shintei_jinjo_shoka/grade_1_4085/4_okiagari_koboshi",
+          "year": 1932,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jinjo_shoka/grade_1_4085/4_okiagari_koboshi",
+              "md_file": "shintei_jinjo_shoka/grade_1_4085/4_okiagari_koboshi/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第一學年用（廣島大學圖書館 ID 4085，昭和7年／1932）",
+              "raw_title": "おきやがりこぼし",
+              "year": 1932
             }
           ]
         }
@@ -386,6 +425,38 @@
       ]
     },
     {
+      "title_key": "かげろふ",
+      "title": "かげろふ",
+      "versions": [
+        {
+          "id": "single:shintei_jinjo_shoka/grade_4_4088/2_kagerou",
+          "year": 1933,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jinjo_shoka/grade_4_4088/2_kagerou",
+              "md_file": "shintei_jinjo_shoka/grade_4_4088/2_kagerou/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第四學年用（廣島大學圖書館 ID 4088，昭和8年／1933）",
+              "raw_title": "かげろふ",
+              "year": 1933
+            }
+          ]
+        },
+        {
+          "id": "single:kogakko_shoka/grade_4/6_kagerou",
+          "year": 1937,
+          "occurrences": [
+            {
+              "rel_dir": "kogakko_shoka/grade_4/6_kagerou",
+              "md_file": "kogakko_shoka/grade_4/6_kagerou/index.md",
+              "book_label": "《公學校唱歌》第四學年用（昭和12年／1937）",
+              "raw_title": "かげろふ",
+              "year": 1937
+            }
+          ]
+        }
+      ]
+    },
+    {
       "title_key": "かざぐるま",
       "title": "かざぐるま／風車",
       "versions": [
@@ -459,6 +530,13 @@
               "year": 1911
             },
             {
+              "rel_dir": "shintei_jinjo_shoka/grade_1_4085/18_karasu",
+              "md_file": "shintei_jinjo_shoka/grade_1_4085/18_karasu/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第一學年用（廣島大學圖書館 ID 4085，昭和7年／1932）",
+              "raw_title": "烏",
+              "year": 1932
+            },
+            {
               "rel_dir": "shintei_jido_shoka/grade_1_2020.006.0847.0001/2_03_karasu",
               "md_file": "shintei_jido_shoka/grade_1_2020.006.0847.0001/2_03_karasu/index.md",
               "book_label": "《新定兒童唱歌》尋常科第一學年用（2020.006.0847.0001）",
@@ -529,6 +607,13 @@
               "book_label": "文部省《尋常小學唱歌》第五學年用（大正2年／1913）",
               "raw_title": "こひのぼり",
               "year": 1913
+            },
+            {
+              "rel_dir": "shintei_jinjo_shoka/grade_5_4081/5_koinobori",
+              "md_file": "shintei_jinjo_shoka/grade_5_4081/5_koinobori/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第五學年用（廣島大學圖書館 ID 4081，昭和8年／1933）",
+              "raw_title": "鯉のぼり",
+              "year": 1933
             },
             {
               "rel_dir": "kogakko_shoka/grade_5/3_koinobori",
@@ -639,6 +724,38 @@
       ]
     },
     {
+      "title_key": "たけがり",
+      "title": "たけがり",
+      "versions": [
+        {
+          "id": "single:jinjo_shogaku_shoka/grade_4_4080/13_takegari",
+          "year": 1912,
+          "occurrences": [
+            {
+              "rel_dir": "jinjo_shogaku_shoka/grade_4_4080/13_takegari",
+              "md_file": "jinjo_shogaku_shoka/grade_4_4080/13_takegari/index.md",
+              "book_label": "文部省《尋常小學唱歌》第四學年用（大正元年／1912）",
+              "raw_title": "たけがり",
+              "year": 1912
+            }
+          ]
+        },
+        {
+          "id": "single:shintei_jinjo_shoka/grade_4_4088/18_takegari",
+          "year": 1933,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jinjo_shoka/grade_4_4088/18_takegari",
+              "md_file": "shintei_jinjo_shoka/grade_4_4088/18_takegari/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第四學年用（廣島大學圖書館 ID 4088，昭和8年／1933）",
+              "raw_title": "たけがり",
+              "year": 1933
+            }
+          ]
+        }
+      ]
+    },
+    {
       "title_key": "つとめてやまず",
       "title": "つとめてやまず",
       "versions": [
@@ -665,6 +782,38 @@
               "book_label": "《普通學校唱歌書》 第四學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
               "raw_title": "つとめてやまず",
               "year": 1920
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title_key": "つみき",
+      "title": "つみ木／積木",
+      "versions": [
+        {
+          "id": "single:taisho_yonen_shoka/gappon_987580/4_09_tsumiki",
+          "year": 1925,
+          "occurrences": [
+            {
+              "rel_dir": "taisho_yonen_shoka/gappon_987580/4_09_tsumiki",
+              "md_file": "taisho_yonen_shoka/gappon_987580/4_09_tsumiki/index.md",
+              "book_label": "《大正幼年唱歌》 合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580）",
+              "raw_title": "積木",
+              "year": 1925
+            }
+          ]
+        },
+        {
+          "id": "single:shintei_jinjo_shoka/grade_1_4085/22_tsumiki",
+          "year": 1932,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jinjo_shoka/grade_1_4085/22_tsumiki",
+              "md_file": "shintei_jinjo_shoka/grade_1_4085/22_tsumiki/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第一學年用（廣島大學圖書館 ID 4085，昭和7年／1932）",
+              "raw_title": "つみ木",
+              "year": 1932
             }
           ]
         }
@@ -763,7 +912,7 @@
     },
     {
       "title_key": "ひなまつり",
-      "title": "ひなまつり／雛まつり／ひな祭",
+      "title": "ひなまつり／雛祭／雛まつり／ひな祭",
       "versions": [
         {
           "id": "single:taisho_yonen_shoka/gappon_987580/9_10_hinamatsuri",
@@ -775,6 +924,19 @@
               "book_label": "《大正幼年唱歌》 合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580）",
               "raw_title": "雛まつり",
               "year": 1925
+            }
+          ]
+        },
+        {
+          "id": "single:shintei_jinjo_shoka/grade_5_4081/26_hinamatsuri",
+          "year": 1933,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jinjo_shoka/grade_5_4081/26_hinamatsuri",
+              "md_file": "shintei_jinjo_shoka/grade_5_4081/26_hinamatsuri/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第五學年用（廣島大學圖書館 ID 4081，昭和8年／1933）",
+              "raw_title": "雛祭",
+              "year": 1933
             }
           ]
         },
@@ -833,6 +995,38 @@
               "book_label": "《標準唱歌學習帖》第四學年 兒童用（昭和2年／1927，國臺圖 0729 47）",
               "raw_title": "れんげさう",
               "year": 1927
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title_key": "いなかのしき",
+      "title": "ゐなかの四季",
+      "versions": [
+        {
+          "id": "single:jinjo_shogaku_shoka/grade_4_4080/3_inaka_no_shiki",
+          "year": 1912,
+          "occurrences": [
+            {
+              "rel_dir": "jinjo_shogaku_shoka/grade_4_4080/3_inaka_no_shiki",
+              "md_file": "jinjo_shogaku_shoka/grade_4_4080/3_inaka_no_shiki/index.md",
+              "book_label": "文部省《尋常小學唱歌》第四學年用（大正元年／1912）",
+              "raw_title": "ゐなかの四季",
+              "year": 1912
+            }
+          ]
+        },
+        {
+          "id": "single:shintei_jinjo_shoka/grade_4_4088/3_inaka_no_shiki",
+          "year": 1933,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jinjo_shoka/grade_4_4088/3_inaka_no_shiki",
+              "md_file": "shintei_jinjo_shoka/grade_4_4088/3_inaka_no_shiki/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第四學年用（廣島大學圖書館 ID 4088，昭和8年／1933）",
+              "raw_title": "ゐなかの四季",
+              "year": 1933
             }
           ]
         }
@@ -1010,6 +1204,13 @@
               "year": 1923
             },
             {
+              "rel_dir": "shintei_jinjo_shoka/grade_1_4085/9_katatsumuri",
+              "md_file": "shintei_jinjo_shoka/grade_1_4085/9_katatsumuri/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第一學年用（廣島大學圖書館 ID 4085，昭和7年／1932）",
+              "raw_title": "かたつむり",
+              "year": 1932
+            },
+            {
               "rel_dir": "shintei_jido_shoka/grade_1_2020.006.0847.0001/1_06_katatsumuri",
               "md_file": "shintei_jido_shoka/grade_1_2020.006.0847.0001/1_06_katatsumuri/index.md",
               "book_label": "《新定兒童唱歌》尋常科第一學年用（2020.006.0847.0001）",
@@ -1056,7 +1257,7 @@
     },
     {
       "title_key": "きんぎょ",
-      "title": "キンギヨ",
+      "title": "キンギヨ／金魚",
       "versions": [
         {
           "id": "single:shokacho/vol_10/p193a_kingyo",
@@ -1068,6 +1269,19 @@
               "book_label": "楊金土手抄《唱歌帖》第 10 冊・X（2020.006.0843）",
               "raw_title": "キンギヨ（金魚）",
               "year": 1923
+            }
+          ]
+        },
+        {
+          "id": "single:shintei_jinjo_shoka/grade_2_4086/10_kingyo",
+          "year": 1932,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jinjo_shoka/grade_2_4086/10_kingyo",
+              "md_file": "shintei_jinjo_shoka/grade_2_4086/10_kingyo/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第二學年用（廣島大學圖書館 ID 4086，昭和7年／1932）",
+              "raw_title": "金魚",
+              "year": 1932
             }
           ]
         },
@@ -1178,6 +1392,19 @@
               "book_label": "《大正幼年唱歌》 合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580）",
               "raw_title": "さくら",
               "year": 1925
+            }
+          ]
+        },
+        {
+          "id": "single:shintei_jinjo_shoka/grade_2_4086/1_sakura",
+          "year": 1932,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jinjo_shoka/grade_2_4086/1_sakura",
+              "md_file": "shintei_jinjo_shoka/grade_2_4086/1_sakura/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第二學年用（廣島大學圖書館 ID 4086，昭和7年／1932）",
+              "raw_title": "櫻",
+              "year": 1932
             }
           ]
         },
@@ -1328,6 +1555,38 @@
       ]
     },
     {
+      "title_key": "たけのこ",
+      "title": "タケノコ／竹の子",
+      "versions": [
+        {
+          "id": "single:shintei_jinjo_shoka/grade_2_4086/8_takenoko",
+          "year": 1932,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jinjo_shoka/grade_2_4086/8_takenoko",
+              "md_file": "shintei_jinjo_shoka/grade_2_4086/8_takenoko/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第二學年用（廣島大學圖書館 ID 4086，昭和7年／1932）",
+              "raw_title": "竹の子",
+              "year": 1932
+            }
+          ]
+        },
+        {
+          "id": "single:kogakko_shoka/grade_2/4_takenoko",
+          "year": 1936,
+          "occurrences": [
+            {
+              "rel_dir": "kogakko_shoka/grade_2/4_takenoko",
+              "md_file": "kogakko_shoka/grade_2/4_takenoko/index.md",
+              "book_label": "《公學校唱歌》第二學年用（昭和11年／1936）",
+              "raw_title": "タケノコ（筍）",
+              "year": 1936
+            }
+          ]
+        }
+      ]
+    },
+    {
       "title_key": "ともだち",
       "title": "トモダチ／友だち",
       "versions": [
@@ -1380,6 +1639,13 @@
               "book_label": "《普通學校唱歌書》 第二學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
               "raw_title": "ヒヨコ",
               "year": 1920
+            },
+            {
+              "rel_dir": "shintei_jinjo_shoka/grade_1_4085/7_hiyoko",
+              "md_file": "shintei_jinjo_shoka/grade_1_4085/7_hiyoko/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第一學年用（廣島大學圖書館 ID 4085，昭和7年／1932）",
+              "raw_title": "ひよこ",
+              "year": 1932
             },
             {
               "rel_dir": "shintei_jido_shoka/grade_1_2020.006.0847.0001/1_03_hiyoko",
@@ -1447,6 +1713,52 @@
       ]
     },
     {
+      "title_key": "ふんすい",
+      "title": "フンスヰ／噴水",
+      "versions": [
+        {
+          "id": "same-song:funsui:shintei_jido_shoka/grade_1_2020.006.0847.0001/2_02_funsui",
+          "year": 1925,
+          "occurrences": [
+            {
+              "rel_dir": "taisho_yonen_shoka/gappon_987580/2_01_funsui",
+              "md_file": "taisho_yonen_shoka/gappon_987580/2_01_funsui/index.md",
+              "book_label": "《大正幼年唱歌》 合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580）",
+              "raw_title": "噴水",
+              "year": 1925
+            },
+            {
+              "rel_dir": "shintei_jido_shoka/grade_1_2020.006.0847.0001/2_02_funsui",
+              "md_file": "shintei_jido_shoka/grade_1_2020.006.0847.0001/2_02_funsui/index.md",
+              "book_label": "《新定兒童唱歌》尋常科第一學年用（2020.006.0847.0001）",
+              "raw_title": "フンスヰ（噴泉）",
+              "year": 1934
+            },
+            {
+              "rel_dir": "kogakko_shoka/grade_2/7_funsui",
+              "md_file": "kogakko_shoka/grade_2/7_funsui/index.md",
+              "book_label": "《公學校唱歌》第二學年用（昭和11年／1936）",
+              "raw_title": "フンスヰ（噴水）",
+              "year": 1936
+            }
+          ]
+        },
+        {
+          "id": "single:shintei_jinjo_shoka/grade_3_4087/13_funsui",
+          "year": 1932,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jinjo_shoka/grade_3_4087/13_funsui",
+              "md_file": "shintei_jinjo_shoka/grade_3_4087/13_funsui/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第三學年用（廣島大學圖書館 ID 4087，昭和7年／1932）",
+              "raw_title": "噴水",
+              "year": 1932
+            }
+          ]
+        }
+      ]
+    },
+    {
       "title_key": "ぺたこ",
       "title": "ペタコ／ぺたこ",
       "versions": [
@@ -1473,6 +1785,38 @@
               "book_label": "《うたのほん》（唱歌課本）下卷（2006.006.0878）",
               "raw_title": "ぺたこ（白頭殼仔／白頭翁）",
               "year": 1943
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title_key": "ぽぷら",
+      "title": "ポプラ",
+      "versions": [
+        {
+          "id": "single:shintei_jinjo_shoka/grade_2_4086/15_popura",
+          "year": 1932,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jinjo_shoka/grade_2_4086/15_popura",
+              "md_file": "shintei_jinjo_shoka/grade_2_4086/15_popura/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第二學年用（廣島大學圖書館 ID 4086，昭和7年／1932）",
+              "raw_title": "ポプラ",
+              "year": 1932
+            }
+          ]
+        },
+        {
+          "id": "single:shintei_jido_shoka/grade_5_2020.006.0847.0005/4_05_popura",
+          "year": 1934,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jido_shoka/grade_5_2020.006.0847.0005/4_05_popura",
+              "md_file": "shintei_jido_shoka/grade_5_2020.006.0847.0005/4_05_popura/index.md",
+              "book_label": "《新定兒童唱歌》尋常科第五學年用（2020.006.0847.0005）",
+              "raw_title": "ポプラ",
+              "year": 1934
             }
           ]
         }
@@ -1518,6 +1862,52 @@
       ]
     },
     {
+      "title_key": "もちつき",
+      "title": "モチツキ／餅つき／餅搗",
+      "versions": [
+        {
+          "id": "same-song:mochitsuki:shoka_kyozai_shu_1923/grade_1_2/58_mochitsuki",
+          "year": 1923,
+          "occurrences": [
+            {
+              "rel_dir": "shoka_kyozai_shu_1923/grade_1_2/58_mochitsuki",
+              "md_file": "shoka_kyozai_shu_1923/grade_1_2/58_mochitsuki/index.md",
+              "book_label": "《新編小公學校唱歌教材集》第一、二學年（大正12年／1923，國臺圖 0725-41）",
+              "raw_title": "餅搗",
+              "year": 1923
+            },
+            {
+              "rel_dir": "taisho_yonen_shoka/gappon_987580/8_01_mochitsuki",
+              "md_file": "taisho_yonen_shoka/gappon_987580/8_01_mochitsuki/index.md",
+              "book_label": "《大正幼年唱歌》 合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580）",
+              "raw_title": "餅搗",
+              "year": 1925
+            },
+            {
+              "rel_dir": "shintei_jido_shoka/grade_1_2020.006.0847.0001/4_18_mochitsuki",
+              "md_file": "shintei_jido_shoka/grade_1_2020.006.0847.0001/4_18_mochitsuki/index.md",
+              "book_label": "《新定兒童唱歌》尋常科第一學年用（2020.006.0847.0001）",
+              "raw_title": "モチツキ（搗麻糬）",
+              "year": 1934
+            }
+          ]
+        },
+        {
+          "id": "single:shintei_jinjo_shoka/grade_4_4088/23_mochitsuki",
+          "year": 1933,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jinjo_shoka/grade_4_4088/23_mochitsuki",
+              "md_file": "shintei_jinjo_shoka/grade_4_4088/23_mochitsuki/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第四學年用（廣島大學圖書館 ID 4088，昭和8年／1933）",
+              "raw_title": "餅つき",
+              "year": 1933
+            }
+          ]
+        }
+      ]
+    },
+    {
       "title_key": "やはえな",
       "title": "ヤハエナ I／ヤハエナ II／ヤハエナ III",
       "versions": [
@@ -1557,6 +1947,45 @@
               "book_label": "《台灣蕃族の歌》",
               "raw_title": "ヤハエナ III",
               "year": 9999
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title_key": "らじお",
+      "title": "ラヂオ",
+      "versions": [
+        {
+          "id": "single:shintei_jinjo_shoka/grade_2_4086/2_rajio",
+          "year": 1932,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jinjo_shoka/grade_2_4086/2_rajio",
+              "md_file": "shintei_jinjo_shoka/grade_2_4086/2_rajio/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第二學年用（廣島大學圖書館 ID 4086，昭和7年／1932）",
+              "raw_title": "ラヂオ",
+              "year": 1932
+            }
+          ]
+        },
+        {
+          "id": "same-song:rajio:kyoyusho_shoka_1935/3_29_rajio",
+          "year": 1935,
+          "occurrences": [
+            {
+              "rel_dir": "kyoyusho_shoka_1935/3_29_rajio",
+              "md_file": "kyoyusho_shoka_1935/3_29_rajio/index.md",
+              "book_label": "《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）",
+              "raw_title": "ラヂオ",
+              "year": 1935
+            },
+            {
+              "rel_dir": "kogakko_shoka/grade_2/11_rajio",
+              "md_file": "kogakko_shoka/grade_2/11_rajio/index.md",
+              "book_label": "《公學校唱歌》第二學年用（昭和11年／1936）",
+              "raw_title": "ラヂオ（ラジオ）",
+              "year": 1936
             }
           ]
         }
@@ -1692,6 +2121,38 @@
       ]
     },
     {
+      "title_key": "さんさいじょ",
+      "title": "三才女",
+      "versions": [
+        {
+          "id": "single:jinjo_shogaku_shoka/grade_5_4100/11_sansaijo",
+          "year": 1913,
+          "occurrences": [
+            {
+              "rel_dir": "jinjo_shogaku_shoka/grade_5_4100/11_sansaijo",
+              "md_file": "jinjo_shogaku_shoka/grade_5_4100/11_sansaijo/index.md",
+              "book_label": "文部省《尋常小學唱歌》第五學年用（大正2年／1913）",
+              "raw_title": "三才女",
+              "year": 1913
+            }
+          ]
+        },
+        {
+          "id": "single:shintei_jinjo_shoka/grade_5_4081/24_sansaijo",
+          "year": 1933,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jinjo_shoka/grade_5_4081/24_sansaijo",
+              "md_file": "shintei_jinjo_shoka/grade_5_4081/24_sansaijo/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第五學年用（廣島大學圖書館 ID 4081，昭和8年／1933）",
+              "raw_title": "三才女",
+              "year": 1933
+            }
+          ]
+        }
+      ]
+    },
+    {
       "title_key": "うえのこうえん",
       "title": "上野公園",
       "versions": [
@@ -1757,6 +2218,19 @@
               "book_label": "《普通學校唱歌書》 第三學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
               "raw_title": "二宮金次郎",
               "year": 1920
+            }
+          ]
+        },
+        {
+          "id": "single:shintei_jinjo_shoka/grade_2_4086/3_ninomiya_kinjiro",
+          "year": 1932,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jinjo_shoka/grade_2_4086/3_ninomiya_kinjiro",
+              "md_file": "shintei_jinjo_shoka/grade_2_4086/3_ninomiya_kinjiro/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第二學年用（廣島大學圖書館 ID 4086，昭和7年／1932）",
+              "raw_title": "二宮金次郎",
+              "year": 1932
             }
           ]
         }
@@ -1837,6 +2311,13 @@
               "year": 1923
             },
             {
+              "rel_dir": "shintei_jinjo_shoka/grade_1_4085/6_ningyo",
+              "md_file": "shintei_jinjo_shoka/grade_1_4085/6_ningyo/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第一學年用（廣島大學圖書館 ID 4085，昭和7年／1932）",
+              "raw_title": "人形",
+              "year": 1932
+            },
+            {
               "rel_dir": "shintei_jido_shoka/grade_1_2020.006.0847.0001/3_02_ningyo",
               "md_file": "shintei_jido_shoka/grade_1_2020.006.0847.0001/3_02_ningyo/index.md",
               "book_label": "《新定兒童唱歌》尋常科第一學年用（2020.006.0847.0001）",
@@ -1907,38 +2388,6 @@
       ]
     },
     {
-      "title_key": "へいたいさん",
-      "title": "兵隊さん／兵たいさん",
-      "versions": [
-        {
-          "id": "single:kyoyusho_shoka_1935/1_23_heitaisan",
-          "year": 1935,
-          "occurrences": [
-            {
-              "rel_dir": "kyoyusho_shoka_1935/1_23_heitaisan",
-              "md_file": "kyoyusho_shoka_1935/1_23_heitaisan/index.md",
-              "book_label": "《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）",
-              "raw_title": "兵隊さん",
-              "year": 1935
-            }
-          ]
-        },
-        {
-          "id": "single:utanohon/ge_2006.006.0878/5_heitaisan",
-          "year": 1943,
-          "occurrences": [
-            {
-              "rel_dir": "utanohon/ge_2006.006.0878/5_heitaisan",
-              "md_file": "utanohon/ge_2006.006.0878/5_heitaisan/index.md",
-              "book_label": "《うたのほん》（唱歌課本）下卷（2006.006.0878）",
-              "raw_title": "兵たいさん（士兵先生）",
-              "year": 1943
-            }
-          ]
-        }
-      ]
-    },
-    {
       "title_key": "ふゆけしき",
       "title": "冬景色",
       "versions": [
@@ -1956,7 +2405,7 @@
           ]
         },
         {
-          "id": "single:futsu_gakko_shokasho/grade_4_1920/20_fuyugeshiki",
+          "id": "same-song:fuyugeshiki:futsu_gakko_shokasho/grade_4_1920/20_fuyugeshiki",
           "year": 1920,
           "occurrences": [
             {
@@ -1965,6 +2414,13 @@
               "book_label": "《普通學校唱歌書》 第四學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
               "raw_title": "冬景色",
               "year": 1920
+            },
+            {
+              "rel_dir": "shintei_jinjo_shoka/grade_5_4081/21_fuyugeshiki",
+              "md_file": "shintei_jinjo_shoka/grade_5_4081/21_fuyugeshiki/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第五學年用（廣島大學圖書館 ID 4081，昭和8年／1933）",
+              "raw_title": "冬景色",
+              "year": 1933
             }
           ]
         }
@@ -2023,6 +2479,38 @@
               "book_label": "《臺中州下青年團用 青年唱歌集》",
               "raw_title": "凱旋",
               "year": 9999
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title_key": "しゅっせいへいし",
+      "title": "出征兵士",
+      "versions": [
+        {
+          "id": "single:jinjo_shogaku_shoka/grade_6_4078/6_shussei_heishi",
+          "year": 1914,
+          "occurrences": [
+            {
+              "rel_dir": "jinjo_shogaku_shoka/grade_6_4078/6_shussei_heishi",
+              "md_file": "jinjo_shogaku_shoka/grade_6_4078/6_shussei_heishi/index.md",
+              "book_label": "文部省《尋常小學唱歌》第六學年用（大正3年／1914）",
+              "raw_title": "出征兵士",
+              "year": 1914
+            }
+          ]
+        },
+        {
+          "id": "single:shintei_jinjo_shoka/grade_6_4082/14_shussei_heishi",
+          "year": 1933,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jinjo_shoka/grade_6_4082/14_shussei_heishi",
+              "md_file": "shintei_jinjo_shoka/grade_6_4082/14_shussei_heishi/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第六學年用（廣島大學圖書館 ID 4082，昭和8年／1933）",
+              "raw_title": "出征兵士",
+              "year": 1933
             }
           ]
         }
@@ -2183,6 +2671,19 @@
               "year": 1934
             }
           ]
+        },
+        {
+          "id": "single:shintei_jinjo_shoka/grade_6_4082/27_sotsugyo_no_uta",
+          "year": 1933,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jinjo_shoka/grade_6_4082/27_sotsugyo_no_uta",
+              "md_file": "shintei_jinjo_shoka/grade_6_4082/27_sotsugyo_no_uta/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第六學年用（廣島大學圖書館 ID 4082，昭和8年／1933）",
+              "raw_title": "卒業の歌",
+              "year": 1933
+            }
+          ]
         }
       ]
     },
@@ -2266,6 +2767,38 @@
               "book_label": "《小學唱歌》巻六（明治26年／1893）",
               "raw_title": "卒業式の歌",
               "year": 1892
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title_key": "そつぎょうせいおおくるうた",
+      "title": "卒業生を送る歌",
+      "versions": [
+        {
+          "id": "single:jinjo_shogaku_shoka/grade_5_4100/19_sotsugyosei_wo_okuru_uta",
+          "year": 1913,
+          "occurrences": [
+            {
+              "rel_dir": "jinjo_shogaku_shoka/grade_5_4100/19_sotsugyosei_wo_okuru_uta",
+              "md_file": "jinjo_shogaku_shoka/grade_5_4100/19_sotsugyosei_wo_okuru_uta/index.md",
+              "book_label": "文部省《尋常小學唱歌》第五學年用（大正2年／1913）",
+              "raw_title": "卒業生を送る歌",
+              "year": 1913
+            }
+          ]
+        },
+        {
+          "id": "single:shintei_jinjo_shoka/grade_5_4081/27_sotsugyosei_wo_okuru_uta",
+          "year": 1933,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jinjo_shoka/grade_5_4081/27_sotsugyosei_wo_okuru_uta",
+              "md_file": "shintei_jinjo_shoka/grade_5_4081/27_sotsugyosei_wo_okuru_uta/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第五學年用（廣島大學圖書館 ID 4081，昭和8年／1933）",
+              "raw_title": "卒業生を送る歌",
+              "year": 1933
             }
           ]
         }
@@ -2927,6 +3460,19 @@
               "year": 1925
             }
           ]
+        },
+        {
+          "id": "single:shintei_jinjo_shoka/grade_3_4087/11_natsuyasumi",
+          "year": 1932,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jinjo_shoka/grade_3_4087/11_natsuyasumi",
+              "md_file": "shintei_jinjo_shoka/grade_3_4087/11_natsuyasumi/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第三學年用（廣島大學圖書館 ID 4087，昭和7年／1932）",
+              "raw_title": "夏休",
+              "year": 1932
+            }
+          ]
         }
       ]
     },
@@ -3074,6 +3620,19 @@
           ]
         },
         {
+          "id": "single:shintei_jinjo_shoka/grade_1_4085/12_yudachi",
+          "year": 1932,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jinjo_shoka/grade_1_4085/12_yudachi",
+              "md_file": "shintei_jinjo_shoka/grade_1_4085/12_yudachi/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第一學年用（廣島大學圖書館 ID 4085，昭和7年／1932）",
+              "raw_title": "夕立",
+              "year": 1932
+            }
+          ]
+        },
+        {
           "id": "single:kyoyusho_shoka_1935/3_06_yudachi",
           "year": 1935,
           "occurrences": [
@@ -3083,6 +3642,70 @@
               "book_label": "《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）",
               "raw_title": "夕立",
               "year": 1935
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title_key": "よるのうめ",
+      "title": "夜の梅",
+      "versions": [
+        {
+          "id": "single:jinjo_shogaku_shoka/grade_6_4078/17_yoru_no_ume",
+          "year": 1914,
+          "occurrences": [
+            {
+              "rel_dir": "jinjo_shogaku_shoka/grade_6_4078/17_yoru_no_ume",
+              "md_file": "jinjo_shogaku_shoka/grade_6_4078/17_yoru_no_ume/index.md",
+              "book_label": "文部省《尋常小學唱歌》第六學年用（大正3年／1914）",
+              "raw_title": "夜の梅",
+              "year": 1914
+            }
+          ]
+        },
+        {
+          "id": "single:shintei_jinjo_shoka/grade_6_4082/25_yoru_no_ume",
+          "year": 1933,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jinjo_shoka/grade_6_4082/25_yoru_no_ume",
+              "md_file": "shintei_jinjo_shoka/grade_6_4082/25_yoru_no_ume/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第六學年用（廣島大學圖書館 ID 4082，昭和8年／1933）",
+              "raw_title": "夜の梅",
+              "year": 1933
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title_key": "おおとうぐう",
+      "title": "大塔宮",
+      "versions": [
+        {
+          "id": "single:jinjo_shogaku_shoka/grade_5_4100/18_daitonomiya",
+          "year": 1913,
+          "occurrences": [
+            {
+              "rel_dir": "jinjo_shogaku_shoka/grade_5_4100/18_daitonomiya",
+              "md_file": "jinjo_shogaku_shoka/grade_5_4100/18_daitonomiya/index.md",
+              "book_label": "文部省《尋常小學唱歌》第五學年用（大正2年／1913）",
+              "raw_title": "大塔宮",
+              "year": 1913
+            }
+          ]
+        },
+        {
+          "id": "single:shintei_jinjo_shoka/grade_5_4081/17_otonomiya",
+          "year": 1933,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jinjo_shoka/grade_5_4081/17_otonomiya",
+              "md_file": "shintei_jinjo_shoka/grade_5_4081/17_otonomiya/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第五學年用（廣島大學圖書館 ID 4081，昭和8年／1933）",
+              "raw_title": "大塔宮",
+              "year": 1933
             }
           ]
         }
@@ -3450,6 +4073,13 @@
               "year": 1923
             },
             {
+              "rel_dir": "shintei_jinjo_shoka/grade_2_4086/19_fujisan",
+              "md_file": "shintei_jinjo_shoka/grade_2_4086/19_fujisan/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第二學年用（廣島大學圖書館 ID 4086，昭和7年／1932）",
+              "raw_title": "富士山",
+              "year": 1932
+            },
+            {
               "rel_dir": "shintei_jido_shoka/grade_2_2020.006.0847.0002/4_14_fujisan",
               "md_file": "shintei_jido_shoka/grade_2_2020.006.0847.0002/4_14_fujisan/index.md",
               "book_label": "《新定兒童唱歌》尋常科第二學年用（2020.006.0847.0002）",
@@ -3622,6 +4252,19 @@
               "book_label": "文部省《尋常小學唱歌》第三學年用（明治45年／1912）",
               "raw_title": "川中島",
               "year": 1912
+            }
+          ]
+        },
+        {
+          "id": "single:shintei_jinjo_shoka/grade_3_4087/25_kawanakajima",
+          "year": 1932,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jinjo_shoka/grade_3_4087/25_kawanakajima",
+              "md_file": "shintei_jinjo_shoka/grade_3_4087/25_kawanakajima/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第三學年用（廣島大學圖書館 ID 4087，昭和7年／1932）",
+              "raw_title": "川中島",
+              "year": 1932
             }
           ]
         },
@@ -3886,11 +4529,43 @@
       ]
     },
     {
+      "title_key": "つみくさ",
+      "title": "摘草",
+      "versions": [
+        {
+          "id": "single:shokacho/vol_02/p096_tsumikusa",
+          "year": 1923,
+          "occurrences": [
+            {
+              "rel_dir": "shokacho/vol_02/p096_tsumikusa",
+              "md_file": "shokacho/vol_02/p096_tsumikusa/index.md",
+              "book_label": "楊金土手抄《唱歌帖》第 2 冊・II（2020.006.0843）",
+              "raw_title": "摘草",
+              "year": 1923
+            }
+          ]
+        },
+        {
+          "id": "single:shintei_jinjo_shoka/grade_3_4087/3_tsumikusa",
+          "year": 1932,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jinjo_shoka/grade_3_4087/3_tsumikusa",
+              "md_file": "shintei_jinjo_shoka/grade_3_4087/3_tsumikusa/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第三學年用（廣島大學圖書館 ID 4087，昭和7年／1932）",
+              "raw_title": "摘草",
+              "year": 1932
+            }
+          ]
+        }
+      ]
+    },
+    {
       "title_key": "こきょう",
       "title": "故郷",
       "versions": [
         {
-          "id": "single:jinjo_shogaku_shoka/grade_6_4078/5_furusato",
+          "id": "same-song:furusato:jinjo_shogaku_shoka/grade_6_4078/5_furusato",
           "year": 1914,
           "occurrences": [
             {
@@ -3944,6 +4619,38 @@
               "book_label": "《新定兒童唱歌》高等科男子用（2020.006.0848）",
               "raw_title": "故郷の空",
               "year": 1934
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title_key": "こ",
+      "title": "故鄉",
+      "versions": [
+        {
+          "id": "same-song:kokyo:shintei_jido_shoka/koto_boys_2020.006.0848/1_1_10_kokyo",
+          "year": 1910,
+          "occurrences": [
+            {
+              "rel_dir": "kyoka_togo_chugaku_shoka/kan_2_855555/04_kokyo",
+              "md_file": "kyoka_togo_chugaku_shoka/kan_2_855555/04_kokyo/index.md",
+              "book_label": "《教科統合 中學唱歌》 第貳卷・第二學年用（NDL PID 855555，明治43年／1910）",
+              "raw_title": "故鄉",
+              "year": 1910
+            }
+          ]
+        },
+        {
+          "id": "same-song:furusato:jinjo_shogaku_shoka/grade_6_4078/5_furusato",
+          "year": 1933,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jinjo_shoka/grade_6_4082/15_furusato",
+              "md_file": "shintei_jinjo_shoka/grade_6_4082/15_furusato/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第六學年用（廣島大學圖書館 ID 4082，昭和8年／1933）",
+              "raw_title": "故鄉",
+              "year": 1933
             }
           ]
         }
@@ -4045,6 +4752,13 @@
               "year": 1923
             },
             {
+              "rel_dir": "shintei_jinjo_shoka/grade_1_4085/1_hinomaru_no_hata",
+              "md_file": "shintei_jinjo_shoka/grade_1_4085/1_hinomaru_no_hata/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第一學年用（廣島大學圖書館 ID 4085，昭和7年／1932）",
+              "raw_title": "日の丸の旗",
+              "year": 1932
+            },
+            {
               "rel_dir": "shintei_jido_shoka/grade_1_2020.006.0847.0001/1_01_hinomaru_no_hata",
               "md_file": "shintei_jido_shoka/grade_1_2020.006.0847.0001/1_01_hinomaru_no_hata/index.md",
               "book_label": "《新定兒童唱歌》尋常科第一學年用（2020.006.0847.0001）",
@@ -4090,6 +4804,38 @@
       ]
     },
     {
+      "title_key": "にっこうやま",
+      "title": "日光山",
+      "versions": [
+        {
+          "id": "single:jinjo_shogaku_shoka/grade_5_4100/12_nikkozan",
+          "year": 1913,
+          "occurrences": [
+            {
+              "rel_dir": "jinjo_shogaku_shoka/grade_5_4100/12_nikkozan",
+              "md_file": "jinjo_shogaku_shoka/grade_5_4100/12_nikkozan/index.md",
+              "book_label": "文部省《尋常小學唱歌》第五學年用（大正2年／1913）",
+              "raw_title": "日光山",
+              "year": 1913
+            }
+          ]
+        },
+        {
+          "id": "single:shintei_jinjo_shoka/grade_5_4081/10_nikkozan",
+          "year": 1933,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jinjo_shoka/grade_5_4081/10_nikkozan",
+              "md_file": "shintei_jinjo_shoka/grade_5_4081/10_nikkozan/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第五學年用（廣島大學圖書館 ID 4081，昭和8年／1933）",
+              "raw_title": "日光山",
+              "year": 1933
+            }
+          ]
+        }
+      ]
+    },
+    {
       "title_key": "にっぽんさんけい",
       "title": "日本三景",
       "versions": [
@@ -4129,6 +4875,19 @@
               "book_label": "《共益商社唱歌教科書》卷一・生徒用（明治38年／1905）",
               "raw_title": "日本三景",
               "year": 1905
+            }
+          ]
+        },
+        {
+          "id": "single:shintei_jinjo_shoka/grade_6_4082/9_nihon_sankei",
+          "year": 1933,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jinjo_shoka/grade_6_4082/9_nihon_sankei",
+              "md_file": "shintei_jinjo_shoka/grade_6_4082/9_nihon_sankei/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第六學年用（廣島大學圖書館 ID 4082，昭和8年／1933）",
+              "raw_title": "日本三景",
+              "year": 1933
             }
           ]
         },
@@ -4451,6 +5210,38 @@
       ]
     },
     {
+      "title_key": "そがきょうだい",
+      "title": "曾我兄弟",
+      "versions": [
+        {
+          "id": "single:jinjo_shogaku_shoka/grade_4_4080/7_soga_kyodai",
+          "year": 1912,
+          "occurrences": [
+            {
+              "rel_dir": "jinjo_shogaku_shoka/grade_4_4080/7_soga_kyodai",
+              "md_file": "jinjo_shogaku_shoka/grade_4_4080/7_soga_kyodai/index.md",
+              "book_label": "文部省《尋常小學唱歌》第四學年用（大正元年／1912）",
+              "raw_title": "曾我兄弟",
+              "year": 1912
+            }
+          ]
+        },
+        {
+          "id": "single:shintei_jinjo_shoka/grade_4_4088/10_soga_kyodai",
+          "year": 1933,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jinjo_shoka/grade_4_4088/10_soga_kyodai",
+              "md_file": "shintei_jinjo_shoka/grade_4_4088/10_soga_kyodai/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第四學年用（廣島大學圖書館 ID 4088，昭和8年／1933）",
+              "raw_title": "曾我兄弟",
+              "year": 1933
+            }
+          ]
+        }
+      ]
+    },
+    {
       "title_key": "つき",
       "title": "月／ツキ／つき",
       "versions": [
@@ -4491,6 +5282,13 @@
               "book_label": "《新編小公學校唱歌教材集》第一、二學年（大正12年／1923，國臺圖 0725-41）",
               "raw_title": "月",
               "year": 1923
+            },
+            {
+              "rel_dir": "shintei_jinjo_shoka/grade_1_4085/20_tsuki",
+              "md_file": "shintei_jinjo_shoka/grade_1_4085/20_tsuki/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第一學年用（廣島大學圖書館 ID 4085，昭和7年／1932）",
+              "raw_title": "月",
+              "year": 1932
             },
             {
               "rel_dir": "shintei_jido_shoka/grade_1_2020.006.0847.0001/2_08_tsuki",
@@ -4647,6 +5445,19 @@
           ]
         },
         {
+          "id": "single:shintei_jinjo_shoka/grade_5_4081/9_asa_no_uta",
+          "year": 1933,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jinjo_shoka/grade_5_4081/9_asa_no_uta",
+              "md_file": "shintei_jinjo_shoka/grade_5_4081/9_asa_no_uta/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第五學年用（廣島大學圖書館 ID 4081，昭和8年／1933）",
+              "raw_title": "朝の歌",
+              "year": 1933
+            }
+          ]
+        },
+        {
           "id": "single:kogakko_shoka/grade_5/11_asa_no_uta",
           "year": 1938,
           "occurrences": [
@@ -4730,6 +5541,13 @@
               "year": 1923
             },
             {
+              "rel_dir": "shintei_jinjo_shoka/grade_1_4085/21_ko_no_ha",
+              "md_file": "shintei_jinjo_shoka/grade_1_4085/21_ko_no_ha/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第一學年用（廣島大學圖書館 ID 4085，昭和7年／1932）",
+              "raw_title": "木の葉",
+              "year": 1932
+            },
+            {
               "rel_dir": "shintei_jido_shoka/grade_2_2020.006.0847.0002/2_11_ki_no_ha",
               "md_file": "shintei_jido_shoka/grade_2_2020.006.0847.0002/2_11_ki_no_ha/index.md",
               "book_label": "《新定兒童唱歌》尋常科第二學年用（2020.006.0847.0002）",
@@ -4796,6 +5614,19 @@
               "year": 1934
             }
           ]
+        },
+        {
+          "id": "single:shintei_jinjo_shoka/grade_2_4086/13_kodama",
+          "year": 1932,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jinjo_shoka/grade_2_4086/13_kodama",
+              "md_file": "shintei_jinjo_shoka/grade_2_4086/13_kodama/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第二學年用（廣島大學圖書館 ID 4086，昭和7年／1932）",
+              "raw_title": "こだま",
+              "year": 1932
+            }
+          ]
         }
       ]
     },
@@ -4833,6 +5664,19 @@
               "book_label": "《新定兒童唱歌》高等科男子用（2020.006.0848）",
               "raw_title": "村祭",
               "year": 1934
+            }
+          ]
+        },
+        {
+          "id": "single:shintei_jinjo_shoka/grade_3_4087/15_muramatsuri",
+          "year": 1932,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jinjo_shoka/grade_3_4087/15_muramatsuri",
+              "md_file": "shintei_jinjo_shoka/grade_3_4087/15_muramatsuri/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第三學年用（廣島大學圖書館 ID 4087，昭和7年／1932）",
+              "raw_title": "村祭",
+              "year": 1932
             }
           ]
         }
@@ -4925,6 +5769,13 @@
               "year": 1927
             },
             {
+              "rel_dir": "shintei_jinjo_shoka/grade_1_4085/13_momotaro",
+              "md_file": "shintei_jinjo_shoka/grade_1_4085/13_momotaro/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第一學年用（廣島大學圖書館 ID 4085，昭和7年／1932）",
+              "raw_title": "桃太郎",
+              "year": 1932
+            },
+            {
               "rel_dir": "kogakko_shoka/grade_1/15_momotaro",
               "md_file": "kogakko_shoka/grade_1/15_momotaro/index.md",
               "book_label": "《公學校唱歌》第一學年用（昭和10年／1935）",
@@ -5003,6 +5854,19 @@
               "book_label": "《新定兒童唱歌》尋常科第三學年用（2020.006.0847.0003）",
               "raw_title": "梅に鶯",
               "year": 1934
+            }
+          ]
+        },
+        {
+          "id": "single:shintei_jinjo_shoka/grade_2_4086/25_ume_ni_uguisu",
+          "year": 1932,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jinjo_shoka/grade_2_4086/25_ume_ni_uguisu",
+              "md_file": "shintei_jinjo_shoka/grade_2_4086/25_ume_ni_uguisu/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第二學年用（廣島大學圖書館 ID 4086，昭和7年／1932）",
+              "raw_title": "梅に鶯",
+              "year": 1932
             }
           ]
         }
@@ -5134,6 +5998,19 @@
               "book_label": "文部省《尋常小學唱歌》第四學年用（大正元年／1912）",
               "raw_title": "橘中佐",
               "year": 1912
+            }
+          ]
+        },
+        {
+          "id": "single:shintei_jinjo_shoka/grade_4_4088/27_tachibana_chusa",
+          "year": 1933,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jinjo_shoka/grade_4_4088/27_tachibana_chusa",
+              "md_file": "shintei_jinjo_shoka/grade_4_4088/27_tachibana_chusa/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第四學年用（廣島大學圖書館 ID 4088，昭和8年／1933）",
+              "raw_title": "橘中佐",
+              "year": 1933
             }
           ]
         },
@@ -5393,6 +6270,19 @@
               "year": 1925
             }
           ]
+        },
+        {
+          "id": "single:shintei_jinjo_shoka/grade_4_4088/16_suisha",
+          "year": 1933,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jinjo_shoka/grade_4_4088/16_suisha",
+              "md_file": "shintei_jinjo_shoka/grade_4_4088/16_suisha/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第四學年用（廣島大學圖書館 ID 4088，昭和8年／1933）",
+              "raw_title": "水車",
+              "year": 1933
+            }
+          ]
         }
       ]
     },
@@ -5417,6 +6307,13 @@
               "book_label": "《普通學校唱歌書》 第二學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
               "raw_title": "池ノ鯉",
               "year": 1920
+            },
+            {
+              "rel_dir": "shintei_jinjo_shoka/grade_1_4085/15_ike_no_koi",
+              "md_file": "shintei_jinjo_shoka/grade_1_4085/15_ike_no_koi/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第一學年用（廣島大學圖書館 ID 4085，昭和7年／1932）",
+              "raw_title": "池の鯉",
+              "year": 1932
             },
             {
               "rel_dir": "shintei_jido_shoka/grade_1_2020.006.0847.0001/1_05_ike_no_koi",
@@ -5486,6 +6383,13 @@
               "year": 1927
             },
             {
+              "rel_dir": "shintei_jinjo_shoka/grade_3_4087/8_kisha",
+              "md_file": "shintei_jinjo_shoka/grade_3_4087/8_kisha/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第三學年用（廣島大學圖書館 ID 4087，昭和7年／1932）",
+              "raw_title": "汽車",
+              "year": 1932
+            },
+            {
               "rel_dir": "shintei_jido_shoka/grade_3_2020.006.0847.0003/2_10_kisha",
               "md_file": "shintei_jido_shoka/grade_3_2020.006.0847.0003/2_10_kisha/index.md",
               "book_label": "《新定兒童唱歌》尋常科第三學年用（2020.006.0847.0003）",
@@ -5531,6 +6435,38 @@
               "book_label": "《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）",
               "raw_title": "汽車",
               "year": 1935
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title_key": "なみ",
+      "title": "波",
+      "versions": [
+        {
+          "id": "single:shokacho/vol_07/p249_nami",
+          "year": 1923,
+          "occurrences": [
+            {
+              "rel_dir": "shokacho/vol_07/p249_nami",
+              "md_file": "shokacho/vol_07/p249_nami/index.md",
+              "book_label": "楊金土手抄《唱歌帖》第 7 冊・VII（2020.006.0843）",
+              "raw_title": "波（波浪）",
+              "year": 1923
+            }
+          ]
+        },
+        {
+          "id": "single:shintei_jinjo_shoka/grade_3_4087/12_nami",
+          "year": 1932,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jinjo_shoka/grade_3_4087/12_nami",
+              "md_file": "shintei_jinjo_shoka/grade_3_4087/12_nami/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第三學年用（廣島大學圖書館 ID 4087，昭和7年／1932）",
+              "raw_title": "波",
+              "year": 1932
             }
           ]
         }
@@ -5598,6 +6534,19 @@
               "book_label": "《大正幼年唱歌》 合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580）",
               "raw_title": "浦島太郎",
               "year": 1925
+            }
+          ]
+        },
+        {
+          "id": "single:shintei_jinjo_shoka/grade_2_4086/14_urashima_taro",
+          "year": 1932,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jinjo_shoka/grade_2_4086/14_urashima_taro",
+              "md_file": "shintei_jinjo_shoka/grade_2_4086/14_urashima_taro/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第二學年用（廣島大學圖書館 ID 4086，昭和7年／1932）",
+              "raw_title": "浦島太郎",
+              "year": 1932
             }
           ]
         }
@@ -5690,6 +6639,19 @@
               "book_label": "《標準唱歌學習帖》第五學年 兒童用（昭和2年／1927，國臺圖 0729 47）",
               "raw_title": "海",
               "year": 1927
+            }
+          ]
+        },
+        {
+          "id": "single:shintei_jinjo_shoka/grade_5_4081/12_umi",
+          "year": 1933,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jinjo_shoka/grade_5_4081/12_umi",
+              "md_file": "shintei_jinjo_shoka/grade_5_4081/12_umi/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第五學年用（廣島大學圖書館 ID 4081，昭和8年／1933）",
+              "raw_title": "海",
+              "year": 1933
             }
           ]
         },
@@ -5823,6 +6785,13 @@
               "year": 1923
             },
             {
+              "rel_dir": "shintei_jinjo_shoka/grade_4_4088/13_gyosen",
+              "md_file": "shintei_jinjo_shoka/grade_4_4088/13_gyosen/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第四學年用（廣島大學圖書館 ID 4088，昭和8年／1933）",
+              "raw_title": "漁船",
+              "year": 1933
+            },
+            {
               "rel_dir": "shintei_jido_shoka/grade_4_2020.006.0847.0004/2_02_gyosen",
               "md_file": "shintei_jido_shoka/grade_4_2020.006.0847.0004/2_02_gyosen/index.md",
               "book_label": "《新定兒童唱歌》尋常科第四學年用（2020.006.0847.0004）",
@@ -5871,9 +6840,16 @@
           ]
         },
         {
-          "id": "single:kogakko_shoka/grade_6/2_seto_naikai",
-          "year": 1940,
+          "id": "same-song:setonaikai:kogakko_shoka/grade_6/2_seto_naikai",
+          "year": 1933,
           "occurrences": [
+            {
+              "rel_dir": "shintei_jinjo_shoka/grade_6_4082/5_seto_naikai",
+              "md_file": "shintei_jinjo_shoka/grade_6_4082/5_seto_naikai/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第六學年用（廣島大學圖書館 ID 4082，昭和8年／1933）",
+              "raw_title": "瀨戶內海",
+              "year": 1933
+            },
             {
               "rel_dir": "kogakko_shoka/grade_6/2_seto_naikai",
               "md_file": "kogakko_shoka/grade_6/2_seto_naikai/index.md",
@@ -5938,6 +6914,19 @@
               "book_label": "《新編小公學校唱歌教材集》第五、六學年（大正12年／1923，國臺圖 0725-41）",
               "raw_title": "燈臺",
               "year": 1923
+            }
+          ]
+        },
+        {
+          "id": "single:shintei_jinjo_shoka/grade_6_4082/17_todai",
+          "year": 1933,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jinjo_shoka/grade_6_4082/17_todai",
+              "md_file": "shintei_jinjo_shoka/grade_6_4082/17_todai/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第六學年用（廣島大學圖書館 ID 4082，昭和8年／1933）",
+              "raw_title": "燈臺",
+              "year": 1933
             }
           ]
         },
@@ -6036,6 +7025,19 @@
               "book_label": "《大正幼年唱歌》 合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580）",
               "raw_title": "つばめ",
               "year": 1925
+            }
+          ]
+        },
+        {
+          "id": "single:shintei_jinjo_shoka/grade_3_4087/9_tsubame",
+          "year": 1932,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jinjo_shoka/grade_3_4087/9_tsubame",
+              "md_file": "shintei_jinjo_shoka/grade_3_4087/9_tsubame/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第三學年用（廣島大學圖書館 ID 4087，昭和7年／1932）",
+              "raw_title": "燕",
+              "year": 1932
             }
           ]
         },
@@ -6204,6 +7206,13 @@
               "book_label": "文部省《尋常小學唱歌》第二學年用（明治44年／1911）",
               "raw_title": "田うゑ",
               "year": 1911
+            },
+            {
+              "rel_dir": "shintei_jinjo_shoka/grade_2_4086/7_taue",
+              "md_file": "shintei_jinjo_shoka/grade_2_4086/7_taue/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第二學年用（廣島大學圖書館 ID 4086，昭和7年／1932）",
+              "raw_title": "田植",
+              "year": 1932
             },
             {
               "rel_dir": "shintei_jido_shoka/grade_2_2020.006.0847.0002/3_03_taue",
@@ -6484,6 +7493,13 @@
               "year": 1914
             },
             {
+              "rel_dir": "shintei_jinjo_shoka/grade_6_4082/16_aki",
+              "md_file": "shintei_jinjo_shoka/grade_6_4082/16_aki/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第六學年用（廣島大學圖書館 ID 4082，昭和8年／1933）",
+              "raw_title": "秋",
+              "year": 1933
+            },
+            {
               "rel_dir": "shintei_jido_shoka/grade_6_2020.006.0847.0006/2_02_aki",
               "md_file": "shintei_jido_shoka/grade_6_2020.006.0847.0006/2_02_aki/index.md",
               "book_label": "《新定兒童唱歌》尋常科第六學年用（2020.006.0847.0006）",
@@ -6502,6 +7518,38 @@
               "book_label": "《新編小公學校唱歌教材集》第三、四學年（大正12年／1923，國臺圖 0725-41）",
               "raw_title": "秋",
               "year": 1923
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title_key": "あきのやま",
+      "title": "秋の山",
+      "versions": [
+        {
+          "id": "single:futsu_gakko_shokasho/grade_3_1920/18_aki_no_yama",
+          "year": 1920,
+          "occurrences": [
+            {
+              "rel_dir": "futsu_gakko_shokasho/grade_3_1920/18_aki_no_yama",
+              "md_file": "futsu_gakko_shokasho/grade_3_1920/18_aki_no_yama/index.md",
+              "book_label": "《普通學校唱歌書》 第三學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+              "raw_title": "秋の山",
+              "year": 1920
+            }
+          ]
+        },
+        {
+          "id": "single:shintei_jinjo_shoka/grade_5_4081/18_aki_no_yama",
+          "year": 1933,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jinjo_shoka/grade_5_4081/18_aki_no_yama",
+              "md_file": "shintei_jinjo_shoka/grade_5_4081/18_aki_no_yama/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第五學年用（廣島大學圖書館 ID 4081，昭和8年／1933）",
+              "raw_title": "秋の山",
+              "year": 1933
             }
           ]
         }
@@ -6815,6 +7863,19 @@
           ]
         },
         {
+          "id": "single:shintei_jinjo_shoka/grade_2_4086/21_momiji",
+          "year": 1932,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jinjo_shoka/grade_2_4086/21_momiji",
+              "md_file": "shintei_jinjo_shoka/grade_2_4086/21_momiji/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第二學年用（廣島大學圖書館 ID 4086，昭和7年／1932）",
+              "raw_title": "紅葉",
+              "year": 1932
+            }
+          ]
+        },
+        {
           "id": "single:shintei_jido_shoka/grade_5_2020.006.0847.0005/2_08_momiji",
           "year": 1934,
           "occurrences": [
@@ -6863,6 +7924,19 @@
               "book_label": "《標準唱歌學習帖》第五學年 兒童用（昭和2年／1927，國臺圖 0729 47）",
               "raw_title": "納涼",
               "year": 1927
+            }
+          ]
+        },
+        {
+          "id": "single:shintei_jinjo_shoka/grade_5_4081/13_noryo",
+          "year": 1933,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jinjo_shoka/grade_5_4081/13_noryo",
+              "md_file": "shintei_jinjo_shoka/grade_5_4081/13_noryo/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第五學年用（廣島大學圖書館 ID 4081，昭和8年／1933）",
+              "raw_title": "納涼",
+              "year": 1933
             }
           ]
         },
@@ -7096,6 +8170,38 @@
       ]
     },
     {
+      "title_key": "まいへようたへや",
+      "title": "舞へや歌へや",
+      "versions": [
+        {
+          "id": "single:jinjo_shogaku_shoka/grade_5_4100/2_maeya_utaeya",
+          "year": 1913,
+          "occurrences": [
+            {
+              "rel_dir": "jinjo_shogaku_shoka/grade_5_4100/2_maeya_utaeya",
+              "md_file": "jinjo_shogaku_shoka/grade_5_4100/2_maeya_utaeya/index.md",
+              "book_label": "文部省《尋常小學唱歌》第五學年用（大正2年／1913）",
+              "raw_title": "舞へや歌へや",
+              "year": 1913
+            }
+          ]
+        },
+        {
+          "id": "single:shintei_jinjo_shoka/grade_5_4081/4_maeya_utaeya",
+          "year": 1933,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jinjo_shoka/grade_5_4081/4_maeya_utaeya",
+              "md_file": "shintei_jinjo_shoka/grade_5_4081/4_maeya_utaeya/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第五學年用（廣島大學圖書館 ID 4081，昭和8年／1933）",
+              "raw_title": "舞へや歌へや",
+              "year": 1933
+            }
+          ]
+        }
+      ]
+    },
+    {
       "title_key": "ぶとう",
       "title": "舞踏",
       "versions": [
@@ -7307,6 +8413,19 @@
               "year": 1935
             }
           ]
+        },
+        {
+          "id": "single:shintei_jinjo_shoka/grade_1_4085/27_hanasaka_jiji",
+          "year": 1932,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jinjo_shoka/grade_1_4085/27_hanasaka_jiji",
+              "md_file": "shintei_jinjo_shoka/grade_1_4085/27_hanasaka_jiji/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第一學年用（廣島大學圖書館 ID 4085，昭和7年／1932）",
+              "raw_title": "花咲爺",
+              "year": 1932
+            }
+          ]
         }
       ]
     },
@@ -7468,6 +8587,13 @@
               "year": 1913
             },
             {
+              "rel_dir": "shintei_jinjo_shoka/grade_5_4081/6_kanko",
+              "md_file": "shintei_jinjo_shoka/grade_5_4081/6_kanko/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第五學年用（廣島大學圖書館 ID 4081，昭和8年／1933）",
+              "raw_title": "菅公",
+              "year": 1933
+            },
+            {
               "rel_dir": "shintei_jido_shoka/grade_4_2020.006.0847.0004/1_02_kanko",
               "md_file": "shintei_jido_shoka/grade_4_2020.006.0847.0004/1_02_kanko/index.md",
               "book_label": "《新定兒童唱歌》尋常科第四學年用（2020.006.0847.0004）",
@@ -7596,6 +8722,19 @@
               "book_label": "《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）",
               "raw_title": "菊の花",
               "year": 1915
+            }
+          ]
+        },
+        {
+          "id": "single:shintei_jinjo_shoka/grade_1_4085/19_kiku_no_hana",
+          "year": 1932,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jinjo_shoka/grade_1_4085/19_kiku_no_hana",
+              "md_file": "shintei_jinjo_shoka/grade_1_4085/19_kiku_no_hana/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第一學年用（廣島大學圖書館 ID 4085，昭和7年／1932）",
+              "raw_title": "菊の花",
+              "year": 1932
             }
           ]
         }
@@ -7805,6 +8944,19 @@
               "year": 1925
             }
           ]
+        },
+        {
+          "id": "single:shintei_jinjo_shoka/grade_4_4088/7_fuji_no_hana",
+          "year": 1933,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jinjo_shoka/grade_4_4088/7_fuji_no_hana",
+              "md_file": "shintei_jinjo_shoka/grade_4_4088/7_fuji_no_hana/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第四學年用（廣島大學圖書館 ID 4088，昭和8年／1933）",
+              "raw_title": "藤の花",
+              "year": 1933
+            }
+          ]
         }
       ]
     },
@@ -7887,6 +9039,19 @@
               "book_label": "《大正幼年唱歌》 合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580）",
               "raw_title": "虹",
               "year": 1925
+            }
+          ]
+        },
+        {
+          "id": "single:shintei_jinjo_shoka/grade_3_4087/10_niji",
+          "year": 1932,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jinjo_shoka/grade_3_4087/10_niji",
+              "md_file": "shintei_jinjo_shoka/grade_3_4087/10_niji/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第三學年用（廣島大學圖書館 ID 4087，昭和7年／1932）",
+              "raw_title": "虹",
+              "year": 1932
             }
           ]
         },
@@ -8014,6 +9179,19 @@
           ]
         },
         {
+          "id": "single:shintei_jinjo_shoka/grade_3_4087/7_hotaru",
+          "year": 1932,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jinjo_shoka/grade_3_4087/7_hotaru",
+              "md_file": "shintei_jinjo_shoka/grade_3_4087/7_hotaru/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第三學年用（廣島大學圖書館 ID 4087，昭和7年／1932）",
+              "raw_title": "螢",
+              "year": 1932
+            }
+          ]
+        },
+        {
           "id": "single:shintei_jido_shoka/grade_4_2020.006.0847.0004/4_06_hotaru",
           "year": 1934,
           "occurrences": [
@@ -8107,6 +9285,19 @@
               "book_label": "《大正幼年唱歌》 合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580）",
               "raw_title": "せみ",
               "year": 1925
+            }
+          ]
+        },
+        {
+          "id": "single:shintei_jinjo_shoka/grade_2_4086/11_semi",
+          "year": 1932,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jinjo_shoka/grade_2_4086/11_semi",
+              "md_file": "shintei_jinjo_shoka/grade_2_4086/11_semi/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第二學年用（廣島大學圖書館 ID 4086，昭和7年／1932）",
+              "raw_title": "蟬",
+              "year": 1932
             }
           ]
         },
@@ -8211,6 +9402,13 @@
               "book_label": "《新編小公學校唱歌教材集》第三、四學年（大正12年／1923，國臺圖 0725-41）",
               "raw_title": "蟲の聲",
               "year": 1923
+            },
+            {
+              "rel_dir": "shintei_jinjo_shoka/grade_3_4087/14_mushi_no_koe",
+              "md_file": "shintei_jinjo_shoka/grade_3_4087/14_mushi_no_koe/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第三學年用（廣島大學圖書館 ID 4087，昭和7年／1932）",
+              "raw_title": "蟲のこゑ",
+              "year": 1932
             }
           ]
         },
@@ -8703,6 +9901,38 @@
       ]
     },
     {
+      "title_key": "おうみはっけい",
+      "title": "近江八景",
+      "versions": [
+        {
+          "id": "single:jinjo_shogaku_shoka/grade_4_4080/18_omi_hakkei",
+          "year": 1912,
+          "occurrences": [
+            {
+              "rel_dir": "jinjo_shogaku_shoka/grade_4_4080/18_omi_hakkei",
+              "md_file": "jinjo_shogaku_shoka/grade_4_4080/18_omi_hakkei/index.md",
+              "book_label": "文部省《尋常小學唱歌》第四學年用（大正元年／1912）",
+              "raw_title": "近江八景",
+              "year": 1912
+            }
+          ]
+        },
+        {
+          "id": "single:shintei_jinjo_shoka/grade_4_4088/25_omi_hakkei",
+          "year": 1933,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jinjo_shoka/grade_4_4088/25_omi_hakkei",
+              "md_file": "shintei_jinjo_shoka/grade_4_4088/25_omi_hakkei/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第四學年用（廣島大學圖書館 ID 4088，昭和8年／1933）",
+              "raw_title": "近江八景",
+              "year": 1933
+            }
+          ]
+        }
+      ]
+    },
+    {
       "title_key": "そうべつのうた",
       "title": "送別の歌",
       "versions": [
@@ -8975,6 +10205,19 @@
           ]
         },
         {
+          "id": "single:shintei_jinjo_shoka/grade_6_4082/3_ensoku",
+          "year": 1933,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jinjo_shoka/grade_6_4082/3_ensoku",
+              "md_file": "shintei_jinjo_shoka/grade_6_4082/3_ensoku/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第六學年用（廣島大學圖書館 ID 4082，昭和8年／1933）",
+              "raw_title": "遠足",
+              "year": 1933
+            }
+          ]
+        },
+        {
           "id": "same-song:ensoku:shintei_jido_shoka/grade_4_2020.006.0847.0004/2_04_ensoku",
           "year": 1934,
           "occurrences": [
@@ -9113,6 +10356,38 @@
       ]
     },
     {
+      "title_key": "かまくら",
+      "title": "鎌倉",
+      "versions": [
+        {
+          "id": "single:jinjo_shogaku_shoka/grade_6_4078/14_kamakura",
+          "year": 1914,
+          "occurrences": [
+            {
+              "rel_dir": "jinjo_shogaku_shoka/grade_6_4078/14_kamakura",
+              "md_file": "jinjo_shogaku_shoka/grade_6_4078/14_kamakura/index.md",
+              "book_label": "文部省《尋常小學唱歌》第六學年用（大正3年／1914）",
+              "raw_title": "鎌倉",
+              "year": 1914
+            }
+          ]
+        },
+        {
+          "id": "single:shintei_jinjo_shoka/grade_6_4082/20_kamakura",
+          "year": 1933,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jinjo_shoka/grade_6_4082/20_kamakura",
+              "md_file": "shintei_jinjo_shoka/grade_6_4082/20_kamakura/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第六學年用（廣島大學圖書館 ID 4082，昭和8年／1933）",
+              "raw_title": "鎌倉",
+              "year": 1933
+            }
+          ]
+        }
+      ]
+    },
+    {
       "title_key": "かがみ",
       "title": "鏡",
       "versions": [
@@ -9191,6 +10466,19 @@
               "book_label": "《大正幼年唱歌》 合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580）",
               "raw_title": "雁",
               "year": 1925
+            }
+          ]
+        },
+        {
+          "id": "single:shintei_jinjo_shoka/grade_2_4086/18_gan",
+          "year": 1932,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jinjo_shoka/grade_2_4086/18_gan",
+              "md_file": "shintei_jinjo_shoka/grade_2_4086/18_gan/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第二學年用（廣島大學圖書館 ID 4086，昭和7年／1932）",
+              "raw_title": "がん",
+              "year": 1932
             }
           ]
         },
@@ -9332,6 +10620,19 @@
           ]
         },
         {
+          "id": "single:shintei_jinjo_shoka/grade_2_4086/9_ame",
+          "year": 1932,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jinjo_shoka/grade_2_4086/9_ame",
+              "md_file": "shintei_jinjo_shoka/grade_2_4086/9_ame/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第二學年用（廣島大學圖書館 ID 4086，昭和7年／1932）",
+              "raw_title": "雨",
+              "year": 1932
+            }
+          ]
+        },
+        {
           "id": "single:shintei_jido_shoka/grade_1_2020.006.0847.0001/4_05_ame",
           "year": 1934,
           "occurrences": [
@@ -9429,6 +10730,32 @@
           ]
         },
         {
+          "id": "single:shintei_jinjo_shoka/grade_2_4086/24_yuki",
+          "year": 1932,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jinjo_shoka/grade_2_4086/24_yuki",
+              "md_file": "shintei_jinjo_shoka/grade_2_4086/24_yuki/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第二學年用（廣島大學圖書館 ID 4086，昭和7年／1932）",
+              "raw_title": "雪",
+              "year": 1932
+            }
+          ]
+        },
+        {
+          "id": "single:shintei_jinjo_shoka/grade_6_4082/23_yuki",
+          "year": 1933,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jinjo_shoka/grade_6_4082/23_yuki",
+              "md_file": "shintei_jinjo_shoka/grade_6_4082/23_yuki/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第六學年用（廣島大學圖書館 ID 4082，昭和8年／1933）",
+              "raw_title": "雪",
+              "year": 1933
+            }
+          ]
+        },
+        {
           "id": "single:kyoyusho_shoka_1935/4_27_yuki",
           "year": 1935,
           "occurrences": [
@@ -9470,6 +10797,51 @@
               "book_label": "文部省《尋常小學唱歌》第四學年用（大正元年／1912）",
               "raw_title": "雪合戰",
               "year": 1912
+            }
+          ]
+        },
+        {
+          "id": "single:shintei_jinjo_shoka/grade_4_4088/24_yukigassen",
+          "year": 1933,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jinjo_shoka/grade_4_4088/24_yukigassen",
+              "md_file": "shintei_jinjo_shoka/grade_4_4088/24_yukigassen/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第四學年用（廣島大學圖書館 ID 4088，昭和8年／1933）",
+              "raw_title": "雪合戰",
+              "year": 1933
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title_key": "ゆきだるま",
+      "title": "雪達磨",
+      "versions": [
+        {
+          "id": "single:kyoeki_shoka/kan_1_854862/17_yukidaruma",
+          "year": 1905,
+          "occurrences": [
+            {
+              "rel_dir": "kyoeki_shoka/kan_1_854862/17_yukidaruma",
+              "md_file": "kyoeki_shoka/kan_1_854862/17_yukidaruma/index.md",
+              "book_label": "《共益商社唱歌教科書》卷一・生徒用（明治38年／1905）",
+              "raw_title": "雪達磨",
+              "year": 1905
+            }
+          ]
+        },
+        {
+          "id": "single:shintei_jinjo_shoka/grade_1_4085/24_yukidaruma",
+          "year": 1932,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jinjo_shoka/grade_1_4085/24_yukidaruma",
+              "md_file": "shintei_jinjo_shoka/grade_1_4085/24_yukidaruma/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第一學年用（廣島大學圖書館 ID 4085，昭和7年／1932）",
+              "raw_title": "雪達磨",
+              "year": 1932
             }
           ]
         }
@@ -9572,6 +10944,19 @@
           ]
         },
         {
+          "id": "single:shintei_jinjo_shoka/grade_2_4086/4_hibari",
+          "year": 1932,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jinjo_shoka/grade_2_4086/4_hibari",
+              "md_file": "shintei_jinjo_shoka/grade_2_4086/4_hibari/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第二學年用（廣島大學圖書館 ID 4086，昭和7年／1932）",
+              "raw_title": "雲雀",
+              "year": 1932
+            }
+          ]
+        },
+        {
           "id": "single:shintei_jido_shoka/grade_2_2020.006.0847.0002/4_01_hibari",
           "year": 1934,
           "occurrences": [
@@ -9628,6 +11013,13 @@
               "year": 1912
             },
             {
+              "rel_dir": "shintei_jinjo_shoka/grade_4_4088/12_kumo",
+              "md_file": "shintei_jinjo_shoka/grade_4_4088/12_kumo/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第四學年用（廣島大學圖書館 ID 4088，昭和8年／1933）",
+              "raw_title": "雲",
+              "year": 1933
+            },
+            {
               "rel_dir": "shintei_jido_shoka/grade_4_2020.006.0847.0004/1_09_kumo",
               "md_file": "shintei_jido_shoka/grade_4_2020.006.0847.0004/1_09_kumo/index.md",
               "book_label": "《新定兒童唱歌》尋常科第四學年用（2020.006.0847.0004）",
@@ -9665,6 +11057,38 @@
       ]
     },
     {
+      "title_key": "しも",
+      "title": "霜",
+      "versions": [
+        {
+          "id": "single:jinjo_shogaku_shoka/grade_4_4080/14_shimo",
+          "year": 1912,
+          "occurrences": [
+            {
+              "rel_dir": "jinjo_shogaku_shoka/grade_4_4080/14_shimo",
+              "md_file": "jinjo_shogaku_shoka/grade_4_4080/14_shimo/index.md",
+              "book_label": "文部省《尋常小學唱歌》第四學年用（大正元年／1912）",
+              "raw_title": "霜",
+              "year": 1912
+            }
+          ]
+        },
+        {
+          "id": "single:shintei_jinjo_shoka/grade_4_4088/20_shimo",
+          "year": 1933,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jinjo_shoka/grade_4_4088/20_shimo",
+              "md_file": "shintei_jinjo_shoka/grade_4_4088/20_shimo/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第四學年用（廣島大學圖書館 ID 4088，昭和8年／1933）",
+              "raw_title": "霜",
+              "year": 1933
+            }
+          ]
+        }
+      ]
+    },
+    {
       "title_key": "きり",
       "title": "霧",
       "versions": [
@@ -9678,6 +11102,19 @@
               "book_label": "楊金土手抄《唱歌帖》第 8 冊・VIII（2020.006.0843）",
               "raw_title": "霧（霧）",
               "year": 1923
+            }
+          ]
+        },
+        {
+          "id": "single:shintei_jinjo_shoka/grade_6_4082/21_kiri",
+          "year": 1933,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jinjo_shoka/grade_6_4082/21_kiri",
+              "md_file": "shintei_jinjo_shoka/grade_6_4082/21_kiri/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第六學年用（廣島大學圖書館 ID 4082，昭和8年／1933）",
+              "raw_title": "霧",
+              "year": 1933
             }
           ]
         },
@@ -9751,6 +11188,13 @@
               "year": 1912
             },
             {
+              "rel_dir": "shintei_jinjo_shoka/grade_4_4088/4_yasukuni_jinja",
+              "md_file": "shintei_jinjo_shoka/grade_4_4088/4_yasukuni_jinja/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第四學年用（廣島大學圖書館 ID 4088，昭和8年／1933）",
+              "raw_title": "靖國神社",
+              "year": 1933
+            },
+            {
               "rel_dir": "kogakko_shoka/grade_4/1_yasukuni_jinja",
               "md_file": "kogakko_shoka/grade_4/1_yasukuni_jinja/index.md",
               "book_label": "《公學校唱歌》第四學年用（昭和12年／1937）",
@@ -9798,6 +11242,26 @@
       "title": "風鈴／フウリン",
       "versions": [
         {
+          "id": "same-song:furin:kogakko_shoka/grade_5/8_furin",
+          "year": 1933,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jinjo_shoka/grade_5_4081/14_furin",
+              "md_file": "shintei_jinjo_shoka/grade_5_4081/14_furin/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第五學年用（廣島大學圖書館 ID 4081，昭和8年／1933）",
+              "raw_title": "風鈴",
+              "year": 1933
+            },
+            {
+              "rel_dir": "kogakko_shoka/grade_5/8_furin",
+              "md_file": "kogakko_shoka/grade_5/8_furin/index.md",
+              "book_label": "《公學校唱歌》第五學年用（昭和13年／1938）",
+              "raw_title": "風鈴",
+              "year": 1938
+            }
+          ]
+        },
+        {
           "id": "single:shintei_jido_shoka/grade_2_2020.006.0847.0002/4_08_furin",
           "year": 1934,
           "occurrences": [
@@ -9807,19 +11271,6 @@
               "book_label": "《新定兒童唱歌》尋常科第二學年用（2020.006.0847.0002）",
               "raw_title": "フウリン（風鈴）",
               "year": 1934
-            }
-          ]
-        },
-        {
-          "id": "single:kogakko_shoka/grade_5/8_furin",
-          "year": 1938,
-          "occurrences": [
-            {
-              "rel_dir": "kogakko_shoka/grade_5/8_furin",
-              "md_file": "kogakko_shoka/grade_5/8_furin/index.md",
-              "book_label": "《公學校唱歌》第五學年用（昭和13年／1938）",
-              "raw_title": "風鈴",
-              "year": 1938
             }
           ]
         }
@@ -9859,6 +11310,19 @@
               "book_label": "《標準唱歌學習帖》第四學年 兒童用（昭和2年／1927，國臺圖 0729 47）",
               "raw_title": "飛行機",
               "year": 1927
+            }
+          ]
+        },
+        {
+          "id": "single:shintei_jinjo_shoka/grade_3_4087/22_hikoki",
+          "year": 1932,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jinjo_shoka/grade_3_4087/22_hikoki",
+              "md_file": "shintei_jinjo_shoka/grade_3_4087/22_hikoki/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第三學年用（廣島大學圖書館 ID 4087，昭和7年／1932）",
+              "raw_title": "飛行機",
+              "year": 1932
             }
           ]
         },
@@ -9970,6 +11434,38 @@
       ]
     },
     {
+      "title_key": "とりとはな",
+      "title": "鳥と花",
+      "versions": [
+        {
+          "id": "single:jinjo_shogaku_shoka/grade_5_4100/9_tori_to_hana",
+          "year": 1913,
+          "occurrences": [
+            {
+              "rel_dir": "jinjo_shogaku_shoka/grade_5_4100/9_tori_to_hana",
+              "md_file": "jinjo_shogaku_shoka/grade_5_4100/9_tori_to_hana/index.md",
+              "book_label": "文部省《尋常小學唱歌》第五學年用（大正2年／1913）",
+              "raw_title": "鳥と花",
+              "year": 1913
+            }
+          ]
+        },
+        {
+          "id": "single:shintei_jinjo_shoka/grade_5_4081/16_tori_to_hana",
+          "year": 1933,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jinjo_shoka/grade_5_4081/16_tori_to_hana",
+              "md_file": "shintei_jinjo_shoka/grade_5_4081/16_tori_to_hana/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第五學年用（廣島大學圖書館 ID 4081，昭和8年／1933）",
+              "raw_title": "鳥と花",
+              "year": 1933
+            }
+          ]
+        }
+      ]
+    },
+    {
       "title_key": "うぐいす",
       "title": "鶯／うぐひす",
       "versions": [
@@ -10009,6 +11505,70 @@
               "book_label": "《新定兒童唱歌》尋常科第六學年用（2020.006.0847.0006）",
               "raw_title": "鶯",
               "year": 1934
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title_key": "わし",
+      "title": "鷲",
+      "versions": [
+        {
+          "id": "single:shintei_jinjo_shoka/grade_6_4082/19_washi",
+          "year": 1933,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jinjo_shoka/grade_6_4082/19_washi",
+              "md_file": "shintei_jinjo_shoka/grade_6_4082/19_washi/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第六學年用（廣島大學圖書館 ID 4082，昭和8年／1933）",
+              "raw_title": "鷲",
+              "year": 1933
+            }
+          ]
+        },
+        {
+          "id": "single:shintei_jido_shoka/grade_4_2020.006.0847.0004/2_01_washi",
+          "year": 1934,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jido_shoka/grade_4_2020.006.0847.0004/2_01_washi",
+              "md_file": "shintei_jido_shoka/grade_4_2020.006.0847.0004/2_01_washi/index.md",
+              "book_label": "《新定兒童唱歌》尋常科第四學年用（2020.006.0847.0004）",
+              "raw_title": "鷲",
+              "year": 1934
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title_key": "さいとうさねもり",
+      "title": "齋藤實盛",
+      "versions": [
+        {
+          "id": "single:jinjo_shogaku_shoka/grade_5_4100/16_saito_sanemori",
+          "year": 1913,
+          "occurrences": [
+            {
+              "rel_dir": "jinjo_shogaku_shoka/grade_5_4100/16_saito_sanemori",
+              "md_file": "jinjo_shogaku_shoka/grade_5_4100/16_saito_sanemori/index.md",
+              "book_label": "文部省《尋常小學唱歌》第五學年用（大正2年／1913）",
+              "raw_title": "齋藤實盛",
+              "year": 1913
+            }
+          ]
+        },
+        {
+          "id": "single:shintei_jinjo_shoka/grade_6_4082/26_saito_sanemori",
+          "year": 1933,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jinjo_shoka/grade_6_4082/26_saito_sanemori",
+              "md_file": "shintei_jinjo_shoka/grade_6_4082/26_saito_sanemori/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第六學年用（廣島大學圖書館 ID 4082，昭和8年／1933）",
+              "raw_title": "齋藤實盛",
+              "year": 1933
             }
           ]
         }

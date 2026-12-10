@@ -1,0 +1,27 @@
+X:1
+T:何事も精神
+C:曲：文部省《新訂尋常小學唱歌》
+M:2/4
+L:1/16
+Q:1/4=92
+K:G
+V:V1 name="Piano" snm="Pia"
+[V:V1]
+!mf! D3 D G2 G2 | D3 E D4 | D2 G2 G3 B | d4 z4 |
+w: ノ キ ヨ リ | オ ツ ル | ア マ ダ レ | ノ
+!f! e3 e d2 d2 | c3 c B2 B2 | !mf! A3 G A2 B2 | A4 z4 |
+w: タ ー エ ズ | ヤ ス マ ズ | ウ ツ ト キ | ハ
+!mf! D3 D G2 G2 | D3 E D4 | G3 B d2 d2 | G4 z4 ||
+w: イ シ ニ モ | ア ナ ヲ | ウ ガ ツ ナ | リ
+!p! A3 A A2 A2 | A3 B A4 | !mf! D2 G2 G3 A | B4 z4 |
+w: ワ レ ラ ハ | ヒ ト ト | ウ マ レ キ | テ
+!p! G3 G G2 G2 | G3 A G2 D2 | !mf! G3 A B2 d2 | d4 z4 |
+w: イ ツ タ ン | コ ー コ ロ | サ ダ メ テ | ハ
+!f! e3 e d2 d2 | c3 c B2 B2 | A3 A d2 d2 | A4 z4 ||
+w: コ ー ト ニ | ウ ゴ カ ズ | サ ソ ハ レ | ズ
+!mf! D3 D G2 G2 | D3 E D4 | D2 G2 G3 B | d4 z4 |
+w: ハ ゲ ミ ー | ス ス ムニ | ナ ニ ゴ ト | ノ
+!f! e3 e d2 d2 | c3 c B2 B2 | !mf! A3 G A2 B2 | A4 z4 |
+w: ナ ド ナ ラ | ザ ラ ン ー | テ ツ セ キ | ノ
+!mf! D3 D G2 G2 | D3 E D4 | G3 B d2 d2 | G4 z4 |]
+w: カ タ キ モ | ツ ヒ ニ | ト ホ ス ベ | シ
