@@ -11,5 +11,6 @@ python3 scripts/generate_search_index.py
 python3 scripts/generate_site_stats.py
 python3 scripts/generate_proofreading.py
 python3 scripts/generate_kogakko_vs_kyoyusho.py
+python3 scripts/generate_taiwan_themed_songs.py
 
 sh scripts/sync_media_to_r2.sh

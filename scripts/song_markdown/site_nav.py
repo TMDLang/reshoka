@@ -470,6 +470,7 @@ def update_site_indexes_and_mkdocs(docs_dir: Path, mkdocs_path: Path) -> None:
         ("人工校對進度", "proofreading.md"),
         ("工具與腳本手冊", "tooling_and_scripts.md"),
         ("唱歌教材的流動與變化", "shoka_genealogy.md"),
+        ("全站臺灣主題歌曲專題", "taiwan_themed_songs.md"),
         ("常用樂句主題與作曲家旋律指紋", "melodic_motifs.md"),
         ("跨冊重複與同名歌曲索引", "duplicate_songs.md"),
         ("同一歌名的多個版本", "same_title_songs.md"),
