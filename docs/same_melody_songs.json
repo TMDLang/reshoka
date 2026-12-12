@@ -1,6 +1,6 @@
 {
-  "total_corpus_songs": 2415,
-  "same_melody_different_lyrics_group_count": 32,
+  "total_corpus_songs": 2418,
+  "same_melody_different_lyrics_group_count": 33,
   "groups": [
     {
       "versions": [
@@ -1561,6 +1561,62 @@
         }
       ],
       "id": "032_1_3_05_sakuradamon_gai"
+    },
+    {
+      "versions": [
+        {
+          "id": "yamagata_shoka/1_murayama",
+          "lyrics": "ちとせのみどりやまたかくもがみのながれみずきよしではのへいやにきょおしめてさかえゆくかなやまがたし",
+          "titles": [
+            "地理歷史 山形唱歌 第一編 村山地方"
+          ],
+          "year": 9999,
+          "occurrences": [
+            {
+              "rel_dir": "yamagata_shoka/1_murayama",
+              "md_file": "yamagata_shoka/1_murayama/index.md",
+              "book_label": "《地理歷史 山形唱歌》",
+              "raw_title": "地理歷史 山形唱歌 第一編 村山地方（全一七三節）",
+              "year": 9999
+            }
+          ]
+        },
+        {
+          "id": "yamagata_shoka/2_okitama",
+          "lyrics": "あずまのやまはぎがとしてまつかはのみずよよとおきたまのやおくぎりしてじんえんしげしよねざはし",
+          "titles": [
+            "地理歷史 山形唱歌"
+          ],
+          "year": 9999,
+          "occurrences": [
+            {
+              "rel_dir": "yamagata_shoka/2_okitama",
+              "md_file": "yamagata_shoka/2_okitama/index.md",
+              "book_label": "《地理歷史 山形唱歌》",
+              "raw_title": "地理歷史 山形唱歌（第二編 置賜地方・全八〇節）",
+              "year": 9999
+            }
+          ]
+        },
+        {
+          "id": "yamagata_shoka/3_shonai",
+          "lyrics": "もがみのかははわがくにのさんきゅうりゅうのいちにしてけんかおうるほすろくじうりそそぐゆくへやにほんかい",
+          "titles": [
+            "地理歷史 山形唱歌 第三編 庄内地方"
+          ],
+          "year": 9999,
+          "occurrences": [
+            {
+              "rel_dir": "yamagata_shoka/3_shonai",
+              "md_file": "yamagata_shoka/3_shonai/index.md",
+              "book_label": "《地理歷史 山形唱歌》",
+              "raw_title": "地理歷史 山形唱歌 第三編 庄内地方（全四一節）",
+              "year": 9999
+            }
+          ]
+        }
+      ],
+      "id": "033_1_murayama"
     }
   ]
 }

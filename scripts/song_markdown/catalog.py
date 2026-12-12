@@ -17,6 +17,7 @@ COLLECTIONS_ORDER: list[tuple[str, str]] = [
     ("izawa_shogaku_shoka", "小學唱歌（伊澤修二編／明治二十五年至二十六年／1892–1893）"),
     ("kyoeki_shoka", "共益商社唱歌教科書（明治三十五年／1902）"),
     ("mankan_tetsudo_shoka", "滿韓鐵道唱歌（大和田建樹作・天谷秀曲／明治三十九年／1906）"),
+    ("yamagata_shoka", "地理歷史 山形唱歌（五十嵐晴峰作・宮島美鈴曲／明治四十一年／1908）"),
     ("taiwan_shuyu_shoka", "臺灣周遊唱歌（明治四十三年／1910）"),
     ("kyoka_togo_chugaku_shoka", "教科統合 中學唱歌（田村虎藏編／明治四十三年／1910）"),
     ("jinjo_shogaku_shoka", "尋常小學唱歌（明治四十四年至大正三年／1911–1914）"),
@@ -65,6 +66,7 @@ COLLECTION_TITLES: dict[str, str] = {
     "shoka_kyozai_shu_1923": "《新編 小學校・公學校 唱歌教材集》",
     "taiwan_shuyu_shoka": "《臺灣周遊唱歌》",
     "mankan_tetsudo_shoka": "《滿韓鐵道唱歌》",
+    "yamagata_shoka": "《地理歷史 山形唱歌》",
     "kyoka_togo_chugaku_shoka": "《教科統合 中學唱歌》",
     "taiwan_no_uta": "《臺灣の歌》",
     "taiwan_no_uta_1930": "《臺灣教育》〈臺灣の歌 審査員の作曲發表〉",
@@ -119,6 +121,7 @@ VOLUME_TITLES: dict[str, str] = {
     "koto_1_2": "高等科 第一、二學年（國臺圖 0725-41，pp. 336–423）",
     "taiwan_shuyu_shoka": "明治四十三年初版／大正元年八版（國臺圖 0786 10）",
     "mankan_tetsudo_shoka": "明治三十九年初版／十二月六版（金港堂，韓國國立中央圖書館 CNTS-00048003906）",
+    "yamagata_shoka": "第一～三編・明治四十一年初版（山形市遠藤書店，日本國立國會圖書館 NDL pid/855761）",
     "taiwan_no_uta": "臺灣教育會御大典記念事業・昭和四年版（國臺圖 0786 8）",
     "taiwan_no_uta_1930": "《臺灣教育》第337號・昭和五年版（國臺圖 0705-6）",
     "taiwan_seinen_ka_1930": "《社會教育》第7號・昭和五年版（國臺圖 0705_93）",
@@ -207,6 +210,7 @@ VOLUME_NAV_TITLES: dict[str, str] = {
     "koto_1_2": "高等科 第一、二學年",
     "taiwan_shuyu_shoka": "明治四十三年／大正元年（全一冊）",
     "mankan_tetsudo_shoka": "明治三十九年（全一冊）",
+    "yamagata_shoka": "明治四十一年（全三編）",
     "taiwan_no_uta": "昭和四年（全一冊）",
     "taiwan_no_uta_1930": "昭和五年（第337號）",
     "kyoyusho_shoka_1935": "昭和十年（全一冊）",
@@ -1427,6 +1431,7 @@ FLAT_TABLE_FIRST_COL: dict[str, str] = {
     "kyoeki_shoka": "曲次",
     "taiwan_shuyu_shoka": "版本",
     "mankan_tetsudo_shoka": "編號",
+    "yamagata_shoka": "編次",
     "shokacho": "原書頁碼",
     "hyojun_shoka_gakushucho": "課次",
     "taihoku_koko_kashu_1940": "曲次",
@@ -1546,6 +1551,9 @@ FLAT_NUMBER_FORMATTERS: dict[str, Callable[[str, list[str]], str]] = {
         "簡單版（第 1–4 節）"
         if parts[0] == "1"
         else ("完整版（全 90 節）" if parts[0] == "2" else parts[0])
+    ),
+    "yamagata_shoka": lambda _, parts: (
+        f"第 {int(parts[0])} 編" if parts[0].isdigit() else parts[0]
     ),
     "shokacho": lambda folder_name, parts: (
         parts[1].upper()

@@ -131,6 +131,7 @@ nav:
           - 030 花瓶の花／一日の終: same_melody_songs/030_11_04_kabin_no_hana.md
           - 031 大和魂／殖民の歌: same_melody_songs/031_1_2_05_yamato_damashii.md
           - 032 櫻田門外／進軍: same_melody_songs/032_1_3_05_sakuradamon_gai.md
+          - 033 地理歷史 山形唱歌 第一編 村山地方／地理歷史 山形唱歌／地理歷史 山形唱歌 第三編 庄内地方: same_melody_songs/033_1_murayama.md
       - 《小學校唱歌教授書》:
           - 原始分卷 PDF 典藏: archives/kogakko_shoka_kyoju/index.md
           - 《臺灣教育》第179號參考歌曲改作與正誤表（1917年5月）: archives/kogakko_shoka_kyoju/taiwan_kyoiku_1917_n179/index.md
@@ -462,6 +463,12 @@ nav:
       - 書訊與掃描頁: mankan_tetsudo_shoka/0_book_info/index.md
       - "1 滿韓鐵道唱歌": mankan_tetsudo_shoka/1_mankan_tetsudo_shoka/index.md
       - "2 滿韓鐵道唱歌（完整版・全六〇節）": mankan_tetsudo_shoka/2_mankan_tetsudo_shoka_full/index.md
+  - 地理歷史 山形唱歌（五十嵐晴峰作・宮島美鈴曲／明治四十一年／1908）:
+      - 總覽: yamagata_shoka/index.md
+      - 書訊與掃描頁: yamagata_shoka/0_book_info/index.md
+      - "1 地理歷史 山形唱歌 第一編 村山地方（全一七三節）": yamagata_shoka/1_murayama/index.md
+      - "2 地理歷史 山形唱歌（第二編 置賜地方・全八〇節）": yamagata_shoka/2_okitama/index.md
+      - "3 地理歷史 山形唱歌 第三編 庄内地方（全四一節）": yamagata_shoka/3_shonai/index.md
   - 臺灣周遊唱歌（明治四十三年／1910）:
       - 總覽: taiwan_shuyu_shoka/index.md
       - 書訊與掃描頁: taiwan_shuyu_shoka/0_book_info/index.md

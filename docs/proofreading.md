@@ -1,6 +1,6 @@
 # 人工校對進度紀錄（Proofreading Checklist）
 
-本頁追蹤全站 **94 冊、2,415 首**歷史曲目之校對進度（目前已校對 **2,324 / 2,415** 首，完成率 **96.2%**；由 `scripts/generate_proofreading.py` 同步 `.tmd` `evidence:scan_verified` 與既有人工紀錄產生）。
+本頁追蹤全站 **95 冊、2,418 首**歷史曲目之校對進度（目前已校對 **2,327 / 2,418** 首，完成率 **96.2%**；由 `scripts/generate_proofreading.py` 同步 `.tmd` `evidence:scan_verified` 與既有人工紀錄產生）。
 
 ## 校對檢核要點
 
@@ -29,6 +29,7 @@
 | 《共益商社唱歌教科書》 | [巻三（教師用）](#kyoeki_shoka_kan_3_854864) | 19 | 19 | 100% |
 | 《共益商社唱歌教科書》 | [巻四（教師用）](#kyoeki_shoka_kan_4_854865) | 19 | 19 | 100% |
 | 《滿韓鐵道唱歌》 | [明治三十九年（全一冊）](#mankan_tetsudo_shoka) | 2 | 2 | 100% |
+| 《地理歷史 山形唱歌》 | [明治四十一年（全三編）](#yamagata_shoka) | 3 | 3 | 100% |
 | 《臺灣周遊唱歌》 | [明治四十三年／大正元年（全一冊）](#taiwan_shuyu_shoka) | 2 | 2 | 100% |
 | 《教科統合 中學唱歌》 | [第壹卷（第一學年用）](#kyoka_togo_chugaku_shoka_kan_1_855554) | 14 | 14 | 100% |
 | 《教科統合 中學唱歌》 | [第貳卷（第二學年用）](#kyoka_togo_chugaku_shoka_kan_2_855555) | 15 | 15 | 100% |
@@ -110,7 +111,7 @@
 | 《うたのほん》（唱歌課本） | [下卷（初等科第二學年）](#utanohon_ge_2006.006.0878) | 20 | 20 | 100% |
 | 皇民奉公會《新建設》選定歌 | [shinkensetsu_1943_1944](#shinkensetsu_1943_1944) | 3 | 3 | 100% |
 | 《校歌》 | [koka](#koka) | 22 | 22 | 100% |
-| **合計** | **全 94 冊** | **2,324** | **2,415** | **96.2%** |
+| **合計** | **全 95 冊** | **2,327** | **2,418** | **96.2%** |
 
 ---
 
@@ -439,6 +440,14 @@
 
 - [x] **1 滿韓鐵道唱歌**（`G` / `2/4`）— [單曲頁](mankan_tetsudo_shoka/1_mankan_tetsudo_shoka/index.md) · [主譜 TMD](mankan_tetsudo_shoka/1_mankan_tetsudo_shoka/mankan_tetsudo_shoka.tmd) · [伴奏 TMD](mankan_tetsudo_shoka/1_mankan_tetsudo_shoka/mankan_tetsudo_shoka_piano.tmd) — scan_verified
 - [x] **2 滿韓鐵道唱歌（完整版・全六〇節）**（`G` / `2/4`）— [單曲頁](mankan_tetsudo_shoka/2_mankan_tetsudo_shoka_full/index.md) · [主譜 TMD](mankan_tetsudo_shoka/2_mankan_tetsudo_shoka_full/mankan_tetsudo_shoka_full.tmd) · [伴奏 TMD](mankan_tetsudo_shoka/2_mankan_tetsudo_shoka_full/mankan_tetsudo_shoka_full_piano.tmd) — scan_verified
+
+## 《地理歷史 山形唱歌》
+
+### 第一～三編・明治四十一年初版（山形市遠藤書店，日本國立國會圖書館 NDL pid/855761）（3 / 3 首） {#yamagata_shoka}
+
+- [x] **1 地理歷史 山形唱歌 第一編 村山地方（全一七三節）**（`G` / `2/4`）— [單曲頁](yamagata_shoka/1_murayama/index.md) · [主譜 TMD](yamagata_shoka/1_murayama/murayama.tmd) · [伴奏 TMD](yamagata_shoka/1_murayama/murayama_piano.tmd) — scan_verified
+- [x] **2 地理歷史 山形唱歌（第二編 置賜地方・全八〇節）**（`G` / `2/4`）— [單曲頁](yamagata_shoka/2_okitama/index.md) · [主譜 TMD](yamagata_shoka/2_okitama/okitama.tmd) · [伴奏 TMD](yamagata_shoka/2_okitama/okitama_piano.tmd) — scan_verified
+- [x] **3 地理歷史 山形唱歌 第三編 庄内地方（全四一節）**（`G` / `2/4`）— [單曲頁](yamagata_shoka/3_shonai/index.md) · [主譜 TMD](yamagata_shoka/3_shonai/shonai.tmd) · [伴奏 TMD](yamagata_shoka/3_shonai/shonai_piano.tmd) — scan_verified
 
 ## 《臺灣周遊唱歌》
 

@@ -296,6 +296,14 @@ GALAXY_CONFIG: dict[str, dict] = {
         "cx": 690,
         "cy": 380,
     },
+    "yamagata_shoka": {
+        "short": "地理歷史 山形唱歌（宮島美鈴）",
+        "year": 1908,
+        "year_label": "1908",
+        "region": "japan",
+        "cx": 920,
+        "cy": 480,
+    },
     "kyoka_togo_chugaku_shoka": {
         "short": "教科統合 中學唱歌（田村虎藏）",
         "year": 1910,

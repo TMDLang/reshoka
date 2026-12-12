@@ -13738,5 +13738,23 @@
     "collection": "《うたのほん》（唱歌課本）",
     "volume": "下卷・國民學校初等科第二學年用（臺史博 2006.006.0878）",
     "url": "utanohon/ge_2006.006.0878/20_hinamatsuri/"
+  },
+  {
+    "title": "地理歷史 山形唱歌 第一編 村山地方（全一七三節）",
+    "collection": "《地理歷史 山形唱歌》",
+    "volume": "第一～三編・明治四十一年初版（山形市遠藤書店，日本國立國會圖書館 NDL pid/855761）",
+    "url": "yamagata_shoka/1_murayama/"
+  },
+  {
+    "title": "地理歷史 山形唱歌（第二編 置賜地方・全八〇節）",
+    "collection": "《地理歷史 山形唱歌》",
+    "volume": "第一～三編・明治四十一年初版（山形市遠藤書店，日本國立國會圖書館 NDL pid/855761）",
+    "url": "yamagata_shoka/2_okitama/"
+  },
+  {
+    "title": "地理歷史 山形唱歌 第三編 庄内地方（全四一節）",
+    "collection": "《地理歷史 山形唱歌》",
+    "volume": "第一～三編・明治四十一年初版（山形市遠藤書店，日本國立國會圖書館 NDL pid/855761）",
+    "url": "yamagata_shoka/3_shonai/"
   }
 ]
