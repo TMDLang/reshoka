@@ -591,8 +591,8 @@ GALAXY_CONFIG: dict[str, dict] = {
         "year": 1942,
         "year_label": "1942",
         "region": "taiwan",
-        "cx": 3290,
-        "cy": 1390,
+        "cx": 3370,
+        "cy": 1410,
     },
     "utanohon": {
         "short": "うたのほん（下卷）",
