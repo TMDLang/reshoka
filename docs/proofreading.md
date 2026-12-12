@@ -1,6 +1,6 @@
 # 人工校對進度紀錄（Proofreading Checklist）
 
-本頁追蹤全站 **89 冊、2,409 首**歷史曲目之校對進度（目前已校對 **2,318 / 2,409** 首，完成率 **96.2%**；由 `scripts/generate_proofreading.py` 同步 `.tmd` `evidence:scan_verified` 與既有人工紀錄產生）。
+本頁追蹤全站 **92 冊、2,412 首**歷史曲目之校對進度（目前已校對 **2,321 / 2,412** 首，完成率 **96.2%**；由 `scripts/generate_proofreading.py` 同步 `.tmd` `evidence:scan_verified` 與既有人工紀錄產生）。
 
 ## 校對檢核要點
 
@@ -38,7 +38,9 @@
 | 《尋常小學唱歌》 | [第四學年用](#jinjo_shogaku_shoka_grade_4_4080) | 19 | 20 | 95% |
 | 《尋常小學唱歌》 | [第五學年用](#jinjo_shogaku_shoka_grade_5_4100) | 20 | 21 | 95% |
 | 《尋常小學唱歌》 | [第六學年用](#jinjo_shogaku_shoka_grade_6_4078) | 19 | 19 | 100% |
+| 《臺灣教育》〈明治天皇奉悼歌〉 | [meiji_tenno_hotoka_1914](#meiji_tenno_hotoka_1914) | 1 | 1 | 100% |
 | 《公學校唱歌集》 | [大正四年（全一冊）](#kogakko_shokashu_1915) | 46 | 46 | 100% |
+| 《臺灣教育》〈立太子禮奉祝行進歌〉 | [rittaishirei_1916](#rittaishirei_1916) | 1 | 1 | 100% |
 | 《普通學校唱歌書》 | [第一學年用](#futsu_gakko_shokasho_grade_1_1920) | 20 | 20 | 100% |
 | 《普通學校唱歌書》 | [第二學年用](#futsu_gakko_shokasho_grade_2_1920) | 19 | 19 | 100% |
 | 《普通學校唱歌書》 | [第三學年用](#futsu_gakko_shokasho_grade_3_1920) | 23 | 23 | 100% |
@@ -67,6 +69,7 @@
 | 《標準唱歌學習帖》 | [第四學年 兒童用](#hyojun_shoka_gakushucho_grade_4) | 14 | 14 | 100% |
 | 《標準唱歌學習帖》 | [第五學年 兒童用](#hyojun_shoka_gakushucho_grade_5) | 15 | 15 | 100% |
 | 《標準唱歌學習帖》 | [第六學年 兒童用](#hyojun_shoka_gakushucho_grade_6) | 16 | 16 | 100% |
+| 《臺灣教育》〈大行天皇奉悼歌〉 | [taiko_tenno_hotoka_1927](#taiko_tenno_hotoka_1927) | 1 | 1 | 100% |
 | 《臺灣警察協會雜誌》〈臺灣警察歌〉 | [taiwan_keisatsuka](#taiwan_keisatsuka) | 2 | 2 | 100% |
 | 《臺灣の歌》 | [昭和四年（全一冊）](#taiwan_no_uta) | 12 | 12 | 100% |
 | 《臺灣教育》〈臺灣の歌 審査員の作曲發表〉 | [昭和五年（第337號）](#taiwan_no_uta_1930) | 3 | 3 | 100% |
@@ -105,7 +108,7 @@
 | 《うたのほん》（唱歌課本） | [下卷（初等科第二學年）](#utanohon_ge_2006.006.0878) | 20 | 20 | 100% |
 | 皇民奉公會《新建設》選定歌 | [shinkensetsu_1943_1944](#shinkensetsu_1943_1944) | 3 | 3 | 100% |
 | 《校歌》 | [koka](#koka) | 21 | 21 | 100% |
-| **合計** | **全 89 冊** | **2,318** | **2,409** | **96.2%** |
+| **合計** | **全 92 冊** | **2,321** | **2,412** | **96.2%** |
 
 ---
 
@@ -619,6 +622,12 @@
 - [x] **18 天照大神**（`F` / `4/4`）— [單曲頁](jinjo_shogaku_shoka/grade_6_4078/18_amaterasu_omikami/index.md) · [主譜 TMD](jinjo_shogaku_shoka/grade_6_4078/18_amaterasu_omikami/amaterasu_omikami.tmd) · [伴奏 TMD](jinjo_shogaku_shoka/grade_6_4078/18_amaterasu_omikami/amaterasu_omikami_piano.tmd) — scan_verified
 - [x] **19 卒業の歌**（`E,` / `4/4`）— [單曲頁](jinjo_shogaku_shoka/grade_6_4078/19_sotsugyo_no_uta/index.md) · [主譜 TMD](jinjo_shogaku_shoka/grade_6_4078/19_sotsugyo_no_uta/sotsugyo_no_uta.tmd) · [伴奏 TMD](jinjo_shogaku_shoka/grade_6_4078/19_sotsugyo_no_uta/sotsugyo_no_uta_piano.tmd) — scan_verified
 
+## 《臺灣教育》〈明治天皇奉悼歌〉
+
+### 《臺灣教育》第125號（國臺圖 0705_6）（1 / 1 首） {#meiji_tenno_hotoka_1914}
+
+- [x] **01 明治天皇奉悼歌**（`F` / `4/4`）— [單曲頁](meiji_tenno_hotoka_1914/01_meiji_tenno_hotoka/index.md) · [主譜 TMD](meiji_tenno_hotoka_1914/01_meiji_tenno_hotoka/meiji_tenno_hotoka.tmd) · [伴奏 TMD](meiji_tenno_hotoka_1914/01_meiji_tenno_hotoka/meiji_tenno_hotoka_piano.tmd) — scan_verified
+
 ## 《公學校唱歌集》
 
 ### 大正四年版（國臺圖 0725 26）（46 / 46 首） {#kogakko_shokashu_1915}
@@ -669,6 +678,12 @@
 - [x] **6-07 臺灣の風景**（`E,` / `4/4`）— [單曲頁](kogakko_shokashu_1915/6_07_taiwan_no_fukei/index.md) · [主譜 TMD](kogakko_shokashu_1915/6_07_taiwan_no_fukei/taiwan_no_fukei.tmd) · [伴奏 TMD](kogakko_shokashu_1915/6_07_taiwan_no_fukei/taiwan_no_fukei_piano.tmd) — 已對照 P104–P107 切片轉錄與校對
 - [x] **6-08 開校記念日**（`D` / `4/4`）— [單曲頁](kogakko_shokashu_1915/6_08_kaiko_kinenbi/index.md) · [主譜 TMD](kogakko_shokashu_1915/6_08_kaiko_kinenbi/kaiko_kinenbi.tmd) · [伴奏 TMD](kogakko_shokashu_1915/6_08_kaiko_kinenbi/kaiko_kinenbi_piano.tmd) — 已對照 P108–P109 切片轉錄與校對
 - [x] **6-09 卒業の歌**（`E,` / `4/4`）— [單曲頁](kogakko_shokashu_1915/6_09_sotsugyo_no_uta/index.md) · [主譜 TMD](kogakko_shokashu_1915/6_09_sotsugyo_no_uta/sotsugyo_no_uta.tmd) · [伴奏 TMD](kogakko_shokashu_1915/6_09_sotsugyo_no_uta/sotsugyo_no_uta_piano.tmd) — 已對照 P110–P113 切片轉錄與校對
+
+## 《臺灣教育》〈立太子禮奉祝行進歌〉
+
+### 《臺灣教育》第173號・大正五年版（國臺圖 0705_6）（1 / 1 首） {#rittaishirei_1916}
+
+- [x] **01 立太子禮奉祝行進歌**（`G` / `2/4`）— [單曲頁](rittaishirei_1916/01_rittaishirei_hoshuku_koshinka/index.md) · [主譜 TMD](rittaishirei_1916/01_rittaishirei_hoshuku_koshinka/rittaishirei_hoshuku_koshinka.tmd) · [伴奏 TMD](rittaishirei_1916/01_rittaishirei_hoshuku_koshinka/rittaishirei_hoshuku_koshinka_piano.tmd) — scan_verified
 
 ## 《普通學校唱歌書》
 
@@ -1519,6 +1534,12 @@
 - [x] **14 始政紀念日**（`C` / `4/4`）— [單曲頁](hyojun_shoka_gakushucho/grade_6/14_shisei_kinenbi/index.md) · [主譜 TMD](hyojun_shoka_gakushucho/grade_6/14_shisei_kinenbi/shisei_kinenbi.tmd) · [伴奏 TMD](hyojun_shoka_gakushucho/grade_6/14_shisei_kinenbi/shisei_kinenbi_piano.tmd) — scan_verified
 - [x] **15 一月一日**（`D` / `4/4`）— [單曲頁](hyojun_shoka_gakushucho/grade_6/15_ichigatsu_ichijitsu/index.md) · [主譜 TMD](hyojun_shoka_gakushucho/grade_6/15_ichigatsu_ichijitsu/ichigatsu_ichijitsu.tmd) · [伴奏 TMD](hyojun_shoka_gakushucho/grade_6/15_ichigatsu_ichijitsu/ichigatsu_ichijitsu_piano.tmd) — scan_verified
 - [x] **16 紀元節**（`C` / `4/4`）— [單曲頁](hyojun_shoka_gakushucho/grade_6/16_kigensetsu/index.md) · [主譜 TMD](hyojun_shoka_gakushucho/grade_6/16_kigensetsu/kigensetsu.tmd) · [伴奏 TMD](hyojun_shoka_gakushucho/grade_6/16_kigensetsu/kigensetsu_piano.tmd) — scan_verified
+
+## 《臺灣教育》〈大行天皇奉悼歌〉
+
+### 《臺灣教育》第296號・昭和二年三月版（國臺圖 0705_6）（1 / 1 首） {#taiko_tenno_hotoka_1927}
+
+- [x] **01 大行天皇奉悼歌**（`F` / `4/4`）— [單曲頁](taiko_tenno_hotoka_1927/01_taiko_tenno_hotoka/index.md) · [主譜 TMD](taiko_tenno_hotoka_1927/01_taiko_tenno_hotoka/taiko_tenno_hotoka.tmd) · [伴奏 TMD](taiko_tenno_hotoka_1927/01_taiko_tenno_hotoka/taiko_tenno_hotoka_piano.tmd) — scan_verified
 
 ## 《臺灣警察協會雜誌》〈臺灣警察歌〉
 

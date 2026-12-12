@@ -50,6 +50,7 @@
       gtag("config", "G-7XECRF6SXK");
     })();
   </script>
+  <script src="../javascripts/audio-analytics.js" defer></script>
   <style>
     :root {
       --bg: #f8f9fc;
@@ -518,6 +519,25 @@
       resultsEl.innerHTML = "";
       statusEl.textContent = `找到 ${currentMatches.length} 首曲目（全庫共 ${DATA.total} 首）`;
       renderMore();
+      scheduleSearchTrack(rawQ, currentMatches.length);
+    }
+
+    let searchTrackTimer = null;
+    let lastTrackedQuery = "";
+    function scheduleSearchTrack(rawQ, count) {
+      clearTimeout(searchTrackTimer);
+      const q = (rawQ || "").trim();
+      if (!q || q === lastTrackedQuery) return;
+      searchTrackTimer = setTimeout(() => {
+        lastTrackedQuery = q;
+        if (typeof window.reshokaTrackEvent === "function") {
+          window.reshokaTrackEvent("site_search", {
+            search_term: q,
+            result_count: count,
+            search_source: "search_page",
+          });
+        }
+      }, 800);
     }
 
     function renderMore() {
@@ -552,6 +572,18 @@
           </div>
         `;
         div.querySelector("[data-play]").addEventListener("click", () => playInline(div, s.id));
+        div.querySelectorAll("a[href]").forEach((a) => {
+          a.addEventListener("click", () => {
+            if (typeof window.reshokaTrackEvent === "function") {
+              window.reshokaTrackEvent("search_result_click", {
+                search_source: "search_page",
+                search_term: qEl.value.trim(),
+                song_title: s.t,
+                target_url: a.getAttribute("href") || "",
+              });
+            }
+          });
+        });
         frag.appendChild(div);
       }
       resultsEl.appendChild(frag);

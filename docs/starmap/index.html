@@ -81,6 +81,7 @@
       gtag("config", "G-7XECRF6SXK");
     })();
   </script>
+  <script src="../javascripts/audio-analytics.js" defer></script>
   <style>
     :root {
       --bg-deep: #070b14;
@@ -1187,6 +1188,9 @@
     function setMode(nextMode) {
       if (mode === nextMode) return;
       mode = nextMode;
+      if (typeof window.reshokaTrackEvent === "function") {
+        window.reshokaTrackEvent("starmap_mode", { view_mode: nextMode });
+      }
       morphTarget = mode === "3d" ? 1 : 0;
       document.getElementById("btn-mode-2d").classList.toggle("active", mode === "2d");
       document.getElementById("btn-mode-3d").classList.toggle("active", mode === "3d");
@@ -2368,6 +2372,15 @@
       state.selectedNode = idx;
       state.selectedGalaxy = null;
       state.selectedGhost = null;
+      const selectedItem = DATA && DATA.nodes ? DATA.nodes[idx] : null;
+      if (selectedItem && typeof window.reshokaTrackEvent === "function") {
+        window.reshokaTrackEvent("starmap_select", {
+          target_type: "song",
+          song_title: selectedItem.t || "",
+          collection: selectedItem.c || "",
+          year: selectedItem.y || "",
+        });
+      }
       openNodeInspector(idx);
       if (panTo) {
         const n = DATA.nodes[idx];
@@ -2392,6 +2405,12 @@
       state.selectedGalaxy = galId;
       state.selectedNode = null;
       state.selectedGhost = null;
+      if (typeof window.reshokaTrackEvent === "function") {
+        window.reshokaTrackEvent("starmap_select", {
+          target_type: "galaxy",
+          collection: galId || "",
+        });
+      }
       openGalaxyInspector(galId);
       requestDraw();
     }
@@ -2819,7 +2838,12 @@
     }
 
     document.querySelectorAll(".spec-tab").forEach((btn) => {
-      btn.addEventListener("click", () => setSpectralMode(btn.dataset.mode));
+      btn.addEventListener("click", () => {
+        if (typeof window.reshokaTrackEvent === "function") {
+          window.reshokaTrackEvent("starmap_mode", { spectral_mode: btn.dataset.mode });
+        }
+        setSpectralMode(btn.dataset.mode);
+      });
     });
 
     function updateStatsHeader() {

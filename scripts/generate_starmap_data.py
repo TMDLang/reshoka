@@ -370,6 +370,22 @@ GALAXY_CONFIG: dict[str, dict] = {
         "cx": 1180,
         "cy": 1540,
     },
+    "meiji_tenno_hotoka_1914": {
+        "short": "明治天皇奉悼歌",
+        "year": 1914,
+        "year_label": "1914",
+        "region": "taiwan",
+        "cx": 1130,
+        "cy": 1110,
+    },
+    "rittaishirei_1916": {
+        "short": "立太子禮奉祝行進歌",
+        "year": 1916,
+        "year_label": "1916",
+        "region": "taiwan",
+        "cx": 1310,
+        "cy": 1110,
+    },
     "banjin_no_ongaku": {
         "short": "蕃人ノ音樂",
         "year": 1922,
@@ -401,6 +417,14 @@ GALAXY_CONFIG: dict[str, dict] = {
         "region": "taiwan",
         "cx": 1990,
         "cy": 1280,
+    },
+    "taiko_tenno_hotoka_1927": {
+        "short": "大行天皇奉悼歌",
+        "year": 1927,
+        "year_label": "1927",
+        "region": "taiwan",
+        "cx": 1980,
+        "cy": 1110,
     },
     "taiwan_no_uta": {
         "short": "臺灣の歌",
@@ -560,7 +584,8 @@ CEREMONIAL_TITLE_RE = re.compile(
     r"(君が代|キミガヨ|勅語奉答|チヨクゴホウタウ|紀元節|キゲンセツ|天長節|テンチヤウセツ|"
     r"明治節|メイヂセツ|一月一日|イチグワツ|地久節|始政紀念日|始政記念日|四方拝|四方拜|"
     r"新嘗祭|神嘗祭|春季皇霊祭|秋季皇霊祭|神武天皇祭|大正天皇祭|教育勅語|"
-    r"青少年學徒ニ賜ハリタル勅語|皇大神宮|元始祭|祈年祭|臺灣神社|台灣神社)"
+    r"青少年學徒ニ賜ハリタル勅語|皇大神宮|元始祭|祈年祭|臺灣神社|台灣神社|"
+    r"奉悼歌|立太子禮奉祝行進歌)"
 )
 
 INDIGENOUS_COLLECTIONS = {"banjin_no_ongaku", "taiwan_banzoku_no_uta_1935"}

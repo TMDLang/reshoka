@@ -368,6 +368,9 @@ CEREMONIAL_CANONICAL_NAMES = {
     "銀婚式奉祝行進歌",
     "皇太子殿下御成婚奉祝歌",
     "皇太子殿下御成婚奉祝提燈行列進行歌",
+    "明治天皇奉悼歌",
+    "大行天皇奉悼歌",
+    "立太子禮奉祝行進歌",
 }
 
 
@@ -553,6 +556,9 @@ def update_site_indexes_and_mkdocs(docs_dir: Path, mkdocs_path: Path) -> None:
             "taiwan_keisatsuka",
             "taipei_shiminka",
             "togu_gyokei_1923",
+            "meiji_tenno_hotoka_1914",
+            "rittaishirei_1916",
+            "taiko_tenno_hotoka_1927",
             "kitashirakawanomiya_hogei_1926",
             "sayon_no_kane_1942",
             "shinkensetsu_1943_1944",

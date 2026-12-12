@@ -643,6 +643,9 @@ nav:
           - "17 夜の梅": jinjo_shogaku_shoka/grade_6_4078/17_yoru_no_ume/index.md
           - "18 天照大神": jinjo_shogaku_shoka/grade_6_4078/18_amaterasu_omikami/index.md
           - "19 卒業の歌": jinjo_shogaku_shoka/grade_6_4078/19_sotsugyo_no_uta/index.md
+  - 明治天皇奉悼歌（《臺灣教育》第 125 號／1914）:
+      - 總覽: meiji_tenno_hotoka_1914/index.md
+      - "01 明治天皇奉悼歌": meiji_tenno_hotoka_1914/01_meiji_tenno_hotoka/index.md
   - 公學校唱歌集（大正四年／1915）:
       - 專題統計: kogakko_shokashu_1915/analysis.md
       - 《臺灣教育》第141號先行曲譜（1914年1月）: kogakko_shokashu_1915/taiwan_kyoiku_1914_n141/index.md
@@ -707,6 +710,9 @@ nav:
       - "6-07 臺灣の風景": kogakko_shokashu_1915/6_07_taiwan_no_fukei/index.md
       - "6-08 開校記念日": kogakko_shokashu_1915/6_08_kaiko_kinenbi/index.md
       - "6-09 卒業の歌": kogakko_shokashu_1915/6_09_sotsugyo_no_uta/index.md
+  - 立太子禮奉祝行進歌（《臺灣教育》大正五年／1916）:
+      - 總覽: rittaishirei_1916/index.md
+      - "01 立太子禮奉祝行進歌": rittaishirei_1916/01_rittaishirei_hoshuku_koshinka/index.md
   - 普通學校唱歌書（朝鮮總督府編纂／大正九年／1920）:
       - 第一學年用:
           - 總覽: futsu_gakko_shokasho/grade_1_1920/index.md
@@ -1565,6 +1571,9 @@ nav:
           - "14 始政紀念日": hyojun_shoka_gakushucho/grade_6/14_shisei_kinenbi/index.md
           - "15 一月一日": hyojun_shoka_gakushucho/grade_6/15_ichigatsu_ichijitsu/index.md
           - "16 紀元節": hyojun_shoka_gakushucho/grade_6/16_kigensetsu/index.md
+  - 大行天皇奉悼歌（《臺灣教育》第 296 號／1927）:
+      - 總覽: taiko_tenno_hotoka_1927/index.md
+      - "01 大行天皇奉悼歌": taiko_tenno_hotoka_1927/01_taiko_tenno_hotoka/index.md
   - 臺灣警察歌（《臺灣警察協會雜誌》昭和四年／1929）:
       - 〈臺灣警察歌〉懸賞募集與制定史料考證: taiwan_keisatsuka/history.md
       - 總覽: taiwan_keisatsuka/index.md

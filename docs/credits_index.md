@@ -4,7 +4,7 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 ---
 # 詞曲作者索引
 
-> 本頁由 `scripts/generate_credits_index.py` 產生；目前掃描 2410 首歌曲、整理 2887 筆作者標註，並自動合併同作者異體字／敬稱（如 `氏`、`君`、括號註記）與跨冊重複收錄曲目。
+> 本頁由 `scripts/generate_credits_index.py` 產生；目前掃描 2413 首歌曲、整理 2893 筆作者標註，並自動合併同作者異體字／敬稱（如 `氏`、`君`、括號註記）與跨冊重複收錄曲目。
 
 ## 作詞者
 
@@ -588,7 +588,7 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 
 - **水牛／スヰギウ**（4 冊收錄）：[《公學校唱歌》第二學年用（昭和11年／1936）](kogakko_shoka/grade_2/6_suigyu/index.md) ／ [《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/2_11_suigyu/index.md) ／ [《新定兒童唱歌》尋常科第二學年用（2020.006.0847.0002）](shintei_jido_shoka/grade_2_2020.006.0847.0002/2_08_suigyu/index.md) ／ [《臺灣の歌》（昭和4年／1929，國臺圖 0786 8）](taiwan_no_uta/3_suigyu/index.md)
 
-### 文部省（327 首，跨冊 530 筆）
+### 文部省（328 首，跨冊 531 筆）
 
 - [あがれ](shogaku_shokashu/shohen_992051/03_agare/index.md)
 - [あふげば尊し](shogaku_shokashu/dai3hen_992053/53_aogeba_toutoshi/index.md)
@@ -695,6 +695,7 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 - [大和撫子](shogaku_shokashu/shohen_992051/31_yamato_nadeshiko/index.md)
 - **大塔宮**（2 冊收錄）：[大塔宮](jinjo_shogaku_shoka/grade_5_4100/18_daitonomiya/index.md) ／ [大塔宮](shintei_jinjo_shoka/grade_5_4081/17_otonomiya/index.md)
 - [大日本](hyojun_shoka_gakushucho/grade_3/04_dainihon/index.md)
+- [大行天皇奉悼歌](taiko_tenno_hotoka_1927/01_taiko_tenno_hotoka/index.md)
 - [天津日嗣](shogaku_shokashu/dai2hen_992052/47_amatsu_hitsugi/index.md)
 - **天照大神**（3 冊收錄）：[文部省《尋常小學唱歌》第六學年用（大正3年／1914）](jinjo_shogaku_shoka/grade_6_4078/18_amaterasu_omikami/index.md) ／ [《公學校唱歌》第六學年用（昭和15年／1940，國臺圖 523.37 4322-4）](kogakko_shoka/grade_6/16_amaterasu_omikami/index.md) ／ [《新訂尋常小學唱歌 伴奏附》 第六學年用（廣島大學圖書館 ID 4082，昭和8年／1933）](shintei_jinjo_shoka/grade_6_4082/18_amaterasu_omikami/index.md)
 - [天皇陛下](jinjo_shogaku_shoka/grade_2_4102/15_tenno_heika/index.md)
@@ -985,8 +986,9 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 
 - **ガクタイアソビ／がくたいあそび／樂隊遊**（2 冊收錄）：[《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/2_21_gakutai_asobi/index.md) ／ [《新定兒童唱歌》尋常科第一學年用（2020.006.0847.0001）](shintei_jido_shoka/grade_1_2020.006.0847.0001/3_01_gakutai_asobi/index.md)
 
-### 本居豐穎（1 首）
+### 本居豐穎（2 首）
 
+- [明治天皇奉悼歌](meiji_tenno_hotoka_1914/01_meiji_tenno_hotoka/index.md)
 - [能久親王](shintei_jido_shoka/grade_4_2020.006.0847.0004/1_07_yoshihisa_shinno/index.md)
 
 ### 杉內一喜（2 首，跨冊 3 筆）
@@ -1338,6 +1340,10 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 - **猫と蛙／ネコトカヘル**（2 冊收錄）：[《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）](kogakko_shokashu_1915/1_05_neko_to_kaeru/index.md) ／ [《新編小公學校唱歌教材集》第一、二學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_1_2/11_neko_to_kaeru/index.md)
 - **蘭の花**（2 冊收錄）：[《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）](kogakko_shokashu_1915/1_06_ran_no_hana/index.md) ／ [《新編小公學校唱歌教材集》第一、二學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_1_2/13_ran_no_hana/index.md)
 - [鄭成功](shoka_kyozai_shu_1923/grade_5_6/09_teiseiko/index.md)
+
+### 臺灣總督府國語學校（1 首）
+
+- [立太子禮奉祝行進歌](rittaishirei_1916/01_rittaishirei_hoshuku_koshinka/index.md)
 
 ### 臺灣軍（1 首）
 
@@ -2921,11 +2927,13 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 - [野球部々歌](taihoku_koko_kashu_1940/19_yakyu_buka/index.md)
 - [野球部々歌（曲第二）](taihoku_koko_kashu_1940/21_yakyu_buka_kyoku_2/index.md)
 
-### 東京音樂學校（6 首，跨冊 7 筆）
+### 東京音樂學校（8 首，跨冊 9 筆）
 
 - **令旨奉答の歌**（2 冊收錄）：[《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/0_10_reishi_hoto_no_uta/index.md) ／ [《臺中州下青年團用 青年唱歌集》](seinen_shokashu_1939/03_reishi_hoto_no_uta/index.md)
+- [大行天皇奉悼歌](taiko_tenno_hotoka_1927/01_taiko_tenno_hotoka/index.md)
 - [御國の民](shintei_jido_shoka/koto_boys_2020.006.0848/2_1_08_mikuni_no_tami/index.md)
 - [日本青年の歌](kyoyusho_shoka_1935/6_02_nihon_seinen_no_uta/index.md)
+- [明治天皇奉悼歌](meiji_tenno_hotoka_1914/01_meiji_tenno_hotoka/index.md)
 - [神社參拜唱歌](kyoyusho_shoka_1935/5_17_jinja_sanpai_shoka/index.md)
 - [紀元二千六百年頌歌](seinen_shokashu_1939/38_kigen_nisen_roppyakunen_shoka/index.md)
 - [臺中州歌](seinen_shokashu_1939/04_taichu_shuka/index.md)
@@ -3279,6 +3287,10 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 ### 臺灣總督府（1 首）
 
 - [鄭成功](shoka_kyozai_shu_1923/grade_5_6/09_teiseiko/index.md)
+
+### 臺灣總督府國語學校（1 首）
+
+- [立太子禮奉祝行進歌](rittaishirei_1916/01_rittaishirei_hoshuku_koshinka/index.md)
 
 ### 與田甚二郎（1 首）
 

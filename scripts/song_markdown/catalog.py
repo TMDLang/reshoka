@@ -20,7 +20,9 @@ COLLECTIONS_ORDER: list[tuple[str, str]] = [
     ("taiwan_shuyu_shoka", "臺灣周遊唱歌（明治四十三年／1910）"),
     ("kyoka_togo_chugaku_shoka", "教科統合 中學唱歌（田村虎藏編／明治四十三年／1910）"),
     ("jinjo_shogaku_shoka", "尋常小學唱歌（明治四十四年至大正三年／1911–1914）"),
+    ("meiji_tenno_hotoka_1914", "明治天皇奉悼歌（《臺灣教育》第 125 號／1914）"),
     ("kogakko_shokashu_1915", "公學校唱歌集（大正四年／1915）"),
+    ("rittaishirei_1916", "立太子禮奉祝行進歌（《臺灣教育》大正五年／1916）"),
     ("futsu_gakko_shokasho", "普通學校唱歌書（朝鮮總督府編纂／大正九年／1920）"),
     ("shoka_kyozai_shu_1923", "新編小學校・公學校唱歌教材集（大正十二年／1923）"),
     ("shokacho", "楊金土手抄唱歌帖（大正十二年至昭和二年／1923–1927）"),
@@ -29,6 +31,7 @@ COLLECTIONS_ORDER: list[tuple[str, str]] = [
     ("taisho_yonen_shoka", "大正幼年唱歌（大正十四年合本／1925）"),
     ("kitashirakawanomiya_hogei_1926", "北白川宮大妃殿下奉迎歌（臺北市役所／大正十五年／1926）"),
     ("hyojun_shoka_gakushucho", "標準唱歌學習帖（昭和二年／1927）"),
+    ("taiko_tenno_hotoka_1927", "大行天皇奉悼歌（《臺灣教育》第 296 號／1927）"),
     ("taiwan_keisatsuka", "臺灣警察歌（《臺灣警察協會雜誌》昭和四年／1929）"),
     ("taiwan_no_uta", "臺灣の歌（昭和四年／1929）"),
     ("taiwan_no_uta_1930", "臺灣の歌 審査員の作曲發表（《臺灣教育》昭和五年／1930）"),
@@ -67,6 +70,9 @@ COLLECTION_TITLES: dict[str, str] = {
     "taiwan_keisatsuka": "《臺灣警察協會雜誌》〈臺灣警察歌〉",
     "taipei_shiminka": "〈臺北市民歌〉",
     "togu_gyokei_1923": "《臺灣教育》〈皇太子殿下臺灣行啓奉迎歌〉",
+    "rittaishirei_1916": "《臺灣教育》〈立太子禮奉祝行進歌〉",
+    "meiji_tenno_hotoka_1914": "《臺灣教育》〈明治天皇奉悼歌〉",
+    "taiko_tenno_hotoka_1927": "《臺灣教育》〈大行天皇奉悼歌〉",
     "kitashirakawanomiya_hogei_1926": "〈北白川宮大妃殿下奉迎歌〉",
     "sayon_no_kane_1942": "《皇國の道》〈サヨンの鐘〉",
     "shinkensetsu_1943_1944": "皇民奉公會《新建設》選定歌",
@@ -115,6 +121,9 @@ VOLUME_TITLES: dict[str, str] = {
     "taiwan_keisatsuka": "《臺灣警察協會雜誌》第139號・昭和四年版（國臺圖 0705_28）",
     "taipei_shiminka": "臺北市役所《臺北市政二十年史》・昭和十五年版（國臺圖 0747_123）",
     "togu_gyokei_1923": "《臺灣教育》第252號・大正十二年版（國臺圖 0705_6）",
+    "rittaishirei_1916": "《臺灣教育》第173號・大正五年版（國臺圖 0705_6）",
+    "meiji_tenno_hotoka_1914": "《臺灣教育》第125號（國臺圖 0705_6）",
+    "taiko_tenno_hotoka_1927": "《臺灣教育》第296號・昭和二年三月版（國臺圖 0705_6）",
     "kitashirakawanomiya_hogei_1926": "臺北市役所寄贈本・大正十五年十月版（國臺圖 0786 5）",
     "sayon_no_kane_1942": "《皇國の道》七月號・昭和十七年版（國臺圖 0718_23）",
     "shinkensetsu_1943_1944": "《新建設》第二至三卷・昭和十八至十九年版（國臺圖藏本）",
@@ -1421,6 +1430,9 @@ FLAT_TABLE_FIRST_COL: dict[str, str] = {
     "taiwan_keisatsuka": "曲次",
     "taipei_shiminka": "曲次",
     "togu_gyokei_1923": "曲次",
+    "rittaishirei_1916": "曲次",
+    "meiji_tenno_hotoka_1914": "曲次",
+    "taiko_tenno_hotoka_1927": "曲次",
     "kitashirakawanomiya_hogei_1926": "曲次",
     "sayon_no_kane_1942": "曲次",
     "shinkensetsu_1943_1944": "曲次",
@@ -1554,6 +1566,15 @@ FLAT_NUMBER_FORMATTERS: dict[str, Callable[[str, list[str]], str]] = {
         f"第 {int(parts[0])} 曲" if parts[0].isdigit() else parts[0]
     ),
     "togu_gyokei_1923": lambda _, parts: (
+        f"第 {int(parts[0])} 曲" if parts[0].isdigit() else parts[0]
+    ),
+    "rittaishirei_1916": lambda _, parts: (
+        f"第 {int(parts[0])} 曲" if parts[0].isdigit() else parts[0]
+    ),
+    "meiji_tenno_hotoka_1914": lambda _, parts: (
+        f"第 {int(parts[0])} 曲" if parts[0].isdigit() else parts[0]
+    ),
+    "taiko_tenno_hotoka_1927": lambda _, parts: (
         f"第 {int(parts[0])} 曲" if parts[0].isdigit() else parts[0]
     ),
     "kitashirakawanomiya_hogei_1926": lambda _, parts: (

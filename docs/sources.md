@@ -5,7 +5,7 @@ description: Re:shōka 收錄的日治時期臺灣、日本與朝鮮唱歌教材
 
 # 資料來源與各冊導覽
 
-本專案目前已收錄日治時期臺灣、日本與朝鮮唱歌教材、公學校與小學校教科書、手抄筆記本、原住民族音樂文獻、校歌、民間出版歌集及期刊所載歌曲，共計 **36 套書目、89 冊、2,409 首（次）曲目**。
+本專案目前已收錄日治時期臺灣、日本與朝鮮唱歌教材、公學校與小學校教科書、手抄筆記本、原住民族音樂文獻、校歌、民間出版歌集及期刊所載歌曲，共計 **39 套書目、92 冊、2,412 首（次）曲目**。
 
 ## 資料索引與延伸閱讀
 
@@ -61,7 +61,9 @@ description: Re:shōka 收錄的日治時期臺灣、日本與朝鮮唱歌教材
 | 《尋常小學唱歌》 | [第四學年用](jinjo_shogaku_shoka/grade_4_4080/index.md) | 文部省編（1912） | 廣島大學圖書館 `4080` | 20 首 | [書訊與掃描頁](jinjo_shogaku_shoka/grade_4_4080/0_book_info/index.md) |
 | 《尋常小學唱歌》 | [第五學年用](jinjo_shogaku_shoka/grade_5_4100/index.md) | 文部省編（1913） | 廣島大學圖書館 `4100` | 21 首 | [書訊與掃描頁](jinjo_shogaku_shoka/grade_5_4100/0_book_info/index.md) |
 | 《尋常小學唱歌》 | [第六學年用](jinjo_shogaku_shoka/grade_6_4078/index.md) | 文部省編（1914） | 廣島大學圖書館 `4078` | 19 首 | [書訊與掃描頁](jinjo_shogaku_shoka/grade_6_4078/0_book_info/index.md) |
+| 《臺灣教育》〈明治天皇奉悼歌〉 | [第 125 號](meiji_tenno_hotoka_1914/index.md) | 本居豐穎作歌、東京音樂學校作曲、臺灣教育會發行（1914），頁 4、41 | 國臺圖 `0705_6` | 1 首 | [歌詞與曲譜掃描](meiji_tenno_hotoka_1914/01_meiji_tenno_hotoka/P041.jpg) |
 | 《公學校唱歌集》 | [全一冊（大正四年版）](kogakko_shokashu_1915/index.md) | 臺灣總督府編（1915） | 國臺圖 `0725 26` | 46 首 | [書訊與掃描頁](kogakko_shokashu_1915/0_book_info/index.md) |
+| 《臺灣教育》〈立太子禮奉祝行進歌〉 | [第 173 號（大正五年版）](rittaishirei_1916/index.md) | 臺灣總督府國語學校創作、臺灣教育會發行（1916），頁 59 | 國臺圖 `0705_6` | 1 首 | [原刊掃描](rittaishirei_1916/01_rittaishirei_hoshuku_koshinka/P059.jpg) |
 | 《普通學校唱歌書》 | [第一至第四學年用（全四冊）](futsu_gakko_shokasho/grade_1_1920/index.md) | 朝鮮總督府編（1920） | 韓國國立中央圖書館 `CNTS-00048001928` | 85 首 | [各冊目錄與掃描頁](futsu_gakko_shokasho/grade_1_1920/0_book_info/index.md) |
 | 《臺北市民歌》 | [單曲（大正九年制定／1938–1940 刊本）](taipei_shiminka/index.md) | 山田勇作詞・一條愼三郎作曲、臺北市役所（1920） | 國臺圖 `0747_123`／`0728_49` | 1 首 | [史料考證與掃描頁](taipei_shiminka/history.md) |
 | 《蕃人ノ音樂》 | [第一集・水社化蕃杵の音と歌謠](banjin_no_ongaku/vol_01_suisha/index.md) | 張福興採譜、臺灣總督府民政部殖產局出版（1922） | 國臺圖 `0786 1` | 15 首（含杵音） | [書訊與掃描頁](banjin_no_ongaku/vol_01_suisha/0_book_info/index.md) |
@@ -79,6 +81,7 @@ description: Re:shōka 收錄的日治時期臺灣、日本與朝鮮唱歌教材
 | 《大正幼年唱歌》 | [合本（第一集至第十二集）](taisho_yonen_shoka/gappon_987580/index.md) | 小松耕輔・梁田貞・葛原𦱳共編、東京目黑書店發行（1925） | NDL `987580` | 120 首 | [書訊與掃描頁](taisho_yonen_shoka/gappon_987580/0_book_info/index.md) |
 | 〈北白川宮大妃殿下奉迎歌〉 | [單曲（大正十五年十月版）](kitashirakawanomiya_hogei_1926/index.md) | 古山榮三郎作歌、一條愼三郎作曲、臺北市役所寄贈（1926） | 國臺圖 `0786 5` | 1 首 | [原譜掃描](kitashirakawanomiya_hogei_1926/01_kitashirakawanomiya_hogei_ka/P002_score.jpg) |
 | 《標準唱歌學習帖》 | [第一至第六學年 兒童用（全六冊）](hyojun_shoka_gakushucho/index.md) | 臺北師範學校附屬小學校內正榕會編、臺灣子供世界社發行（1927） | 國臺圖 `0729 47` | 93 首（目次） | [專題導覽與各冊目錄](hyojun_shoka_gakushucho/index.md) |
+| 《臺灣教育》〈大行天皇奉悼歌〉 | [第 296 號（昭和二年版）](taiko_tenno_hotoka_1927/index.md) | 芳賀矢一作歌、東京音樂學校作曲、臺灣教育會發行（1927） | 國臺圖 `0705_6` | 1 首 | [原刊掃描](taiko_tenno_hotoka_1927/01_taiko_tenno_hotoka/P001.jpg) |
 | 《臺灣の歌》 | [全一冊（御大典記念事業・昭和四年版）](taiwan_no_uta/index.md) | 臺灣教育會編（1929） | 國臺圖 `0786 8` | 12 首 | [書訊與各曲試聽](taiwan_no_uta/index.md) |
 | 《臺灣教育》〈臺灣の歌 審査員の作曲發表〉 | [第 337 號（昭和五年版）](taiwan_no_uta_1930/index.md) | 赤尾寅吉、一條愼三郎作曲（1930） | 國臺圖 `0705-6` | 3 首 | [書訊與各曲試聽](taiwan_no_uta_1930/index.md) |
 | 《社會教育》〈新作臺灣青年歌〉 | [第 7 號（昭和五年版）](taiwan_seinen_ka_1930/index.md) | 臺灣教育會募集・一條愼三郎作曲（1930） | 國臺圖 `0705_93` | 1 首 | [書訊與各曲試聽](taiwan_seinen_ka_1930/index.md) |
