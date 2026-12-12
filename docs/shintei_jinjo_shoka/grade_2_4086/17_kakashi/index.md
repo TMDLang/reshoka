@@ -4,7 +4,7 @@ song_title: "案山子"
 song_id: "shintei_jinjo_shoka_grade_2_4086_17_kakashi"
 collection: "shintei_jinjo_shoka"
 volume: "grade_2_4086"
-description: "〈案山子〉收錄於日治時期臺灣《新訂尋常小學唱歌 伴奏附》（第二學年用（廣島大學圖書館 ID 4086，昭和7年／1932））（詞：文部省《新訂尋常小學唱歌》、曲：文部省《新訂尋常小學唱歌》），調號拍號：F 4/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：山田（やまだ）の中（なか）の一本足（いつぽんあし）の案山子（かかし）、 天氣（てんき）のよいのに蓑笠（みのかさ）着（つ）…"
+description: "〈案山子〉收錄於日治時期臺灣《新訂尋常小學唱歌 伴奏附》（第二學年用（廣島大學圖書館 ID 4086，昭和7年／1932））（詞：文部省《新訂尋常小學唱歌》、曲：文部省《新訂尋常小學唱歌》），調號拍號：F 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：山田（やまだ）の中（なか）の一本足（いつぽんあし）の案山子（かかし）、 天氣（てんき）のよいのに蓑笠（みのかさ）着（つ）…"
 keywords: "案山子, 新訂尋常小學唱歌 伴奏附, 第二學年用, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 文部省《新訂尋常小學唱歌》"
 schema_type: "MusicComposition"
 is_part_of: "《新訂尋常小學唱歌 伴奏附》 第二學年用（廣島大學圖書館 ID 4086，昭和7年／1932）"
@@ -22,6 +22,9 @@ audio:
   - id: "kakashi"
     label: "鋼琴伴奏版"
     file: "kakashi.mp3"
+  - id: "kakashi_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "kakashi_neutrino.mp3"
 tmd_source:
   - "kakashi.tmd"
   - "kakashi_piano.tmd"
@@ -32,6 +35,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="kakashi.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="kakashi_neutrino.mp3"></audio>
 
 - 詞：文部省《新訂尋常小學唱歌》
 - 曲：文部省《新訂尋常小學唱歌》

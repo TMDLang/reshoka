@@ -43,13 +43,16 @@ def resolve_media_relative(url: str, html_directory: str, site_url: str) -> str 
         return posixpath.normpath(decoded_path).lstrip("/")
 
     decoded_path = unquote(parsed.path)
-    return posixpath.normpath(posixpath.join(html_directory, decoded_path)).lstrip("/")
+    normalized = posixpath.normpath(posixpath.join(html_directory, decoded_path)).lstrip("/")
+    if normalized in {"", "."} or normalized.startswith("../") or normalized == "..":
+        return None
+    return normalized
 
 
 def rewrite_html(
     html_path: Path,
     site_root: Path,
-    media_root: Path,
+    media_root: Path | None,
     base_url: str,
     site_url: str = DEFAULT_SITE_URL,
 ) -> bool:
@@ -64,8 +67,12 @@ def rewrite_html(
         if not media_relative:
             return match.group(0)
 
-        source_path = media_root / Path(*media_relative.split("/"))
-        if not source_path.is_file():
+        rel_path = Path(*media_relative.split("/"))
+        if media_root is not None:
+            if not (media_root / rel_path).is_file():
+                return match.group(0)
+        elif (site_root / rel_path).is_file():
+            # Keep media files actually bundled into the built site (e.g. theme favicon.png).
             return match.group(0)
 
         parsed = urlsplit(original_url)
@@ -90,7 +97,7 @@ def rewrite_html(
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--site", type=Path, required=True)
-    parser.add_argument("--media-root", type=Path, required=True)
+    parser.add_argument("--media-root", type=Path, default=None)
     parser.add_argument("--base-url", required=True)
     parser.add_argument("--site-url", default=DEFAULT_SITE_URL)
     args = parser.parse_args()

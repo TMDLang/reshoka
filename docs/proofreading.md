@@ -1,6 +1,6 @@
 # 人工校對進度紀錄（Proofreading Checklist）
 
-本頁追蹤全站 **95 冊、2,418 首**歷史曲目之校對進度（目前已校對 **2,327 / 2,418** 首，完成率 **96.2%**；由 `scripts/generate_proofreading.py` 同步 `.tmd` `evidence:scan_verified` 與既有人工紀錄產生）。
+本頁追蹤全站 **96 冊、2,445 首**歷史曲目之校對進度（目前已校對 **2,349 / 2,445** 首，完成率 **96.1%**；由 `scripts/generate_proofreading.py` 同步 `.tmd` `evidence:scan_verified` 與既有人工紀錄產生）。
 
 ## 校對檢核要點
 
@@ -108,10 +108,11 @@
 | 《臺北高等學校 歌曲集》 | [昭和十五年（全一冊）](#taihoku_koko_kashu_1940) | 27 | 27 | 100% |
 | 《島民歌謠》 | [昭和十五至十六年（第 1、2、4、5、8、9、10 輯）](#tomin_kayo) | 7 | 7 | 100% |
 | 《皇國の道》〈サヨンの鐘〉 | [sayon_no_kane_1942](#sayon_no_kane_1942) | 1 | 1 | 100% |
+| 《初等科音樂》（臺灣總督府編） | [v1](#shotoka_ongaku_v1) | 22 | 27 | 81% |
 | 《うたのほん》（唱歌課本） | [下卷（初等科第二學年）](#utanohon_ge_2006.006.0878) | 20 | 20 | 100% |
 | 皇民奉公會《新建設》選定歌 | [shinkensetsu_1943_1944](#shinkensetsu_1943_1944) | 3 | 3 | 100% |
 | 《校歌》 | [koka](#koka) | 22 | 22 | 100% |
-| **合計** | **全 95 冊** | **2,327** | **2,418** | **96.2%** |
+| **合計** | **全 96 冊** | **2,349** | **2,445** | **96.1%** |
 
 ---
 
@@ -2841,6 +2842,38 @@
 ### 《皇國の道》七月號・昭和十七年版（國臺圖 0718_23）（1 / 1 首） {#sayon_no_kane_1942}
 
 - [x] **01 サヨンの鐘**（`F` / `6/8`）— [單曲頁](sayon_no_kane_1942/01_sayon_no_kane/index.md) · [主譜 TMD](sayon_no_kane_1942/01_sayon_no_kane/sayon_no_kane.tmd) · [伴奏 TMD](sayon_no_kane_1942/01_sayon_no_kane/sayon_no_kane_piano.tmd) — scan_verified
+
+## 《初等科音樂》（臺灣總督府編）
+
+### 第一冊（國民學校初等科第三學年用，國臺圖 523.37 4322-5 v.1）（22 / 27 首） {#shotoka_ongaku_v1}
+
+- [x] **0-01 君が代**（`C` / `4/4`）— [單曲頁](shotoka_ongaku/v1/0_01_kimigayo/index.md) · [主譜 TMD](shotoka_ongaku/v1/0_01_kimigayo/kimigayo.tmd) · [伴奏 TMD](shotoka_ongaku/v1/0_01_kimigayo/kimigayo_piano.tmd) — scan_verified
+- [ ] **0-02 勅語奉答**（`D` / `4/4`）— [單曲頁](shotoka_ongaku/v1/0_02_chokugo_hoto/index.md) · [主譜 TMD](shotoka_ongaku/v1/0_02_chokugo_hoto/chokugo_hoto.tmd) · [伴奏 TMD](shotoka_ongaku/v1/0_02_chokugo_hoto/chokugo_hoto_piano.tmd)
+- [ ] **0-03 天長節**（`D` / `4/4`）— [單曲頁](shotoka_ongaku/v1/0_03_tenchosetsu/index.md) · [主譜 TMD](shotoka_ongaku/v1/0_03_tenchosetsu/tenchosetsu.tmd) · [伴奏 TMD](shotoka_ongaku/v1/0_03_tenchosetsu/tenchosetsu_piano.tmd)
+- [ ] **0-04 始政記念日**（`C` / `4/4`）— [單曲頁](shotoka_ongaku/v1/0_04_shisei_kinenbi/index.md) · [主譜 TMD](shotoka_ongaku/v1/0_04_shisei_kinenbi/shisei_kinenbi.tmd) · [伴奏 TMD](shotoka_ongaku/v1/0_04_shisei_kinenbi/shisei_kinenbi_piano.tmd)
+- [ ] **0-05 明治節**（`D` / `4/4`）— [單曲頁](shotoka_ongaku/v1/0_05_meijisetsu/index.md) · [主譜 TMD](shotoka_ongaku/v1/0_05_meijisetsu/meijisetsu.tmd) · [伴奏 TMD](shotoka_ongaku/v1/0_05_meijisetsu/meijisetsu_piano.tmd)
+- [ ] **0-06 一月一日**（`D` / `4/4`）— [單曲頁](shotoka_ongaku/v1/0_06_ichigatsu_ichijitsu/index.md) · [主譜 TMD](shotoka_ongaku/v1/0_06_ichigatsu_ichijitsu/ichigatsu_ichijitsu.tmd) · [伴奏 TMD](shotoka_ongaku/v1/0_06_ichigatsu_ichijitsu/ichigatsu_ichijitsu_piano.tmd)
+- [x] **0-07 紀元節**（`C` / `4/4`）— [單曲頁](shotoka_ongaku/v1/0_07_kigensetsu/index.md) · [主譜 TMD](shotoka_ongaku/v1/0_07_kigensetsu/kigensetsu.tmd) · [伴奏 TMD](shotoka_ongaku/v1/0_07_kigensetsu/kigensetsu_piano.tmd) — scan_verified
+- [x] **01 春の朝**（`C` / `4/4`）— [單曲頁](shotoka_ongaku/v1/01_haru_no_asa/index.md) · [主譜 TMD](shotoka_ongaku/v1/01_haru_no_asa/haru_no_asa.tmd) · [伴奏 TMD](shotoka_ongaku/v1/01_haru_no_asa/haru_no_asa_piano.tmd) — scan_verified
+- [x] **02 だいしゃ**（`F` / `2/4`）— [單曲頁](shotoka_ongaku/v1/02_daisha/index.md) · [主譜 TMD](shotoka_ongaku/v1/02_daisha/daisha.tmd) · [伴奏 TMD](shotoka_ongaku/v1/02_daisha/daisha_piano.tmd) — scan_verified
+- [x] **03 富士の山**（`F` / `4/4`）— [單曲頁](shotoka_ongaku/v1/03_fuji_no_yama/index.md) · [主譜 TMD](shotoka_ongaku/v1/03_fuji_no_yama/fuji_no_yama.tmd) · [伴奏 TMD](shotoka_ongaku/v1/03_fuji_no_yama/fuji_no_yama_piano.tmd) — scan_verified
+- [x] **04 天の岩屋**（`C` / `2/4`）— [單曲頁](shotoka_ongaku/v1/04_ama_no_iwaya/index.md) · [主譜 TMD](shotoka_ongaku/v1/04_ama_no_iwaya/ama_no_iwaya.tmd) · [伴奏 TMD](shotoka_ongaku/v1/04_ama_no_iwaya/ama_no_iwaya_piano.tmd) — scan_verified
+- [x] **05 支那の春**（`G` / `3/4`）— [單曲頁](shotoka_ongaku/v1/05_shina_no_haru/index.md) · [主譜 TMD](shotoka_ongaku/v1/05_shina_no_haru/shina_no_haru.tmd) · [伴奏 TMD](shotoka_ongaku/v1/05_shina_no_haru/shina_no_haru_piano.tmd) — scan_verified
+- [x] **06 夕立の後**（`C` / `4/4`）— [單曲頁](shotoka_ongaku/v1/06_yudachi_no_ato/index.md) · [主譜 TMD](shotoka_ongaku/v1/06_yudachi_no_ato/yudachi_no_ato.tmd) · [伴奏 TMD](shotoka_ongaku/v1/06_yudachi_no_ato/yudachi_no_ato_piano.tmd) — scan_verified
+- [x] **07 田植**（`G` / `4/4`）— [單曲頁](shotoka_ongaku/v1/07_taue/index.md) · [主譜 TMD](shotoka_ongaku/v1/07_taue/taue.tmd) · [伴奏 TMD](shotoka_ongaku/v1/07_taue/taue_piano.tmd) — scan_verified
+- [x] **08 なはとび**（`G` / `2/4`）— [單曲頁](shotoka_ongaku/v1/08_nawatobi/index.md) · [主譜 TMD](shotoka_ongaku/v1/08_nawatobi/nawatobi.tmd) · [伴奏 TMD](shotoka_ongaku/v1/08_nawatobi/nawatobi_piano.tmd) — scan_verified
+- [x] **09 たぬきの腹つづみ**（`G` / `2/4`）— [單曲頁](shotoka_ongaku/v1/09_tanuki_no_haratsuzumi/index.md) · [主譜 TMD](shotoka_ongaku/v1/09_tanuki_no_haratsuzumi/tanuki_no_haratsuzumi.tmd) · [伴奏 TMD](shotoka_ongaku/v1/09_tanuki_no_haratsuzumi/tanuki_no_haratsuzumi_piano.tmd) — scan_verified
+- [x] **10 牛車**（`C` / `4/4`）— [單曲頁](shotoka_ongaku/v1/10_gyusha/index.md) · [主譜 TMD](shotoka_ongaku/v1/10_gyusha/gyusha.tmd) · [伴奏 TMD](shotoka_ongaku/v1/10_gyusha/gyusha_piano.tmd) — scan_verified
+- [x] **11 秋**（`C` / `2/4`）— [單曲頁](shotoka_ongaku/v1/11_aki/index.md) · [主譜 TMD](shotoka_ongaku/v1/11_aki/aki.tmd) · [伴奏 TMD](shotoka_ongaku/v1/11_aki/aki_piano.tmd) — scan_verified
+- [x] **12 取り入れ**（`G` / `3/4`）— [單曲頁](shotoka_ongaku/v1/12_toriire/index.md) · [主譜 TMD](shotoka_ongaku/v1/12_toriire/toriire.tmd) · [伴奏 TMD](shotoka_ongaku/v1/12_toriire/toriire_piano.tmd) — scan_verified
+- [x] **13 かんしゃ畑**（`C` / `4/4`）— [單曲頁](shotoka_ongaku/v1/13_kanshabatake/index.md) · [主譜 TMD](shotoka_ongaku/v1/13_kanshabatake/kanshabatake.tmd) · [伴奏 TMD](shotoka_ongaku/v1/13_kanshabatake/kanshabatake_piano.tmd) — scan_verified
+- [x] **14 潛水艦**（`F` / `2/4`）— [單曲頁](shotoka_ongaku/v1/14_sensuikan/index.md) · [主譜 TMD](shotoka_ongaku/v1/14_sensuikan/sensuikan.tmd) · [伴奏 TMD](shotoka_ongaku/v1/14_sensuikan/sensuikan_piano.tmd) — scan_verified
+- [x] **15 柱ごよみ**（`G` / `2/4`）— [單曲頁](shotoka_ongaku/v1/15_hashiragoyomi/index.md) · [主譜 TMD](shotoka_ongaku/v1/15_hashiragoyomi/hashiragoyomi.tmd) · [伴奏 TMD](shotoka_ongaku/v1/15_hashiragoyomi/hashiragoyomi_piano.tmd) — scan_verified
+- [x] **16 手まり歌**（`C` / `4/4`）— [單曲頁](shotoka_ongaku/v1/16_temariuta/index.md) · [主譜 TMD](shotoka_ongaku/v1/16_temariuta/temariuta.tmd) · [伴奏 TMD](shotoka_ongaku/v1/16_temariuta/temariuta_piano.tmd) — scan_verified
+- [x] **17 田道間守**（`C` / `4/4`）— [單曲頁](shotoka_ongaku/v1/17_tajimamori/index.md) · [主譜 TMD](shotoka_ongaku/v1/17_tajimamori/tajimamori.tmd) · [伴奏 TMD](shotoka_ongaku/v1/17_tajimamori/tajimamori_piano.tmd) — scan_verified
+- [x] **18 白さぎ**（`C` / `3/4`）— [單曲頁](shotoka_ongaku/v1/18_shirasagi/index.md) · [主譜 TMD](shotoka_ongaku/v1/18_shirasagi/shirasagi.tmd) · [伴奏 TMD](shotoka_ongaku/v1/18_shirasagi/shirasagi_piano.tmd) — scan_verified
+- [x] **19 軍旗（三部合唱）**（`C` / `2/4`）— [單曲頁](shotoka_ongaku/v1/19_gunki/index.md) · [主譜 TMD](shotoka_ongaku/v1/19_gunki/gunki.tmd) · [伴奏 TMD](shotoka_ongaku/v1/19_gunki/gunki_piano.tmd) — scan_verified
+- [x] **20 三勇士（三部合唱）**（`C` / `4/4`）— [單曲頁](shotoka_ongaku/v1/20_sanyushi/index.md) · [主譜 TMD](shotoka_ongaku/v1/20_sanyushi/sanyushi.tmd) · [伴奏 TMD](shotoka_ongaku/v1/20_sanyushi/sanyushi_piano.tmd) — scan_verified
 
 ## 《うたのほん》（唱歌課本）
 

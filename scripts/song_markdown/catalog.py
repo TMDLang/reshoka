@@ -51,6 +51,7 @@ COLLECTIONS_ORDER: list[tuple[str, str]] = [
     ("taihoku_koko_kashu_1940", "臺北高等學校 歌曲集（昭和十五年／1940）"),
     ("tomin_kayo", "島民歌謠（社團法人臺灣放送協會／昭和十五至十六年／1940–1941）"),
     ("sayon_no_kane_1942", "サヨンの鐘（《皇國の道》昭和十七年／1942）"),
+    ("shotoka_ongaku", "初等科音樂（臺灣總督府／昭和十七年／1942）"),
     ("utanohon", "うたのほん（唱歌課本）（昭和十八年／1943）"),
     ("shinkensetsu_1943_1944", "新建設（皇民奉公會／昭和十八至十九年／1943–1944）"),
     ("koka", "校歌"),
@@ -91,6 +92,7 @@ COLLECTION_TITLES: dict[str, str] = {
     "tomin_kayo": "《島民歌謠》",
     "shintei_jido_shoka": "《新定兒童唱歌》",
     "shintei_jinjo_shoka": "《新訂尋常小學唱歌 伴奏附》",
+    "shotoka_ongaku": "《初等科音樂》（臺灣總督府編）",
     "utanohon": "《うたのほん》（唱歌課本）",
     "kyoeki_shoka": "《共益商社唱歌教科書》",
     "shokacho": "《楊金土手抄唱歌帖》",
@@ -118,6 +120,7 @@ VOLUME_TITLES: dict[str, str] = {
     "grade_1_2": "尋常科 第一、二學年（國臺圖 0725-41，pp. 2–121）",
     "grade_3_4": "尋常科 第三、四學年（國臺圖 0725-41，pp. 122–221）",
     "grade_5_6": "尋常科 第五、六學年（國臺圖 0725-41，pp. 222–335）",
+    "v1": "第一冊（國民學校初等科第三學年用，國臺圖 523.37 4322-5 v.1）",
     "koto_1_2": "高等科 第一、二學年（國臺圖 0725-41，pp. 336–423）",
     "taiwan_shuyu_shoka": "明治四十三年初版／大正元年八版（國臺圖 0786 10）",
     "mankan_tetsudo_shoka": "明治三十九年初版／十二月六版（金港堂，韓國國立中央圖書館 CNTS-00048003906）",
@@ -1208,6 +1211,14 @@ VOLUME_BLOCKQUOTES: dict[tuple[str, str], str] = {
     ("kogakko_shoka", "koto_1"): KOGAKKO_SHOKA_KOTO_1_NOTE,
     ("kogakko_shoka", "koto_2"): KOGAKKO_SHOKA_KOTO_2_NOTE,
     ("utanohon", "ge_2006.006.0878"): UTANOHON_GE_NOTE,
+    ("shotoka_ongaku", "v1"): (
+        "國立臺灣圖書館典藏**臺灣總督府編《初等科音樂 一》**（索書號 **`523.37 4322-5 v.1`**，館藏條碼 `3 1111 019458122`，"
+        "國民學校初等科第三學年用，約昭和 17 年／1942 年；原掃描本未附奧付頁）。"
+        "依現存文獻紀錄，臺灣總督府改制國民學校後僅出版《初等科音樂 一》，後續之二、三、四冊均未及出版，本冊實為日治時期臺灣總督府體制下最後一套正式編印之初等音樂教科書。"
+        "全冊收錄**儀式歌 7 首**（〈君が代〉與〈紀元節〉附兒童用單旋律五線譜，〈勅語奉答〉、〈天長節〉、〈始政記念日〉、〈明治節〉、〈一月一日〉僅印直排歌詞，本館重用標準儀式歌旋律配錄）"
+        "及**本課 20 首**（第一課〈春の朝〉至第二十課〈三勇士〉），卷末並附「おけいこ」（p.70–74，分散和音與ハ長調終止形樂理練習）。"
+        "本冊在文部省國民學校共通教材之外，融入多首描寫臺灣風土之在地曲目，包括〈だいしゃ〉（臺車）、〈牛車〉、〈かんしゃ畑〉（甘蔗田）、〈白さぎ〉（沿用 1933 年岡田與志松詞但全新改譜為 C 大調 3/4 拍）等，末兩課〈軍旗〉與〈三勇士〉則採三部合唱編制。"
+    ),
     ("taisho_yonen_shoka", "gappon_987580"): (
         "小松耕輔・梁田貞・葛原𦱳共編《大正幼年唱歌》合本（大正 14 年／1925 年 11 月，東京目黑書店發行，"
         "[NDL PID 987580](https://dl.ndl.go.jp/pid/987580)）。全書合輯第一集至第十二集共 120 首，"
@@ -1428,6 +1439,7 @@ FLAT_TABLE_FIRST_COL: dict[str, str] = {
     "kogakko_shoka": "課次",
     "shoka_kyozai_shu_1923": "曲次",
     "utanohon": "課次",
+    "shotoka_ongaku": "課次",
     "kyoeki_shoka": "曲次",
     "taiwan_shuyu_shoka": "版本",
     "mankan_tetsudo_shoka": "編號",
@@ -1543,6 +1555,11 @@ FLAT_NUMBER_FORMATTERS: dict[str, Callable[[str, list[str]], str]] = {
     ),
     "utanohon": lambda _, parts: (
         f"第 {int(parts[0])} 課" if parts[0].isdigit() else parts[0]
+    ),
+    "shotoka_ongaku": lambda _, parts: (
+        f"儀式歌 {int(parts[1])}"
+        if parts[0] == "0" and len(parts) > 1 and parts[1].isdigit()
+        else (f"第 {int(parts[0])} 課" if parts[0].isdigit() else parts[0])
     ),
     "kyoeki_shoka": lambda _, parts: (
         f"第 {int(parts[0])} 曲" if parts[0].isdigit() else parts[0]

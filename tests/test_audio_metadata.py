@@ -158,3 +158,36 @@ class AudioMetadataTests(unittest.TestCase):
             )
             self.assertIn("https://pub.example/reshoka/img/index.png", result)
             self.assertIn("https://other.example/keep.png", result)
+
+    def test_externalize_media_without_media_root_preserves_bundled_site_assets(self):
+        with tempfile.TemporaryDirectory() as directory:
+            tmp_path = Path(directory)
+            site_root = tmp_path / "site"
+            html_path = site_root / "song" / "index.html"
+            favicon_path = site_root / "assets" / "images" / "favicon.png"
+            html_path.parent.mkdir(parents=True)
+            favicon_path.parent.mkdir(parents=True)
+            favicon_path.write_bytes(b"png")
+            html_path.write_text(
+                '<link rel="icon" href="../assets/images/favicon.png">'
+                '<img src="P216.jpg">'
+                '<audio src="suigyu.mp3"></audio>'
+                '<meta property="og:image" content="https://tmdlang.github.io/reshoka/img/index.png">'
+                '<meta property="og:image" content="https://other.example/keep.png">',
+                encoding="utf-8",
+            )
+
+            changed = rewrite_html(
+                html_path,
+                site_root,
+                None,
+                "https://pub.example/reshoka",
+            )
+
+            self.assertTrue(changed)
+            result = html_path.read_text(encoding="utf-8")
+            self.assertIn('href="../assets/images/favicon.png"', result)
+            self.assertIn('src="https://pub.example/reshoka/song/P216.jpg"', result)
+            self.assertIn('src="https://pub.example/reshoka/song/suigyu.mp3"', result)
+            self.assertIn("https://pub.example/reshoka/img/index.png", result)
+            self.assertIn("https://other.example/keep.png", result)

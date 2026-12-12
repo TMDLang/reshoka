@@ -1,6 +1,6 @@
 {
-  "total_corpus_songs": 2418,
-  "same_lyrics_different_melody_group_count": 82,
+  "total_corpus_songs": 2445,
+  "same_lyrics_different_melody_group_count": 83,
   "groups": [
     {
       "lyrics": "ああかぐはしくすのふたもとああたえせじみなとがはなみのおとともにぞしむなるそのあはれそのいさおちゅうしんああちゅうしんきようだいのひとちゅうしんああちゅうしんた",
@@ -1290,6 +1290,13 @@
               "year": 1935
             },
             {
+              "rel_dir": "shotoka_ongaku/v1/0_01_kimigayo",
+              "md_file": "shotoka_ongaku/v1/0_01_kimigayo/index.md",
+              "book_label": "《初等科音樂》（臺灣總督府編） 第一冊（國民學校初等科第三學年用，國臺圖 523.37 4322-5 v.1）",
+              "raw_title": "君が代",
+              "year": 9999
+            },
+            {
               "rel_dir": "seinen_shokashu_1939/01_kimigayo",
               "md_file": "seinen_shokashu_1939/01_kimigayo/index.md",
               "book_label": "《臺中州下青年團用 青年唱歌集》",
@@ -1365,6 +1372,13 @@
               "book_label": "《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）",
               "raw_title": "天長節",
               "year": 1935
+            },
+            {
+              "rel_dir": "shotoka_ongaku/v1/0_03_tenchosetsu",
+              "md_file": "shotoka_ongaku/v1/0_03_tenchosetsu/index.md",
+              "book_label": "《初等科音樂》（臺灣總督府編） 第一冊（國民學校初等科第三學年用，國臺圖 523.37 4322-5 v.1）",
+              "raw_title": "天長節",
+              "year": 9999
             }
           ]
         },
@@ -1469,6 +1483,13 @@
               "book_label": "《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）",
               "raw_title": "紀元節",
               "year": 1935
+            },
+            {
+              "rel_dir": "shotoka_ongaku/v1/0_07_kigensetsu",
+              "md_file": "shotoka_ongaku/v1/0_07_kigensetsu/index.md",
+              "book_label": "《初等科音樂》（臺灣總督府編） 第一冊（國民學校初等科第三學年用，國臺圖 523.37 4322-5 v.1）",
+              "raw_title": "紀元節",
+              "year": 9999
             }
           ]
         },
@@ -2159,6 +2180,47 @@
               "book_label": "《新訂尋常小學唱歌 伴奏附》 第五學年用（廣島大學圖書館 ID 4081，昭和8年／1933）",
               "raw_title": "鳥と花",
               "year": 1933
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lyrics": "とんだよとんだしらさぎがやつぱりむかふのたにおりたたにはきらきらみずばかり",
+      "titles": [
+        "白さぎ"
+      ],
+      "versions": [
+        {
+          "id": "kogakko_shoka/grade_3/15_shirasagi",
+          "year": 1935,
+          "occurrences": [
+            {
+              "rel_dir": "kogakko_shoka/grade_3/15_shirasagi",
+              "md_file": "kogakko_shoka/grade_3/15_shirasagi/index.md",
+              "book_label": "《公學校唱歌》第三學年（昭和10年／1935）",
+              "raw_title": "白さぎ（白鷺鷥）",
+              "year": 1935
+            },
+            {
+              "rel_dir": "kyoyusho_shoka_1935/4_23_shirasagi",
+              "md_file": "kyoyusho_shoka_1935/4_23_shirasagi/index.md",
+              "book_label": "《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）",
+              "raw_title": "白さぎ",
+              "year": 1935
+            }
+          ]
+        },
+        {
+          "id": "shotoka_ongaku/v1/18_shirasagi",
+          "year": 9999,
+          "occurrences": [
+            {
+              "rel_dir": "shotoka_ongaku/v1/18_shirasagi",
+              "md_file": "shotoka_ongaku/v1/18_shirasagi/index.md",
+              "book_label": "《初等科音樂》（臺灣總督府編） 第一冊（國民學校初等科第三學年用，國臺圖 523.37 4322-5 v.1）",
+              "raw_title": "白さぎ",
+              "year": 9999
             }
           ]
         }

@@ -1,24 +1,24 @@
 ---
 title: "全站臺灣主題歌曲專題（1910–1944）"
-description: "Re:shoka 全站臺灣主題歌曲總整理：涵蓋 30 套書目、234 首不重複臺灣主題曲目（共 293 篇次），依山川地誌、歷史儀式、臺灣風物、原住民族音樂、戰時島民歌謠與臺灣校歌七大主題分類索引。"
+description: "Re:shoka 全站臺灣主題歌曲總整理：涵蓋 31 套書目、234 首不重複臺灣主題曲目（共 296 篇次），依山川地誌、歷史儀式、臺灣風物、原住民族音樂、戰時島民歌謠與臺灣校歌七大主題分類索引。"
 ---
 
 # 全站臺灣主題歌曲專題（1910–1944）
 
-> 本專題由 `scripts/generate_taiwan_themed_songs.py` 依據全站 `.tmd` 曲目、歌詞關鍵意象與跨書目去重資料自動彙整。全站共收錄 **234 首**不重複臺灣主題歌曲（跨書目累計 **293 篇次**），橫跨 **30 套**日治時期臺灣與日本書目（1910–1944）。
+> 本專題由 `scripts/generate_taiwan_themed_songs.py` 依據全站 `.tmd` 曲目、歌詞關鍵意象與跨書目去重資料自動彙整。全站共收錄 **234 首**不重複臺灣主題歌曲（跨書目累計 **296 篇次**），橫跨 **31 套**日治時期臺灣與日本書目（1910–1944）。
 
 ## 一覽統計
 
 | 主題分類 | 不重複曲目 | 跨書目總篇次 | 說明 |
 | :--- | ---: | ---: | :--- |
 | [山川地誌與臺灣讚歌](#landscape) | **34** | 48 | 詠唱臺灣山海風光、新高山、阿里山神木、淡水河、州歌市民歌與環島地誌。 |
-| [歷史記憶、神社與殖民儀式](#history) | **26** | 48 | 涵蓋鄭成功、六氏先生、芝山巖、臺灣神社、始政紀念日、皇室奉迎歌、警察歌與青年歌。 |
-| [臺灣風物、動植物與日常交通](#local_life) | **44** | 64 | 以水牛、八哥（カアレン）、白頭翁（ペタコ）、榕樹、九重葛、鳳梨、臺車、戎克船與臺灣校園日常為核心。 |
+| [歷史記憶、神社與殖民儀式](#history) | **26** | 49 | 涵蓋鄭成功、六氏先生、芝山巖、臺灣神社、始政紀念日、皇室奉迎歌、警察歌與青年歌。 |
+| [臺灣風物、動植物與日常交通](#local_life) | **44** | 66 | 以水牛、八哥（カアレン）、白頭翁（ペタコ）、榕樹、九重葛、鳳梨、臺車、戎克船與臺灣校園日常為核心。 |
 | [原住民族音樂採集與相關歌謠](#indigenous) | **59** | 59 | 田邊尚雄《蕃人ノ音樂》、臺灣總督府《台灣蕃族の歌》採譜及〈サヨンの鐘〉等。 |
 | [戰時臺灣動員與島民歌謠（1935–1944）](#wartime) | **20** | 23 | 1930 年代後期至戰時皇民化時期的島民歌謠、防衛歌、總動員歌與國語普及歌。 |
 | [校園記憶：臺灣各校校歌與臺北高等學校歌曲集](#campus) | **49** | 49 | 收錄全臺公學校、中學校、師範學校校歌，以及臺北高等學校校歌・寮歌・部歌。 |
 | [附錄：日本內地官定教材中的「臺灣」](#mainland_view) | **2** | 2 | 文部省《尋常小學唱歌》中自帝國視角提及臺灣與澎湖的曲目。 |
-| **合計** | **234** | **293** | 涵蓋 30 套書目 |
+| **合計** | **234** | **296** | 涵蓋 31 套書目 |
 
 ```mermaid
 xychart-beta
@@ -30,11 +30,11 @@ xychart-beta
 
 ## 跨書目長青臺灣名曲（收錄於 2 套以上書目）
 
-共有 **30 首**臺灣主題歌曲跨越不同書目與年代持續傳唱，最能看見日治時期臺灣在地教材如何從 1915《公學校唱歌集》、1923《新編唱歌教材集》、1929《臺灣の歌》、1930《新定兒童唱歌》一路承襲至 1934–1943《公學校唱歌》《教育所用》《うたのほん》：
+共有 **31 首**臺灣主題歌曲跨越不同書目與年代持續傳唱，最能看見日治時期臺灣在地教材如何從 1915《公學校唱歌集》、1923《新編唱歌教材集》、1929《臺灣の歌》、1930《新定兒童唱歌》一路承襲至 1934–1943《公學校唱歌》《教育所用》《うたのほん》：
 
 | 曲名 | 跨書目數 | 時代跨度 | 詞曲／出處 | 收錄書目軌跡 |
 | :--- | ---: | :--- | :--- | :--- |
-| **始政紀念日** | 6 | 1915–1935 | 曲：宮島慎三郎 | [公學校唱歌集(1915)](kogakko_shokashu_1915/5_01_shisei_kinenbi/index.md) → [新編唱歌教材集(1923)](shoka_kyozai_shu_1923/grade_3_4/27_shisei_kinenbi/index.md) → [楊金土唱歌帖](shokacho/vol_01/p125_shisei_kinenbi/index.md) → [標準唱歌學習帖(1927)](hyojun_shoka_gakushucho/grade_1/14_shisei_kinenbi/index.md) → [新定兒童唱歌(1930)](shintei_jido_shoka/grade_1_2020.006.0847.0001/0_07_shisei_kinenbi/index.md) → [教育所用唱歌教材集(1935)](kyoyusho_shoka_1935/0_09_shisei_kinenbi/index.md) |
+| **始政紀念日** | 7 | 1915–1935 | 曲：宮島慎三郎 | [公學校唱歌集(1915)](kogakko_shokashu_1915/5_01_shisei_kinenbi/index.md) → [新編唱歌教材集(1923)](shoka_kyozai_shu_1923/grade_3_4/27_shisei_kinenbi/index.md) → [楊金土唱歌帖](shokacho/vol_01/p125_shisei_kinenbi/index.md) → [標準唱歌學習帖(1927)](hyojun_shoka_gakushucho/grade_1/14_shisei_kinenbi/index.md) → [新定兒童唱歌(1930)](shintei_jido_shoka/grade_1_2020.006.0847.0001/0_07_shisei_kinenbi/index.md) → [shotoka_ongaku](shotoka_ongaku/v1/0_04_shisei_kinenbi/index.md) → [教育所用唱歌教材集(1935)](kyoyusho_shoka_1935/0_09_shisei_kinenbi/index.md) |
 | **六氏先生** | 5 | 1915–1938 | 曲：宮島慎三郎 | [公學校唱歌集(1915)](kogakko_shokashu_1915/4_02_rokushi_sensei/index.md) → [新編唱歌教材集(1923)](shoka_kyozai_shu_1923/grade_3_4/32_rokushi_sensei/index.md) → [標準唱歌學習帖(1927)](hyojun_shoka_gakushucho/grade_4/08_rokushi_sensei/index.md) → [新定兒童唱歌(1930)](shintei_jido_shoka/grade_5_2020.006.0847.0005/3_03_rokushi_sensei/index.md) → [公學校唱歌(1934–42)](kogakko_shoka/grade_5/18_rokushi_sensei/index.md) |
 | **にぎみたま** | 4 | 1915–1939 | 曲：芝葛鎮 | [公學校唱歌集(1915)](kogakko_shokashu_1915/5_06_nigimitama/index.md) → [新編唱歌教材集(1923)](shoka_kyozai_shu_1923/koto_1_2/16_nigimitama/index.md) → [新定兒童唱歌(1930)](shintei_jido_shoka/grade_6_2020.006.0847.0006/2_07_nigimitama/index.md) → [公學校唱歌(1934–42)](kogakko_shoka/grade_6/11_nigimitama/index.md) |
 | **鄭成功** | 4 | 1923–1938 | 詞：臺灣總督府《公學校唱歌集》（大正四年三月，索書號 0725 26） ／ 曲：臺灣總督府《公學校唱歌集》（大正四… | [新編唱歌教材集(1923)](shoka_kyozai_shu_1923/grade_5_6/09_teiseiko/index.md) → [楊金土唱歌帖](shokacho/vol_10/p217_teiseiko/index.md) → [新定兒童唱歌(1930)](shintei_jido_shoka/grade_5_2020.006.0847.0005/4_06_teiseiko/index.md) → [公學校唱歌(1934–42)](kogakko_shoka/grade_5/10_teiseiko/index.md) |
@@ -46,6 +46,7 @@ xychart-beta
 | **これぞ臺灣** | 3 | 1929–1935 | 作詞：川島傳 ／ 作曲：中山常雄 | [臺灣の歌(1929)](taiwan_no_uta/4_korezo_taiwan/index.md) → [新定兒童唱歌(1930)](shintei_jido_shoka/grade_4_2020.006.0847.0004/2_11_korezo_taiwan/index.md) → [教育所用唱歌教材集(1935)](kyoyusho_shoka_1935/5_15_korezo_taiwan/index.md) |
 | **常夏の島** | 3 | 1929–1935 | 作詞：萱島保之 ／ 作曲：柚木厚司 | [臺灣の歌(1929)](taiwan_no_uta/5_tokonatsu_no_shima/index.md) → [新定兒童唱歌(1930)](shintei_jido_shoka/grade_3_2020.006.0847.0003/3_07_tokonatsu_no_shima/index.md) → [教育所用唱歌教材集(1935)](kyoyusho_shoka_1935/6_12_tokonatsu_no_shima/index.md) |
 | **臺灣行進歌** | 3 | 1929–1935 | 作詞：山口充一 ／ 作曲：池田玉子 | [臺灣の歌(1929)](taiwan_no_uta/6_taiwan_koshinka/index.md) → [新定兒童唱歌(1930)](shintei_jido_shoka/grade_3_2020.006.0847.0003/2_07_taiwan_koshinka/index.md) → [教育所用唱歌教材集(1935)](kyoyusho_shoka_1935/6_14_taiwan_koshinka/index.md) |
+| **だいしゃ** | 3 | 1930–1936 | 山本奈良男 作詞（懸賞募集入選原題〈臺車〉） | [shotoka_ongaku](shotoka_ongaku/v1/02_daisha/index.md) → [教育所用唱歌教材集(1935)](kyoyusho_shoka_1935/4_03_daisha/index.md) → [公學校唱歌(1934–42)](kogakko_shoka/grade_3/2_daisha/index.md) |
 | **螢の光** | 2 | 1925–1935 | 詞：稲垣千穎 ／ 曲：蘇格蘭民謠（Auld Lang Syne） | [楊金土唱歌帖](shokacho/vol_03/p042_hotaru_no_hikari/index.md) → [教育所用唱歌教材集(1935)](kyoyusho_shoka_1935/0_11_hotaru_no_hikari/index.md) |
 | **カアレン（加令／八哥）** | 2 | 1934–1943 | 江尚文 作詞（新竹女子公學校・懸賞募集入選） | [公學校唱歌(1934–42)](kogakko_shoka/grade_1/11_karen/index.md) → [うたのほん下卷(1943)](utanohon/ge_2006.006.0878/9_kaaren/index.md) |
 | **花** | 2 | 1915–1923 | 詞：文部省（臺灣總督府改作） ／ 曲：文部省 | [公學校唱歌集(1915)](kogakko_shokashu_1915/2_02_hana/index.md) → [新編唱歌教材集(1923)](shoka_kyozai_shu_1923/grade_1_2/33_hana/index.md) |
@@ -55,6 +56,7 @@ xychart-beta
 | **淡水河** | 2 | 1923–1930 | — | [新編唱歌教材集(1923)](shoka_kyozai_shu_1923/koto_1_2/39_tansuigawa/index.md) → [新定兒童唱歌(1930)](shintei_jido_shoka/koto_girls_2020.006.0849/2_2_09_tansuigawa/index.md) |
 | **島の唄** | 2 | 1929–1935 | 作詞：佐野文吾 ／ 作曲：中美春治 | [臺灣の歌(1929)](taiwan_no_uta/10_shima_no_uta/index.md) → [教育所用唱歌教材集(1935)](kyoyusho_shoka_1935/7_22_shima_no_uta/index.md) |
 | **長いお休** | 2 | 1930–1936 | — | [新定兒童唱歌(1930)](shintei_jido_shoka/grade_3_2020.006.0847.0003/1_09_nagai_oyasumi/index.md) → [公學校唱歌(1934–42)](kogakko_shoka/grade_3/5_nagaioyasumi/index.md) |
+| **牛車** | 2 | 1930–1936 | 岡田與志松 作詞（昭和八年懸賞募集入選） | [shotoka_ongaku](shotoka_ongaku/v1/10_gyusha/index.md) → [公學校唱歌(1934–42)](kogakko_shoka/grade_3/4_gyusha/index.md) |
 | **いかだかづら** | 2 | 1930–1935 | — | [新定兒童唱歌(1930)](shintei_jido_shoka/grade_4_2020.006.0847.0004/3_03_ikadakazura/index.md) → [教育所用唱歌教材集(1935)](kyoyusho_shoka_1935/4_22_ikadakazura/index.md) |
 | **林投節** | 2 | 1935–1939 | 作詞：北原白秋 ／ 作曲：藤井清水 | [教育所用唱歌教材集(1935)](kyoyusho_shoka_1935/5_20_rinto_bushi/index.md) → [青年唱歌集(1939)](seinen_shokashu_1939/89_rinto_bushi/index.md) |
 | **守れ臺灣** | 2 | 1935–1939 | 詞：小島富太郎 ／ 曲：古關裕而 | [教育所用唱歌教材集(1935)](kyoyusho_shoka_1935/6_09_mamore_taiwan/index.md) → [青年唱歌集(1939)](seinen_shokashu_1939/43_mamore_taiwan/index.md) |
@@ -63,7 +65,6 @@ xychart-beta
 | **コスズメ（小麻雀）** | 2 | 1934–1935 | 杉内一喜 作詞（懸賞募集入選原題〈子すずめ〉） | [公學校唱歌(1934–42)](kogakko_shoka/grade_1/13_kosuzume/index.md) → [教育所用唱歌教材集(1935)](kyoyusho_shoka_1935/2_23_kosuzume/index.md) |
 | **メジロ ノ コ（綠繡眼之子）** | 2 | 1934–1935 | 岡田與志松 作詞（懸賞募集入選原題〈木蔭の子目白〉） | [公學校唱歌(1934–42)](kogakko_shoka/grade_1/3_mejiro_no_ko/index.md) → [教育所用唱歌教材集(1935)](kyoyusho_shoka_1935/1_27_mejiro_no_ko/index.md) |
 | **ジヤンケン（猜拳）** | 2 | 1934–1935 | 竹田英親 作詞（懸賞募集入選原題〈じやんけんぽん〉） | [公學校唱歌(1934–42)](kogakko_shoka/grade_1/9_janken/index.md) → [教育所用唱歌教材集(1935)](kyoyusho_shoka_1935/2_07_janken/index.md) |
-| **臺車** | 2 | 1935–1936 | 山本奈良男 作詞（懸賞募集入選原題〈臺車〉） | [教育所用唱歌教材集(1935)](kyoyusho_shoka_1935/4_03_daisha/index.md) → [公學校唱歌(1934–42)](kogakko_shoka/grade_3/2_daisha/index.md) |
 
 ## 一、山川地誌與臺灣讚歌（34 首） {#landscape}
 
@@ -113,7 +114,7 @@ xychart-beta
 | 曲名 | 初見年代 | 臺灣意象／關鍵詞 | 詞曲／出處 | 收錄書目 |
 | :--- | :---: | :--- | :--- | :--- |
 | **六氏先生** | 1915 | 六氏先生 | 曲：宮島慎三郎 | [公學校唱歌集(1915)](kogakko_shokashu_1915/4_02_rokushi_sensei/index.md)、[新編唱歌教材集(1923)](shoka_kyozai_shu_1923/grade_3_4/32_rokushi_sensei/index.md)、[標準唱歌學習帖(1927)](hyojun_shoka_gakushucho/grade_4/08_rokushi_sensei/index.md)、[新定兒童唱歌(1930)](shintei_jido_shoka/grade_5_2020.006.0847.0005/3_03_rokushi_sensei/index.md)、[公學校唱歌(1934–42)](kogakko_shoka/grade_5/18_rokushi_sensei/index.md) |
-| **始政紀念日** | 1915 | たいわん、始政紀念、臺灣 | 曲：宮島慎三郎 | [公學校唱歌集(1915)](kogakko_shokashu_1915/5_01_shisei_kinenbi/index.md)、[新編唱歌教材集(1923)](shoka_kyozai_shu_1923/grade_3_4/27_shisei_kinenbi/index.md)、[楊金土唱歌帖](shokacho/vol_01/p125_shisei_kinenbi/index.md)、[標準唱歌學習帖(1927)](hyojun_shoka_gakushucho/grade_1/14_shisei_kinenbi/index.md)、[新定兒童唱歌(1930)](shintei_jido_shoka/grade_1_2020.006.0847.0001/0_07_shisei_kinenbi/index.md)、[教育所用唱歌教材集(1935)](kyoyusho_shoka_1935/0_09_shisei_kinenbi/index.md) |
+| **始政紀念日** | 1915 | たいわん、始政紀念、臺灣 | 曲：宮島慎三郎 | [公學校唱歌集(1915)](kogakko_shokashu_1915/5_01_shisei_kinenbi/index.md)、[新編唱歌教材集(1923)](shoka_kyozai_shu_1923/grade_3_4/27_shisei_kinenbi/index.md)、[楊金土唱歌帖](shokacho/vol_01/p125_shisei_kinenbi/index.md)、[標準唱歌學習帖(1927)](hyojun_shoka_gakushucho/grade_1/14_shisei_kinenbi/index.md)、[新定兒童唱歌(1930)](shintei_jido_shoka/grade_1_2020.006.0847.0001/0_07_shisei_kinenbi/index.md)、[shotoka_ongaku](shotoka_ongaku/v1/0_04_shisei_kinenbi/index.md)、[教育所用唱歌教材集(1935)](kyoyusho_shoka_1935/0_09_shisei_kinenbi/index.md) |
 | **にぎみたま** | 1915 | たかさご、にぎみたま | 曲：芝葛鎮 | [公學校唱歌集(1915)](kogakko_shokashu_1915/5_06_nigimitama/index.md)、[新編唱歌教材集(1923)](shoka_kyozai_shu_1923/koto_1_2/16_nigimitama/index.md)、[新定兒童唱歌(1930)](shintei_jido_shoka/grade_6_2020.006.0847.0006/2_07_nigimitama/index.md)、[公學校唱歌(1934–42)](kogakko_shoka/grade_6/11_nigimitama/index.md) |
 | **鄭成功** | 1923 | タイワン、鄭成功 | 詞：臺灣總督府《公學校唱歌集》（大正四年三月，索書號 0725 26） ／ 曲：臺灣總督府《公學校唱歌集》（大正四… | [新編唱歌教材集(1923)](shoka_kyozai_shu_1923/grade_5_6/09_teiseiko/index.md)、[楊金土唱歌帖](shokacho/vol_10/p217_teiseiko/index.md)、[新定兒童唱歌(1930)](shintei_jido_shoka/grade_5_2020.006.0847.0005/4_06_teiseiko/index.md)、[公學校唱歌(1934–42)](kogakko_shoka/grade_5/10_teiseiko/index.md) |
 | **大國民唱歌** | 1923 | にひたか | 詞：後藤新平（佐佐木信綱校閱，文獻考證） ／ 曲：田村虎藏（文獻考證） | [新編唱歌教材集(1923)](shoka_kyozai_shu_1923/grade_5_6/13_daikokumin/index.md) |
@@ -160,6 +161,8 @@ xychart-beta
 | **いかだかづら** | 1930 | いかだかづら | — | [新定兒童唱歌(1930)](shintei_jido_shoka/grade_4_2020.006.0847.0004/3_03_ikadakazura/index.md)、[教育所用唱歌教材集(1935)](kyoyusho_shoka_1935/4_22_ikadakazura/index.md) |
 | **鵞鑾鼻** | 1930 | 鵞鑾鼻 | — | [新定兒童唱歌(1930)](shintei_jido_shoka/grade_6_2020.006.0847.0006/1_03_garanbi/index.md) |
 | **富士と新高** | 1930 | にひたか | 詞：桑田春風 ／ 曲：獨國風歌 | [新定兒童唱歌(1930)](shintei_jido_shoka/grade_6_2020.006.0847.0006/4_18_fuji_to_niitaka/index.md) |
+| **だいしゃ** | 1930 | だいしゃ | 山本奈良男 作詞（懸賞募集入選原題〈臺車〉） | [shotoka_ongaku](shotoka_ongaku/v1/02_daisha/index.md)、[教育所用唱歌教材集(1935)](kyoyusho_shoka_1935/4_03_daisha/index.md)、[公學校唱歌(1934–42)](kogakko_shoka/grade_3/2_daisha/index.md) |
+| **牛車** | 1930 | 牛車 | 岡田與志松 作詞（昭和八年懸賞募集入選） | [shotoka_ongaku](shotoka_ongaku/v1/10_gyusha/index.md)、[公學校唱歌(1934–42)](kogakko_shoka/grade_3/4_gyusha/index.md) |
 | **大行天皇奉悼歌** | 1930 | 臺灣 | 詞：文部省（芳賀矢一） ／ 曲：東京音樂學校 | [taiko_tenno_hotoka_1927](taiko_tenno_hotoka_1927/01_taiko_tenno_hotoka/index.md) |
 | **カアレン（加令／八哥）** | 1934 | カアレン | 江尚文 作詞（新竹女子公學校・懸賞募集入選） | [公學校唱歌(1934–42)](kogakko_shoka/grade_1/11_karen/index.md)、[うたのほん下卷(1943)](utanohon/ge_2006.006.0878/9_kaaren/index.md) |
 | **コスズメ（小麻雀）** | 1934 | 臺灣風物（榕樹・1933 懸賞） | 杉内一喜 作詞（懸賞募集入選原題〈子すずめ〉） | [公學校唱歌(1934–42)](kogakko_shoka/grade_1/13_kosuzume/index.md)、[教育所用唱歌教材集(1935)](kyoyusho_shoka_1935/2_23_kosuzume/index.md) |
@@ -167,7 +170,6 @@ xychart-beta
 | **ユフダチ ヤンダ（西北雨停了）** | 1934 | 臺灣風物（午後雷陣雨・1933 懸賞） | 增本光春 作詞（臺南師範學校學寮・懸賞募集入選） | [公學校唱歌(1934–42)](kogakko_shoka/grade_1/4_yudachi_yanda/index.md) |
 | **ジヤンケン（猜拳）** | 1934 | オンライ | 竹田英親 作詞（懸賞募集入選原題〈じやんけんぽん〉） | [公學校唱歌(1934–42)](kogakko_shoka/grade_1/9_janken/index.md)、[教育所用唱歌教材集(1935)](kyoyusho_shoka_1935/2_07_janken/index.md) |
 | **臺車のをぢさん** | 1935 | だいしゃ、臺車 | 詞：小野正雄 ／ 曲：赤尾寅吉 | [教育所用唱歌教材集(1935)](kyoyusho_shoka_1935/3_25_daisha_no_ojisan/index.md) |
-| **臺車** | 1935 | 臺灣、臺車 | 山本奈良男 作詞（懸賞募集入選原題〈臺車〉） | [教育所用唱歌教材集(1935)](kyoyusho_shoka_1935/4_03_daisha/index.md)、[公學校唱歌(1934–42)](kogakko_shoka/grade_3/2_daisha/index.md) |
 | **南の風** | 1935 | たかさご、高砂 | 作詞：山口充一 ／ 作曲：一條慎三郎 | [教育所用唱歌教材集(1935)](kyoyusho_shoka_1935/5_16_minami_no_kaze/index.md) |
 | **林投節** | 1935 | たかさご、ジャンク、ジヤンク、タカサゴ | 作詞：北原白秋 ／ 作曲：藤井清水 | [教育所用唱歌教材集(1935)](kyoyusho_shoka_1935/5_20_rinto_bushi/index.md)、[青年唱歌集(1939)](seinen_shokashu_1939/89_rinto_bushi/index.md) |
 | **茶摘歌** | 1935 | タカサゴ、トコナツ、常夏、高砂 | 作詞：小谷野鐵五郎 ／ 作曲：宮良長包 | [教育所用唱歌教材集(1935)](kyoyusho_shoka_1935/7_15_chatsumi_uta/index.md) |
@@ -176,7 +178,6 @@ xychart-beta
 | **タケノコ（筍）** | 1936 | 臺灣風物（竹筍・1933 懸賞） | 作詞：吉村守（1933 年公學校唱歌歌詞懸賞募集入選） | [公學校唱歌(1934–42)](kogakko_shoka/grade_2/4_takenoko/index.md) |
 | **ペタコ（白頭翁）** | 1936 | ぺたこ、ペタコ、臺灣 | 作詞：岡本新市（1933 年公學校唱歌歌詞懸賞募集入選） | [公學校唱歌(1934–42)](kogakko_shoka/grade_2/5_petako/index.md) |
 | **白さぎ（白鷺鷥）** | 1936 | 臺灣風物（白鷺・1933 懸賞） | 岡田與志松 作詞（懸賞募集入選原題〈飛んだ白さぎ〉） | [公學校唱歌(1934–42)](kogakko_shoka/grade_3/15_shirasagi/index.md) |
-| **牛車** | 1936 | 臺灣交通（牛車・1933 懸賞） | 岡田與志松 作詞（懸賞募集入選） | [公學校唱歌(1934–42)](kogakko_shoka/grade_3/4_gyusha/index.md) |
 | **すゐれん（睡蓮）** | 1936 | 臺灣風物（睡蓮・1933 懸賞） | 木本森太郎 作詞（鶯歌庄柑園公學校・懸賞募集入選原題〈睡蓮〉） | [公學校唱歌(1934–42)](kogakko_shoka/grade_3/7_suiren/index.md) |
 | **いかだかづら** | 1937 | いかだかづら | — | [公學校唱歌(1934–42)](kogakko_shoka/grade_4/15_ikadakazura/index.md) |
 | **南の風** | 1937 | ざぼん | — | [公學校唱歌(1934–42)](kogakko_shoka/grade_4/3_minami_no_kaze/index.md) |

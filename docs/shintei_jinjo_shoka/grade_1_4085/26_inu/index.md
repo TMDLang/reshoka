@@ -4,7 +4,7 @@ song_title: "犬"
 song_id: "shintei_jinjo_shoka_grade_1_4085_26_inu"
 collection: "shintei_jinjo_shoka"
 volume: "grade_1_4085"
-description: "〈犬〉收錄於日治時期臺灣《新訂尋常小學唱歌 伴奏附》（第一學年用（廣島大學圖書館 ID 4085，昭和7年／1932））（詞：文部省《新訂尋常小學唱歌》、曲：文部省《新訂尋常小學唱歌》），調號拍號：D 4/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：二六、犬 一、外（そと）へ出（で）る時（とき）とんで來（き）て、…"
+description: "〈犬〉收錄於日治時期臺灣《新訂尋常小學唱歌 伴奏附》（第一學年用（廣島大學圖書館 ID 4085，昭和7年／1932））（詞：文部省《新訂尋常小學唱歌》、曲：文部省《新訂尋常小學唱歌》），調號拍號：D 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：二六、犬 一、外（そと）へ出（で）る時（とき）とんで來（き）て、…"
 keywords: "犬, 新訂尋常小學唱歌 伴奏附, 第一學年用, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 文部省《新訂尋常小學唱歌》"
 schema_type: "MusicComposition"
 is_part_of: "《新訂尋常小學唱歌 伴奏附》 第一學年用（廣島大學圖書館 ID 4085，昭和7年／1932）"
@@ -22,6 +22,9 @@ audio:
   - id: "inu"
     label: "鋼琴伴奏版"
     file: "inu.mp3"
+  - id: "inu_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "inu_neutrino.mp3"
 tmd_source:
   - "inu.tmd"
   - "inu_piano.tmd"
@@ -32,6 +35,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="inu.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="inu_neutrino.mp3"></audio>
 
 - 詞：文部省《新訂尋常小學唱歌》
 - 曲：文部省《新訂尋常小學唱歌》

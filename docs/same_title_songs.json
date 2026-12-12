@@ -1,6 +1,6 @@
 {
-  "total_corpus_songs": 2418,
-  "same_title_group_count": 234,
+  "total_corpus_songs": 2445,
+  "same_title_group_count": 239,
   "groups": [
     {
       "title_key": "あさがお",
@@ -905,6 +905,45 @@
               "book_label": "《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）",
               "raw_title": "とんぼ",
               "year": 1935
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title_key": "なわとび",
+      "title": "なはとび／繩飛び",
+      "versions": [
+        {
+          "id": "same-song:nawatobi:kogakko_shokashu_1915/1_03_nawatobi",
+          "year": 1915,
+          "occurrences": [
+            {
+              "rel_dir": "kogakko_shokashu_1915/1_03_nawatobi",
+              "md_file": "kogakko_shokashu_1915/1_03_nawatobi/index.md",
+              "book_label": "《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）",
+              "raw_title": "なはとび",
+              "year": 1915
+            },
+            {
+              "rel_dir": "shoka_kyozai_shu_1923/grade_1_2/08_nawatobi",
+              "md_file": "shoka_kyozai_shu_1923/grade_1_2/08_nawatobi/index.md",
+              "book_label": "《新編小公學校唱歌教材集》第一、二學年（大正12年／1923，國臺圖 0725-41）",
+              "raw_title": "繩飛び",
+              "year": 1923
+            }
+          ]
+        },
+        {
+          "id": "single:shotoka_ongaku/v1/08_nawatobi",
+          "year": 9999,
+          "occurrences": [
+            {
+              "rel_dir": "shotoka_ongaku/v1/08_nawatobi",
+              "md_file": "shotoka_ongaku/v1/08_nawatobi/index.md",
+              "book_label": "《初等科音樂》（臺灣總督府編） 第一冊（國民學校初等科第三學年用，國臺圖 523.37 4322-5 v.1）",
+              "raw_title": "なはとび",
+              "year": 9999
             }
           ]
         }
@@ -2102,6 +2141,13 @@
               "book_label": "《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）",
               "raw_title": "一月一日",
               "year": 1935
+            },
+            {
+              "rel_dir": "shotoka_ongaku/v1/0_06_ichigatsu_ichijitsu",
+              "md_file": "shotoka_ongaku/v1/0_06_ichigatsu_ichijitsu/index.md",
+              "book_label": "《初等科音樂》（臺灣總督府編） 第一冊（國民學校初等科第三學年用，國臺圖 523.37 4322-5 v.1）",
+              "raw_title": "一月一日",
+              "year": 9999
             }
           ]
         },
@@ -2551,6 +2597,13 @@
               "book_label": "《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）",
               "raw_title": "勅語奉答",
               "year": 1935
+            },
+            {
+              "rel_dir": "shotoka_ongaku/v1/0_02_chokugo_hoto",
+              "md_file": "shotoka_ongaku/v1/0_02_chokugo_hoto/index.md",
+              "book_label": "《初等科音樂》（臺灣總督府編） 第一冊（國民學校初等科第三學年用，國臺圖 523.37 4322-5 v.1）",
+              "raw_title": "勅語奉答",
+              "year": 9999
             }
           ]
         },
@@ -2869,6 +2922,66 @@
       ]
     },
     {
+      "title_key": "とりいれ",
+      "title": "取入れ／取り入れ",
+      "versions": [
+        {
+          "id": "same-song:toriire:jinjo_shogaku_shoka/grade_3_4079/13_toriire",
+          "year": 1912,
+          "occurrences": [
+            {
+              "rel_dir": "jinjo_shogaku_shoka/grade_3_4079/13_toriire",
+              "md_file": "jinjo_shogaku_shoka/grade_3_4079/13_toriire/index.md",
+              "book_label": "文部省《尋常小學唱歌》第三學年用（明治45年／1912）",
+              "raw_title": "取入れ",
+              "year": 1912
+            },
+            {
+              "rel_dir": "futsu_gakko_shokasho/grade_3_1920/15_toriire",
+              "md_file": "futsu_gakko_shokasho/grade_3_1920/15_toriire/index.md",
+              "book_label": "《普通學校唱歌書》 第三學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+              "raw_title": "取入れ",
+              "year": 1920
+            },
+            {
+              "rel_dir": "shoka_kyozai_shu_1923/grade_3_4/31_toriire",
+              "md_file": "shoka_kyozai_shu_1923/grade_3_4/31_toriire/index.md",
+              "book_label": "《新編小公學校唱歌教材集》第三、四學年（大正12年／1923，國臺圖 0725-41）",
+              "raw_title": "取入れ",
+              "year": 1923
+            },
+            {
+              "rel_dir": "shintei_jinjo_shoka/grade_3_4087/19_toriire",
+              "md_file": "shintei_jinjo_shoka/grade_3_4087/19_toriire/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第三學年用（廣島大學圖書館 ID 4087，昭和7年／1932）",
+              "raw_title": "取入れ",
+              "year": 1932
+            },
+            {
+              "rel_dir": "shintei_jido_shoka/grade_3_2020.006.0847.0003/2_06_toriire",
+              "md_file": "shintei_jido_shoka/grade_3_2020.006.0847.0003/2_06_toriire/index.md",
+              "book_label": "《新定兒童唱歌》尋常科第三學年用（2020.006.0847.0003）",
+              "raw_title": "取入れ（秋收）",
+              "year": 1934
+            }
+          ]
+        },
+        {
+          "id": "single:shotoka_ongaku/v1/12_toriire",
+          "year": 9999,
+          "occurrences": [
+            {
+              "rel_dir": "shotoka_ongaku/v1/12_toriire",
+              "md_file": "shotoka_ongaku/v1/12_toriire/index.md",
+              "book_label": "《初等科音樂》（臺灣總督府編） 第一冊（國民學校初等科第三學年用，國臺圖 523.37 4322-5 v.1）",
+              "raw_title": "取り入れ",
+              "year": 9999
+            }
+          ]
+        }
+      ]
+    },
+    {
       "title_key": "どうそうかい",
       "title": "同窓會",
       "versions": [
@@ -3098,6 +3211,13 @@
               "book_label": "《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）",
               "raw_title": "君が代",
               "year": 1935
+            },
+            {
+              "rel_dir": "shotoka_ongaku/v1/0_01_kimigayo",
+              "md_file": "shotoka_ongaku/v1/0_01_kimigayo/index.md",
+              "book_label": "《初等科音樂》（臺灣總督府編） 第一冊（國民學校初等科第三學年用，國臺圖 523.37 4322-5 v.1）",
+              "raw_title": "君が代",
+              "year": 9999
             },
             {
               "rel_dir": "seinen_shokashu_1939/01_kimigayo",
@@ -3712,6 +3832,38 @@
       ]
     },
     {
+      "title_key": "てんのいわや",
+      "title": "天の岩屋",
+      "versions": [
+        {
+          "id": "single:shintei_jido_shoka/grade_3_2020.006.0847.0003/1_02_ama_no_iwaya",
+          "year": 1934,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jido_shoka/grade_3_2020.006.0847.0003/1_02_ama_no_iwaya",
+              "md_file": "shintei_jido_shoka/grade_3_2020.006.0847.0003/1_02_ama_no_iwaya/index.md",
+              "book_label": "《新定兒童唱歌》尋常科第三學年用（2020.006.0847.0003）",
+              "raw_title": "天の岩屋",
+              "year": 1934
+            }
+          ]
+        },
+        {
+          "id": "single:shotoka_ongaku/v1/04_ama_no_iwaya",
+          "year": 9999,
+          "occurrences": [
+            {
+              "rel_dir": "shotoka_ongaku/v1/04_ama_no_iwaya",
+              "md_file": "shotoka_ongaku/v1/04_ama_no_iwaya/index.md",
+              "book_label": "《初等科音樂》（臺灣總督府編） 第一冊（國民學校初等科第三學年用，國臺圖 523.37 4322-5 v.1）",
+              "raw_title": "天の岩屋",
+              "year": 9999
+            }
+          ]
+        }
+      ]
+    },
+    {
       "title_key": "てんちょうせつ",
       "title": "天長節",
       "versions": [
@@ -3813,6 +3965,13 @@
               "book_label": "《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）",
               "raw_title": "天長節",
               "year": 1935
+            },
+            {
+              "rel_dir": "shotoka_ongaku/v1/0_03_tenchosetsu",
+              "md_file": "shotoka_ongaku/v1/0_03_tenchosetsu/index.md",
+              "book_label": "《初等科音樂》（臺灣總督府編） 第一冊（國民學校初等科第三學年用，國臺圖 523.37 4322-5 v.1）",
+              "raw_title": "天長節",
+              "year": 9999
             }
           ]
         },
@@ -4005,6 +4164,38 @@
               "book_label": "《公學校唱歌》第四學年用（昭和12年／1937）",
               "raw_title": "子守唄",
               "year": 1937
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title_key": "ふじのやま",
+      "title": "富士の山",
+      "versions": [
+        {
+          "id": "single:shokacho/vol_07/p255_fuji_no_yama",
+          "year": 1923,
+          "occurrences": [
+            {
+              "rel_dir": "shokacho/vol_07/p255_fuji_no_yama",
+              "md_file": "shokacho/vol_07/p255_fuji_no_yama/index.md",
+              "book_label": "楊金土手抄《唱歌帖》第 7 冊・VII（2020.006.0843）",
+              "raw_title": "富士の山 (富士山)",
+              "year": 1923
+            }
+          ]
+        },
+        {
+          "id": "single:shotoka_ongaku/v1/03_fuji_no_yama",
+          "year": 9999,
+          "occurrences": [
+            {
+              "rel_dir": "shotoka_ongaku/v1/03_fuji_no_yama",
+              "md_file": "shotoka_ongaku/v1/03_fuji_no_yama/index.md",
+              "book_label": "《初等科音樂》（臺灣總督府編） 第一冊（國民學校初等科第三學年用，國臺圖 523.37 4322-5 v.1）",
+              "raw_title": "富士の山",
+              "year": 9999
             }
           ]
         }
@@ -4490,6 +4681,38 @@
               "md_file": "seinen_shokashu_1939/45_waga_nihon/index.md",
               "book_label": "《臺中州下青年團用 青年唱歌集》",
               "raw_title": "我が日本",
+              "year": 9999
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title_key": "てまりゅうた",
+      "title": "手鞠歌／手まり歌",
+      "versions": [
+        {
+          "id": "single:izawa_shogaku_shoka/kan_1_855321/16_temariuta",
+          "year": 1892,
+          "occurrences": [
+            {
+              "rel_dir": "izawa_shogaku_shoka/kan_1_855321/16_temariuta",
+              "md_file": "izawa_shogaku_shoka/kan_1_855321/16_temariuta/index.md",
+              "book_label": "《小學唱歌》巻一（明治25年／1892）",
+              "raw_title": "手鞠歌",
+              "year": 1892
+            }
+          ]
+        },
+        {
+          "id": "single:shotoka_ongaku/v1/16_temariuta",
+          "year": 9999,
+          "occurrences": [
+            {
+              "rel_dir": "shotoka_ongaku/v1/16_temariuta",
+              "md_file": "shotoka_ongaku/v1/16_temariuta/index.md",
+              "book_label": "《初等科音樂》（臺灣總督府編） 第一冊（國民學校初等科第三學年用，國臺圖 523.37 4322-5 v.1）",
+              "raw_title": "手まり歌",
               "year": 9999
             }
           ]
@@ -7235,6 +7458,19 @@
               "year": 1920
             }
           ]
+        },
+        {
+          "id": "single:shotoka_ongaku/v1/07_taue",
+          "year": 9999,
+          "occurrences": [
+            {
+              "rel_dir": "shotoka_ongaku/v1/07_taue",
+              "md_file": "shotoka_ongaku/v1/07_taue/index.md",
+              "book_label": "《初等科音樂》（臺灣總督府編） 第一冊（國民學校初等科第三學年用，國臺圖 523.37 4322-5 v.1）",
+              "raw_title": "田植",
+              "year": 9999
+            }
+          ]
         }
       ]
     },
@@ -7520,6 +7756,19 @@
               "year": 1923
             }
           ]
+        },
+        {
+          "id": "single:shotoka_ongaku/v1/11_aki",
+          "year": 9999,
+          "occurrences": [
+            {
+              "rel_dir": "shotoka_ongaku/v1/11_aki",
+              "md_file": "shotoka_ongaku/v1/11_aki/index.md",
+              "book_label": "《初等科音樂》（臺灣總督府編） 第一冊（國民學校初等科第三學年用，國臺圖 523.37 4322-5 v.1）",
+              "raw_title": "秋",
+              "year": 9999
+            }
+          ]
         }
       ]
     },
@@ -7759,6 +8008,13 @@
               "book_label": "《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）",
               "raw_title": "紀元節",
               "year": 1935
+            },
+            {
+              "rel_dir": "shotoka_ongaku/v1/0_07_kigensetsu",
+              "md_file": "shotoka_ongaku/v1/0_07_kigensetsu/index.md",
+              "book_label": "《初等科音樂》（臺灣總督府編） 第一冊（國民學校初等科第三學年用，國臺圖 523.37 4322-5 v.1）",
+              "raw_title": "紀元節",
+              "year": 9999
             }
           ]
         },

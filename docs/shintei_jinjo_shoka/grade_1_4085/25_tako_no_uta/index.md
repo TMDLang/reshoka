@@ -4,7 +4,7 @@ song_title: "紙鳶の歌"
 song_id: "shintei_jinjo_shoka_grade_1_4085_25_tako_no_uta"
 collection: "shintei_jinjo_shoka"
 volume: "grade_1_4085"
-description: "〈紙鳶の歌〉收錄於日治時期臺灣《新訂尋常小學唱歌 伴奏附》（第一學年用（廣島大學圖書館 ID 4085，昭和7年／1932））（詞：文部省《新訂尋常小學唱歌》、曲：文部省《新訂尋常小學唱歌》），調號拍號：F 2/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：二五、紙鳶の歌 一、紙鳶（たこ）紙鳶（たこ）揚（あが）れ。…"
+description: "〈紙鳶の歌〉收錄於日治時期臺灣《新訂尋常小學唱歌 伴奏附》（第一學年用（廣島大學圖書館 ID 4085，昭和7年／1932））（詞：文部省《新訂尋常小學唱歌》、曲：文部省《新訂尋常小學唱歌》），調號拍號：F 2/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：二五、紙鳶の歌 一、紙鳶（たこ）紙鳶（たこ）揚（あが）れ。…"
 keywords: "紙鳶の歌, 新訂尋常小學唱歌 伴奏附, 第一學年用, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 文部省《新訂尋常小學唱歌》"
 schema_type: "MusicComposition"
 is_part_of: "《新訂尋常小學唱歌 伴奏附》 第一學年用（廣島大學圖書館 ID 4085，昭和7年／1932）"
@@ -22,6 +22,9 @@ audio:
   - id: "tako_no_uta"
     label: "鋼琴伴奏版"
     file: "tako_no_uta.mp3"
+  - id: "tako_no_uta_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "tako_no_uta_neutrino.mp3"
 tmd_source:
   - "tako_no_uta.tmd"
   - "tako_no_uta_piano.tmd"
@@ -32,6 +35,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="tako_no_uta.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="tako_no_uta_neutrino.mp3"></audio>
 
 - 詞：文部省《新訂尋常小學唱歌》
 - 曲：文部省《新訂尋常小學唱歌》

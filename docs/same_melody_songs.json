@@ -1,5 +1,5 @@
 {
-  "total_corpus_songs": 2418,
+  "total_corpus_songs": 2445,
   "same_melody_different_lyrics_group_count": 33,
   "groups": [
     {
@@ -209,6 +209,13 @@
               "book_label": "《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）",
               "raw_title": "紀元節",
               "year": 1935
+            },
+            {
+              "rel_dir": "shotoka_ongaku/v1/0_07_kigensetsu",
+              "md_file": "shotoka_ongaku/v1/0_07_kigensetsu/index.md",
+              "book_label": "《初等科音樂》（臺灣總督府編） 第一冊（國民學校初等科第三學年用，國臺圖 523.37 4322-5 v.1）",
+              "raw_title": "紀元節",
+              "year": 9999
             }
           ]
         },

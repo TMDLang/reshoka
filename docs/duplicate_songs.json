@@ -1,8 +1,8 @@
 {
-  "total_corpus_songs": 2418,
-  "unique_song_count": 1714,
-  "duplicate_group_count": 352,
-  "duplicate_occurrence_count": 1056,
+  "total_corpus_songs": 2445,
+  "unique_song_count": 1731,
+  "duplicate_group_count": 353,
+  "duplicate_occurrence_count": 1067,
   "theme_categories": [
     {
       "id": "ritual_and_commemoration",
@@ -52,7 +52,7 @@
     {
       "id": "other",
       "label": "其他",
-      "duplicate_group_count": 208
+      "duplicate_group_count": 209
     }
   ],
   "duplicate_groups": [
@@ -599,6 +599,12 @@
           "md_file": "kyoyusho_shoka_1935/4_03_daisha/index.md",
           "book_label": "《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）",
           "raw_title": "臺車"
+        },
+        {
+          "rel_dir": "shotoka_ongaku/v1/02_daisha",
+          "md_file": "shotoka_ongaku/v1/02_daisha/index.md",
+          "book_label": "《初等科音樂》（臺灣總督府編） 第一冊（國民學校初等科第三學年用，國臺圖 523.37 4322-5 v.1）",
+          "raw_title": "だいしゃ"
         }
       ]
     },
@@ -1967,6 +1973,12 @@
           "md_file": "hyojun_shoka_gakushucho/grade_6/15_ichigatsu_ichijitsu/index.md",
           "book_label": "《標準唱歌學習帖》第六學年 兒童用（昭和2年／1927，國臺圖 0729 47）",
           "raw_title": "一月一日"
+        },
+        {
+          "rel_dir": "shotoka_ongaku/v1/0_06_ichigatsu_ichijitsu",
+          "md_file": "shotoka_ongaku/v1/0_06_ichigatsu_ichijitsu/index.md",
+          "book_label": "《初等科音樂》（臺灣總督府編） 第一冊（國民學校初等科第三學年用，國臺圖 523.37 4322-5 v.1）",
+          "raw_title": "一月一日"
         }
       ]
     },
@@ -2735,6 +2747,12 @@
           "md_file": "kyoyusho_shoka_1935/0_02_chokugo_hoto/index.md",
           "book_label": "《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）",
           "raw_title": "勅語奉答"
+        },
+        {
+          "rel_dir": "shotoka_ongaku/v1/0_02_chokugo_hoto",
+          "md_file": "shotoka_ongaku/v1/0_02_chokugo_hoto/index.md",
+          "book_label": "《初等科音樂》（臺灣總督府編） 第一冊（國民學校初等科第三學年用，國臺圖 523.37 4322-5 v.1）",
+          "raw_title": "勅語奉答"
         }
       ]
     },
@@ -3158,6 +3176,12 @@
           "rel_dir": "seinen_shokashu_1939/01_kimigayo",
           "md_file": "seinen_shokashu_1939/01_kimigayo/index.md",
           "book_label": "《臺中州下青年團用 青年唱歌集》",
+          "raw_title": "君が代"
+        },
+        {
+          "rel_dir": "shotoka_ongaku/v1/0_01_kimigayo",
+          "md_file": "shotoka_ongaku/v1/0_01_kimigayo/index.md",
+          "book_label": "《初等科音樂》（臺灣總督府編） 第一冊（國民學校初等科第三學年用，國臺圖 523.37 4322-5 v.1）",
           "raw_title": "君が代"
         }
       ]
@@ -3639,6 +3663,12 @@
           "md_file": "futsu_gakko_shokasho/grade_4_1920/04_tenchosetsu/index.md",
           "book_label": "《普通學校唱歌書》 第四學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
           "raw_title": "天長節"
+        },
+        {
+          "rel_dir": "shotoka_ongaku/v1/0_03_tenchosetsu",
+          "md_file": "shotoka_ongaku/v1/0_03_tenchosetsu/index.md",
+          "book_label": "《初等科音樂》（臺灣總督府編） 第一冊（國民學校初等科第三學年用，國臺圖 523.37 4322-5 v.1）",
+          "raw_title": "天長節"
         }
       ]
     },
@@ -3849,6 +3879,12 @@
           "md_file": "hyojun_shoka_gakushucho/grade_6/14_shisei_kinenbi/index.md",
           "book_label": "《標準唱歌學習帖》第六學年 兒童用（昭和2年／1927，國臺圖 0729 47）",
           "raw_title": "始政紀念日"
+        },
+        {
+          "rel_dir": "shotoka_ongaku/v1/0_04_shisei_kinenbi",
+          "md_file": "shotoka_ongaku/v1/0_04_shisei_kinenbi/index.md",
+          "book_label": "《初等科音樂》（臺灣總督府編） 第一冊（國民學校初等科第三學年用，國臺圖 523.37 4322-5 v.1）",
+          "raw_title": "始政記念日"
         }
       ]
     },
@@ -4898,6 +4934,12 @@
           "rel_dir": "kyoyusho_shoka_1935/0_06_meijisetsu",
           "md_file": "kyoyusho_shoka_1935/0_06_meijisetsu/index.md",
           "book_label": "《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）",
+          "raw_title": "明治節"
+        },
+        {
+          "rel_dir": "shotoka_ongaku/v1/0_05_meijisetsu",
+          "md_file": "shotoka_ongaku/v1/0_05_meijisetsu/index.md",
+          "book_label": "《初等科音樂》（臺灣總督府編） 第一冊（國民學校初等科第三學年用，國臺圖 523.37 4322-5 v.1）",
           "raw_title": "明治節"
         }
       ]
@@ -6591,6 +6633,26 @@
       ]
     },
     {
+      "id": "gyusha",
+      "title": "牛車",
+      "theme_category": "other",
+      "theme_category_label": "其他",
+      "entries": [
+        {
+          "rel_dir": "kogakko_shoka/grade_3/4_gyusha",
+          "md_file": "kogakko_shoka/grade_3/4_gyusha/index.md",
+          "book_label": "《公學校唱歌》第三學年（昭和10年／1935）",
+          "raw_title": "牛車"
+        },
+        {
+          "rel_dir": "shotoka_ongaku/v1/10_gyusha",
+          "md_file": "shotoka_ongaku/v1/10_gyusha/index.md",
+          "book_label": "《初等科音樂》（臺灣總督府編） 第一冊（國民學校初等科第三學年用，國臺圖 523.37 4322-5 v.1）",
+          "raw_title": "牛車"
+        }
+      ]
+    },
+    {
       "id": "inu",
       "title": "犬／イヌ／いぬ",
       "theme_category": "animals_and_plants",
@@ -6820,6 +6882,12 @@
           "rel_dir": "kyoyusho_shoka_1935/4_23_shirasagi",
           "md_file": "kyoyusho_shoka_1935/4_23_shirasagi/index.md",
           "book_label": "《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）",
+          "raw_title": "白さぎ"
+        },
+        {
+          "rel_dir": "shotoka_ongaku/v1/18_shirasagi",
+          "md_file": "shotoka_ongaku/v1/18_shirasagi/index.md",
+          "book_label": "《初等科音樂》（臺灣總督府編） 第一冊（國民學校初等科第三學年用，國臺圖 523.37 4322-5 v.1）",
           "raw_title": "白さぎ"
         }
       ]
@@ -7134,6 +7202,12 @@
           "rel_dir": "futsu_gakko_shokasho/grade_4_1920/03_kigensetsu",
           "md_file": "futsu_gakko_shokasho/grade_4_1920/03_kigensetsu/index.md",
           "book_label": "《普通學校唱歌書》 第四學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）",
+          "raw_title": "紀元節"
+        },
+        {
+          "rel_dir": "shotoka_ongaku/v1/0_07_kigensetsu",
+          "md_file": "shotoka_ongaku/v1/0_07_kigensetsu/index.md",
+          "book_label": "《初等科音樂》（臺灣總督府編） 第一冊（國民學校初等科第三學年用，國臺圖 523.37 4322-5 v.1）",
           "raw_title": "紀元節"
         }
       ]

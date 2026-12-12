@@ -118,6 +118,7 @@ description: Re:shōka 收錄的日治時期臺灣、日本與朝鮮唱歌教材
 | 《臺中州下青年團用 青年唱歌集》 | [全一冊（昭和十四年版）](seinen_shokashu_1939/index.md) | 臺中州・臺中州教化聯合會・臺中州聯合青年團編、臺中州教化聯合會發行（1939） | 國臺圖 `0728 117` | 89 首 | [書訊與掃描頁](seinen_shokashu_1939/0_book_info/index.md) |
 | 《臺北高等學校 歌曲集》 | [全一冊（昭和十五年版）](taihoku_koko_kashu_1940/index.md) | 臺北高等學校七星寮編纂發行（1940） | 國臺圖 `0726-53` | 27 首（附簡譜）＋2 筆無譜／總頁 | [各曲總覽與試聽](taihoku_koko_kashu_1940/index.md) |
 | 《皇國の道》〈サヨンの鐘〉 | [七月號（昭和十七年版）](sayon_no_kane_1942/index.md) | 田淵武吉作歌、鷲山文吾作曲、臺灣總督府文教局學務課編印（1942），頁 86–87 | 國臺圖 `0718_23` | 1 首 | [原刊歌詞](sayon_no_kane_1942/01_sayon_no_kane/P086_lyrics.jpg)、[原譜掃描](sayon_no_kane_1942/01_sayon_no_kane/P087_score.jpg) |
+| 《初等科音樂》 | [第一冊（初等科第三學年用）](shotoka_ongaku/v1/index.md) | 臺灣總督府編（約 1942） | 國臺圖 `523.37 4322-5 v.1` | 27 首（儀式歌 7 首＋本課 20 首） | [書訊與練習頁掃描](shotoka_ongaku/v1/0_book_info/index.md) |
 | 《うたのほん》 | [下卷](utanohon/ge_2006.006.0878/index.md) | 臺灣總督府編（1943） | 臺史博 `2006.006.0878` | 20 首 | [書訊與掃描頁](utanohon/ge_2006.006.0878/0_book_info/index.md) |
 | 《日治時期臺灣各校校歌》 | [校歌總覽](koka/index.md) | 臺灣各地小學校・公學校・中學校（1910–1945） | 各校校史典藏 | 20 首 | [校歌目錄與試聽](koka/index.md) |
 

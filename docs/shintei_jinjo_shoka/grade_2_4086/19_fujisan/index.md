@@ -4,7 +4,7 @@ song_title: "富士山"
 song_id: "shintei_jinjo_shoka_grade_2_4086_19_fujisan"
 collection: "shintei_jinjo_shoka"
 volume: "grade_2_4086"
-description: "〈富士山〉收錄於日治時期臺灣《新訂尋常小學唱歌 伴奏附》（第二學年用（廣島大學圖書館 ID 4086，昭和7年／1932））（詞：文部省《新訂尋常小學唱歌》、曲：文部省《新訂尋常小學唱歌》），調號拍號：D 4/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：あたまを雲（くも）の上（うへ）に出（だ）し、 四方（しはう）の山（やま）を見（み）おろして、…"
+description: "〈富士山〉收錄於日治時期臺灣《新訂尋常小學唱歌 伴奏附》（第二學年用（廣島大學圖書館 ID 4086，昭和7年／1932））（詞：文部省《新訂尋常小學唱歌》、曲：文部省《新訂尋常小學唱歌》），調號拍號：D 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：あたまを雲（くも）の上（うへ）に出（だ）し、 四方（しはう）の山（やま）を見（み）おろして、…"
 keywords: "富士山, 新訂尋常小學唱歌 伴奏附, 第二學年用, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 文部省《新訂尋常小學唱歌》"
 schema_type: "MusicComposition"
 is_part_of: "《新訂尋常小學唱歌 伴奏附》 第二學年用（廣島大學圖書館 ID 4086，昭和7年／1932）"
@@ -22,6 +22,9 @@ audio:
   - id: "fujisan"
     label: "鋼琴伴奏版"
     file: "fujisan.mp3"
+  - id: "fujisan_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "fujisan_neutrino.mp3"
 tmd_source:
   - "fujisan.tmd"
   - "fujisan_piano.tmd"
@@ -32,6 +35,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="fujisan.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="fujisan_neutrino.mp3"></audio>
 
 - 詞：文部省《新訂尋常小學唱歌》
 - 曲：文部省《新訂尋常小學唱歌》

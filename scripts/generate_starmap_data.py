@@ -586,6 +586,14 @@ GALAXY_CONFIG: dict[str, dict] = {
         "cx": 3160,
         "cy": 1620,
     },
+    "shotoka_ongaku": {
+        "short": "初等科音樂（一）",
+        "year": 1942,
+        "year_label": "1942",
+        "region": "taiwan",
+        "cx": 3290,
+        "cy": 1390,
+    },
     "utanohon": {
         "short": "うたのほん（下卷）",
         "year": 1943,
