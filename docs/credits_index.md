@@ -4,7 +4,7 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 ---
 # 詞曲作者索引
 
-> 本頁由 `scripts/generate_credits_index.py` 產生；目前掃描 2413 首歌曲、整理 2893 筆作者標註，並自動合併同作者異體字／敬稱（如 `氏`、`君`、括號註記）與跨冊重複收錄曲目。
+> 本頁由 `scripts/generate_credits_index.py` 產生；目前掃描 2416 首歌曲、整理 2899 筆作者標註，並自動合併同作者異體字／敬稱（如 `氏`、`君`、括號註記）與跨冊重複收錄曲目。
 
 ## 作詞者
 
@@ -579,6 +579,10 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 ### 平尾白暮（1 首）
 
 - [もみぢ](shintei_jido_shoka/grade_5_2020.006.0847.0005/2_08_momiji/index.md)
+
+### 平島一夢（1 首）
+
+- [酒專賣行進曲](sake_senbai_koshinkyoku_1934/01_sake_senbai_koshinkyoku/index.md)
 
 ### 後藤新平（1 首）
 
@@ -1187,6 +1191,10 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 
 - [私の使命](kyoyusho_shoka_1935/5_03_watashi_no_shimei/index.md)
 
+### 片手俊次郎（1 首）
+
+- [農人讚唱](nojin_sansho_1931/01_nojin_sansho/index.md)
+
 ### 牧星（1 首）
 
 - [雪の花](shokacho/vol_01/p137_yuki_no_hana/index.md)
@@ -1328,6 +1336,10 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 - [皇軍を讚ふる歌](seinen_shokashu_1939/07_kogun_o_tatauru_uta/index.md)
 - [臺中州歌](seinen_shokashu_1939/04_taichu_shuka/index.md)
 - [臺中州聯合青年團歌](seinen_shokashu_1939/05_taichu_shu_rengo_seinendanka/index.md)
+
+### 臺北州理蕃課（1 首）
+
+- [臺北州蕃童教育所校歌（蕃童教育所の歌）](koka/21_taipei_bando_kyoikusho_koka/index.md)
 
 ### 臺北第三高等女學校（1 首）
 
@@ -1951,7 +1963,7 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 
 - [夏の夜半](hyojun_shoka_gakushucho/grade_5/03_natsu_no_yowa/index.md)
 
-### 一條愼三郎（舊姓宮島）（30 首，跨冊 55 筆）
+### 一條愼三郎（舊姓宮島）（33 首，跨冊 58 筆）
 
 - **かめ／龜**（2 冊收錄）：[《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）](kogakko_shokashu_1915/1_02_kame/index.md) ／ [《新編小公學校唱歌教材集》第一、二學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_1_2/06_kame/index.md)
 - [こだま](kogakko_shokashu_1915/3_03_kodama/index.md)
@@ -1972,6 +1984,7 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 - [宜蘭小學校校歌](koka/12_giran_shogakko_koka/index.md)
 - **猫と蛙／ネコトカヘル**（2 冊收錄）：[《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）](kogakko_shokashu_1915/1_05_neko_to_kaeru/index.md) ／ [《新編小公學校唱歌教材集》第一、二學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_1_2/11_neko_to_kaeru/index.md)
 - **皇太子殿下奉迎の歌**（2 冊收錄）：[楊金土手抄《唱歌帖》第 3 冊・I（2020.006.0843）](shokacho/vol_03/p044_kotaishi_denka_hogei_no_uta/index.md) ／ [《臺灣教育》〈皇太子殿下臺灣行啓奉迎歌〉](togu_gyokei_1923/01_kotaishi_denka_hogei_no_uta/index.md)
+- [臺北州蕃童教育所校歌（蕃童教育所の歌）](koka/21_taipei_bando_kyoikusho_koka/index.md)
 - [臺北市民歌](taipei_shiminka/01_taipei_shiminka/index.md)
 - [臺北第一師範學校校歌](koka/06_taihoku_daiichi_shihan_koka/index.md)
 - **臺灣の風景**（2 冊收錄）：[《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）](kogakko_shokashu_1915/6_07_taiwan_no_fukei/index.md) ／ [《新編小公學校唱歌教材集》第五、六學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_5_6/34_taiwan_no_fukei/index.md)
@@ -1980,8 +1993,10 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 - [菊の花](kogakko_shokashu_1915/4_05_kiku_no_hana/index.md)
 - [蕃界勤務の歌](taiwan_keisatsuka/02_bankai_kinmu_no_uta/index.md)
 - **蘭の花**（2 冊收錄）：[《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）](kogakko_shokashu_1915/1_06_ran_no_hana/index.md) ／ [《新編小公學校唱歌教材集》第一、二學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_1_2/13_ran_no_hana/index.md)
+- [農人讚唱](nojin_sansho_1931/01_nojin_sansho/index.md)
 - **農商工**（3 冊收錄）：[《公學校唱歌》第五學年用（昭和13年／1938）](kogakko_shoka/grade_5/9_no_sho_ko/index.md) ／ [《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）](kogakko_shokashu_1915/6_03_no_sho_ko/index.md) ／ [《新編小公學校唱歌教材集》第五、六學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_5_6/30_no_sho_ko/index.md)
 - **運動會**（2 冊收錄）：[《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）](kogakko_shokashu_1915/3_05_undokai/index.md) ／ [《新編小公學校唱歌教材集》第三、四學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_3_4/05_undokai/index.md)
+- [酒專賣行進曲](sake_senbai_koshinkyoku_1934/01_sake_senbai_koshinkyoku/index.md)
 - [銀婚式奉祝行進歌](shokacho/vol_03/p056_ginkonshiki_hoshuku_koshinka/index.md)
 
 ### 丁抹（1 首）

@@ -1,6 +1,6 @@
 # 人工校對進度紀錄（Proofreading Checklist）
 
-本頁追蹤全站 **92 冊、2,412 首**歷史曲目之校對進度（目前已校對 **2,321 / 2,412** 首，完成率 **96.2%**；由 `scripts/generate_proofreading.py` 同步 `.tmd` `evidence:scan_verified` 與既有人工紀錄產生）。
+本頁追蹤全站 **94 冊、2,415 首**歷史曲目之校對進度（目前已校對 **2,324 / 2,415** 首，完成率 **96.2%**；由 `scripts/generate_proofreading.py` 同步 `.tmd` `evidence:scan_verified` 與既有人工紀錄產生）。
 
 ## 校對檢核要點
 
@@ -83,6 +83,7 @@
 | 《新定兒童唱歌》 | [尋常科 第六學年](#shintei_jido_shoka_grade_6_2020.006.0847.0006) | 45 | 45 | 100% |
 | 《新定兒童唱歌》 | [高等科 男子一二年](#shintei_jido_shoka_koto_boys_2020.006.0848) | 62 | 62 | 100% |
 | 《新定兒童唱歌》 | [高等科 女子一二年](#shintei_jido_shoka_koto_girls_2020.006.0849) | 62 | 62 | 100% |
+| 《臺灣教育》〈農人讚唱〉 | [nojin_sansho_1931](#nojin_sansho_1931) | 1 | 1 | 100% |
 | 《新訂尋常小學唱歌 伴奏附》 | [第一學年用](#shintei_jinjo_shoka_grade_1_4085) | 27 | 27 | 100% |
 | 《新訂尋常小學唱歌 伴奏附》 | [第二學年用](#shintei_jinjo_shoka_grade_2_4086) | 27 | 27 | 100% |
 | 《新訂尋常小學唱歌 伴奏附》 | [第三學年用](#shintei_jinjo_shoka_grade_3_4087) | 27 | 27 | 100% |
@@ -97,6 +98,7 @@
 | 《公學校唱歌》 | [第六學年用](#kogakko_shoka_grade_6) | 20 | 20 | 100% |
 | 《公學校唱歌》 | [高等科 第一學年用](#kogakko_shoka_koto_1) | 25 | 25 | 100% |
 | 《公學校唱歌》 | [高等科 第二學年用](#kogakko_shoka_koto_2) | 25 | 25 | 100% |
+| 《專賣通信》〈酒專賣行進曲〉 | [sake_senbai_koshinkyoku_1934](#sake_senbai_koshinkyoku_1934) | 1 | 1 | 100% |
 | 《教育所用 唱歌教材集》 | [昭和十年（全一冊）](#kyoyusho_shoka_1935) | 173 | 206 | 84% |
 | 《台灣蕃族の歌》 | [第一集・ツウオ族（昭和十年）](#taiwan_banzoku_no_uta_1935) | 12 | 12 | 100% |
 | 《臺灣鐵道》〈歌謠調臺灣行腳〉 | [昭和十三年（全三回）](#kayocho_taiwan_angya) | 10 | 10 | 100% |
@@ -107,8 +109,8 @@
 | 《皇國の道》〈サヨンの鐘〉 | [sayon_no_kane_1942](#sayon_no_kane_1942) | 1 | 1 | 100% |
 | 《うたのほん》（唱歌課本） | [下卷（初等科第二學年）](#utanohon_ge_2006.006.0878) | 20 | 20 | 100% |
 | 皇民奉公會《新建設》選定歌 | [shinkensetsu_1943_1944](#shinkensetsu_1943_1944) | 3 | 3 | 100% |
-| 《校歌》 | [koka](#koka) | 21 | 21 | 100% |
-| **合計** | **全 92 冊** | **2,321** | **2,412** | **96.2%** |
+| 《校歌》 | [koka](#koka) | 22 | 22 | 100% |
+| **合計** | **全 94 冊** | **2,324** | **2,415** | **96.2%** |
 
 ---
 
@@ -2063,6 +2065,12 @@
 - [x] **2-4-06 高嶺**（`G` / `4/4`）— [單曲頁](shintei_jido_shoka/koto_girls_2020.006.0849/2_4_06_takane/index.md) · [主譜 TMD](shintei_jido_shoka/koto_girls_2020.006.0849/2_4_06_takane/takane.tmd) · [伴奏 TMD](shintei_jido_shoka/koto_girls_2020.006.0849/2_4_06_takane/takane_piano.tmd) — scan_verified
 - [x] **2-4-07 浦のあけくれ**（`G` / `4/4`）— [單曲頁](shintei_jido_shoka/koto_girls_2020.006.0849/2_4_07_ura_no_akekure/index.md) · [主譜 TMD](shintei_jido_shoka/koto_girls_2020.006.0849/2_4_07_ura_no_akekure/ura_no_akekure.tmd) · [伴奏 TMD](shintei_jido_shoka/koto_girls_2020.006.0849/2_4_07_ura_no_akekure/ura_no_akekure_piano.tmd) — scan_verified
 
+## 《臺灣教育》〈農人讚唱〉
+
+### 《臺灣教育》第350號・昭和六年九月版（國臺圖 0705_6）（1 / 1 首） {#nojin_sansho_1931}
+
+- [x] **01 農人讚唱**（`F` / `2/4`）— [單曲頁](nojin_sansho_1931/01_nojin_sansho/index.md) · [主譜 TMD](nojin_sansho_1931/01_nojin_sansho/nojin_sansho.tmd) · [伴奏 TMD](nojin_sansho_1931/01_nojin_sansho/nojin_sansho_piano.tmd) — scan_verified
+
 ## 《新訂尋常小學唱歌 伴奏附》
 
 ### 第一學年用（廣島大學圖書館 ID 4085，昭和7年／1932）（27 / 27 首） {#shintei_jinjo_shoka_grade_1_4085}
@@ -2425,6 +2433,12 @@
 - [x] **23 傳書鳩**（`G` / `4/4`）— [單曲頁](kogakko_shoka/koto_2/23_denshobato/index.md) · [主譜 TMD](kogakko_shoka/koto_2/23_denshobato/denshobato.tmd) · [伴奏 TMD](kogakko_shoka/koto_2/23_denshobato/denshobato_piano.tmd) — scan_verified
 - [x] **24 高嶺**（`G` / `4/4`）— [單曲頁](kogakko_shoka/koto_2/24_takane/index.md) · [主譜 TMD](kogakko_shoka/koto_2/24_takane/takane.tmd) · [伴奏 TMD](kogakko_shoka/koto_2/24_takane/takane_piano.tmd) — scan_verified
 - [x] **25 臺灣の歌**（`E,` / `4/4`）— [單曲頁](kogakko_shoka/koto_2/25_taiwan_no_uta/index.md) · [主譜 TMD](kogakko_shoka/koto_2/25_taiwan_no_uta/taiwan_no_uta.tmd) · [伴奏 TMD](kogakko_shoka/koto_2/25_taiwan_no_uta/taiwan_no_uta_piano.tmd) — scan_verified
+
+## 《專賣通信》〈酒專賣行進曲〉
+
+### 《專賣通信》第13卷第9號・昭和九年九月版（國臺圖 0705_94）（1 / 1 首） {#sake_senbai_koshinkyoku_1934}
+
+- [x] **01 酒專賣行進曲**（`C` / `2/4`）— [單曲頁](sake_senbai_koshinkyoku_1934/01_sake_senbai_koshinkyoku/index.md) · [主譜 TMD](sake_senbai_koshinkyoku_1934/01_sake_senbai_koshinkyoku/sake_senbai_koshinkyoku.tmd) · [伴奏 TMD](sake_senbai_koshinkyoku_1934/01_sake_senbai_koshinkyoku/sake_senbai_koshinkyoku_piano.tmd) — scan_verified
 
 ## 《教育所用 唱歌教材集》
 
@@ -2854,7 +2868,7 @@
 
 ## 《校歌》
 
-### 日治時期臺灣各校校歌（21 / 21 首） {#koka}
+### 日治時期臺灣各校校歌（22 / 22 首） {#koka}
 
 - [x] **01 太平公學校校歌**（`G` / `4/4`）— [單曲頁](koka/01_taihei_kogakko_koka/index.md) · [主譜 TMD](koka/01_taihei_kogakko_koka/taihei_kogakko_koka.tmd) · [伴奏 TMD](koka/01_taihei_kogakko_koka/taihei_kogakko_koka_piano.tmd) — scan_verified
 - [x] **01b 臺北市太平國民小學校歌（F 大調伴奏手抄譜）**（`F` / `4/4`）— [單曲頁](koka/01b_taiping_guoxiao_koka/index.md) · [主譜 TMD](koka/01b_taiping_guoxiao_koka/taiping_guoxiao_koka.tmd) · [伴奏 TMD](koka/01b_taiping_guoxiao_koka/taiping_guoxiao_koka_piano.tmd) — scan_verified
@@ -2877,3 +2891,4 @@
 - [x] **18 臺北第一高等女學校寮歌**（`E` / `4/4`）— [單曲頁](koka/18_taihoku_daiichi_koto_jogakko_ryoka/index.md) · [主譜 TMD](koka/18_taihoku_daiichi_koto_jogakko_ryoka/taihoku_daiichi_koto_jogakko_ryoka.tmd) · [伴奏 TMD](koka/18_taihoku_daiichi_koto_jogakko_ryoka/taihoku_daiichi_koto_jogakko_ryoka_piano.tmd) — scan_verified
 - [x] **19 長榮中學校校歌**（`E,` / `4/4`）— [單曲頁](koka/19_choei_chugakko_koka/index.md) · [主譜 TMD](koka/19_choei_chugakko_koka/choei_chugakko_koka.tmd) · [伴奏 TMD](koka/19_choei_chugakko_koka/choei_chugakko_koka_piano.tmd) — scan_verified
 - [x] **20 龍山公學校校歌**（`C` / `4/4`）— [單曲頁](koka/20_ryuzan_kogakko_koka/index.md) · [主譜 TMD](koka/20_ryuzan_kogakko_koka/ryuzan_kogakko_koka.tmd) · [伴奏 TMD](koka/20_ryuzan_kogakko_koka/ryuzan_kogakko_koka_piano.tmd) — scan_verified
+- [x] **21 臺北州蕃童教育所校歌（蕃童教育所の歌）**（`F` / `4/4`）— [單曲頁](koka/21_taipei_bando_kyoikusho_koka/index.md) · [主譜 TMD](koka/21_taipei_bando_kyoikusho_koka/taipei_bando_kyoikusho_koka.tmd) · [伴奏 TMD](koka/21_taipei_bando_kyoikusho_koka/taipei_bando_kyoikusho_koka_piano.tmd) — scan_verified

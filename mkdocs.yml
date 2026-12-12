@@ -2090,6 +2090,9 @@ nav:
           - "2-4-05 埴生の宿": shintei_jido_shoka/koto_girls_2020.006.0849/2_4_05_hanyu_no_yado/index.md
           - "2-4-06 高嶺": shintei_jido_shoka/koto_girls_2020.006.0849/2_4_06_takane/index.md
           - "2-4-07 浦のあけくれ": shintei_jido_shoka/koto_girls_2020.006.0849/2_4_07_ura_no_akekure/index.md
+  - 農人讚唱（《臺灣教育》第 350 號／1931）:
+      - 總覽: nojin_sansho_1931/index.md
+      - "01 農人讚唱": nojin_sansho_1931/01_nojin_sansho/index.md
   - 新訂尋常小學唱歌 伴奏附（文部省／昭和七至八年／1932–1933）:
       - 第一學年用:
           - 總覽: shintei_jinjo_shoka/grade_1_4085/index.md
@@ -2461,6 +2464,9 @@ nav:
           - "23 傳書鳩": kogakko_shoka/koto_2/23_denshobato/index.md
           - "24 高嶺": kogakko_shoka/koto_2/24_takane/index.md
           - "25 臺灣の歌": kogakko_shoka/koto_2/25_taiwan_no_uta/index.md
+  - 酒專賣行進曲（《專賣通信》昭和九年／1934）:
+      - 總覽: sake_senbai_koshinkyoku_1934/index.md
+      - "01 酒專賣行進曲": sake_senbai_koshinkyoku_1934/01_sake_senbai_koshinkyoku/index.md
   - 教育所用唱歌教材集（昭和十年／1935）:
       - 選曲特色與專題考證: kyoyusho_shoka_1935/analysis.md
       - 教材統計專題: kyoyusho_shoka_1935/statistics.md
@@ -2922,6 +2928,7 @@ nav:
       - "18 臺北第一高等女學校寮歌": koka/18_taihoku_daiichi_koto_jogakko_ryoka/index.md
       - "19 長榮中學校校歌": koka/19_choei_chugakko_koka/index.md
       - "20 龍山公學校校歌": koka/20_ryuzan_kogakko_koka/index.md
+      - "21 臺北州蕃童教育所校歌（蕃童教育所の歌）": koka/21_taipei_bando_kyoikusho_koka/index.md
   - 典藏檔案與文獻:
       - 《公學校唱歌》與《教育所用唱歌教材集》曲目對照: archives/kogakko_vs_kyoyusho/index.md
       - 《小學校唱歌教授書》:

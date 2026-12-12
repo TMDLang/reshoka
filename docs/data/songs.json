@@ -3726,6 +3726,12 @@
     "url": "koka/20_ryuzan_kogakko_koka/"
   },
   {
+    "title": "臺北州蕃童教育所校歌（蕃童教育所の歌）",
+    "collection": "《校歌》",
+    "volume": "日治時期臺灣各校校歌",
+    "url": "koka/21_taipei_bando_kyoikusho_koka/"
+  },
+  {
     "title": "日本帝國",
     "collection": "《高等小學唱歌》",
     "volume": "全一冊（廣島大學圖書館 ID 4109，昭和5年／1930）",
@@ -5710,6 +5716,18 @@
     "collection": "《滿韓鐵道唱歌》",
     "volume": "明治三十九年初版／十二月六版（金港堂，韓國國立中央圖書館 CNTS-00048003906）",
     "url": "mankan_tetsudo_shoka/2_mankan_tetsudo_shoka_full/"
+  },
+  {
+    "title": "農人讚唱",
+    "collection": "《臺灣教育》〈農人讚唱〉",
+    "volume": "《臺灣教育》第350號・昭和六年九月版（國臺圖 0705_6）",
+    "url": "nojin_sansho_1931/01_nojin_sansho/"
+  },
+  {
+    "title": "酒專賣行進曲",
+    "collection": "《專賣通信》〈酒專賣行進曲〉",
+    "volume": "《專賣通信》第13卷第9號・昭和九年九月版（國臺圖 0705_94）",
+    "url": "sake_senbai_koshinkyoku_1934/01_sake_senbai_koshinkyoku/"
   },
   {
     "title": "サヨンの鐘",

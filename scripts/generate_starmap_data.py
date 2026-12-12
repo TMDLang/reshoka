@@ -506,6 +506,22 @@ GALAXY_CONFIG: dict[str, dict] = {
         "cx": 2340,
         "cy": 1540,
     },
+    "nojin_sansho_1931": {
+        "short": "農人讚唱",
+        "year": 1931,
+        "year_label": "1931",
+        "region": "taiwan",
+        "cx": 2560,
+        "cy": 1090,
+    },
+    "sake_senbai_koshinkyoku_1934": {
+        "short": "酒專賣行進曲",
+        "year": 1934,
+        "year_label": "1934",
+        "region": "taiwan",
+        "cx": 2740,
+        "cy": 1090,
+    },
     "kogakko_shoka": {
         "short": "公學校唱歌",
         "year": 1934,

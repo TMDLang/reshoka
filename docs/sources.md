@@ -95,6 +95,7 @@ description: Re:shōka 收錄的日治時期臺灣、日本與朝鮮唱歌教材
 | 《新定兒童唱歌》 | [尋常科第六學年用](shintei_jido_shoka/grade_6_2020.006.0847.0006/index.md) | 臺灣教育會公認（1930） | 臺史博 `2020.006.0847.0006` | 45 首 | [書訊與掃描頁](shintei_jido_shoka/grade_6_2020.006.0847.0006/0_book_info/index.md) |
 | 《新定兒童唱歌》 | [高等科男子一二年用](shintei_jido_shoka/koto_boys_2020.006.0848/index.md) | 臺灣教育會公認（1930） | 臺史博 `2020.006.0848` | 62 首 | [書訊與掃描頁](shintei_jido_shoka/koto_boys_2020.006.0848/0_book_info/index.md) |
 | 《新定兒童唱歌》 | [高等科女子一二年用](shintei_jido_shoka/koto_girls_2020.006.0849/index.md) | 臺灣教育會公認（1930） | 臺史博 `2020.006.0849` | 62 首 | [書訊與掃描頁](shintei_jido_shoka/koto_girls_2020.006.0849/0_book_info/index.md) |
+| 《臺灣教育》〈農人讚唱〉 | [第 350 號（昭和六年版）](nojin_sansho_1931/index.md) | 片手俊次郎作歌、一條慎三郎作曲、臺灣教育會發行（1931），頁 108 | 國臺圖 `0705_6` | 1 首 | [原刊掃描](nojin_sansho_1931/01_nojin_sansho/P108.jpg) |
 | 《新訂尋常小學唱歌 伴奏附》 | [第一學年用](shintei_jinjo_shoka/grade_1_4085/index.md) | 文部省編・大日本圖書發行（1932） | 廣島大學圖書館 `4085` | 27 首 | [書訊與掃描頁](shintei_jinjo_shoka/grade_1_4085/0_book_info/index.md) |
 | 《新訂尋常小學唱歌 伴奏附》 | [第二學年用](shintei_jinjo_shoka/grade_2_4086/index.md) | 文部省編・大日本圖書發行（1932） | 廣島大學圖書館 `4086` | 27 首 | [書訊與掃描頁](shintei_jinjo_shoka/grade_2_4086/0_book_info/index.md) |
 | 《新訂尋常小學唱歌 伴奏附》 | [第三學年用](shintei_jinjo_shoka/grade_3_4087/index.md) | 文部省編・大日本圖書發行（1932） | 廣島大學圖書館 `4087` | 27 首 | [書訊與掃描頁](shintei_jinjo_shoka/grade_3_4087/0_book_info/index.md) |
@@ -109,6 +110,7 @@ description: Re:shōka 收錄的日治時期臺灣、日本與朝鮮唱歌教材
 | 《公學校唱歌》 | [第六學年用](kogakko_shoka/grade_6/index.md) | 臺灣總督府編（1940） | 國臺圖 `523.37 4322-4` | 20 首 | [書訊與掃描頁](kogakko_shoka/grade_6/0_book_info/index.md) |
 | 《公學校高等科唱歌》 | [第一學年用](kogakko_shoka/koto_1/index.md) | 臺灣總督府編（1936） | 國臺圖 `0729 74` | 25 首 | [書訊與掃描頁](kogakko_shoka/koto_1/0_book_info/index.md) |
 | 《公學校高等科唱歌》 | [第二學年用](kogakko_shoka/koto_2/index.md) | 臺灣總督府編（1936） | 國臺圖 `0729 74` | 25 首 | [書訊與掃描頁](kogakko_shoka/koto_2/0_book_info/index.md) |
+| 《專賣通信》〈酒專賣行進曲〉 | [第 13 卷第 9 號（昭和九年版）](sake_senbai_koshinkyoku_1934/index.md) | 平島一夢作詩、一條慎三郎作曲、臺灣總督府專賣局發行（1934） | 國臺圖 `0705_94` | 1 首 | [原刊掃描](sake_senbai_koshinkyoku_1934/01_sake_senbai_koshinkyoku/P001.jpg) |
 | 《教育所用 唱歌教材集》 | [全一冊（昭和十年版・蕃地教育所用）](kyoyusho_shoka_1935/index.md) | 臺灣總督府警務局編（1935） | 國臺圖 `0725 148` | 206 首 | [書訊與掃描頁](kyoyusho_shoka_1935/0_book_info/index.md) |
 | 《台灣蕃族の歌》 | [第一集・ツウオ族（昭和十年版）](taiwan_banzoku_no_uta_1935/index.md) | 竹中重雄著・大阪不倒樂社發行（1935） | 國臺圖 `0786-13` | 12 首 | [書訊與序言釋讀](taiwan_banzoku_no_uta_1935/0_book_info/index.md) |
 | 《臺灣鐵道》〈歌謠調臺灣行腳〉 | [全三回（昭和十三年 3–5 月號）](kayocho_taiwan_angya/index.md) | 西川榮一編、臺灣鐵道會發行（1938） | 國臺圖 `0705-12` | 10 首（附簡譜）＋4 首無譜 | [期刊考錄與掃描頁](kayocho_taiwan_angya/journal_notes.md) |
