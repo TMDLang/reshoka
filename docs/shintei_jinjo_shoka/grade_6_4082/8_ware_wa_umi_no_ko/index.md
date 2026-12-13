@@ -4,7 +4,7 @@ song_title: "我は海の子"
 song_id: "shintei_jinjo_shoka_grade_6_4082_8_ware_wa_umi_no_ko"
 collection: "shintei_jinjo_shoka"
 volume: "grade_6_4082"
-description: "〈我は海の子〉收錄於日治時期臺灣《新訂尋常小學唱歌 伴奏附》（第六學年用（廣島大學圖書館 ID 4082，昭和8年／1933））（詞：文部省《新訂尋常小學唱歌》、曲：文部省《新訂尋常小學唱歌》），調號拍號：E, 4/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：我（われ）は海（うみ）の子（こ）、白浪（しらなみ）の さわぐいそべの松原（まつばら）に、…"
+description: "〈我は海の子〉收錄於日治時期臺灣《新訂尋常小學唱歌 伴奏附》（第六學年用（廣島大學圖書館 ID 4082，昭和8年／1933））（詞：文部省《新訂尋常小學唱歌》、曲：文部省《新訂尋常小學唱歌》），調號拍號：E, 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：我（われ）は海（うみ）の子（こ）、白浪（しらなみ）の さわぐいそべの松原（まつばら）に、…"
 keywords: "我は海の子, 新訂尋常小學唱歌 伴奏附, 第六學年用, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 文部省《新訂尋常小學唱歌》"
 schema_type: "MusicComposition"
 is_part_of: "《新訂尋常小學唱歌 伴奏附》 第六學年用（廣島大學圖書館 ID 4082，昭和8年／1933）"
@@ -23,6 +23,9 @@ audio:
   - id: "ware_wa_umi_no_ko"
     label: "鋼琴伴奏版"
     file: "ware_wa_umi_no_ko.mp3"
+  - id: "ware_wa_umi_no_ko_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "ware_wa_umi_no_ko_neutrino.mp3"
 tmd_source:
   - "ware_wa_umi_no_ko.tmd"
   - "ware_wa_umi_no_ko_piano.tmd"
@@ -33,6 +36,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="ware_wa_umi_no_ko.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="ware_wa_umi_no_ko_neutrino.mp3"></audio>
 
 - 詞：文部省《新訂尋常小學唱歌》
 - 曲：文部省《新訂尋常小學唱歌》

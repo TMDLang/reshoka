@@ -4,7 +4,7 @@ song_title: "私のうち"
 song_id: "shintei_jinjo_shoka_grade_3_4087_26_watashi_no_uchi"
 collection: "shintei_jinjo_shoka"
 volume: "grade_3_4087"
-description: "〈私のうち〉收錄於日治時期臺灣《新訂尋常小學唱歌 伴奏附》（第三學年用（廣島大學圖書館 ID 4087，昭和7年／1932））（詞：文部省《新訂尋常小學唱歌》、曲：文部省《新訂尋常小學唱歌》），調號拍號：F 3/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：もえる木（き）のめに、春風（はるかぜ）吹（ふ）けば、 うちのまはりの梅（うめ）・桃（もも）・櫻（さくら）、…"
+description: "〈私のうち〉收錄於日治時期臺灣《新訂尋常小學唱歌 伴奏附》（第三學年用（廣島大學圖書館 ID 4087，昭和7年／1932））（詞：文部省《新訂尋常小學唱歌》、曲：文部省《新訂尋常小學唱歌》），調號拍號：F 3/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：もえる木（き）のめに、春風（はるかぜ）吹（ふ）けば、 うちのまはりの梅（うめ）・桃（もも）・櫻（さくら）、…"
 keywords: "私のうち, 新訂尋常小學唱歌 伴奏附, 第三學年用, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 文部省《新訂尋常小學唱歌》"
 schema_type: "MusicComposition"
 is_part_of: "《新訂尋常小學唱歌 伴奏附》 第三學年用（廣島大學圖書館 ID 4087，昭和7年／1932）"
@@ -22,6 +22,9 @@ audio:
   - id: "watashi_no_uchi"
     label: "鋼琴伴奏版"
     file: "watashi_no_uchi.mp3"
+  - id: "watashi_no_uchi_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "watashi_no_uchi_neutrino.mp3"
 tmd_source:
   - "watashi_no_uchi.tmd"
   - "watashi_no_uchi_piano.tmd"
@@ -32,6 +35,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="watashi_no_uchi.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="watashi_no_uchi_neutrino.mp3"></audio>
 
 - 詞：文部省《新訂尋常小學唱歌》
 - 曲：文部省《新訂尋常小學唱歌》

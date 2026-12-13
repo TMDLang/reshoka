@@ -319,6 +319,12 @@ COLLECTION_EXTRA_NAV_ITEMS: dict[str, list[NavItem]] = {
             "taiwan_no_uta/nyusen_1929/index.md",
         ),
     ],
+    "seinen_shokashu_1939": [
+        (
+            "昭和13年〈時局青年歌謠 入選歌詞〉（1938）",
+            "seinen_shokashu_1939/jikyoku_seinen_kayo_1938/index.md",
+        ),
+    ],
     "kayocho_taiwan_angya": [
         ("期刊考錄與四首無譜歌詞", "kayocho_taiwan_angya/journal_notes.md"),
     ],

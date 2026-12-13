@@ -4,7 +4,7 @@ song_title: "納涼"
 song_id: "shintei_jinjo_shoka_grade_5_4081_13_noryo"
 collection: "shintei_jinjo_shoka"
 volume: "grade_5_4081"
-description: "〈納涼〉收錄於日治時期臺灣《新訂尋常小學唱歌 伴奏附》（第五學年用（廣島大學圖書館 ID 4081，昭和8年／1933））（詞：文部省《新訂尋常小學唱歌》、曲：文部省《新訂尋常小學唱歌》），調號拍號：A 4/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：一日（ひとひ）の汗（あせ）を湯浴（ゆあみ）に流（なが）し、 夕顔棚（ゆふがほだな）の下陰（したかげ）占（し）めて、…"
+description: "〈納涼〉收錄於日治時期臺灣《新訂尋常小學唱歌 伴奏附》（第五學年用（廣島大學圖書館 ID 4081，昭和8年／1933））（詞：文部省《新訂尋常小學唱歌》、曲：文部省《新訂尋常小學唱歌》），調號拍號：A 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：一日（ひとひ）の汗（あせ）を湯浴（ゆあみ）に流（なが）し、 夕顔棚（ゆふがほだな）の下陰（したかげ）占（し）めて、…"
 keywords: "納涼, 新訂尋常小學唱歌 伴奏附, 第五學年用, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 文部省《新訂尋常小學唱歌》"
 schema_type: "MusicComposition"
 is_part_of: "《新訂尋常小學唱歌 伴奏附》 第五學年用（廣島大學圖書館 ID 4081，昭和8年／1933）"
@@ -23,6 +23,9 @@ audio:
   - id: "noryo"
     label: "鋼琴伴奏版"
     file: "noryo.mp3"
+  - id: "noryo_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "noryo_neutrino.mp3"
 tmd_source:
   - "noryo.tmd"
   - "noryo_piano.tmd"
@@ -33,6 +36,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="noryo.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="noryo_neutrino.mp3"></audio>
 
 - 詞：文部省《新訂尋常小學唱歌》
 - 曲：文部省《新訂尋常小學唱歌》

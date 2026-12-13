@@ -4,7 +4,7 @@ song_title: "木の芽"
 song_id: "shintei_jinjo_shoka_grade_3_4087_4_ki_no_me"
 collection: "shintei_jinjo_shoka"
 volume: "grade_3_4087"
-description: "〈木の芽〉收錄於日治時期臺灣《新訂尋常小學唱歌 伴奏附》（第三學年用（廣島大學圖書館 ID 4087，昭和7年／1932））（詞：文部省《新訂尋常小學唱歌》、曲：文部省《新訂尋常小學唱歌》），調號拍號：G 2/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：一、昨夜（ゆふべ）の雨（あめ）で生（う）まれたか、 今朝（けさ）の光（ひかり）で育（そだ）つたか、…"
+description: "〈木の芽〉收錄於日治時期臺灣《新訂尋常小學唱歌 伴奏附》（第三學年用（廣島大學圖書館 ID 4087，昭和7年／1932））（詞：文部省《新訂尋常小學唱歌》、曲：文部省《新訂尋常小學唱歌》），調號拍號：G 2/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：一、昨夜（ゆふべ）の雨（あめ）で生（う）まれたか、 今朝（けさ）の光（ひかり）で育（そだ）つたか、…"
 keywords: "木の芽, 新訂尋常小學唱歌 伴奏附, 第三學年用, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 文部省《新訂尋常小學唱歌》"
 schema_type: "MusicComposition"
 is_part_of: "《新訂尋常小學唱歌 伴奏附》 第三學年用（廣島大學圖書館 ID 4087，昭和7年／1932）"
@@ -22,6 +22,9 @@ audio:
   - id: "ki_no_me"
     label: "鋼琴伴奏版"
     file: "ki_no_me.mp3"
+  - id: "ki_no_me_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "ki_no_me_neutrino.mp3"
 tmd_source:
   - "ki_no_me.tmd"
   - "ki_no_me_piano.tmd"
@@ -32,6 +35,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="ki_no_me.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="ki_no_me_neutrino.mp3"></audio>
 
 - 詞：文部省《新訂尋常小學唱歌》
 - 曲：文部省《新訂尋常小學唱歌》

@@ -77,7 +77,7 @@ image: "0_book_info/colophon.jpg"
 | (39) | [**國民歌**](39_kokuminka/index.md) | — | `?=C` `<4/4>` `!=104` | P039.jpg |
 | (40) | [**日本國民歌**](40_nihon_kokuminka/index.md) | 詞：中山末一 / 曲：山田耕筰 | `?=D` `<4/4>` `!=108` | P040.jpg |
 | (41) | [**櫻花**](41_oka/index.md) | — | `?=B,` `<2/4>` `!=108` | P041.jpg |
-| (42) | [**臺灣防衛の歌**](42_taiwan_boei_no_uta/index.md) | — | `?=G` `<2/4>` `!=108` | P042.jpg |
+| (42) | [**臺灣防衛の歌**](42_taiwan_boei_no_uta/index.md) | 作詞：中山脩 / 作曲：一條愼三郎 | `?=G` `<2/4>` `!=108` | P042.jpg |
 | (43) | [**守れ臺灣**](43_mamore_taiwan/index.md) | 詞：小島富太郎 / 曲：古關裕而 | `?=F` `<4/4>` `!=112` | P043.jpg |
 | (44) | [**日の丸行進曲**](44_hinomaru_koshinkyoku/index.md) | 詞：有本憲治 / 曲：細川武夫 | `?=C` `<2/4>` `!=114` | P044.jpg |
 | (45) | [**我が日本**](45_waga_nihon/index.md) | — | `?=B,` `<4/4>` `!=144` | P045.jpg |
@@ -121,8 +121,8 @@ image: "0_book_info/colophon.jpg"
 | (78) | [**野の幸**](78_no_no_sachi/index.md) | 詞：葛原しげる / 曲：小松耕輔 | `?=C` `<4/4>` `!=108` | P078.jpg |
 | (79) | [**夏の海**](79_natsu_no_umi/index.md) | 曲：Felix Mendelssohn（同〈雲雀の歌〉旋律） | `?=A` `<4/4>` `!=116` | P079.jpg |
 | (80) | [**鍛冶屋さんの唄**](80_kajiyasan_no_uta/index.md) | — | `?=F` `<4/4>` `!=112` | P080.jpg |
-| (81) | [**彌生の空に**](81_yayoi_no_sora_ni/index.md) | — | `?=E` `<6/8>` `!=96` | P081.jpg |
-| (82) | [**萬綠の島**](82_banryoku_no_shima/index.md) | — | `?=F` `<4/4>` `!=108` | P082.jpg |
+| (81) | [**彌生の空に**](81_yayoi_no_sora_ni/index.md) | 作詞：山口扶美 | `?=E` `<6/8>` `!=96` | P081.jpg |
+| (82) | [**萬綠の島**](82_banryoku_no_shima/index.md) | 作詞：渡部三星 | `?=F` `<4/4>` `!=108` | P082.jpg |
 | (83) | [**森の小鳥**](83_mori_no_kotori/index.md) | — | `?=G` `<2/4>` `!=92` | P083.jpg |
 | (84) | [**樂しき農夫**](84_tanoshiki_nofu/index.md) | 曲：Robert Schumann（Op. 68 No. 10，原書未載） | `?=F` `<4/4>` `!=112` | P084.jpg |
 | (85) | [**埴生の宿**](85_hanyu_no_yado/index.md) | 詞：里見義 / 曲：Henry Rowley Bishop（原書標作「ビシヨツプ」） | `?=E,` `<4/4>` `!=104` | P085.jpg |

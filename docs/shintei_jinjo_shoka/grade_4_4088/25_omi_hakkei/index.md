@@ -4,7 +4,7 @@ song_title: "近江八景"
 song_id: "shintei_jinjo_shoka_grade_4_4088_25_omi_hakkei"
 collection: "shintei_jinjo_shoka"
 volume: "grade_4_4088"
-description: "〈近江八景〉收錄於日治時期臺灣《新訂尋常小學唱歌 伴奏附》（第四學年用（廣島大學圖書館 ID 4088，昭和8年／1933））（詞：文部省《新訂尋常小學唱歌》、曲：文部省《新訂尋常小學唱歌》），調號拍號：D 4/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：琵琶（びは）の形（かたち）に似（に）たりとて 其（そ）の名（な）をおへる湖（みづうみ）の、…"
+description: "〈近江八景〉收錄於日治時期臺灣《新訂尋常小學唱歌 伴奏附》（第四學年用（廣島大學圖書館 ID 4088，昭和8年／1933））（詞：文部省《新訂尋常小學唱歌》、曲：文部省《新訂尋常小學唱歌》），調號拍號：D 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：琵琶（びは）の形（かたち）に似（に）たりとて 其（そ）の名（な）をおへる湖（みづうみ）の、…"
 keywords: "近江八景, 新訂尋常小學唱歌 伴奏附, 第四學年用, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 文部省《新訂尋常小學唱歌》"
 schema_type: "MusicComposition"
 is_part_of: "《新訂尋常小學唱歌 伴奏附》 第四學年用（廣島大學圖書館 ID 4088，昭和8年／1933）"
@@ -23,6 +23,9 @@ audio:
   - id: "omi_hakkei"
     label: "鋼琴伴奏版"
     file: "omi_hakkei.mp3"
+  - id: "omi_hakkei_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "omi_hakkei_neutrino.mp3"
 tmd_source:
   - "omi_hakkei.tmd"
   - "omi_hakkei_piano.tmd"
@@ -33,6 +36,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="omi_hakkei.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="omi_hakkei_neutrino.mp3"></audio>
 
 - 詞：文部省《新訂尋常小學唱歌》
 - 曲：文部省《新訂尋常小學唱歌》

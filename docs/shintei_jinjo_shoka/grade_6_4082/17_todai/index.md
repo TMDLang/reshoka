@@ -4,7 +4,7 @@ song_title: "燈臺"
 song_id: "shintei_jinjo_shoka_grade_6_4082_17_todai"
 collection: "shintei_jinjo_shoka"
 volume: "grade_6_4082"
-description: "〈燈臺〉收錄於日治時期臺灣《新訂尋常小學唱歌 伴奏附》（第六學年用（廣島大學圖書館 ID 4082，昭和8年／1933））（詞：文部省《新訂尋常小學唱歌》、曲：文部省《新訂尋常小學唱歌》），調號拍號：E, 4/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：空（そら）には月（つき）なく、星（ほし）さへ見（み）えぬ 雨（あめ）の夜（よ）、雪（ゆき）の夜（よ）、嵐（あらし）の夜半…"
+description: "〈燈臺〉收錄於日治時期臺灣《新訂尋常小學唱歌 伴奏附》（第六學年用（廣島大學圖書館 ID 4082，昭和8年／1933））（詞：文部省《新訂尋常小學唱歌》、曲：文部省《新訂尋常小學唱歌》），調號拍號：E, 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：空（そら）には月（つき）なく、星（ほし）さへ見（み）えぬ 雨（あめ）の夜（よ）、雪（ゆき）の夜（よ）、嵐（あらし）の夜半…"
 keywords: "燈臺, 新訂尋常小學唱歌 伴奏附, 第六學年用, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 文部省《新訂尋常小學唱歌》"
 schema_type: "MusicComposition"
 is_part_of: "《新訂尋常小學唱歌 伴奏附》 第六學年用（廣島大學圖書館 ID 4082，昭和8年／1933）"
@@ -22,6 +22,9 @@ audio:
   - id: "todai"
     label: "鋼琴伴奏版"
     file: "todai.mp3"
+  - id: "todai_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "todai_neutrino.mp3"
 tmd_source:
   - "todai.tmd"
   - "todai_piano.tmd"
@@ -32,6 +35,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="todai.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="todai_neutrino.mp3"></audio>
 
 - 詞：文部省《新訂尋常小學唱歌》
 - 曲：文部省《新訂尋常小學唱歌》

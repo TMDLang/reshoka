@@ -4,7 +4,7 @@ song_title: "鳴門"
 song_id: "shintei_jinjo_shoka_grade_6_4082_22_naruto"
 collection: "shintei_jinjo_shoka"
 volume: "grade_6_4082"
-description: "〈鳴門〉收錄於日治時期臺灣《新訂尋常小學唱歌 伴奏附》（第六學年用（廣島大學圖書館 ID 4082，昭和8年／1933））（詞：文部省《新訂尋常小學唱歌》、曲：文部省《新訂尋常小學唱歌》），調號拍號：C 2/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：二二、鳴門 一、阿波（あは）と淡路（あはぢ）のはざまの海（うみ）は、…"
+description: "〈鳴門〉收錄於日治時期臺灣《新訂尋常小學唱歌 伴奏附》（第六學年用（廣島大學圖書館 ID 4082，昭和8年／1933））（詞：文部省《新訂尋常小學唱歌》、曲：文部省《新訂尋常小學唱歌》），調號拍號：C 2/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：二二、鳴門 一、阿波（あは）と淡路（あはぢ）のはざまの海（うみ）は、…"
 keywords: "鳴門, 新訂尋常小學唱歌 伴奏附, 第六學年用, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 文部省《新訂尋常小學唱歌》"
 schema_type: "MusicComposition"
 is_part_of: "《新訂尋常小學唱歌 伴奏附》 第六學年用（廣島大學圖書館 ID 4082，昭和8年／1933）"
@@ -22,6 +22,9 @@ audio:
   - id: "naruto"
     label: "鋼琴伴奏版"
     file: "naruto.mp3"
+  - id: "naruto_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "naruto_neutrino.mp3"
 tmd_source:
   - "naruto.tmd"
   - "naruto_piano.tmd"
@@ -32,6 +35,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="naruto.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="naruto_neutrino.mp3"></audio>
 
 - 詞：文部省《新訂尋常小學唱歌》
 - 曲：文部省《新訂尋常小學唱歌》

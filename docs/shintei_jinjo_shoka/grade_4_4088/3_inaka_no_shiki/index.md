@@ -4,7 +4,7 @@ song_title: "ゐなかの四季"
 song_id: "shintei_jinjo_shoka_grade_4_4088_3_inaka_no_shiki"
 collection: "shintei_jinjo_shoka"
 volume: "grade_4_4088"
-description: "〈ゐなかの四季〉收錄於日治時期臺灣《新訂尋常小學唱歌 伴奏附》（第四學年用（廣島大學圖書館 ID 4088，昭和8年／1933））（詞：文部省《新訂尋常小學唱歌》、曲：文部省《新訂尋常小學唱歌》），調號拍號：F 4/8。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：道（みち）をはさんで畑（はた）一面（いちめん）に、 麥（むぎ）は穗（ほ）が出（で）る、菜（な）は花盛（はなざかり）。…"
+description: "〈ゐなかの四季〉收錄於日治時期臺灣《新訂尋常小學唱歌 伴奏附》（第四學年用（廣島大學圖書館 ID 4088，昭和8年／1933））（詞：文部省《新訂尋常小學唱歌》、曲：文部省《新訂尋常小學唱歌》），調號拍號：F 4/8。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：道（みち）をはさんで畑（はた）一面（いちめん）に、 麥（むぎ）は穗（ほ）が出（で）る、菜（な）は花盛（はなざかり）。…"
 keywords: "ゐなかの四季, 新訂尋常小學唱歌 伴奏附, 第四學年用, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 文部省《新訂尋常小學唱歌》"
 schema_type: "MusicComposition"
 is_part_of: "《新訂尋常小學唱歌 伴奏附》 第四學年用（廣島大學圖書館 ID 4088，昭和8年／1933）"
@@ -23,6 +23,9 @@ audio:
   - id: "inaka_no_shiki"
     label: "鋼琴伴奏版"
     file: "inaka_no_shiki.mp3"
+  - id: "inaka_no_shiki_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "inaka_no_shiki_neutrino.mp3"
 tmd_source:
   - "inaka_no_shiki.tmd"
   - "inaka_no_shiki_piano.tmd"
@@ -33,6 +36,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="inaka_no_shiki.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="inaka_no_shiki_neutrino.mp3"></audio>
 
 - 詞：文部省《新訂尋常小學唱歌》
 - 曲：文部省《新訂尋常小學唱歌》

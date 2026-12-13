@@ -4,7 +4,7 @@ song_title: "水師營の會見"
 song_id: "shintei_jinjo_shoka_grade_5_4081_22_suishiei_no_kaiken"
 collection: "shintei_jinjo_shoka"
 volume: "grade_5_4081"
-description: "〈水師營の會見〉收錄於日治時期臺灣《新訂尋常小學唱歌 伴奏附》（第五學年用（廣島大學圖書館 ID 4081，昭和8年／1933））（詞：文部省《新訂尋常小學唱歌》、曲：文部省《新訂尋常小學唱歌》），調號拍號：B, 4/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：旅順（りよじゆん）開城（かいじやう）約（やく）成（な）りて、 敵（てき）の將軍（しやうぐん）ステツセル、…"
+description: "〈水師營の會見〉收錄於日治時期臺灣《新訂尋常小學唱歌 伴奏附》（第五學年用（廣島大學圖書館 ID 4081，昭和8年／1933））（詞：文部省《新訂尋常小學唱歌》、曲：文部省《新訂尋常小學唱歌》），調號拍號：B, 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：旅順（りよじゆん）開城（かいじやう）約（やく）成（な）りて、 敵（てき）の將軍（しやうぐん）ステツセル、…"
 keywords: "水師營の會見, 新訂尋常小學唱歌 伴奏附, 第五學年用, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 文部省《新訂尋常小學唱歌》"
 schema_type: "MusicComposition"
 is_part_of: "《新訂尋常小學唱歌 伴奏附》 第五學年用（廣島大學圖書館 ID 4081，昭和8年／1933）"
@@ -23,6 +23,9 @@ audio:
   - id: "suishiei_no_kaiken"
     label: "鋼琴伴奏版"
     file: "suishiei_no_kaiken.mp3"
+  - id: "suishiei_no_kaiken_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "suishiei_no_kaiken_neutrino.mp3"
 tmd_source:
   - "suishiei_no_kaiken.tmd"
   - "suishiei_no_kaiken_piano.tmd"
@@ -33,6 +36,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="suishiei_no_kaiken.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="suishiei_no_kaiken_neutrino.mp3"></audio>
 
 - 詞：文部省《新訂尋常小學唱歌》
 - 曲：文部省《新訂尋常小學唱歌》

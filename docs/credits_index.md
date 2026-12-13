@@ -4,7 +4,7 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 ---
 # 詞曲作者索引
 
-> 本頁由 `scripts/generate_credits_index.py` 產生；目前掃描 2446 首歌曲、整理 2917 筆作者標註，並自動合併同作者異體字／敬稱（如 `氏`、`君`、括號註記）與跨冊重複收錄曲目。
+> 本頁由 `scripts/generate_credits_index.py` 產生；目前掃描 2447 首歌曲、整理 2923 筆作者標註，並自動合併同作者異體字／敬稱（如 `氏`、`君`、括號註記）與跨冊重複收錄曲目。
 
 ## 作詞者
 
@@ -74,6 +74,10 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 
 - **日本國民歌**（2 冊收錄）：[《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/5_11_nihon_kokuminka/index.md) ／ [《臺中州下青年團用 青年唱歌集》](seinen_shokashu_1939/40_nihon_kokuminka/index.md)
 
+### 中山脩（1 首）
+
+- [臺灣防衛の歌](seinen_shokashu_1939/42_taiwan_boei_no_uta/index.md)
+
 ### 中島朝雄（1 首）
 
 - [臺灣女子青年團歌](kyoyusho_shoka_1935/7_04_taiwan_joshi_seinendanka/index.md)
@@ -115,6 +119,10 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 - [地理歷史 山形唱歌 第一編 村山地方（全一七三節）](yamagata_shoka/1_murayama/index.md)
 - [地理歷史 山形唱歌 第三編 庄内地方（全四一節）](yamagata_shoka/3_shonai/index.md)
 - [地理歷史 山形唱歌（第二編 置賜地方・全八〇節）](yamagata_shoka/2_okitama/index.md)
+
+### 井芹善藏（1 首）
+
+- [臺北州立宜蘭農林學校校歌（第二版）](koka/22_giran_norin_koka/index.md)
 
 ### 今中楓溪（1 首）
 
@@ -491,6 +499,10 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 - [娘ごろ](kyoyusho_shoka_1935/7_10_musumegoro/index.md)
 - **臺灣行進歌**（3 冊收錄）：[《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/6_14_taiwan_koshinka/index.md) ／ [《新定兒童唱歌》尋常科第三學年用（2020.006.0847.0003）](shintei_jido_shoka/grade_3_2020.006.0847.0003/2_07_taiwan_koshinka/index.md) ／ [《臺灣の歌》（昭和4年／1929，國臺圖 0786 8）](taiwan_no_uta/6_taiwan_koshinka/index.md)
 - [臺灣青年歌](taiwan_seinen_ka_1930/01_taiwan_seinen_ka/index.md)
+
+### 山口扶美（1 首）
+
+- [彌生の空に](seinen_shokashu_1939/81_yayoi_no_sora_ni/index.md)
 
 ### 山口次郎（1 首，跨冊 2 筆）
 
@@ -1163,6 +1175,10 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 ### 清水儀六（1 首）
 
 - [臺北第一高等女學校校歌](koka/17_taihoku_daiichi_koto_jogakko_koka/index.md)
+
+### 渡部三星（1 首）
+
+- [萬綠の島](seinen_shokashu_1939/82_banryoku_no_shima/index.md)
 
 ### 澄宮崇仁親王（6 首）
 
@@ -1969,7 +1985,7 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 
 - [夏の夜半](hyojun_shoka_gakushucho/grade_5/03_natsu_no_yowa/index.md)
 
-### 一條愼三郎（舊姓宮島）（36 首，跨冊 61 筆）
+### 一條愼三郎（舊姓宮島）（38 首，跨冊 63 筆）
 
 - **かめ／龜**（2 冊收錄）：[《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）](kogakko_shokashu_1915/1_02_kame/index.md) ／ [《新編小公學校唱歌教材集》第一、二學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_1_2/06_kame/index.md)
 - [こだま](kogakko_shokashu_1915/3_03_kodama/index.md)
@@ -1993,11 +2009,13 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 - [宜蘭小學校校歌](koka/12_giran_shogakko_koka/index.md)
 - **猫と蛙／ネコトカヘル**（2 冊收錄）：[《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）](kogakko_shokashu_1915/1_05_neko_to_kaeru/index.md) ／ [《新編小公學校唱歌教材集》第一、二學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_1_2/11_neko_to_kaeru/index.md)
 - **皇太子殿下奉迎の歌**（2 冊收錄）：[楊金土手抄《唱歌帖》第 3 冊・I（2020.006.0843）](shokacho/vol_03/p044_kotaishi_denka_hogei_no_uta/index.md) ／ [《臺灣教育》〈皇太子殿下臺灣行啓奉迎歌〉](togu_gyokei_1923/01_kotaishi_denka_hogei_no_uta/index.md)
+- [臺北州立宜蘭農林學校校歌（第二版）](koka/22_giran_norin_koka/index.md)
 - [臺北州蕃童教育所校歌（蕃童教育所の歌）](koka/21_taipei_bando_kyoikusho_koka/index.md)
 - [臺北市民歌](taipei_shiminka/01_taipei_shiminka/index.md)
 - [臺北第一師範學校校歌](koka/06_taihoku_daiichi_shihan_koka/index.md)
 - **臺灣の風景**（2 冊收錄）：[《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）](kogakko_shokashu_1915/6_07_taiwan_no_fukei/index.md) ／ [《新編小公學校唱歌教材集》第五、六學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_5_6/34_taiwan_no_fukei/index.md)
 - [臺灣警察歌](taiwan_keisatsuka/01_taiwan_keisatsuka/index.md)
+- [臺灣防衛の歌](seinen_shokashu_1939/42_taiwan_boei_no_uta/index.md)
 - [臺灣青年歌](taiwan_seinen_ka_1930/01_taiwan_seinen_ka/index.md)
 - [菊の花](kogakko_shokashu_1915/4_05_kiku_no_hana/index.md)
 - [蕃界勤務の歌](taiwan_keisatsuka/02_bankai_kinmu_no_uta/index.md)

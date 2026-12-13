@@ -4,7 +4,7 @@ song_title: "茶摘"
 song_id: "shintei_jinjo_shoka_grade_3_4087_5_chatsumi"
 collection: "shintei_jinjo_shoka"
 volume: "grade_3_4087"
-description: "〈茶摘〉收錄於日治時期臺灣《新訂尋常小學唱歌 伴奏附》（第三學年用（廣島大學圖書館 ID 4087，昭和7年／1932））（詞：文部省《新訂尋常小學唱歌》、曲：文部省《新訂尋常小學唱歌》），調號拍號：G 4/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：一、夏（なつ）も近（ちか）づく八十八夜（はちじふはちや）、 野（の）にも山（やま）にも若葉（わかば）が茂（しげ）る。…"
+description: "〈茶摘〉收錄於日治時期臺灣《新訂尋常小學唱歌 伴奏附》（第三學年用（廣島大學圖書館 ID 4087，昭和7年／1932））（詞：文部省《新訂尋常小學唱歌》、曲：文部省《新訂尋常小學唱歌》），調號拍號：G 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：一、夏（なつ）も近（ちか）づく八十八夜（はちじふはちや）、 野（の）にも山（やま）にも若葉（わかば）が茂（しげ）る。…"
 keywords: "茶摘, 新訂尋常小學唱歌 伴奏附, 第三學年用, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 文部省《新訂尋常小學唱歌》"
 schema_type: "MusicComposition"
 is_part_of: "《新訂尋常小學唱歌 伴奏附》 第三學年用（廣島大學圖書館 ID 4087，昭和7年／1932）"
@@ -22,6 +22,9 @@ audio:
   - id: "chatsumi"
     label: "鋼琴伴奏版"
     file: "chatsumi.mp3"
+  - id: "chatsumi_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "chatsumi_neutrino.mp3"
 tmd_source:
   - "chatsumi.tmd"
   - "chatsumi_piano.tmd"
@@ -32,6 +35,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="chatsumi.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="chatsumi_neutrino.mp3"></audio>
 
 - 詞：文部省《新訂尋常小學唱歌》
 - 曲：文部省《新訂尋常小學唱歌》
