@@ -1,6 +1,6 @@
 # 人工校對進度紀錄（Proofreading Checklist）
 
-本頁追蹤全站 **96 冊、2,446 首**歷史曲目之校對進度（目前已校對 **2,350 / 2,446** 首，完成率 **96.1%**；由 `scripts/generate_proofreading.py` 同步 `.tmd` `evidence:scan_verified` 與既有人工紀錄產生）。
+本頁追蹤全站 **97 冊、2,453 首**歷史曲目之校對進度（目前已校對 **2,357 / 2,453** 首，完成率 **96.1%**；由 `scripts/generate_proofreading.py` 同步 `.tmd` `evidence:scan_verified` 與既有人工紀錄產生）。
 
 ## 校對檢核要點
 
@@ -30,6 +30,7 @@
 | 《共益商社唱歌教科書》 | [巻四（教師用）](#kyoeki_shoka_kan_4_854865) | 19 | 19 | 100% |
 | 《滿韓鐵道唱歌》 | [明治三十九年（全一冊）](#mankan_tetsudo_shoka) | 2 | 2 | 100% |
 | 《地理歷史 山形唱歌》 | [明治四十一年（全三編）](#yamagata_shoka) | 3 | 3 | 100% |
+| 《雅樂唱歌 第一編 鴨緑江》 | [oryokko_1910](#oryokko_1910) | 6 | 6 | 100% |
 | 《臺灣周遊唱歌》 | [明治四十三年／大正元年（全一冊）](#taiwan_shuyu_shoka) | 2 | 2 | 100% |
 | 《教科統合 中學唱歌》 | [第壹卷（第一學年用）](#kyoka_togo_chugaku_shoka_kan_1_855554) | 14 | 14 | 100% |
 | 《教科統合 中學唱歌》 | [第貳卷（第二學年用）](#kyoka_togo_chugaku_shoka_kan_2_855555) | 15 | 15 | 100% |
@@ -111,8 +112,8 @@
 | 《初等科音樂》（臺灣總督府編） | [v1](#shotoka_ongaku_v1) | 22 | 27 | 81% |
 | 《うたのほん》（唱歌課本） | [下卷（初等科第二學年）](#utanohon_ge_2006.006.0878) | 20 | 20 | 100% |
 | 皇民奉公會《新建設》選定歌 | [shinkensetsu_1943_1944](#shinkensetsu_1943_1944) | 3 | 3 | 100% |
-| 《校歌》 | [koka](#koka) | 23 | 23 | 100% |
-| **合計** | **全 96 冊** | **2,350** | **2,446** | **96.1%** |
+| 《校歌》 | [koka](#koka) | 24 | 24 | 100% |
+| **合計** | **全 97 冊** | **2,357** | **2,453** | **96.1%** |
 
 ---
 
@@ -447,8 +448,19 @@
 ### 第一～三編・明治四十一年初版（山形市遠藤書店，日本國立國會圖書館 NDL pid/855761）（3 / 3 首） {#yamagata_shoka}
 
 - [x] **1 地理歷史 山形唱歌 第一編 村山地方（全一七三節）**（`G` / `2/4`）— [單曲頁](yamagata_shoka/1_murayama/index.md) · [主譜 TMD](yamagata_shoka/1_murayama/murayama.tmd) · [伴奏 TMD](yamagata_shoka/1_murayama/murayama_piano.tmd) — scan_verified
-- [x] **2 地理歷史 山形唱歌（第二編 置賜地方・全八〇節）**（`G` / `2/4`）— [單曲頁](yamagata_shoka/2_okitama/index.md) · [主譜 TMD](yamagata_shoka/2_okitama/okitama.tmd) · [伴奏 TMD](yamagata_shoka/2_okitama/okitama_piano.tmd) — scan_verified
+- [x] **2 地理歷史 山形唱歌 第二編 置賜地方（全八〇節）**（`G` / `2/4`）— [單曲頁](yamagata_shoka/2_okitama/index.md) · [主譜 TMD](yamagata_shoka/2_okitama/okitama.tmd) · [伴奏 TMD](yamagata_shoka/2_okitama/okitama_piano.tmd) — scan_verified
 - [x] **3 地理歷史 山形唱歌 第三編 庄内地方（全四一節）**（`G` / `2/4`）— [單曲頁](yamagata_shoka/3_shonai/index.md) · [主譜 TMD](yamagata_shoka/3_shonai/shonai.tmd) · [伴奏 TMD](yamagata_shoka/3_shonai/shonai_piano.tmd) — scan_verified
+
+## 《雅樂唱歌 第一編 鴨緑江》
+
+### 第一編・明治四十三年初版（長野縣和田福太郎發行，日本國立國會圖書館 NDL pid/855069）（6 / 6 首） {#oryokko_1910}
+
+- [x] **01 鴨緑江・序**（`C` / `2/4`）— [單曲頁](oryokko_1910/01_jo/index.md) · [主譜 TMD](oryokko_1910/01_jo/jo.tmd) · [伴奏 TMD](oryokko_1910/01_jo/jo_piano.tmd) — scan_verified
+- [x] **02 鴨緑江・一段**（`C` / `2/4`）— [單曲頁](oryokko_1910/02_ichidan/index.md) · [主譜 TMD](oryokko_1910/02_ichidan/ichidan.tmd) · [伴奏 TMD](oryokko_1910/02_ichidan/ichidan_piano.tmd) — scan_verified
+- [x] **03 鴨緑江・二段（朗詠）**（`C` / `4/4`）— [單曲頁](oryokko_1910/03_nidan/index.md) · [主譜 TMD](oryokko_1910/03_nidan/nidan.tmd) · [伴奏 TMD](oryokko_1910/03_nidan/nidan_piano.tmd) — scan_verified
+- [x] **04 鴨緑江・三段**（`B,` / `2/4`）— [單曲頁](oryokko_1910/04_sandan/index.md) · [主譜 TMD](oryokko_1910/04_sandan/sandan.tmd) · [伴奏 TMD](oryokko_1910/04_sandan/sandan_piano.tmd) — scan_verified
+- [x] **05 鴨緑江・四段**（`C` / `2/4`）— [單曲頁](oryokko_1910/05_yondan/index.md) · [主譜 TMD](oryokko_1910/05_yondan/yondan.tmd) · [伴奏 TMD](oryokko_1910/05_yondan/yondan_piano.tmd) — scan_verified
+- [x] **06 鴨緑江・五段**（`C` / `2/4`）— [單曲頁](oryokko_1910/06_godan/index.md) · [主譜 TMD](oryokko_1910/06_godan/godan.tmd) · [伴奏 TMD](oryokko_1910/06_godan/godan_piano.tmd) — scan_verified
 
 ## 《臺灣周遊唱歌》
 
@@ -2910,7 +2922,7 @@
 
 ## 《校歌》
 
-### 日治時期臺灣各校校歌（23 / 23 首） {#koka}
+### 日治時期臺灣各校校歌（24 / 24 首） {#koka}
 
 - [x] **01 太平公學校校歌**（`G` / `4/4`）— [單曲頁](koka/01_taihei_kogakko_koka/index.md) · [主譜 TMD](koka/01_taihei_kogakko_koka/taihei_kogakko_koka.tmd) · [伴奏 TMD](koka/01_taihei_kogakko_koka/taihei_kogakko_koka_piano.tmd) — scan_verified
 - [x] **01b 臺北市太平國民小學校歌（F 大調伴奏手抄譜）**（`F` / `4/4`）— [單曲頁](koka/01b_taiping_guoxiao_koka/index.md) · [主譜 TMD](koka/01b_taiping_guoxiao_koka/taiping_guoxiao_koka.tmd) · [伴奏 TMD](koka/01b_taiping_guoxiao_koka/taiping_guoxiao_koka_piano.tmd) — scan_verified
@@ -2935,3 +2947,4 @@
 - [x] **20 龍山公學校校歌**（`C` / `4/4`）— [單曲頁](koka/20_ryuzan_kogakko_koka/index.md) · [主譜 TMD](koka/20_ryuzan_kogakko_koka/ryuzan_kogakko_koka.tmd) · [伴奏 TMD](koka/20_ryuzan_kogakko_koka/ryuzan_kogakko_koka_piano.tmd) — scan_verified
 - [x] **21 臺北州蕃童教育所校歌（蕃童教育所の歌）**（`F` / `4/4`）— [單曲頁](koka/21_taipei_bando_kyoikusho_koka/index.md) · [主譜 TMD](koka/21_taipei_bando_kyoikusho_koka/taipei_bando_kyoikusho_koka.tmd) · [伴奏 TMD](koka/21_taipei_bando_kyoikusho_koka/taipei_bando_kyoikusho_koka_piano.tmd) — scan_verified
 - [x] **22 臺北州立宜蘭農林學校校歌（第二版）**（`F` / `4/4`）— [單曲頁](koka/22_giran_norin_koka/index.md) · [主譜 TMD](koka/22_giran_norin_koka/giran_norin_koka.tmd) — scan_verified
+- [x] **23 臺北州立臺北第二中學校歌**（`D` / `2/4`）— [單曲頁](koka/23_taihoku_daini_chugakko_koka/index.md) · [主譜 TMD](koka/23_taihoku_daini_chugakko_koka/taihoku_daini_chugakko_koka.tmd) · [伴奏 TMD](koka/23_taihoku_daini_chugakko_koka/taihoku_daini_chugakko_koka_piano.tmd) — scan_verified

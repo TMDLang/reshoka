@@ -48,6 +48,7 @@ description: Re:shōka 收錄的日治時期臺灣、日本與朝鮮唱歌教材
 | 《小學唱歌》 | [卷五](izawa_shogaku_shoka/kan_5_3152/index.md) | 伊澤修二編、大日本圖書發行（1893） | 廣島大學圖書館 `3152` | 24 首 | [書訊與原書掃描頁](izawa_shogaku_shoka/kan_5_3152/0_book_info/index.md) |
 | 《小學唱歌》 | [卷六](izawa_shogaku_shoka/kan_6_3153/index.md) | 伊澤修二編、大日本圖書發行（1893） | 廣島大學圖書館 `3153` | 24 首 | [書訊與原書掃描頁](izawa_shogaku_shoka/kan_6_3153/0_book_info/index.md) |
 | 《共益商社唱歌教科書》 | [卷一（生徒用）](kyoeki_shoka/kan_1_854862/index.md) | 共益商社樂器店編（1902） | NDL `854862` | 20 首 | [書訊與原書掃描頁](kyoeki_shoka/kan_1_854862/0_book_info/index.md) |
+| 《臺灣總督府國語學校校友會雜誌》〈弔殉難六氏の歌〉 | [第 5 號（明治三十三年六月）](cho_junnan_rokushi_1900/index.md) | 加部巖夫作歌、高橋二三四作曲、臺灣總督府國語學校發行（1900） | 國臺圖 `0705_2` | 2 首（短篇・長編） | [原刊按語與掃描頁](cho_junnan_rokushi_1900/0_book_info/index.md) |
 | 《共益商社唱歌教科書》 | [卷二（教師用）](kyoeki_shoka/kan_2_854863/index.md) | 共益商社樂器店編（1902） | NDL `854863` | 18 首 | [書訊與原書掃描頁](kyoeki_shoka/kan_2_854863/0_book_info/index.md) |
 | 《共益商社唱歌教科書》 | [卷三（教師用）](kyoeki_shoka/kan_3_854864/index.md) | 共益商社樂器店編（1902） | NDL `854864` | 19 首 | [書訊與原書掃描頁](kyoeki_shoka/kan_3_854864/0_book_info/index.md) |
 | 《共益商社唱歌教科書》 | [卷四（教師用）](kyoeki_shoka/kan_4_854865/index.md) | 共益商社樂器店編（1902） | NDL `854865` | 19 首 | [書訊與原書掃描頁](kyoeki_shoka/kan_4_854865/0_book_info/index.md) |
@@ -86,6 +87,7 @@ description: Re:shōka 收錄的日治時期臺灣、日本與朝鮮唱歌教材
 | 《臺灣教育》〈大行天皇奉悼歌〉 | [第 296 號（昭和二年版）](taiko_tenno_hotoka_1927/index.md) | 芳賀矢一作歌、東京音樂學校作曲、臺灣教育會發行（1927） | 國臺圖 `0705_6` | 1 首 | [原刊掃描](taiko_tenno_hotoka_1927/01_taiko_tenno_hotoka/P001.jpg) |
 | 《臺灣の歌》 | [全一冊（御大典記念事業・昭和四年版）](taiwan_no_uta/index.md) | 臺灣教育會編（1929） | 國臺圖 `0786 8` | 12 首 | [書訊與各曲試聽](taiwan_no_uta/index.md) |
 | 《臺灣教育》〈臺灣の歌 審査員の作曲發表〉 | [第 337 號（昭和五年版）](taiwan_no_uta_1930/index.md) | 赤尾寅吉、一條愼三郎作曲（1930） | 國臺圖 `0705-6` | 3 首 | [書訊與各曲試聽](taiwan_no_uta_1930/index.md) |
+| 《臺灣教育》童謠〈朝顏〉・〈葉つぱの踊り〉 | [第 331 號（昭和五年二月）](taiwan_kyoiku_doyo_1930/index.md) | 謝旺（宜蘭公學校）、熊秋銘（中壢公學校）作詞，投稿讀者作曲（1930） | 國臺圖 `0705_6` | 2 首 | [原刊〈讀者の聲〉與掃描頁](taiwan_kyoiku_doyo_1930/0_book_info/index.md) |
 | 《社會教育》〈新作臺灣青年歌〉 | [第 7 號（昭和五年版）](taiwan_seinen_ka_1930/index.md) | 臺灣教育會募集・一條愼三郎作曲（1930） | 國臺圖 `0705_93` | 1 首 | [書訊與各曲試聽](taiwan_seinen_ka_1930/index.md) |
 | 《臺灣警察歌》 | [單曲（昭和四年版）](taiwan_keisatsuka/index.md) | 澤村專太郎作歌・一條愼三郎作曲、臺灣警察協會（1929） | 國臺圖 `0705_28` | 1 首 | [曲目頁面](taiwan_keisatsuka/index.md) |
 | 《高等小學唱歌》 | [全一冊（昭和五年版）](koto_shogaku_shoka/koto_4109/index.md) | 文部省編（1930） | 廣島大學圖書館 `4109` | 29 首 | [書訊與掃描頁](koto_shogaku_shoka/koto_4109/0_book_info/index.md) |

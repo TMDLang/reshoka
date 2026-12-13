@@ -4,7 +4,7 @@ song_title: "鴨緑江・五段"
 song_id: "oryokko_1910_oryokko_1910_06_godan"
 collection: "oryokko_1910"
 volume: "oryokko_1910"
-description: "〈鴨緑江・五段〉收錄於日治時期臺灣《雅樂唱歌 第一編 鴨緑江》（第一編・明治四十三年初版（長野縣和田福太郎發行，日本國立國會圖書館 NDL pid/855069））（作詞：宮島春松），調號拍號：C 2/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。"
+description: "〈鴨緑江・五段〉收錄於日治時期臺灣《雅樂唱歌 第一編 鴨緑江》（第一編・明治四十三年初版（長野縣和田福太郎發行，日本國立國會圖書館 NDL pid/855069））（作詞：宮島春松），調號拍號：C 2/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。"
 keywords: "鴨緑江・五段, 雅樂唱歌 第一編 鴨緑江, oryokko_1910, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 宮島春松"
 schema_type: "MusicComposition"
 is_part_of: "《雅樂唱歌 第一編 鴨緑江》 第一編・明治四十三年初版（長野縣和田福太郎發行，日本國立國會圖書館 NDL pid/855069）"
@@ -22,6 +22,9 @@ audio:
   - id: "godan"
     label: "鋼琴伴奏版"
     file: "godan.mp3"
+  - id: "godan_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "godan_neutrino.mp3"
 tmd_source:
   - "godan.tmd"
   - "godan_piano.tmd"
@@ -32,6 +35,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="godan.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="godan_neutrino.mp3"></audio>
 
 - 作詞：宮島春松
 - 譯譜：宮島美鈴（一條慎三郎）

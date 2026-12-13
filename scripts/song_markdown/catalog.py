@@ -15,6 +15,7 @@ COLLECTIONS_ORDER: list[tuple[str, str]] = [
     ("shogaku_shokashu", "小學唱歌集（文部省音樂取調掛／明治十四年至十七年／1881–1884）"),
     ("chuto_shokashu", "中等唱歌集（東京音樂學校編／明治二十二年／1889）"),
     ("izawa_shogaku_shoka", "小學唱歌（伊澤修二編／明治二十五年至二十六年／1892–1893）"),
+    ("cho_junnan_rokushi_1900", "弔殉難六氏の歌（《國語學校校友會雜誌》明治三十三年／1900）"),
     ("kyoeki_shoka", "共益商社唱歌教科書（明治三十五年／1902）"),
     ("mankan_tetsudo_shoka", "滿韓鐵道唱歌（大和田建樹作・天谷秀曲／明治三十九年／1906）"),
     ("yamagata_shoka", "地理歷史 山形唱歌（五十嵐晴峰作・宮島美鈴曲／明治四十一年／1908）"),
@@ -36,6 +37,7 @@ COLLECTIONS_ORDER: list[tuple[str, str]] = [
     ("taiko_tenno_hotoka_1927", "大行天皇奉悼歌（《臺灣教育》第 296 號／1927）"),
     ("taiwan_keisatsuka", "臺灣警察歌（《臺灣警察協會雜誌》昭和四年／1929）"),
     ("taiwan_no_uta", "臺灣の歌（昭和四年／1929）"),
+    ("taiwan_kyoiku_doyo_1930", "《臺灣教育》童謠〈朝顏〉・〈葉つぱの踊り〉（昭和五年／1930）"),
     ("taiwan_no_uta_1930", "臺灣の歌 審査員の作曲發表（《臺灣教育》昭和五年／1930）"),
     ("taiwan_seinen_ka_1930", "新作臺灣青年歌（《社會教育》昭和五年／1930）"),
     ("koto_shogaku_shoka", "高等小學唱歌（文部省／昭和五年／1930）"),
@@ -62,6 +64,7 @@ COLLECTION_TITLES: dict[str, str] = {
     "shogaku_shokashu": "《小學唱歌集》（文部省音樂取調掛）",
     "chuto_shokashu": "《中等唱歌集》（東京音樂學校編）",
     "izawa_shogaku_shoka": "《小學唱歌》（伊澤修二編）",
+    "cho_junnan_rokushi_1900": "《臺灣總督府國語學校校友會雜誌》〈弔殉難六氏の歌〉",
     "jinjo_shogaku_shoka": "《尋常小學唱歌》",
     "kogakko_shokashu_1915": "《公學校唱歌集》",
     "futsu_gakko_shokasho": "《普通學校唱歌書》",
@@ -72,6 +75,7 @@ COLLECTION_TITLES: dict[str, str] = {
     "oryokko_1910": "《雅樂唱歌 第一編 鴨緑江》",
     "kyoka_togo_chugaku_shoka": "《教科統合 中學唱歌》",
     "taiwan_no_uta": "《臺灣の歌》",
+    "taiwan_kyoiku_doyo_1930": "《臺灣教育》童謠〈朝顏〉・〈葉つぱの踊り〉",
     "taiwan_no_uta_1930": "《臺灣教育》〈臺灣の歌 審査員の作曲發表〉",
     "taiwan_seinen_ka_1930": "《社會教育》〈新作臺灣青年歌〉",
     "taiwan_keisatsuka": "《臺灣警察協會雜誌》〈臺灣警察歌〉",
@@ -128,8 +132,10 @@ VOLUME_TITLES: dict[str, str] = {
     "mankan_tetsudo_shoka": "明治三十九年初版／十二月六版（金港堂，韓國國立中央圖書館 CNTS-00048003906）",
     "yamagata_shoka": "第一～三編・明治四十一年初版（山形市遠藤書店，日本國立國會圖書館 NDL pid/855761）",
     "oryokko_1910": "第一編・明治四十三年初版（長野縣和田福太郎發行，日本國立國會圖書館 NDL pid/855069）",
+    "cho_junnan_rokushi_1900": "《臺灣總督府國語學校校友會雜誌》第5號・明治三十三年六月（國臺圖 0705_2）",
     "taiwan_no_uta": "臺灣教育會御大典記念事業・昭和四年版（國臺圖 0786 8）",
     "taiwan_no_uta_1930": "《臺灣教育》第337號・昭和五年版（國臺圖 0705-6）",
+    "taiwan_kyoiku_doyo_1930": "《臺灣教育》第331號・昭和五年二月（國臺圖 0705_6）",
     "taiwan_seinen_ka_1930": "《社會教育》第7號・昭和五年版（國臺圖 0705_93）",
     "taiwan_keisatsuka": "《臺灣警察協會雜誌》第139號・昭和四年版（國臺圖 0705_28）",
     "taipei_shiminka": "臺北市役所《臺北市政二十年史》・昭和十五年版（國臺圖 0747_123）",
@@ -1214,6 +1220,15 @@ VOLUME_BLOCKQUOTES: dict[tuple[str, str], str] = {
     ("kogakko_shoka", "koto_1"): KOGAKKO_SHOKA_KOTO_1_NOTE,
     ("kogakko_shoka", "koto_2"): KOGAKKO_SHOKA_KOTO_2_NOTE,
     ("utanohon", "ge_2006.006.0878"): UTANOHON_GE_NOTE,
+    ("taiwan_kyoiku_doyo_1930", "taiwan_kyoiku_doyo_1930"): (
+        "國立臺灣圖書館典藏**《臺灣教育》第 331 號**（索書號 **`0705_6`**，昭和 5 年／1930 年 2 月 1 日財團法人臺灣教育會發行，發行者加藤春城，「讀者の聲」欄〈雜誌「臺灣教育」と歌曲〉，頁 60–62）。"
+        "投稿讀者取自《臺灣日日新報》刊登之臺灣公學校兒童童謠作品——宜蘭公學校第五學年**謝旺**〈朝顏〉（G 大調 2/4 拍）與新竹中壢公學校第一學年**熊秋銘**〈葉つぱの踊り〉（F 大調 2/4 拍），略作潤飾並譜成五線譜與數字簡譜並列刊出，為日治時期臺灣本土兒童童謠創作與教育現場配曲之珍貴見證。"
+    ),
+    ("cho_junnan_rokushi_1900", "cho_junnan_rokushi_1900"): (
+        "國立臺灣圖書館典藏**《臺灣總督府國語學校校友會雜誌》第 5 號**（索書號 **`0705_2`**，明治 33 年／1900 年 6 月 10 日臺北發行，發行者稻田盛太，「文藝」欄頁 44–47）。"
+        "本期刊載加部巖夫作歌、**高橋二三四**作曲之**〈弔殉難六氏の歌（短篇）〉**（頁 45，變ロ調／G 小調 4/4 拍，2 節）與**〈弔殉難六氏の歌（長編）〉**（頁 46–47，ト調／G 大調 4/4 拍，4 節）兩首完整數字簡譜。"
+        "此二曲刊行於芝山巖事件後四年，較大正 4 年（1915）《公學校唱歌集》中宮島慎三郎（一條慎三郎）作曲之〈六氏先生〉早出十五年，亦為本資料庫目前收錄年代最早之臺灣在地刊印唱歌樂譜。"
+    ),
     ("oryokko_1910", "oryokko_1910"): (
         "日本國立國會圖書館典藏**《雅樂唱歌 第一編 鴨緑江》**（索書號 **`特67-239`**，[NDL PID 855069](https://dl.ndl.go.jp/pid/855069)，明治 43 年／1910 年 1 月 20 日印刷、2 月 1 日發行，長野縣小縣郡城下村 和田福太郎發行、上田町 香山印刷所印行）。"
         "封面親題「**故 宮島春松 作／宮島美鈴 譯譜**」——宮島春松（1848–1904，雅樂協會創辦人）為**一條慎三郎（原姓宮島慎三郎／別名宮島美鈴）**之兄長，本冊係慎三郎赴臺任教前一年將亡兄雅樂武舞／唱歌遺作譯成五線譜與數字簡譜並列刊行之珍貴史料。"
@@ -1453,11 +1468,13 @@ FLAT_TABLE_FIRST_COL: dict[str, str] = {
     "mankan_tetsudo_shoka": "編號",
     "yamagata_shoka": "編次",
     "oryokko_1910": "段次",
+    "cho_junnan_rokushi_1900": "篇別",
     "shokacho": "原書頁碼",
     "hyojun_shoka_gakushucho": "課次",
     "taihoku_koko_kashu_1940": "曲次",
     "tomin_kayo": "輯次",
     "taiwan_no_uta_1930": "曲次",
+    "taiwan_kyoiku_doyo_1930": "曲次",
     "taiwan_seinen_ka_1930": "曲次",
     "taiwan_keisatsuka": "曲次",
     "taipei_shiminka": "曲次",
@@ -1587,6 +1604,9 @@ FLAT_NUMBER_FORMATTERS: dict[str, Callable[[str, list[str]], str]] = {
         )
         if parts[0].isdigit()
         else parts[0]
+    ),
+    "cho_junnan_rokushi_1900": lambda _, parts: (
+        "短篇" if parts[0] == "01" else ("長編" if parts[0] == "02" else parts[0])
     ),
     "shokacho": lambda folder_name, parts: (
         parts[1].upper()

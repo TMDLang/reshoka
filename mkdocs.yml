@@ -131,7 +131,7 @@ nav:
           - 030 花瓶の花／一日の終: same_melody_songs/030_11_04_kabin_no_hana.md
           - 031 大和魂／殖民の歌: same_melody_songs/031_1_2_05_yamato_damashii.md
           - 032 櫻田門外／進軍: same_melody_songs/032_1_3_05_sakuradamon_gai.md
-          - 033 地理歷史 山形唱歌 第一編 村山地方／地理歷史 山形唱歌／地理歷史 山形唱歌 第三編 庄内地方: same_melody_songs/033_1_murayama.md
+          - 033 地理歷史 山形唱歌 第一編 村山地方／地理歷史 山形唱歌 第二編 置賜地方／地理歷史 山形唱歌 第三編 庄内地方: same_melody_songs/033_1_murayama.md
       - 《小學校唱歌教授書》:
           - 原始分卷 PDF 典藏: archives/kogakko_shoka_kyoju/index.md
           - 《臺灣教育》第179號參考歌曲改作與正誤表（1917年5月）: archives/kogakko_shoka_kyoju/taiwan_kyoiku_1917_n179/index.md
@@ -368,6 +368,11 @@ nav:
           - "22 皇統": izawa_shogaku_shoka/kan_6_3153/22_koto/index.md
           - "23 哀悼": izawa_shogaku_shoka/kan_6_3153/23_aito/index.md
           - "24 愛たの花": izawa_shogaku_shoka/kan_6_3153/24_aita_no_hana/index.md
+  - 弔殉難六氏の歌（《國語學校校友會雜誌》明治三十三年／1900）:
+      - 總覽: cho_junnan_rokushi_1900/index.md
+      - 書訊與掃描頁: cho_junnan_rokushi_1900/0_book_info/index.md
+      - "01 弔殉難六氏の歌（短篇）": cho_junnan_rokushi_1900/01_tanpen/index.md
+      - "02 弔殉難六氏の歌（長編）": cho_junnan_rokushi_1900/02_chohen/index.md
   - 共益商社唱歌教科書（明治三十五年／1902）:
       - 專題統計: kyoeki_shoka/index.md
       - 巻一（生徒用）:
@@ -467,7 +472,7 @@ nav:
       - 總覽: yamagata_shoka/index.md
       - 書訊與掃描頁: yamagata_shoka/0_book_info/index.md
       - "1 地理歷史 山形唱歌 第一編 村山地方（全一七三節）": yamagata_shoka/1_murayama/index.md
-      - "2 地理歷史 山形唱歌（第二編 置賜地方・全八〇節）": yamagata_shoka/2_okitama/index.md
+      - "2 地理歷史 山形唱歌 第二編 置賜地方（全八〇節）": yamagata_shoka/2_okitama/index.md
       - "3 地理歷史 山形唱歌 第三編 庄内地方（全四一節）": yamagata_shoka/3_shonai/index.md
   - 雅樂唱歌 鴨緑江（故宮島春松作・宮島美鈴譯譜／明治四十三年／1910）:
       - 總覽: oryokko_1910/index.md
@@ -664,6 +669,7 @@ nav:
       - "01 明治天皇奉悼歌": meiji_tenno_hotoka_1914/01_meiji_tenno_hotoka/index.md
   - 公學校唱歌集（大正四年／1915）:
       - 專題統計: kogakko_shokashu_1915/analysis.md
+      - 《臺灣教育》第134號先行曲譜（1913年6月）: kogakko_shokashu_1915/taiwan_kyoiku_1913_n134/index.md
       - 《臺灣教育》第141號先行曲譜（1914年1月）: kogakko_shokashu_1915/taiwan_kyoiku_1914_n141/index.md
       - 《臺灣教育》第179號改作歌曲與正誤表（1917年5月）: archives/kogakko_shoka_kyoju/taiwan_kyoiku_1917_n179/index.md
       - 1904年公學校唱歌制度起點公文全紀錄:
@@ -1611,6 +1617,11 @@ nav:
       - "10 島の唄": taiwan_no_uta/10_shima_no_uta/index.md
       - "11 蓬萊小唄": taiwan_no_uta/11_horai_kouta/index.md
       - "12 蕃山の唄": taiwan_no_uta/12_banzan_no_uta/index.md
+  - 《臺灣教育》童謠〈朝顏〉・〈葉つぱの踊り〉（昭和五年／1930）:
+      - 總覽: taiwan_kyoiku_doyo_1930/index.md
+      - 書訊與掃描頁: taiwan_kyoiku_doyo_1930/0_book_info/index.md
+      - "01 朝顏": taiwan_kyoiku_doyo_1930/01_asagao/index.md
+      - "02 葉つぱの踊り": taiwan_kyoiku_doyo_1930/02_happa_no_odori/index.md
   - 臺灣の歌 審査員の作曲發表（《臺灣教育》昭和五年／1930）:
       - 總覽: taiwan_no_uta_1930/index.md
       - 書訊與掃描頁: taiwan_no_uta_1930/0_book_info/index.md

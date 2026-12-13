@@ -270,6 +270,18 @@
     "url": "banjin_no_ongaku/vol_03_paiwan_bunun_tayal/16_kosaku_shuen_no_uta/"
   },
   {
+    "title": "弔殉難六氏の歌（短篇）",
+    "collection": "《臺灣總督府國語學校校友會雜誌》〈弔殉難六氏の歌〉",
+    "volume": "《臺灣總督府國語學校校友會雜誌》第5號・明治三十三年六月（國臺圖 0705_2）",
+    "url": "cho_junnan_rokushi_1900/01_tanpen/"
+  },
+  {
+    "title": "弔殉難六氏の歌（長編）",
+    "collection": "《臺灣總督府國語學校校友會雜誌》〈弔殉難六氏の歌〉",
+    "volume": "《臺灣總督府國語學校校友會雜誌》第5號・明治三十三年六月（國臺圖 0705_2）",
+    "url": "cho_junnan_rokushi_1900/02_chohen/"
+  },
+  {
     "title": "旭の旗",
     "collection": "《中等唱歌集》（東京音樂學校編）",
     "volume": "全一冊（NDL PID 855558，明治22年／1889）",
@@ -13608,6 +13620,18 @@
     "url": "taiwan_keisatsuka/02_bankai_kinmu_no_uta/"
   },
   {
+    "title": "朝顏",
+    "collection": "《臺灣教育》童謠〈朝顏〉・〈葉つぱの踊り〉",
+    "volume": "《臺灣教育》第331號・昭和五年二月（國臺圖 0705_6）",
+    "url": "taiwan_kyoiku_doyo_1930/01_asagao/"
+  },
+  {
+    "title": "葉つぱの踊り",
+    "collection": "《臺灣教育》童謠〈朝顏〉・〈葉つぱの踊り〉",
+    "volume": "《臺灣教育》第331號・昭和五年二月（國臺圖 0705_6）",
+    "url": "taiwan_kyoiku_doyo_1930/02_happa_no_odori/"
+  },
+  {
     "title": "臺灣の歌",
     "collection": "《臺灣の歌》",
     "volume": "臺灣教育會御大典記念事業・昭和四年版（國臺圖 0786 8）",
@@ -13914,7 +13938,7 @@
     "url": "yamagata_shoka/1_murayama/"
   },
   {
-    "title": "地理歷史 山形唱歌（第二編 置賜地方・全八〇節）",
+    "title": "地理歷史 山形唱歌 第二編 置賜地方（全八〇節）",
     "collection": "《地理歷史 山形唱歌》",
     "volume": "第一～三編・明治四十一年初版（山形市遠藤書店，日本國立國會圖書館 NDL pid/855761）",
     "url": "yamagata_shoka/2_okitama/"

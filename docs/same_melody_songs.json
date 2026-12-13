@@ -1,5 +1,5 @@
 {
-  "total_corpus_songs": 2446,
+  "total_corpus_songs": 2453,
   "same_melody_different_lyrics_group_count": 33,
   "groups": [
     {
@@ -1592,7 +1592,7 @@
           "id": "yamagata_shoka/2_okitama",
           "lyrics": "あずまのやまはぎがとしてまつかはのみずよよとおきたまのやおくぎりしてじんえんしげしよねざはし",
           "titles": [
-            "地理歷史 山形唱歌"
+            "地理歷史 山形唱歌 第二編 置賜地方"
           ],
           "year": 9999,
           "occurrences": [
@@ -1600,7 +1600,7 @@
               "rel_dir": "yamagata_shoka/2_okitama",
               "md_file": "yamagata_shoka/2_okitama/index.md",
               "book_label": "《地理歷史 山形唱歌》",
-              "raw_title": "地理歷史 山形唱歌（第二編 置賜地方・全八〇節）",
+              "raw_title": "地理歷史 山形唱歌 第二編 置賜地方（全八〇節）",
               "year": 9999
             }
           ]

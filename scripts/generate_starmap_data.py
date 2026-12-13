@@ -312,6 +312,14 @@ GALAXY_CONFIG: dict[str, dict] = {
         "cx": 1020,
         "cy": 580,
     },
+    "cho_junnan_rokushi_1900": {
+        "short": "弔殉難六氏の歌（高橋二三四）",
+        "year": 1900,
+        "year_label": "1900",
+        "region": "taiwan",
+        "cx": 720,
+        "cy": 1350,
+    },
     "kyoka_togo_chugaku_shoka": {
         "short": "教科統合 中學唱歌（田村虎藏）",
         "year": 1910,
@@ -449,6 +457,14 @@ GALAXY_CONFIG: dict[str, dict] = {
         "region": "taiwan",
         "cx": 2200,
         "cy": 1110,
+    },
+    "taiwan_kyoiku_doyo_1930": {
+        "short": "臺灣教育童謠（朝顏・葉つぱの踊り）",
+        "year": 1930,
+        "year_label": "1930",
+        "region": "taiwan",
+        "cx": 2270,
+        "cy": 1790,
     },
     "taiwan_no_uta_1930": {
         "short": "臺灣の歌 審査員作曲",

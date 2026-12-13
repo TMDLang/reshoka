@@ -148,6 +148,10 @@ COLLECTION_EXTRA_NAV_ITEMS: dict[str, list[NavItem]] = {
     "kogakko_shokashu_1915": [
         ("專題統計", "kogakko_shokashu_1915/analysis.md"),
         (
+            "《臺灣教育》第134號先行曲譜（1913年6月）",
+            "kogakko_shokashu_1915/taiwan_kyoiku_1913_n134/index.md",
+        ),
+        (
             "《臺灣教育》第141號先行曲譜（1914年1月）",
             "kogakko_shokashu_1915/taiwan_kyoiku_1914_n141/index.md",
         ),
@@ -553,12 +557,14 @@ def update_site_indexes_and_mkdocs(docs_dir: Path, mkdocs_path: Path) -> None:
         nav_lines.extend(_format_extra_nav_items(extra_items, docs_dir, indent_level=6))
 
         if col_slug in (
+            "cho_junnan_rokushi_1900",
             "kogakko_shokashu_1915",
             "taiwan_shuyu_shoka",
             "mankan_tetsudo_shoka",
             "yamagata_shoka",
             "oryokko_1910",
             "taiwan_no_uta",
+            "taiwan_kyoiku_doyo_1930",
             "taiwan_no_uta_1930",
             "taiwan_seinen_ka_1930",
             "taiwan_keisatsuka",

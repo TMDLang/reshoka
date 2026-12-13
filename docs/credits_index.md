@@ -4,7 +4,7 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 ---
 # 詞曲作者索引
 
-> 本頁由 `scripts/generate_credits_index.py` 產生；目前掃描 2454 首歌曲、整理 2931 筆作者標註，並自動合併同作者異體字／敬稱（如 `氏`、`君`、括號註記）與跨冊重複收錄曲目。
+> 本頁由 `scripts/generate_credits_index.py` 產生；目前掃描 2458 首歌曲、整理 2939 筆作者標註，並自動合併同作者異體字／敬稱（如 `氏`、`君`、括號註記）與跨冊重複收錄曲目。
 
 ## 作詞者
 
@@ -118,7 +118,7 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 
 - [地理歷史 山形唱歌 第一編 村山地方（全一七三節）](yamagata_shoka/1_murayama/index.md)
 - [地理歷史 山形唱歌 第三編 庄内地方（全四一節）](yamagata_shoka/3_shonai/index.md)
-- [地理歷史 山形唱歌（第二編 置賜地方・全八〇節）](yamagata_shoka/2_okitama/index.md)
+- [地理歷史 山形唱歌 第二編 置賜地方（全八〇節）](yamagata_shoka/2_okitama/index.md)
 
 ### 井芹善藏（1 首）
 
@@ -216,6 +216,10 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 ### 加部嚴夫（1 首）
 
 - [芝山巖](shoka_kyozai_shu_1923/koto_1_2/12_shizangan/index.md)
+
+### 加部巖夫（1 首，跨冊 2 筆）
+
+- **弔殉難六氏の歌（短篇）**（2 冊收錄）：[弔殉難六氏の歌（短篇）](cho_junnan_rokushi_1900/01_tanpen/index.md) ／ [弔殉難六氏の歌（長編）](cho_junnan_rokushi_1900/02_chohen/index.md)
 
 ### 勝安芳（2 首，跨冊 3 筆）
 
@@ -1222,6 +1226,10 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 
 - [三十一里の旅（東海バスの歌）](kayocho_taiwan_angya/08_sanjuichiri_no_tabi/index.md)
 
+### 熊秋銘（1 首）
+
+- [葉つぱの踊り](taiwan_kyoiku_doyo_1930/02_happa_no_odori/index.md)
+
 ### 片岡藤太郎（1 首）
 
 - [私の使命](kyoyusho_shoka_1935/5_03_watashi_no_shimei/index.md)
@@ -1533,6 +1541,10 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 ### 西郷果（1 首）
 
 - [どんぶりこ](shintei_jido_shoka/grade_4_2020.006.0847.0004/4_20_donburiko/index.md)
+
+### 謝旺（1 首）
+
+- [朝顏](taiwan_kyoiku_doyo_1930/01_asagao/index.md)
 
 ### 豐原郡潭子靑年團歌（1 首）
 
@@ -2015,7 +2027,7 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 - [國語おぼえて](kyoyusho_shoka_1935/8_01_kokugo_oboete/index.md)
 - [地理歷史 山形唱歌 第一編 村山地方（全一七三節）](yamagata_shoka/1_murayama/index.md)
 - [地理歷史 山形唱歌 第三編 庄内地方（全四一節）](yamagata_shoka/3_shonai/index.md)
-- [地理歷史 山形唱歌（第二編 置賜地方・全八〇節）](yamagata_shoka/2_okitama/index.md)
+- [地理歷史 山形唱歌 第二編 置賜地方（全八〇節）](yamagata_shoka/2_okitama/index.md)
 - **夕立**（5 冊收錄）：[《公學校唱歌》第四學年用（昭和12年／1937）](kogakko_shoka/grade_4/7_yudachi/index.md) ／ [《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）](kogakko_shokashu_1915/4_04_yudachi/index.md) ／ [《新定兒童唱歌》尋常科第四學年用（2020.006.0847.0004）](shintei_jido_shoka/grade_4_2020.006.0847.0004/1_08_yudachi/index.md) ／ [《新編小公學校唱歌教材集》第三、四學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_3_4/28_yudachi_2/index.md) ／ [楊金土手抄《唱歌帖》第 1 冊（2020.006.0843）](shokacho/vol_01/p128_yudachi/index.md)
 - **始政紀念日／始政記念日**（5 冊收錄）：[《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）](kogakko_shokashu_1915/5_01_shisei_kinenbi/index.md) ／ [《新編小公學校唱歌教材集》第三、四學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_3_4/27_shisei_kinenbi/index.md) ／ [楊金土手抄《唱歌帖》第 3 冊・I（2020.006.0843）](shokacho/vol_03/p047_shisei_kinembi/index.md) ／ [《標準唱歌學習帖》第一學年 兒童用（昭和2年／1927，國臺圖 0729 47）](hyojun_shoka_gakushucho/grade_1/14_shisei_kinenbi/index.md) ／ [《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/0_09_shisei_kinenbi/index.md)
 - [宜蘭公學校校歌](koka/11_giran_kogakko_koka/index.md)
@@ -2950,6 +2962,11 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 
 - [父よあなたは強かつた](seinen_shokashu_1939/50_chichi_yo_anata_wa_tsuyokatta/index.md)
 
+### 未具名（2 首）
+
+- [朝顏](taiwan_kyoiku_doyo_1930/01_asagao/index.md)
+- [葉つぱの踊り](taiwan_kyoiku_doyo_1930/02_happa_no_odori/index.md)
+
 ### 本居長世（12 首，跨冊 13 筆）
 
 - [お人形やく家](shoka_kyozai_shu_1923/grade_3_4/15_oningyo_yaku_ie/index.md)
@@ -3526,8 +3543,9 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 - [清く明るき](kyoyusho_shoka_1935/8_06_kiyoku_akaruki/index.md)
 - [若しもあなたが往來で](kyoyusho_shoka_1935/8_03_moshimo_anata_ga_orai_de/index.md)
 
-### 高橋二三四（2 首，跨冊 3 筆）
+### 高橋二三四（3 首，跨冊 5 筆）
 
+- **弔殉難六氏の歌（短篇）**（2 冊收錄）：[弔殉難六氏の歌（短篇）](cho_junnan_rokushi_1900/01_tanpen/index.md) ／ [弔殉難六氏の歌（長編）](cho_junnan_rokushi_1900/02_chohen/index.md)
 - **臺灣周遊唱歌**（2 冊收錄）：[《臺灣周遊唱歌》（明治43年／1910，國臺圖 0786 10）](taiwan_shuyu_shoka/2_taiwan_shuyu_shoka_full/index.md) ／ [《臺灣周遊唱歌》（明治43年／1910，國臺圖 0786 10）](taiwan_shuyu_shoka/1_taiwan_shuyu_shoka/index.md)
 - [芝山巖](shoka_kyozai_shu_1923/koto_1_2/12_shizangan/index.md)
 
