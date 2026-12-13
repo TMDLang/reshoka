@@ -5,8 +5,8 @@ set -euo pipefail
 : "${R2_ACCESS_KEY_ID:?Set R2_ACCESS_KEY_ID before uploading}"
 : "${R2_SECRET_ACCESS_KEY:?Set R2_SECRET_ACCESS_KEY before uploading}"
 : "${R2_ENDPOINT:?Set R2_ENDPOINT before uploading}"
-: "${R2_BUCKET:?Set R2_BUCKET before uploading}"
 
+R2_BUCKET="reshoka-assets"
 MEDIA_ROOT="${MEDIA_ROOT:-docs}"
 R2_PREFIX="${R2_PREFIX:-reshoka}"
 
