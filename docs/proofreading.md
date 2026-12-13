@@ -1,6 +1,6 @@
 # 人工校對進度紀錄（Proofreading Checklist）
 
-本頁追蹤全站 **97 冊、2,453 首**歷史曲目之校對進度（目前已校對 **2,357 / 2,453** 首，完成率 **96.1%**；由 `scripts/generate_proofreading.py` 同步 `.tmd` `evidence:scan_verified` 與既有人工紀錄產生）。
+本頁追蹤全站 **99 冊、2,458 首**歷史曲目之校對進度（目前已校對 **2,362 / 2,458** 首，完成率 **96.1%**；由 `scripts/generate_proofreading.py` 同步 `.tmd` `evidence:scan_verified` 與既有人工紀錄產生）。
 
 ## 校對檢核要點
 
@@ -24,6 +24,7 @@
 | 《小學唱歌》（伊澤修二編） | [巻四](#izawa_shogaku_shoka_kan_4_3151) | 25 | 25 | 100% |
 | 《小學唱歌》（伊澤修二編） | [巻五](#izawa_shogaku_shoka_kan_5_3152) | 24 | 24 | 100% |
 | 《小學唱歌》（伊澤修二編） | [巻六](#izawa_shogaku_shoka_kan_6_3153) | 24 | 24 | 100% |
+| 《臺灣總督府國語學校校友會雜誌》〈弔殉難六氏の歌〉 | [cho_junnan_rokushi_1900](#cho_junnan_rokushi_1900) | 2 | 2 | 100% |
 | 《共益商社唱歌教科書》 | [巻一（生徒用）](#kyoeki_shoka_kan_1_854862) | 20 | 20 | 100% |
 | 《共益商社唱歌教科書》 | [巻二（教師用）](#kyoeki_shoka_kan_2_854863) | 18 | 18 | 100% |
 | 《共益商社唱歌教科書》 | [巻三（教師用）](#kyoeki_shoka_kan_3_854864) | 19 | 19 | 100% |
@@ -74,6 +75,7 @@
 | 《臺灣教育》〈大行天皇奉悼歌〉 | [taiko_tenno_hotoka_1927](#taiko_tenno_hotoka_1927) | 1 | 1 | 100% |
 | 《臺灣警察協會雜誌》〈臺灣警察歌〉 | [taiwan_keisatsuka](#taiwan_keisatsuka) | 2 | 2 | 100% |
 | 《臺灣の歌》 | [昭和四年（全一冊）](#taiwan_no_uta) | 12 | 12 | 100% |
+| 《臺灣教育》童謠〈朝顏〉・〈葉つぱの踊り〉 | [taiwan_kyoiku_doyo_1930](#taiwan_kyoiku_doyo_1930) | 2 | 2 | 100% |
 | 《臺灣教育》〈臺灣の歌 審査員の作曲發表〉 | [昭和五年（第337號）](#taiwan_no_uta_1930) | 3 | 3 | 100% |
 | 《社會教育》〈新作臺灣青年歌〉 | [taiwan_seinen_ka_1930](#taiwan_seinen_ka_1930) | 1 | 1 | 100% |
 | 《高等小學唱歌》 | [昭和五年（全一冊・29首）](#koto_shogaku_shoka_koto_4109) | 29 | 29 | 100% |
@@ -104,7 +106,7 @@
 | 《教育所用 唱歌教材集》 | [昭和十年（全一冊）](#kyoyusho_shoka_1935) | 173 | 206 | 84% |
 | 《台灣蕃族の歌》 | [第一集・ツウオ族（昭和十年）](#taiwan_banzoku_no_uta_1935) | 12 | 12 | 100% |
 | 《臺灣鐵道》〈歌謠調臺灣行腳〉 | [昭和十三年（全三回）](#kayocho_taiwan_angya) | 10 | 10 | 100% |
-| 〈臺北市民歌〉 | [taipei_shiminka](#taipei_shiminka) | 1 | 1 | 100% |
+| 〈臺北市民歌〉 | [taipei_shiminka](#taipei_shiminka) | 2 | 2 | 100% |
 | 《臺中州下青年團用 青年唱歌集》 | [昭和十四年（全一冊）](#seinen_shokashu_1939) | 89 | 89 | 100% |
 | 《臺北高等學校 歌曲集》 | [昭和十五年（全一冊）](#taihoku_koko_kashu_1940) | 27 | 27 | 100% |
 | 《島民歌謠》 | [昭和十五至十六年（第 1、2、4、5、8、9、10 輯）](#tomin_kayo) | 7 | 7 | 100% |
@@ -113,7 +115,7 @@
 | 《うたのほん》（唱歌課本） | [下卷（初等科第二學年）](#utanohon_ge_2006.006.0878) | 20 | 20 | 100% |
 | 皇民奉公會《新建設》選定歌 | [shinkensetsu_1943_1944](#shinkensetsu_1943_1944) | 3 | 3 | 100% |
 | 《校歌》 | [koka](#koka) | 24 | 24 | 100% |
-| **合計** | **全 97 冊** | **2,357** | **2,453** | **96.1%** |
+| **合計** | **全 99 冊** | **2,362** | **2,458** | **96.1%** |
 
 ---
 
@@ -345,6 +347,13 @@
 - [x] **22 皇統**（`E` / `4/4`）— [單曲頁](izawa_shogaku_shoka/kan_6_3153/22_koto/index.md) · [主譜 TMD](izawa_shogaku_shoka/kan_6_3153/22_koto/koto.tmd) · [伴奏 TMD](izawa_shogaku_shoka/kan_6_3153/22_koto/koto_piano.tmd) — scan_verified
 - [x] **23 哀悼**（`G` / `6/8`）— [單曲頁](izawa_shogaku_shoka/kan_6_3153/23_aito/index.md) · [主譜 TMD](izawa_shogaku_shoka/kan_6_3153/23_aito/aito.tmd) · [伴奏 TMD](izawa_shogaku_shoka/kan_6_3153/23_aito/aito_piano.tmd) — scan_verified
 - [x] **24 愛たの花**（`D` / `4/4`）— [單曲頁](izawa_shogaku_shoka/kan_6_3153/24_aita_no_hana/index.md) · [主譜 TMD](izawa_shogaku_shoka/kan_6_3153/24_aita_no_hana/aita_no_hana.tmd) · [伴奏 TMD](izawa_shogaku_shoka/kan_6_3153/24_aita_no_hana/aita_no_hana_piano.tmd) — scan_verified
+
+## 《臺灣總督府國語學校校友會雜誌》〈弔殉難六氏の歌〉
+
+### 《臺灣總督府國語學校校友會雜誌》第5號・明治三十三年六月（國臺圖 0705_2）（2 / 2 首） {#cho_junnan_rokushi_1900}
+
+- [x] **01 弔殉難六氏の歌（短篇）**（`B,` / `4/4`）— [單曲頁](cho_junnan_rokushi_1900/01_tanpen/index.md) · [主譜 TMD](cho_junnan_rokushi_1900/01_tanpen/tanpen.tmd) · [伴奏 TMD](cho_junnan_rokushi_1900/01_tanpen/tanpen_piano.tmd) — scan_verified
+- [x] **02 弔殉難六氏の歌（長編）**（`G` / `4/4`）— [單曲頁](cho_junnan_rokushi_1900/02_chohen/index.md) · [主譜 TMD](cho_junnan_rokushi_1900/02_chohen/chohen.tmd) · [伴奏 TMD](cho_junnan_rokushi_1900/02_chohen/chohen_piano.tmd) — scan_verified
 
 ## 《共益商社唱歌教科書》
 
@@ -1589,6 +1598,13 @@
 - [x] **11 蓬萊小唄**（`C` / `4/4`）— [單曲頁](taiwan_no_uta/11_horai_kouta/index.md) · [主譜 TMD](taiwan_no_uta/11_horai_kouta/horai_kouta.tmd) · [伴奏 TMD](taiwan_no_uta/11_horai_kouta/horai_kouta_piano.tmd) — scan_verified
 - [x] **12 蕃山の唄**（`F` / `2/4`）— [單曲頁](taiwan_no_uta/12_banzan_no_uta/index.md) · [主譜 TMD](taiwan_no_uta/12_banzan_no_uta/banzan_no_uta.tmd) · [伴奏 TMD](taiwan_no_uta/12_banzan_no_uta/banzan_no_uta_piano.tmd) — scan_verified
 
+## 《臺灣教育》童謠〈朝顏〉・〈葉つぱの踊り〉
+
+### 《臺灣教育》第331號・昭和五年二月（國臺圖 0705_6）（2 / 2 首） {#taiwan_kyoiku_doyo_1930}
+
+- [x] **01 朝顏**（`G` / `2/4`）— [單曲頁](taiwan_kyoiku_doyo_1930/01_asagao/index.md) · [主譜 TMD](taiwan_kyoiku_doyo_1930/01_asagao/asagao.tmd) · [伴奏 TMD](taiwan_kyoiku_doyo_1930/01_asagao/asagao_piano.tmd) — scan_verified
+- [x] **02 葉つぱの踊り**（`F` / `2/4`）— [單曲頁](taiwan_kyoiku_doyo_1930/02_happa_no_odori/index.md) · [主譜 TMD](taiwan_kyoiku_doyo_1930/02_happa_no_odori/happa_no_odori.tmd) · [伴奏 TMD](taiwan_kyoiku_doyo_1930/02_happa_no_odori/happa_no_odori_piano.tmd) — scan_verified
+
 ## 《臺灣教育》〈臺灣の歌 審査員の作曲發表〉
 
 ### 《臺灣教育》第337號・昭和五年版（國臺圖 0705-6）（3 / 3 首） {#taiwan_no_uta_1930}
@@ -2707,9 +2723,10 @@
 
 ## 〈臺北市民歌〉
 
-### 臺北市役所《臺北市政二十年史》・昭和十五年版（國臺圖 0747_123）（1 / 1 首） {#taipei_shiminka}
+### 臺北市役所《臺北市政二十年史》・昭和十五年版（國臺圖 0747_123）（2 / 2 首） {#taipei_shiminka}
 
 - [x] **01 臺北市民歌**（`C` / `4/4`）— [單曲頁](taipei_shiminka/01_taipei_shiminka/index.md) · [主譜 TMD](taipei_shiminka/01_taipei_shiminka/taipei_shiminka.tmd) · [伴奏 TMD](taipei_shiminka/01_taipei_shiminka/taipei_shiminka_piano.tmd) — scan_verified
+- [x] **02 我等の臺北（民謠）**（`C` / `2/4`）— [單曲頁](taipei_shiminka/02_warera_no_taihoku/index.md) · [主譜 TMD](taipei_shiminka/02_warera_no_taihoku/warera_no_taihoku.tmd) · [伴奏 TMD](taipei_shiminka/02_warera_no_taihoku/warera_no_taihoku_piano.tmd) — scan_verified
 
 ## 《臺中州下青年團用 青年唱歌集》
 
