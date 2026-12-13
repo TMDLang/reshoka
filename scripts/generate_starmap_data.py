@@ -304,6 +304,14 @@ GALAXY_CONFIG: dict[str, dict] = {
         "cx": 920,
         "cy": 480,
     },
+    "oryokko_1910": {
+        "short": "雅樂唱歌 鴨緑江（宮島美鈴譯譜）",
+        "year": 1910,
+        "year_label": "1910",
+        "region": "japan",
+        "cx": 1020,
+        "cy": 580,
+    },
     "kyoka_togo_chugaku_shoka": {
         "short": "教科統合 中學唱歌（田村虎藏）",
         "year": 1910,

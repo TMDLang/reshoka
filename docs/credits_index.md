@@ -4,7 +4,7 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 ---
 # 詞曲作者索引
 
-> 本頁由 `scripts/generate_credits_index.py` 產生；目前掃描 2447 首歌曲、整理 2923 筆作者標註，並自動合併同作者異體字／敬稱（如 `氏`、`君`、括號註記）與跨冊重複收錄曲目。
+> 本頁由 `scripts/generate_credits_index.py` 產生；目前掃描 2454 首歌曲、整理 2931 筆作者標註，並自動合併同作者異體字／敬稱（如 `氏`、`君`、括號註記）與跨冊重複收錄曲目。
 
 ## 作詞者
 
@@ -434,6 +434,15 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 ### 宮原民平（1 首）
 
 - [拓殖大學校歌](koka/13_takushoku_daigaku_koka/index.md)
+
+### 宮島春松（6 首）
+
+- [鴨緑江・一段](oryokko_1910/02_ichidan/index.md)
+- [鴨緑江・三段](oryokko_1910/04_sandan/index.md)
+- [鴨緑江・二段（朗詠）](oryokko_1910/03_nidan/index.md)
+- [鴨緑江・五段](oryokko_1910/06_godan/index.md)
+- [鴨緑江・四段](oryokko_1910/05_yondan/index.md)
+- [鴨緑江・序](oryokko_1910/01_jo/index.md)
 
 ### 富原義德（3 首，跨冊 4 筆）
 
@@ -1087,6 +1096,10 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 
 - [夕立](kyoyusho_shoka_1935/3_06_yudachi/index.md)
 - [大日本行進曲](kyoyusho_shoka_1935/6_15_dainippon_koshinkyoku/index.md)
+
+### 栗原源七（1 首）
+
+- [臺北州立臺北第二中學校歌](koka/23_taihoku_daini_chugakko_koka/index.md)
 
 ### 桑田春風（17 首，跨冊 23 筆）
 
@@ -1985,7 +1998,7 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 
 - [夏の夜半](hyojun_shoka_gakushucho/grade_5/03_natsu_no_yowa/index.md)
 
-### 一條愼三郎（舊姓宮島）（38 首，跨冊 63 筆）
+### 一條愼三郎（舊姓宮島）（39 首，跨冊 64 筆）
 
 - **かめ／龜**（2 冊收錄）：[《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）](kogakko_shokashu_1915/1_02_kame/index.md) ／ [《新編小公學校唱歌教材集》第一、二學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_1_2/06_kame/index.md)
 - [こだま](kogakko_shokashu_1915/3_03_kodama/index.md)
@@ -2010,6 +2023,7 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 - **猫と蛙／ネコトカヘル**（2 冊收錄）：[《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）](kogakko_shokashu_1915/1_05_neko_to_kaeru/index.md) ／ [《新編小公學校唱歌教材集》第一、二學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_1_2/11_neko_to_kaeru/index.md)
 - **皇太子殿下奉迎の歌**（2 冊收錄）：[楊金土手抄《唱歌帖》第 3 冊・I（2020.006.0843）](shokacho/vol_03/p044_kotaishi_denka_hogei_no_uta/index.md) ／ [《臺灣教育》〈皇太子殿下臺灣行啓奉迎歌〉](togu_gyokei_1923/01_kotaishi_denka_hogei_no_uta/index.md)
 - [臺北州立宜蘭農林學校校歌（第二版）](koka/22_giran_norin_koka/index.md)
+- [臺北州立臺北第二中學校歌](koka/23_taihoku_daini_chugakko_koka/index.md)
 - [臺北州蕃童教育所校歌（蕃童教育所の歌）](koka/21_taipei_bando_kyoikusho_koka/index.md)
 - [臺北市民歌](taipei_shiminka/01_taipei_shiminka/index.md)
 - [臺北第一師範學校校歌](koka/06_taihoku_daiichi_shihan_koka/index.md)

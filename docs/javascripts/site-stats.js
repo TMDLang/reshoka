@@ -4,9 +4,9 @@
   "totalSongs": 2446,
   "uniqueSongs": 1732,
   "duplicateGroups": 353,
-  "luckySongs": 2314,
-  "collections": 43,
-  "volumes": 96,
+  "luckySongs": 2321,
+  "collections": 44,
+  "volumes": 97,
   "updatedAt": "2026-12-13"
 };
 

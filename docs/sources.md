@@ -53,6 +53,7 @@ description: Re:shōka 收錄的日治時期臺灣、日本與朝鮮唱歌教材
 | 《共益商社唱歌教科書》 | [卷四（教師用）](kyoeki_shoka/kan_4_854865/index.md) | 共益商社樂器店編（1902） | NDL `854865` | 19 首 | [書訊與原書掃描頁](kyoeki_shoka/kan_4_854865/0_book_info/index.md) |
 | 《滿韓鐵道唱歌》 | [全一冊](mankan_tetsudo_shoka/index.md) | 大和田建樹作歌、田村虎藏作曲（1906） | — | 2 首 | [書訊與掃描頁](mankan_tetsudo_shoka/0_book_info/index.md) |
 | 《地理歷史 山形唱歌》 | [第一～三編（明治四十一年初版）](yamagata_shoka/index.md) | 五十嵐清藏著、宮嶋愼三郎（宮島美鈴）作曲、山形市遠藤書店發行（1908） | NDL `855761`（索書號 `特17-697`） | 3 編（294 節） | [書訊與掃描頁](yamagata_shoka/0_book_info/index.md) |
+| 《雅樂唱歌 第一編 鴨緑江》 | [全六段（明治四十三年初版）](oryokko_1910/index.md) | 故宮島春松作、宮島美鈴（一條慎三郎）譯譜、長野縣和田福太郎發行（1910） | NDL `855069`（索書號 `特67-239`） | 6 段（序＋一至五段） | [書訊與原刊歌詞／奧付](oryokko_1910/0_book_info/index.md) |
 | 《教科統合 中學唱歌》 | [卷一](kyoka_togo_chugaku_shoka/kan_1_855554/index.md) | 田村虎藏編、大日本圖書發行（1910） | NDL `855554` | 14 首 | [書訊與掃描頁](kyoka_togo_chugaku_shoka/kan_1_855554/0_book_info/index.md) |
 | 《教科統合 中學唱歌》 | [卷二](kyoka_togo_chugaku_shoka/kan_2_855555/index.md) | 田村虎藏編、大日本圖書發行（1910） | NDL `855555` | 15 首 | [書訊與掃描頁](kyoka_togo_chugaku_shoka/kan_2_855555/0_book_info/index.md) |
 | 《臺灣周遊唱歌》 | [全一冊（明治四十三年初版／大正元年八版）](taiwan_shuyu_shoka/index.md) | 宇井英作歌、高橋二三四作曲、臺北新高堂書店發行（1910／1912） | 國臺圖 `0786 10` | 2 版（90 節） | [書訊與地圖掃描頁](taiwan_shuyu_shoka/0_book_info/index.md) |

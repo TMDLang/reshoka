@@ -18,6 +18,7 @@ COLLECTIONS_ORDER: list[tuple[str, str]] = [
     ("kyoeki_shoka", "共益商社唱歌教科書（明治三十五年／1902）"),
     ("mankan_tetsudo_shoka", "滿韓鐵道唱歌（大和田建樹作・天谷秀曲／明治三十九年／1906）"),
     ("yamagata_shoka", "地理歷史 山形唱歌（五十嵐晴峰作・宮島美鈴曲／明治四十一年／1908）"),
+    ("oryokko_1910", "雅樂唱歌 鴨緑江（故宮島春松作・宮島美鈴譯譜／明治四十三年／1910）"),
     ("taiwan_shuyu_shoka", "臺灣周遊唱歌（明治四十三年／1910）"),
     ("kyoka_togo_chugaku_shoka", "教科統合 中學唱歌（田村虎藏編／明治四十三年／1910）"),
     ("jinjo_shogaku_shoka", "尋常小學唱歌（明治四十四年至大正三年／1911–1914）"),
@@ -68,6 +69,7 @@ COLLECTION_TITLES: dict[str, str] = {
     "taiwan_shuyu_shoka": "《臺灣周遊唱歌》",
     "mankan_tetsudo_shoka": "《滿韓鐵道唱歌》",
     "yamagata_shoka": "《地理歷史 山形唱歌》",
+    "oryokko_1910": "《雅樂唱歌 第一編 鴨緑江》",
     "kyoka_togo_chugaku_shoka": "《教科統合 中學唱歌》",
     "taiwan_no_uta": "《臺灣の歌》",
     "taiwan_no_uta_1930": "《臺灣教育》〈臺灣の歌 審査員の作曲發表〉",
@@ -125,6 +127,7 @@ VOLUME_TITLES: dict[str, str] = {
     "taiwan_shuyu_shoka": "明治四十三年初版／大正元年八版（國臺圖 0786 10）",
     "mankan_tetsudo_shoka": "明治三十九年初版／十二月六版（金港堂，韓國國立中央圖書館 CNTS-00048003906）",
     "yamagata_shoka": "第一～三編・明治四十一年初版（山形市遠藤書店，日本國立國會圖書館 NDL pid/855761）",
+    "oryokko_1910": "第一編・明治四十三年初版（長野縣和田福太郎發行，日本國立國會圖書館 NDL pid/855069）",
     "taiwan_no_uta": "臺灣教育會御大典記念事業・昭和四年版（國臺圖 0786 8）",
     "taiwan_no_uta_1930": "《臺灣教育》第337號・昭和五年版（國臺圖 0705-6）",
     "taiwan_seinen_ka_1930": "《社會教育》第7號・昭和五年版（國臺圖 0705_93）",
@@ -1211,6 +1214,11 @@ VOLUME_BLOCKQUOTES: dict[tuple[str, str], str] = {
     ("kogakko_shoka", "koto_1"): KOGAKKO_SHOKA_KOTO_1_NOTE,
     ("kogakko_shoka", "koto_2"): KOGAKKO_SHOKA_KOTO_2_NOTE,
     ("utanohon", "ge_2006.006.0878"): UTANOHON_GE_NOTE,
+    ("oryokko_1910", "oryokko_1910"): (
+        "日本國立國會圖書館典藏**《雅樂唱歌 第一編 鴨緑江》**（索書號 **`特67-239`**，[NDL PID 855069](https://dl.ndl.go.jp/pid/855069)，明治 43 年／1910 年 1 月 20 日印刷、2 月 1 日發行，長野縣小縣郡城下村 和田福太郎發行、上田町 香山印刷所印行）。"
+        "封面親題「**故 宮島春松 作／宮島美鈴 譯譜**」——宮島春松（1848–1904，雅樂協會創辦人）為**一條慎三郎（原姓宮島慎三郎／別名宮島美鈴）**之兄長，本冊係慎三郎赴臺任教前一年將亡兄雅樂武舞／唱歌遺作譯成五線譜與數字簡譜並列刊行之珍貴史料。"
+        "全曲分「序」及「一段」至「五段」共六樂段，交織 2/4 拍勇壯雅樂律音階旋律與無拍號自由節奏之「朗詠（独吟／合）」及「ユル（揺る）」裝飾唱法；奧付並附演奏心得：「本曲を歌ふには元氣よく活氣あり、殊に上品なるを尚ぶ。ユル（曲）は節をひくゝ大きな波をうたせて歌ふべし。」"
+    ),
     ("shotoka_ongaku", "v1"): (
         "國立臺灣圖書館典藏**臺灣總督府編《初等科音樂 一》**（索書號 **`523.37 4322-5 v.1`**，館藏條碼 `3 1111 019458122`，"
         "國民學校初等科第三學年用，約昭和 17 年／1942 年；原掃描本未附奧付頁）。"
@@ -1444,6 +1452,7 @@ FLAT_TABLE_FIRST_COL: dict[str, str] = {
     "taiwan_shuyu_shoka": "版本",
     "mankan_tetsudo_shoka": "編號",
     "yamagata_shoka": "編次",
+    "oryokko_1910": "段次",
     "shokacho": "原書頁碼",
     "hyojun_shoka_gakushucho": "課次",
     "taihoku_koko_kashu_1940": "曲次",
@@ -1571,6 +1580,13 @@ FLAT_NUMBER_FORMATTERS: dict[str, Callable[[str, list[str]], str]] = {
     ),
     "yamagata_shoka": lambda _, parts: (
         f"第 {int(parts[0])} 編" if parts[0].isdigit() else parts[0]
+    ),
+    "oryokko_1910": lambda _, parts: (
+        {"1": "序", "2": "一段", "3": "二段", "4": "三段", "5": "四段", "6": "五段"}.get(
+            str(int(parts[0])), parts[0]
+        )
+        if parts[0].isdigit()
+        else parts[0]
     ),
     "shokacho": lambda folder_name, parts: (
         parts[1].upper()
