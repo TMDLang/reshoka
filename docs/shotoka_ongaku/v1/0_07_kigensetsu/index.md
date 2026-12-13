@@ -4,7 +4,7 @@ song_title: "紀元節"
 song_id: "shotoka_ongaku_v1_0_07_kigensetsu"
 collection: "shotoka_ongaku"
 volume: "v1"
-description: "〈紀元節〉收錄於日治時期臺灣《初等科音樂》（臺灣總督府編）（第一冊（國民學校初等科第三學年用，國臺圖 523.37 4322-5 v.1））（詞：高崎正風、曲：伊澤修二），調號拍號：C 4/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：一　雲（くも）に聳（そび）ゆる　高千穂（たかちほ）の 高嶺（たかね）おろしに　草（くさ）も木（き）も…"
+description: "〈紀元節〉收錄於日治時期臺灣《初等科音樂》（臺灣總督府編）（第一冊（國民學校初等科第三學年用，國臺圖 523.37 4322-5 v.1））（詞：高崎正風、曲：伊澤修二），調號拍號：C 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：一　雲（くも）に聳（そび）ゆる　高千穂（たかちほ）の 高嶺（たかね）おろしに　草（くさ）も木（き）も…"
 keywords: "紀元節, 初等科音樂》（臺灣總督府編）, v1, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 高崎正風, 伊澤修二"
 schema_type: "MusicComposition"
 is_part_of: "《初等科音樂》（臺灣總督府編） 第一冊（國民學校初等科第三學年用，國臺圖 523.37 4322-5 v.1）"
@@ -25,6 +25,9 @@ audio:
   - id: "kigensetsu"
     label: "鋼琴伴奏版"
     file: "kigensetsu.mp3"
+  - id: "kigensetsu_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "kigensetsu_neutrino.mp3"
 tmd_source:
   - "kigensetsu.tmd"
   - "kigensetsu_piano.tmd"
@@ -35,6 +38,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="kigensetsu.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="kigensetsu_neutrino.mp3"></audio>
 
 - 詞：高崎正風
 - 曲：伊澤修二

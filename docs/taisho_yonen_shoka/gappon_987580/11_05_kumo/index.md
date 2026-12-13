@@ -4,7 +4,7 @@ song_title: "雲"
 song_id: "taisho_yonen_shoka_gappon_987580_11_05_kumo"
 collection: "taisho_yonen_shoka"
 volume: "gappon_987580"
-description: "〈雲〉收錄於日治時期臺灣《大正幼年唱歌》（合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580））（作曲：佛蘭西），調號拍號：C 2/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：一、大きな雲が、大空を、 お舟のやうに浮いて行く。…"
+description: "〈雲〉收錄於日治時期臺灣《大正幼年唱歌》（合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580））（作曲：佛蘭西），調號拍號：C 2/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：一、大きな雲が、大空を、 お舟のやうに浮いて行く。…"
 keywords: "雲, 大正幼年唱歌, 合本（第一～十二集）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 佛蘭西"
 schema_type: "MusicComposition"
 is_part_of: "《大正幼年唱歌》 合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580）"
@@ -21,6 +21,9 @@ audio:
   - id: "kumo"
     label: "鋼琴伴奏版"
     file: "kumo.mp3"
+  - id: "kumo_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "kumo_neutrino.mp3"
 tmd_source:
   - "kumo.tmd"
   - "kumo_piano.tmd"
@@ -31,6 +34,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="kumo.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="kumo_neutrino.mp3"></audio>
 
 - 作曲：佛蘭西
 - 出處：小松耕輔・梁田貞・葛原𦱳共編《大正幼年唱歌》合本（大正十四年／1925年11月，東京目黑書店，NDL PID 987580）第十一集 第5曲（掃描 P130.jpg）

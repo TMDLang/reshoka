@@ -4,7 +4,7 @@ song_title: "師の恩"
 song_id: "futsu_gakko_shokasho_grade_3_1920_20_shi_no_on"
 collection: "futsu_gakko_shokasho"
 volume: "grade_3_1920"
-description: "〈師の恩〉收錄於日治時期臺灣《普通學校唱歌書》（第三學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）），調號拍號：G 4/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：年月（としつき）ながく、われわれに 人（ひと）たる道（みち）を知（し）らせんと、…"
+description: "〈師の恩〉收錄於日治時期臺灣《普通學校唱歌書》（第三學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）），調號拍號：G 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：年月（としつき）ながく、われわれに 人（ひと）たる道（みち）を知（し）らせんと、…"
 keywords: "師の恩, 普通學校唱歌書, 第三學年用, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD"
 schema_type: "MusicComposition"
 is_part_of: "《普通學校唱歌書》 第三學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）"
@@ -20,6 +20,9 @@ audio:
   - id: "shi_no_on"
     label: "鋼琴伴奏版"
     file: "shi_no_on.mp3"
+  - id: "shi_no_on_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "shi_no_on_neutrino.mp3"
 tmd_source:
   - "shi_no_on.tmd"
   - "shi_no_on_piano.tmd"
@@ -30,6 +33,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="shi_no_on.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="shi_no_on_neutrino.mp3"></audio>
 
 - 朝鮮總督府編纂《普通學校唱歌書 第三學年用》（大正九年三月二十五日發行，韓國國立中央圖書館 CNTS-00048001928）
 

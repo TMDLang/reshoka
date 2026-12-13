@@ -4,7 +4,7 @@ song_title: "地理歷史 山形唱歌 第一編 村山地方（全一七三節�
 song_id: "yamagata_shoka_yamagata_shoka_1_murayama"
 collection: "yamagata_shoka"
 volume: "yamagata_shoka"
-description: "〈地理歷史 山形唱歌 第一編 村山地方（全一七三節）〉收錄於日治時期臺灣《地理歷史 山形唱歌》（第一～三編・明治四十一年初版（山形市遠藤書店，日本國立國會圖書館 NDL pid/855761））（詞：五十嵐晴峰（五十嵐清藏）、曲：宮嶋愼三郎（宮島美鈴）），調號拍號：G 2/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：一、〔山形市〕 千歳(ちとせ)の綠(みどり)山高(やまたか)く…"
+description: "〈地理歷史 山形唱歌 第一編 村山地方（全一七三節）〉收錄於日治時期臺灣《地理歷史 山形唱歌》（第一～三編・明治四十一年初版（山形市遠藤書店，日本國立國會圖書館 NDL pid/855761））（詞：五十嵐晴峰（五十嵐清藏）、曲：宮嶋愼三郎（宮島美鈴）），調號拍號：G 2/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：一、〔山形市〕 千歳(ちとせ)の綠(みどり)山高(やまたか)く…"
 keywords: "地理歷史 山形唱歌 第一編 村山地方（全一七三節）, 地理歷史 山形唱歌, 明治四十一年（全三編）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 五十嵐晴峰（五十嵐清藏）, 宮嶋愼三郎（宮島美鈴）"
 schema_type: "MusicComposition"
 is_part_of: "《地理歷史 山形唱歌》 第一～三編・明治四十一年初版（山形市遠藤書店，日本國立國會圖書館 NDL pid/855761）"
@@ -44,6 +44,9 @@ audio:
   - id: "murayama"
     label: "鋼琴伴奏版"
     file: "murayama.mp3"
+  - id: "murayama_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "murayama_neutrino.mp3"
 tmd_source:
   - "murayama.tmd"
   - "murayama_piano.tmd"
@@ -54,6 +57,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="murayama.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="murayama_neutrino.mp3"></audio>
 
 - 詞：五十嵐晴峰（五十嵐清藏）
 - 曲：宮嶋愼三郎（宮島美鈴）

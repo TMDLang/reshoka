@@ -4,7 +4,7 @@ song_title: "春の夕べ"
 song_id: "kyoka_togo_chugaku_shoka_kan_2_855555_01_haru_no_yube"
 collection: "kyoka_togo_chugaku_shoka"
 volume: "kan_2_855555"
-description: "〈春の夕べ〉收錄於日治時期臺灣《教科統合 中學唱歌》（第貳卷・第二學年用（NDL PID 855555，明治43年／1910））（詞：蘆田惠之助、曲：Walter Scott），調號拍號：C 4/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：春の夕べ陸（をか）に海に、　飽かぬ眺めおもしろや。 日影おちて黒き山は、　煙なびきてのどけし。…"
+description: "〈春の夕べ〉收錄於日治時期臺灣《教科統合 中學唱歌》（第貳卷・第二學年用（NDL PID 855555，明治43年／1910））（詞：蘆田惠之助、曲：Walter Scott），調號拍號：C 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：春の夕べ陸（をか）に海に、　飽かぬ眺めおもしろや。 日影おちて黒き山は、　煙なびきてのどけし。…"
 keywords: "春の夕べ, 教科統合 中學唱歌, 第貳卷（第二學年用）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 蘆田惠之助, Walter Scott"
 schema_type: "MusicComposition"
 is_part_of: "《教科統合 中學唱歌》 第貳卷・第二學年用（NDL PID 855555，明治43年／1910）"
@@ -22,6 +22,9 @@ audio:
   - id: "haru_no_yube"
     label: "鋼琴伴奏版"
     file: "haru_no_yube.mp3"
+  - id: "haru_no_yube_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "haru_no_yube_neutrino.mp3"
 tmd_source:
   - "haru_no_yube.tmd"
   - "haru_no_yube_piano.tmd"
@@ -32,6 +35,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="haru_no_yube.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="haru_no_yube_neutrino.mp3"></audio>
 
 - 詞：蘆田惠之助
 - 曲：Walter Scott

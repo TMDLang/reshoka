@@ -4,7 +4,7 @@ song_title: "故鄉"
 song_id: "kyoka_togo_chugaku_shoka_kan_2_855555_04_kokyo"
 collection: "kyoka_togo_chugaku_shoka"
 volume: "kan_2_855555"
-description: "〈故鄉〉收錄於日治時期臺灣《教科統合 中學唱歌》（第貳卷・第二學年用（NDL PID 855555，明治43年／1910））（詞：鳥居忱、曲：G. Fr. Hanitsch），調號拍號：G 4/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：（一） 梧桐（あをぎり）の梢に、　蟬の聲高し。…"
+description: "〈故鄉〉收錄於日治時期臺灣《教科統合 中學唱歌》（第貳卷・第二學年用（NDL PID 855555，明治43年／1910））（詞：鳥居忱、曲：G. Fr. Hanitsch），調號拍號：G 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：（一） 梧桐（あをぎり）の梢に、　蟬の聲高し。…"
 keywords: "故鄉, 教科統合 中學唱歌, 第貳卷（第二學年用）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 鳥居忱, G. Fr. Hanitsch"
 schema_type: "MusicComposition"
 is_part_of: "《教科統合 中學唱歌》 第貳卷・第二學年用（NDL PID 855555，明治43年／1910）"
@@ -22,6 +22,9 @@ audio:
   - id: "kokyo"
     label: "鋼琴伴奏版"
     file: "kokyo.mp3"
+  - id: "kokyo_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "kokyo_neutrino.mp3"
 tmd_source:
   - "kokyo.tmd"
   - "kokyo_piano.tmd"
@@ -32,6 +35,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="kokyo.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="kokyo_neutrino.mp3"></audio>
 
 - 詞：鳥居忱
 - 曲：G. Fr. Hanitsch

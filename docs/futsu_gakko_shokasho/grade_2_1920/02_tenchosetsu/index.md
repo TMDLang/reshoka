@@ -4,7 +4,7 @@ song_title: "天長節"
 song_id: "futsu_gakko_shokasho_grade_2_1920_02_tenchosetsu"
 collection: "futsu_gakko_shokasho"
 volume: "grade_2_1920"
-description: "〈天長節〉收錄於日治時期臺灣《普通學校唱歌書》（第二學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928））（詞：黒川眞頼、曲：奥好義），調號拍號：D 4/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：今日（きやう）ノヨキ日（ひ）ハ　大君（おうぎみ）ノ ウマレタマヒ（イ）シ　ヨキ日（ひ）ナリ。…"
+description: "〈天長節〉收錄於日治時期臺灣《普通學校唱歌書》（第二學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928））（詞：黒川眞頼、曲：奥好義），調號拍號：D 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：今日（きやう）ノヨキ日（ひ）ハ　大君（おうぎみ）ノ ウマレタマヒ（イ）シ　ヨキ日（ひ）ナリ。…"
 keywords: "天長節, 普通學校唱歌書, 第二學年用, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 黒川眞頼, 奥好義"
 schema_type: "MusicComposition"
 is_part_of: "《普通學校唱歌書》 第二學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）"
@@ -23,6 +23,9 @@ audio:
   - id: "tenchosetsu"
     label: "鋼琴伴奏版"
     file: "tenchosetsu.mp3"
+  - id: "tenchosetsu_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "tenchosetsu_neutrino.mp3"
 tmd_source:
   - "tenchosetsu.tmd"
   - "tenchosetsu_piano.tmd"
@@ -33,6 +36,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="tenchosetsu.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="tenchosetsu_neutrino.mp3"></audio>
 
 - 詞：黒川眞頼
 - 曲：奥好義

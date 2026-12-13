@@ -4,7 +4,7 @@ song_title: "立太子禮奉祝行進歌"
 song_id: "rittaishirei_1916_rittaishirei_1916_01_rittaishirei_hoshuku_koshinka"
 collection: "rittaishirei_1916"
 volume: "rittaishirei_1916"
-description: "〈立太子禮奉祝行進歌〉收錄於日治時期臺灣《臺灣教育》〈立太子禮奉祝行進歌〉（《臺灣教育》第173號・大正五年版（國臺圖 0705_6））（詞：臺灣總督府國語學校、曲：臺灣總督府國語學校），調號拍號：G 2/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：原刊資訊與歌詞全文（對應 P059.jpg，《臺灣教育》第 173 號頁 59）： ・原題：「教授資料　立太子禮奉祝行進…"
+description: "〈立太子禮奉祝行進歌〉收錄於日治時期臺灣《臺灣教育》〈立太子禮奉祝行進歌〉（《臺灣教育》第173號・大正五年版（國臺圖 0705_6））（詞：臺灣總督府國語學校、曲：臺灣總督府國語學校），調號拍號：G 2/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：原刊資訊與歌詞全文（對應 P059.jpg，《臺灣教育》第 173 號頁 59）： ・原題：「教授資料　立太子禮奉祝行進…"
 keywords: "立太子禮奉祝行進歌, 臺灣教育》〈立太子禮奉祝行進歌〉, rittaishirei_1916, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 臺灣總督府國語學校"
 schema_type: "MusicComposition"
 is_part_of: "《臺灣教育》〈立太子禮奉祝行進歌〉 《臺灣教育》第173號・大正五年版（國臺圖 0705_6）"
@@ -22,6 +22,9 @@ audio:
   - id: "rittaishirei_hoshuku_koshinka"
     label: "鋼琴伴奏版"
     file: "rittaishirei_hoshuku_koshinka.mp3"
+  - id: "rittaishirei_hoshuku_koshinka_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "rittaishirei_hoshuku_koshinka_neutrino.mp3"
 tmd_source:
   - "rittaishirei_hoshuku_koshinka.tmd"
   - "rittaishirei_hoshuku_koshinka_piano.tmd"
@@ -32,6 +35,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="rittaishirei_hoshuku_koshinka.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="rittaishirei_hoshuku_koshinka_neutrino.mp3"></audio>
 
 - 詞：臺灣總督府國語學校
 - 曲：臺灣總督府國語學校

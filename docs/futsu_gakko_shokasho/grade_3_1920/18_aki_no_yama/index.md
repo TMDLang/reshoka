@@ -4,7 +4,7 @@ song_title: "秋の山"
 song_id: "futsu_gakko_shokasho_grade_3_1920_18_aki_no_yama"
 collection: "futsu_gakko_shokasho"
 volume: "grade_3_1920"
-description: "〈秋の山〉收錄於日治時期臺灣《普通學校唱歌書》（第三學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928））（詞：文部省《高等小學唱歌》、曲：文部省《高等小學唱歌》），調號拍號：G 2/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：われらの好（この）む秋（あき）きたれり。 草鞋（わらじ）踏（ふ）みしめ、山（やま）に登（のぼ）る。…"
+description: "〈秋の山〉收錄於日治時期臺灣《普通學校唱歌書》（第三學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928））（詞：文部省《高等小學唱歌》、曲：文部省《高等小學唱歌》），調號拍號：G 2/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：われらの好（この）む秋（あき）きたれり。 草鞋（わらじ）踏（ふ）みしめ、山（やま）に登（のぼ）る。…"
 keywords: "秋の山, 普通學校唱歌書, 第三學年用, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 文部省《高等小學唱歌》"
 schema_type: "MusicComposition"
 is_part_of: "《普通學校唱歌書》 第三學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）"
@@ -23,6 +23,9 @@ audio:
   - id: "aki_no_yama"
     label: "鋼琴伴奏版"
     file: "aki_no_yama.mp3"
+  - id: "aki_no_yama_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "aki_no_yama_neutrino.mp3"
 tmd_source:
   - "aki_no_yama.tmd"
   - "aki_no_yama_piano.tmd"
@@ -33,6 +36,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="aki_no_yama.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="aki_no_yama_neutrino.mp3"></audio>
 
 - 詞：文部省《高等小學唱歌》
 - 曲：文部省《高等小學唱歌》

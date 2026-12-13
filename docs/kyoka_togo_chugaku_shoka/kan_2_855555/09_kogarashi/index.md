@@ -4,7 +4,7 @@ song_title: "木枯"
 song_id: "kyoka_togo_chugaku_shoka_kan_2_855555_09_kogarashi"
 collection: "kyoka_togo_chugaku_shoka"
 volume: "kan_2_855555"
-description: "〈木枯〉收錄於日治時期臺灣《教科統合 中學唱歌》（第貳卷・第二學年用（NDL PID 855555，明治43年／1910））（詞：杉谷代水、曲：A. Methfessel），調號拍號：B, 4/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：（一） 木枯吹き立つ　山邊に森に、…"
+description: "〈木枯〉收錄於日治時期臺灣《教科統合 中學唱歌》（第貳卷・第二學年用（NDL PID 855555，明治43年／1910））（詞：杉谷代水、曲：A. Methfessel），調號拍號：B, 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：（一） 木枯吹き立つ　山邊に森に、…"
 keywords: "木枯, 教科統合 中學唱歌, 第貳卷（第二學年用）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 杉谷代水, A. Methfessel"
 schema_type: "MusicComposition"
 is_part_of: "《教科統合 中學唱歌》 第貳卷・第二學年用（NDL PID 855555，明治43年／1910）"
@@ -22,6 +22,9 @@ audio:
   - id: "kogarashi"
     label: "鋼琴伴奏版"
     file: "kogarashi.mp3"
+  - id: "kogarashi_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "kogarashi_neutrino.mp3"
 tmd_source:
   - "kogarashi.tmd"
   - "kogarashi_piano.tmd"
@@ -32,6 +35,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="kogarashi.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="kogarashi_neutrino.mp3"></audio>
 
 - 詞：杉谷代水
 - 曲：A. Methfessel

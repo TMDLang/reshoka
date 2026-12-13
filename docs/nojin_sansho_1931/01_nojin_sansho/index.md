@@ -4,7 +4,7 @@ song_title: "農人讚唱"
 song_id: "nojin_sansho_1931_nojin_sansho_1931_01_nojin_sansho"
 collection: "nojin_sansho_1931"
 volume: "nojin_sansho_1931"
-description: "〈農人讚唱〉收錄於日治時期臺灣《臺灣教育》〈農人讚唱〉（《臺灣教育》第350號・昭和六年九月版（國臺圖 0705_6））（詞：片手俊次郎、曲：一條慎三郎），調號拍號：F 2/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：原刊資訊與歌詞全文（對應 P108.jpg，《臺灣教育》第 350 號頁 108 上半）： ・原題：「農人讚唱」（片手俊…"
+description: "〈農人讚唱〉收錄於日治時期臺灣《臺灣教育》〈農人讚唱〉（《臺灣教育》第350號・昭和六年九月版（國臺圖 0705_6））（詞：片手俊次郎、曲：一條慎三郎），調號拍號：F 2/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：原刊資訊與歌詞全文（對應 P108.jpg，《臺灣教育》第 350 號頁 108 上半）： ・原題：「農人讚唱」（片手俊…"
 keywords: "農人讚唱, 臺灣教育》〈農人讚唱〉, nojin_sansho_1931, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 片手俊次郎, 一條慎三郎"
 schema_type: "MusicComposition"
 is_part_of: "《臺灣教育》〈農人讚唱〉 《臺灣教育》第350號・昭和六年九月版（國臺圖 0705_6）"
@@ -22,6 +22,9 @@ audio:
   - id: "nojin_sansho"
     label: "鋼琴伴奏版"
     file: "nojin_sansho.mp3"
+  - id: "nojin_sansho_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "nojin_sansho_neutrino.mp3"
 tmd_source:
   - "nojin_sansho.tmd"
   - "nojin_sansho_piano.tmd"
@@ -32,6 +35,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="nojin_sansho.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="nojin_sansho_neutrino.mp3"></audio>
 
 - 詞：片手俊次郎
 - 曲：一條慎三郎

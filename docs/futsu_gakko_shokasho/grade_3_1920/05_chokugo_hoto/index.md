@@ -4,7 +4,7 @@ song_title: "勅語奉答"
 song_id: "futsu_gakko_shokasho_grade_3_1920_05_chokugo_hoto"
 collection: "futsu_gakko_shokasho"
 volume: "grade_3_1920"
-description: "〈勅語奉答〉收錄於日治時期臺灣《普通學校唱歌書》（第三學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928））（詞：勝安芳（新編教育唱歌集）、曲：小山作之助（新編教育唱歌集）），調號拍號：D 4/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：勅語奉答（ちょくごほうとう） あな、た（と）ふ（う）としな、　大（おう）勅（み）語（こと）。…"
+description: "〈勅語奉答〉收錄於日治時期臺灣《普通學校唱歌書》（第三學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928））（詞：勝安芳（新編教育唱歌集）、曲：小山作之助（新編教育唱歌集）），調號拍號：D 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：勅語奉答（ちょくごほうとう） あな、た（と）ふ（う）としな、　大（おう）勅（み）語（こと）。…"
 keywords: "勅語奉答, 普通學校唱歌書, 第三學年用, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 勝安芳（新編教育唱歌集）, 小山作之助（新編教育唱歌集）"
 schema_type: "MusicComposition"
 is_part_of: "《普通學校唱歌書》 第三學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）"
@@ -23,6 +23,9 @@ audio:
   - id: "chokugo_hoto"
     label: "鋼琴伴奏版"
     file: "chokugo_hoto.mp3"
+  - id: "chokugo_hoto_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "chokugo_hoto_neutrino.mp3"
 tmd_source:
   - "chokugo_hoto.tmd"
   - "chokugo_hoto_piano.tmd"
@@ -33,6 +36,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="chokugo_hoto.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="chokugo_hoto_neutrino.mp3"></audio>
 
 - 詞：勝安芳（新編教育唱歌集）
 - 曲：小山作之助（新編教育唱歌集）

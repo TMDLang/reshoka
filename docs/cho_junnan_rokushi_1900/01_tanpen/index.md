@@ -4,7 +4,7 @@ song_title: "弔殉難六氏の歌（短篇）"
 song_id: "cho_junnan_rokushi_1900_cho_junnan_rokushi_1900_01_tanpen"
 collection: "cho_junnan_rokushi_1900"
 volume: "cho_junnan_rokushi_1900"
-description: "〈弔殉難六氏の歌（短篇）〉收錄於日治時期臺灣《臺灣總督府國語學校校友會雜誌》〈弔殉難六氏の歌〉（《臺灣總督府國語學校校友會雜誌》第5號・明治三十三年六月（國臺圖 0705_2））（作歌：加部巖夫、作曲：高橋二三四），調號拍號：B, 4/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：（一） やよや兒等（コラ）、はげめやよ。…"
+description: "〈弔殉難六氏の歌（短篇）〉收錄於日治時期臺灣《臺灣總督府國語學校校友會雜誌》〈弔殉難六氏の歌〉（《臺灣總督府國語學校校友會雜誌》第5號・明治三十三年六月（國臺圖 0705_2））（作歌：加部巖夫、作曲：高橋二三四），調號拍號：B, 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：（一） やよや兒等（コラ）、はげめやよ。…"
 keywords: "弔殉難六氏の歌（短篇）, 臺灣總督府國語學校校友會雜誌》〈弔殉難六氏の歌〉, cho_junnan_rokushi_1900, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 作歌：加部巖夫, 高橋二三四"
 schema_type: "MusicComposition"
 is_part_of: "《臺灣總督府國語學校校友會雜誌》〈弔殉難六氏の歌〉 《臺灣總督府國語學校校友會雜誌》第5號・明治三十三年六月（國臺圖 0705_2）"
@@ -22,6 +22,9 @@ audio:
   - id: "tanpen"
     label: "鋼琴伴奏版"
     file: "tanpen.mp3"
+  - id: "tanpen_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "tanpen_neutrino.mp3"
 tmd_source:
   - "tanpen.tmd"
   - "tanpen_piano.tmd"
@@ -32,6 +35,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="tanpen.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="tanpen_neutrino.mp3"></audio>
 
 - 作歌：加部巖夫
 - 作曲：高橋二三四

@@ -4,7 +4,7 @@ song_title: "弟橘姫"
 song_id: "koto_shogaku_shoka_koto_4109_05_ototachibanahime"
 collection: "koto_shogaku_shoka"
 volume: "koto_4109"
-description: "〈弟橘姫〉收錄於日治時期臺灣《高等小學唱歌》（全一冊（廣島大學圖書館 ID 4109，昭和5年／1930））（詞：文部省《高等小學唱歌》、曲：文部省《高等小學唱歌》），調號拍號：D 4/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：走水海のわたりに 風さわぎ、御船たゞよふ。…"
+description: "〈弟橘姫〉收錄於日治時期臺灣《高等小學唱歌》（全一冊（廣島大學圖書館 ID 4109，昭和5年／1930））（詞：文部省《高等小學唱歌》、曲：文部省《高等小學唱歌》），調號拍號：D 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：走水海のわたりに 風さわぎ、御船たゞよふ。…"
 keywords: "弟橘姫, 高等小學唱歌, 昭和五年（全一冊・29首）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 文部省《高等小學唱歌》"
 schema_type: "MusicComposition"
 is_part_of: "《高等小學唱歌》 全一冊（廣島大學圖書館 ID 4109，昭和5年／1930）"
@@ -22,6 +22,9 @@ audio:
   - id: "ototachibanahime"
     label: "鋼琴伴奏版"
     file: "ototachibanahime.mp3"
+  - id: "ototachibanahime_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "ototachibanahime_neutrino.mp3"
 tmd_source:
   - "ototachibanahime.tmd"
   - "ototachibanahime_piano.tmd"
@@ -32,6 +35,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="ototachibanahime.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="ototachibanahime_neutrino.mp3"></audio>
 
 - 詞：文部省《高等小學唱歌》
 - 曲：文部省《高等小學唱歌》

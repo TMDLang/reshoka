@@ -4,7 +4,7 @@ song_title: "明治節"
 song_id: "shotoka_ongaku_v1_0_05_meijisetsu"
 collection: "shotoka_ongaku"
 volume: "v1"
-description: "〈明治節〉收錄於日治時期臺灣《初等科音樂》（臺灣總督府編）（第一冊（國民學校初等科第三學年用，國臺圖 523.37 4322-5 v.1））（詞：堀澤周安、曲：杉江秀），調號拍號：D 4/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：一　亜細亜（あじや）の東（ひがし）　日出（ひい）づる處（ところ） 聖（ひじり）の君（きみ）の　現（あらは）れまして…"
+description: "〈明治節〉收錄於日治時期臺灣《初等科音樂》（臺灣總督府編）（第一冊（國民學校初等科第三學年用，國臺圖 523.37 4322-5 v.1））（詞：堀澤周安、曲：杉江秀），調號拍號：D 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：一　亜細亜（あじや）の東（ひがし）　日出（ひい）づる處（ところ） 聖（ひじり）の君（きみ）の　現（あらは）れまして…"
 keywords: "明治節, 初等科音樂》（臺灣總督府編）, v1, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 堀澤周安, 杉江秀"
 schema_type: "MusicComposition"
 is_part_of: "《初等科音樂》（臺灣總督府編） 第一冊（國民學校初等科第三學年用，國臺圖 523.37 4322-5 v.1）"
@@ -23,6 +23,9 @@ audio:
   - id: "meijisetsu"
     label: "鋼琴伴奏版"
     file: "meijisetsu.mp3"
+  - id: "meijisetsu_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "meijisetsu_neutrino.mp3"
 tmd_source:
   - "meijisetsu.tmd"
   - "meijisetsu_piano.tmd"
@@ -33,6 +36,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="meijisetsu.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="meijisetsu_neutrino.mp3"></audio>
 
 - 詞：堀澤周安
 - 曲：杉江秀

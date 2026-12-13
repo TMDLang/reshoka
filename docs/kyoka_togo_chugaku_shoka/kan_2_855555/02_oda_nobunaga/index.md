@@ -4,7 +4,7 @@ song_title: "織田信長"
 song_id: "kyoka_togo_chugaku_shoka_kan_2_855555_02_oda_nobunaga"
 collection: "kyoka_togo_chugaku_shoka"
 volume: "kan_2_855555"
-description: "〈織田信長〉收錄於日治時期臺灣《教科統合 中學唱歌》（第貳卷・第二學年用（NDL PID 855555，明治43年／1910））（詞：田邊友三郎、曲：田村虎藏（編者）），調號拍號：F 4/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：（一） 嵐を犯し雨を突き、　決死の勢（いきほひ）凄じく、…"
+description: "〈織田信長〉收錄於日治時期臺灣《教科統合 中學唱歌》（第貳卷・第二學年用（NDL PID 855555，明治43年／1910））（詞：田邊友三郎、曲：田村虎藏（編者）），調號拍號：F 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：（一） 嵐を犯し雨を突き、　決死の勢（いきほひ）凄じく、…"
 keywords: "織田信長, 教科統合 中學唱歌, 第貳卷（第二學年用）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 田邊友三郎, 田村虎藏（編者）"
 schema_type: "MusicComposition"
 is_part_of: "《教科統合 中學唱歌》 第貳卷・第二學年用（NDL PID 855555，明治43年／1910）"
@@ -22,6 +22,9 @@ audio:
   - id: "oda_nobunaga"
     label: "鋼琴伴奏版"
     file: "oda_nobunaga.mp3"
+  - id: "oda_nobunaga_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "oda_nobunaga_neutrino.mp3"
 tmd_source:
   - "oda_nobunaga.tmd"
   - "oda_nobunaga_piano.tmd"
@@ -32,6 +35,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="oda_nobunaga.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="oda_nobunaga_neutrino.mp3"></audio>
 
 - 詞：田邊友三郎
 - 曲：田村虎藏（編者）

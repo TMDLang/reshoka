@@ -4,7 +4,7 @@ song_title: "大行天皇奉悼歌"
 song_id: "taiko_tenno_hotoka_1927_taiko_tenno_hotoka_1927_01_taiko_tenno_hotoka"
 collection: "taiko_tenno_hotoka_1927"
 volume: "taiko_tenno_hotoka_1927"
-description: "〈大行天皇奉悼歌〉收錄於日治時期臺灣《臺灣教育》〈大行天皇奉悼歌〉（《臺灣教育》第296號・昭和二年三月版（國臺圖 0705_6））（詞：文部省（芳賀矢一）、曲：東京音樂學校），調號拍號：F 4/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：地（ち）にひれふして天地（あめつち）に いのりし誠（まこと）いれられず…"
+description: "〈大行天皇奉悼歌〉收錄於日治時期臺灣《臺灣教育》〈大行天皇奉悼歌〉（《臺灣教育》第296號・昭和二年三月版（國臺圖 0705_6））（詞：文部省（芳賀矢一）、曲：東京音樂學校），調號拍號：F 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：地（ち）にひれふして天地（あめつち）に いのりし誠（まこと）いれられず…"
 keywords: "大行天皇奉悼歌, 臺灣教育》〈大行天皇奉悼歌〉, taiko_tenno_hotoka_1927, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 文部省（芳賀矢一）, 東京音樂學校"
 schema_type: "MusicComposition"
 is_part_of: "《臺灣教育》〈大行天皇奉悼歌〉 《臺灣教育》第296號・昭和二年三月版（國臺圖 0705_6）"
@@ -22,6 +22,9 @@ audio:
   - id: "taiko_tenno_hotoka"
     label: "鋼琴伴奏版"
     file: "taiko_tenno_hotoka.mp3"
+  - id: "taiko_tenno_hotoka_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "taiko_tenno_hotoka_neutrino.mp3"
 tmd_source:
   - "taiko_tenno_hotoka.tmd"
   - "taiko_tenno_hotoka_piano.tmd"
@@ -32,6 +35,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="taiko_tenno_hotoka.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="taiko_tenno_hotoka_neutrino.mp3"></audio>
 
 - 詞：文部省（芳賀矢一）
 - 曲：東京音樂學校

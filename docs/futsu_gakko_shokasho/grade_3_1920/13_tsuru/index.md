@@ -4,7 +4,7 @@ song_title: "鶴"
 song_id: "futsu_gakko_shokasho_grade_3_1920_13_tsuru"
 collection: "futsu_gakko_shokasho"
 volume: "grade_3_1920"
-description: "〈鶴〉收錄於日治時期臺灣《普通學校唱歌書》（第三學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）），調號拍號：D 6/8。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：朝日（あさひ）の光（ひかり）かすかにさせば、 ねぐらの森（もり）を早（は）や起（お）き出（い）でて、…"
+description: "〈鶴〉收錄於日治時期臺灣《普通學校唱歌書》（第三學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）），調號拍號：D 6/8。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：朝日（あさひ）の光（ひかり）かすかにさせば、 ねぐらの森（もり）を早（は）や起（お）き出（い）でて、…"
 keywords: "鶴, 普通學校唱歌書, 第三學年用, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD"
 schema_type: "MusicComposition"
 is_part_of: "《普通學校唱歌書》 第三學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）"
@@ -20,6 +20,9 @@ audio:
   - id: "tsuru"
     label: "鋼琴伴奏版"
     file: "tsuru.mp3"
+  - id: "tsuru_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "tsuru_neutrino.mp3"
 tmd_source:
   - "tsuru.tmd"
   - "tsuru_piano.tmd"
@@ -30,6 +33,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="tsuru.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="tsuru_neutrino.mp3"></audio>
 
 - 朝鮮總督府編纂《普通學校唱歌書 第三學年用》（大正九年三月二十五日發行，韓國國立中央圖書館 CNTS-00048001928）
 

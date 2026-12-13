@@ -4,7 +4,7 @@ song_title: "葉つぱの踊り"
 song_id: "taiwan_kyoiku_doyo_1930_taiwan_kyoiku_doyo_1930_02_happa_no_odori"
 collection: "taiwan_kyoiku_doyo_1930"
 volume: "taiwan_kyoiku_doyo_1930"
-description: "〈葉つぱの踊り〉收錄於日治時期臺灣《臺灣教育》童謠〈朝顏〉・〈葉つぱの踊り〉（《臺灣教育》第331號・昭和五年二月（國臺圖 0705_6））（作詞：熊秋銘（新竹中壢公學校第一學年）、作曲：未具名（《臺灣教育》投稿讀者）），調號拍號：F 2/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：【原刊歌詞全文與中文語譯】（頁 62，P062.jpg） そよかぜ葉つぱの 踊り、…"
+description: "〈葉つぱの踊り〉收錄於日治時期臺灣《臺灣教育》童謠〈朝顏〉・〈葉つぱの踊り〉（《臺灣教育》第331號・昭和五年二月（國臺圖 0705_6））（作詞：熊秋銘（新竹中壢公學校第一學年）、作曲：未具名（《臺灣教育》投稿讀者）），調號拍號：F 2/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：【原刊歌詞全文與中文語譯】（頁 62，P062.jpg） そよかぜ葉つぱの 踊り、…"
 keywords: "葉つぱの踊り, 臺灣教育》童謠〈朝顏〉・〈葉つぱの踊り〉, taiwan_kyoiku_doyo_1930, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 熊秋銘（新竹中壢公學校第一學年）, 未具名（《臺灣教育》投稿讀者）"
 schema_type: "MusicComposition"
 is_part_of: "《臺灣教育》童謠〈朝顏〉・〈葉つぱの踊り〉 《臺灣教育》第331號・昭和五年二月（國臺圖 0705_6）"
@@ -22,6 +22,9 @@ audio:
   - id: "happa_no_odori"
     label: "鋼琴伴奏版"
     file: "happa_no_odori.mp3"
+  - id: "happa_no_odori_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "happa_no_odori_neutrino.mp3"
 tmd_source:
   - "happa_no_odori.tmd"
   - "happa_no_odori_piano.tmd"
@@ -32,6 +35,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="happa_no_odori.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="happa_no_odori_neutrino.mp3"></audio>
 
 - 作詞：熊秋銘（新竹中壢公學校第一學年）
 - 作曲：未具名（《臺灣教育》投稿讀者）

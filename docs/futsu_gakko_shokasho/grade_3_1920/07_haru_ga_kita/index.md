@@ -4,7 +4,7 @@ song_title: "春が來た"
 song_id: "futsu_gakko_shokasho_grade_3_1920_07_haru_ga_kita"
 collection: "futsu_gakko_shokasho"
 volume: "grade_3_1920"
-description: "〈春が來た〉收錄於日治時期臺灣《普通學校唱歌書》（第三學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928））（詞：高野辰之（文部省尋常小學唱歌）、曲：岡野貞一（文部省尋常小學唱歌）），調號拍號：C 4/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：春（はる）が來（き）た、春（はる）が來（き）た、どこに來（き）た。 山（やま）に來（き）た、里（さと）に來（き）た、…"
+description: "〈春が來た〉收錄於日治時期臺灣《普通學校唱歌書》（第三學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928））（詞：高野辰之（文部省尋常小學唱歌）、曲：岡野貞一（文部省尋常小學唱歌）），調號拍號：C 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：春（はる）が來（き）た、春（はる）が來（き）た、どこに來（き）た。 山（やま）に來（き）た、里（さと）に來（き）た、…"
 keywords: "春が來た, 普通學校唱歌書, 第三學年用, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 高野辰之（文部省尋常小學唱歌）, 岡野貞一（文部省尋常小學唱歌）"
 schema_type: "MusicComposition"
 is_part_of: "《普通學校唱歌書》 第三學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）"
@@ -23,6 +23,9 @@ audio:
   - id: "haru_ga_kita"
     label: "鋼琴伴奏版"
     file: "haru_ga_kita.mp3"
+  - id: "haru_ga_kita_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "haru_ga_kita_neutrino.mp3"
 tmd_source:
   - "haru_ga_kita.tmd"
   - "haru_ga_kita_piano.tmd"
@@ -33,6 +36,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="haru_ga_kita.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="haru_ga_kita_neutrino.mp3"></audio>
 
 - 詞：高野辰之（文部省尋常小學唱歌）
 - 曲：岡野貞一（文部省尋常小學唱歌）

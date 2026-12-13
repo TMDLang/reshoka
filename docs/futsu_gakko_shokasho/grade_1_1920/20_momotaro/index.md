@@ -4,7 +4,7 @@ song_title: "桃太郎"
 song_id: "futsu_gakko_shokasho_grade_1_1920_20_momotaro"
 collection: "futsu_gakko_shokasho"
 volume: "grade_1_1920"
-description: "〈桃太郎〉收錄於日治時期臺灣《普通學校唱歌書》（第一學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928））（詞：田邊友三郎、曲：田村虎藏），調號拍號：C 2/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：一、桃（モモ）カラウマレタ　桃太郎（モモタロウ）、 キハヤサシクテ　力（チカラ）モチ、…"
+description: "〈桃太郎〉收錄於日治時期臺灣《普通學校唱歌書》（第一學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928））（詞：田邊友三郎、曲：田村虎藏），調號拍號：C 2/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：一、桃（モモ）カラウマレタ　桃太郎（モモタロウ）、 キハヤサシクテ　力（チカラ）モチ、…"
 keywords: "桃太郎, 普通學校唱歌書, 第一學年用, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 田邊友三郎, 田村虎藏"
 schema_type: "MusicComposition"
 is_part_of: "《普通學校唱歌書》 第一學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）"
@@ -25,6 +25,9 @@ audio:
   - id: "momotaro"
     label: "鋼琴伴奏版"
     file: "momotaro.mp3"
+  - id: "momotaro_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "momotaro_neutrino.mp3"
 tmd_source:
   - "momotaro.tmd"
   - "momotaro_piano.tmd"
@@ -35,6 +38,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="momotaro.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="momotaro_neutrino.mp3"></audio>
 
 - 詞：田邊友三郎
 - 曲：田村虎藏

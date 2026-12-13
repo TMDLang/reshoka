@@ -4,7 +4,7 @@ song_title: "たぬきの腹つづみ"
 song_id: "shotoka_ongaku_v1_09_tanuki_no_haratsuzumi"
 collection: "shotoka_ongaku"
 volume: "v1"
-description: "〈たぬきの腹つづみ〉收錄於日治時期臺灣《初等科音樂》（臺灣總督府編）（第一冊（國民學校初等科第三學年用，國臺圖 523.37 4322-5 v.1）），調號拍號：G 2/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：一　「さあさあ、集まれ、月が出た。 みんなでつづみの打ちくらだ。」…"
+description: "〈たぬきの腹つづみ〉收錄於日治時期臺灣《初等科音樂》（臺灣總督府編）（第一冊（國民學校初等科第三學年用，國臺圖 523.37 4322-5 v.1）），調號拍號：G 2/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：一　「さあさあ、集まれ、月が出た。 みんなでつづみの打ちくらだ。」…"
 keywords: "たぬきの腹つづみ, 初等科音樂》（臺灣總督府編）, v1, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD"
 schema_type: "MusicComposition"
 is_part_of: "《初等科音樂》（臺灣總督府編） 第一冊（國民學校初等科第三學年用，國臺圖 523.37 4322-5 v.1）"
@@ -23,6 +23,9 @@ audio:
   - id: "tanuki_no_haratsuzumi"
     label: "鋼琴伴奏版"
     file: "tanuki_no_haratsuzumi.mp3"
+  - id: "tanuki_no_haratsuzumi_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "tanuki_no_haratsuzumi_neutrino.mp3"
 tmd_source:
   - "tanuki_no_haratsuzumi.tmd"
   - "tanuki_no_haratsuzumi_piano.tmd"
@@ -33,6 +36,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="tanuki_no_haratsuzumi.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="tanuki_no_haratsuzumi_neutrino.mp3"></audio>
 
 - 日治時期國民學校唱歌（初等科音樂 一・第九課）
 - 國立臺灣圖書館典藏（523.37 4322-5 v.1）

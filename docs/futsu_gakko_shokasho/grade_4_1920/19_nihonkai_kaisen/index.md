@@ -4,7 +4,7 @@ song_title: "日本海海戰"
 song_id: "futsu_gakko_shokasho_grade_4_1920_19_nihonkai_kaisen"
 collection: "futsu_gakko_shokasho"
 volume: "grade_4_1920"
-description: "〈日本海海戰〉收錄於日治時期臺灣《普通學校唱歌書》（第四學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928））（詞：文部省、曲：文部省），調號拍號：D 3/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：一、『敵艦（てっかん）見（み）えたり、近づ（ず）きたり、 皇國（みくに）の興廢（こうはい）たゞ此（こ）の一舉（いっきょ）…"
+description: "〈日本海海戰〉收錄於日治時期臺灣《普通學校唱歌書》（第四學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928））（詞：文部省、曲：文部省），調號拍號：D 3/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：一、『敵艦（てっかん）見（み）えたり、近づ（ず）きたり、 皇國（みくに）の興廢（こうはい）たゞ此（こ）の一舉（いっきょ）…"
 keywords: "日本海海戰, 普通學校唱歌書, 第四學年用, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 文部省"
 schema_type: "MusicComposition"
 is_part_of: "《普通學校唱歌書》 第四學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）"
@@ -25,6 +25,9 @@ audio:
   - id: "nihonkai_kaisen"
     label: "鋼琴伴奏版"
     file: "nihonkai_kaisen.mp3"
+  - id: "nihonkai_kaisen_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "nihonkai_kaisen_neutrino.mp3"
 tmd_source:
   - "nihonkai_kaisen.tmd"
   - "nihonkai_kaisen_piano.tmd"
@@ -35,6 +38,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="nihonkai_kaisen.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="nihonkai_kaisen_neutrino.mp3"></audio>
 
 - 詞：文部省
 - 曲：文部省

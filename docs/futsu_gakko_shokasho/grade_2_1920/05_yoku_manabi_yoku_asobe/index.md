@@ -4,7 +4,7 @@ song_title: "ヨク學ビヨク遊ベ"
 song_id: "futsu_gakko_shokasho_grade_2_1920_05_yoku_manabi_yoku_asobe"
 collection: "futsu_gakko_shokasho"
 volume: "grade_2_1920"
-description: "〈ヨク學ビヨク遊ベ〉收錄於日治時期臺灣《普通學校唱歌書》（第二學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）），調號拍號：F 4/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：一、ツクエノ前（まえ）デハ一（いっ）シンニ、 何（なに）モオモワズヨク學（まな）ベ。…"
+description: "〈ヨク學ビヨク遊ベ〉收錄於日治時期臺灣《普通學校唱歌書》（第二學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）），調號拍號：F 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：一、ツクエノ前（まえ）デハ一（いっ）シンニ、 何（なに）モオモワズヨク學（まな）ベ。…"
 keywords: "ヨク學ビヨク遊ベ, 普通學校唱歌書, 第二學年用, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD"
 schema_type: "MusicComposition"
 is_part_of: "《普通學校唱歌書》 第二學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）"
@@ -21,6 +21,9 @@ audio:
   - id: "yoku_manabi_yoku_asobe"
     label: "鋼琴伴奏版"
     file: "yoku_manabi_yoku_asobe.mp3"
+  - id: "yoku_manabi_yoku_asobe_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "yoku_manabi_yoku_asobe_neutrino.mp3"
 tmd_source:
   - "yoku_manabi_yoku_asobe.tmd"
   - "yoku_manabi_yoku_asobe_piano.tmd"
@@ -31,6 +34,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="yoku_manabi_yoku_asobe.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="yoku_manabi_yoku_asobe_neutrino.mp3"></audio>
 
 - 文部省《尋常小學唱歌》
 - 朝鮮總督府編纂《普通學校唱歌書 第二學年用》（大正九年三月二十五日發行，韓國國立中央圖書館 CNTS-00048001928）

@@ -4,7 +4,7 @@ song_title: "朝顏"
 song_id: "taiwan_kyoiku_doyo_1930_taiwan_kyoiku_doyo_1930_01_asagao"
 collection: "taiwan_kyoiku_doyo_1930"
 volume: "taiwan_kyoiku_doyo_1930"
-description: "〈朝顏〉收錄於日治時期臺灣《臺灣教育》童謠〈朝顏〉・〈葉つぱの踊り〉（《臺灣教育》第331號・昭和五年二月（國臺圖 0705_6））（作詞：謝旺（宜蘭公學校第五學年）、作曲：未具名（《臺灣教育》投稿讀者）），調號拍號：G 2/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：【原刊歌詞全文與中文語譯】（頁 61，P061.jpg） 今朝は朝顔、七つも咲いた。…"
+description: "〈朝顏〉收錄於日治時期臺灣《臺灣教育》童謠〈朝顏〉・〈葉つぱの踊り〉（《臺灣教育》第331號・昭和五年二月（國臺圖 0705_6））（作詞：謝旺（宜蘭公學校第五學年）、作曲：未具名（《臺灣教育》投稿讀者）），調號拍號：G 2/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：【原刊歌詞全文與中文語譯】（頁 61，P061.jpg） 今朝は朝顔、七つも咲いた。…"
 keywords: "朝顏, 臺灣教育》童謠〈朝顏〉・〈葉つぱの踊り〉, taiwan_kyoiku_doyo_1930, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 謝旺（宜蘭公學校第五學年）, 未具名（《臺灣教育》投稿讀者）"
 schema_type: "MusicComposition"
 is_part_of: "《臺灣教育》童謠〈朝顏〉・〈葉つぱの踊り〉 《臺灣教育》第331號・昭和五年二月（國臺圖 0705_6）"
@@ -22,6 +22,9 @@ audio:
   - id: "asagao"
     label: "鋼琴伴奏版"
     file: "asagao.mp3"
+  - id: "asagao_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "asagao_neutrino.mp3"
 tmd_source:
   - "asagao.tmd"
   - "asagao_piano.tmd"
@@ -32,6 +35,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="asagao.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="asagao_neutrino.mp3"></audio>
 
 - 作詞：謝旺（宜蘭公學校第五學年）
 - 作曲：未具名（《臺灣教育》投稿讀者）

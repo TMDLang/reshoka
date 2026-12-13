@@ -4,7 +4,7 @@ song_title: "かんしゃ畑"
 song_id: "shotoka_ongaku_v1_13_kanshabatake"
 collection: "shotoka_ongaku"
 volume: "v1"
-description: "〈かんしゃ畑〉收錄於日治時期臺灣《初等科音樂》（臺灣總督府編）（第一冊（國民學校初等科第三學年用，國臺圖 523.37 4322-5 v.1）），調號拍號：C 4/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：一　きらきら光る日のま下、 山のふもとへつづいてる…"
+description: "〈かんしゃ畑〉收錄於日治時期臺灣《初等科音樂》（臺灣總督府編）（第一冊（國民學校初等科第三學年用，國臺圖 523.37 4322-5 v.1）），調號拍號：C 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：一　きらきら光る日のま下、 山のふもとへつづいてる…"
 keywords: "かんしゃ畑, 初等科音樂》（臺灣總督府編）, v1, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD"
 schema_type: "MusicComposition"
 is_part_of: "《初等科音樂》（臺灣總督府編） 第一冊（國民學校初等科第三學年用，國臺圖 523.37 4322-5 v.1）"
@@ -21,6 +21,9 @@ audio:
   - id: "kanshabatake"
     label: "鋼琴伴奏版"
     file: "kanshabatake.mp3"
+  - id: "kanshabatake_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "kanshabatake_neutrino.mp3"
 tmd_source:
   - "kanshabatake.tmd"
   - "kanshabatake_piano.tmd"
@@ -31,6 +34,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="kanshabatake.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="kanshabatake_neutrino.mp3"></audio>
 
 - 日治時期國民學校唱歌（初等科音樂 一・第十三課）
 - 國立臺灣圖書館典藏（523.37 4322-5 v.1）

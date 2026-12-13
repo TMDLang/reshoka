@@ -4,7 +4,7 @@ song_title: "力"
 song_id: "koto_shogaku_shoka_koto_4109_03_chikara"
 collection: "koto_shogaku_shoka"
 volume: "koto_4109"
-description: "〈力〉收錄於日治時期臺灣《高等小學唱歌》（全一冊（廣島大學圖書館 ID 4109，昭和5年／1930））（詞：文部省《高等小學唱歌》、曲：文部省《高等小學唱歌》），調號拍號：G 4/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：荷車ひきて坂を行く 彼の逞しき脚を見よ。…"
+description: "〈力〉收錄於日治時期臺灣《高等小學唱歌》（全一冊（廣島大學圖書館 ID 4109，昭和5年／1930））（詞：文部省《高等小學唱歌》、曲：文部省《高等小學唱歌》），調號拍號：G 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：荷車ひきて坂を行く 彼の逞しき脚を見よ。…"
 keywords: "力, 高等小學唱歌, 昭和五年（全一冊・29首）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 文部省《高等小學唱歌》"
 schema_type: "MusicComposition"
 is_part_of: "《高等小學唱歌》 全一冊（廣島大學圖書館 ID 4109，昭和5年／1930）"
@@ -22,6 +22,9 @@ audio:
   - id: "chikara"
     label: "鋼琴伴奏版"
     file: "chikara.mp3"
+  - id: "chikara_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "chikara_neutrino.mp3"
 tmd_source:
   - "chikara.tmd"
   - "chikara_piano.tmd"
@@ -32,6 +35,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="chikara.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="chikara_neutrino.mp3"></audio>
 
 - 詞：文部省《高等小學唱歌》
 - 曲：文部省《高等小學唱歌》
