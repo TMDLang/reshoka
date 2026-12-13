@@ -1,6 +1,6 @@
 {
-  "total_corpus_songs": 2453,
-  "same_title_group_count": 239,
+  "total_corpus_songs": 2458,
+  "same_title_group_count": 240,
   "groups": [
     {
       "title_key": "あさがお",
@@ -71,6 +71,19 @@
               "book_label": "《大正幼年唱歌》 合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580）",
               "raw_title": "朝顔",
               "year": 1925
+            }
+          ]
+        },
+        {
+          "id": "single:taiwan_kyoiku_doyo_1930/01_asagao",
+          "year": 9999,
+          "occurrences": [
+            {
+              "rel_dir": "taiwan_kyoiku_doyo_1930/01_asagao",
+              "md_file": "taiwan_kyoiku_doyo_1930/01_asagao/index.md",
+              "book_label": "《臺灣教育》童謠〈朝顏〉・〈葉つぱの踊り〉",
+              "raw_title": "朝顏",
+              "year": 9999
             }
           ]
         }
@@ -4501,6 +4514,38 @@
               "book_label": "《公學校高等科唱歌》第一學年用（昭和11年／1936，國臺圖 0729 74）",
               "raw_title": "希望",
               "year": 1936
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title_key": "とむらいじゅんなんろくしのうた",
+      "title": "弔殉難六氏の歌",
+      "versions": [
+        {
+          "id": "single:cho_junnan_rokushi_1900/01_tanpen",
+          "year": 9999,
+          "occurrences": [
+            {
+              "rel_dir": "cho_junnan_rokushi_1900/01_tanpen",
+              "md_file": "cho_junnan_rokushi_1900/01_tanpen/index.md",
+              "book_label": "《臺灣總督府國語學校校友會雜誌》〈弔殉難六氏の歌〉",
+              "raw_title": "弔殉難六氏の歌（短篇）",
+              "year": 9999
+            }
+          ]
+        },
+        {
+          "id": "single:cho_junnan_rokushi_1900/02_chohen",
+          "year": 9999,
+          "occurrences": [
+            {
+              "rel_dir": "cho_junnan_rokushi_1900/02_chohen",
+              "md_file": "cho_junnan_rokushi_1900/02_chohen/index.md",
+              "book_label": "《臺灣總督府國語學校校友會雜誌》〈弔殉難六氏の歌〉",
+              "raw_title": "弔殉難六氏の歌（長編）",
+              "year": 9999
             }
           ]
         }
