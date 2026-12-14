@@ -544,6 +544,7 @@ def update_site_indexes_and_mkdocs(docs_dir: Path, mkdocs_path: Path) -> None:
         ("人物總覽", "people/index.md"),
         ("一條慎三郎（宮島慎三郎）年譜", "people/ichijo_shinzaburo/index.md"),
         ("赤尾寅吉年譜", "people/akao_torakichi/index.md"),
+        ("岡本新市年譜", "people/okamoto_shinichi/index.md"),
     ]
     people_lines = _format_extra_nav_items(people_items, docs_dir, indent_level=6)
     if people_lines:
@@ -577,7 +578,9 @@ def update_site_indexes_and_mkdocs(docs_dir: Path, mkdocs_path: Path) -> None:
             "meiji_tenno_hotoka_1914",
             "rittaishirei_1916",
             "taiko_tenno_hotoka_1927",
+            "kodomo_no_hi_koshinka_1931",
             "nojin_sansho_1931",
+            "tanoshiki_nofu_1934",
             "sake_senbai_koshinkyoku_1934",
             "kitashirakawanomiya_hogei_1926",
             "sayon_no_kane_1942",

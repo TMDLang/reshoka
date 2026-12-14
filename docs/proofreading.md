@@ -1,6 +1,6 @@
 # 人工校對進度紀錄（Proofreading Checklist）
 
-本頁追蹤全站 **99 冊、2,467 首**歷史曲目之校對進度（目前已校對 **2,371 / 2,467** 首，完成率 **96.1%**；由 `scripts/generate_proofreading.py` 同步 `.tmd` `evidence:scan_verified` 與既有人工紀錄產生）。
+本頁追蹤全站 **101 冊、2,469 首**歷史曲目之校對進度（目前已校對 **2,373 / 2,469** 首，完成率 **96.1%**；由 `scripts/generate_proofreading.py` 同步 `.tmd` `evidence:scan_verified` 與既有人工紀錄產生）。
 
 ## 校對檢核要點
 
@@ -87,6 +87,7 @@
 | 《新定兒童唱歌》 | [尋常科 第六學年](#shintei_jido_shoka_grade_6_2020.006.0847.0006) | 45 | 45 | 100% |
 | 《新定兒童唱歌》 | [高等科 男子一二年](#shintei_jido_shoka_koto_boys_2020.006.0848) | 62 | 62 | 100% |
 | 《新定兒童唱歌》 | [高等科 女子一二年](#shintei_jido_shoka_koto_girls_2020.006.0849) | 62 | 62 | 100% |
+| 《社會事業の友》〈子供の日行進歌〉 | [kodomo_no_hi_koshinka_1931](#kodomo_no_hi_koshinka_1931) | 1 | 1 | 100% |
 | 《臺灣教育》〈農人讚唱〉 | [nojin_sansho_1931](#nojin_sansho_1931) | 1 | 1 | 100% |
 | 《新訂尋常小學唱歌 伴奏附》 | [第一學年用](#shintei_jinjo_shoka_grade_1_4085) | 27 | 27 | 100% |
 | 《新訂尋常小學唱歌 伴奏附》 | [第二學年用](#shintei_jinjo_shoka_grade_2_4086) | 27 | 27 | 100% |
@@ -102,6 +103,7 @@
 | 《公學校唱歌》 | [第六學年用](#kogakko_shoka_grade_6) | 20 | 20 | 100% |
 | 《公學校唱歌》 | [高等科 第一學年用](#kogakko_shoka_koto_1) | 25 | 25 | 100% |
 | 《公學校唱歌》 | [高等科 第二學年用](#kogakko_shoka_koto_2) | 25 | 25 | 100% |
+| 《理蕃の友》〈樂しき農夫〉 | [tanoshiki_nofu_1934](#tanoshiki_nofu_1934) | 1 | 1 | 100% |
 | 《專賣通信》〈酒專賣行進曲〉 | [sake_senbai_koshinkyoku_1934](#sake_senbai_koshinkyoku_1934) | 1 | 1 | 100% |
 | 《教育所用 唱歌教材集》 | [昭和十年（全一冊）](#kyoyusho_shoka_1935) | 173 | 206 | 84% |
 | 《台灣蕃族の歌》 | [第一集・ツウオ族（昭和十年）](#taiwan_banzoku_no_uta_1935) | 12 | 12 | 100% |
@@ -115,7 +117,7 @@
 | 《うたのほん》（唱歌課本） | [下卷（初等科第二學年）](#utanohon_ge_2006.006.0878) | 20 | 20 | 100% |
 | 皇民奉公會《新建設》選定歌 | [shinkensetsu_1943_1944](#shinkensetsu_1943_1944) | 3 | 3 | 100% |
 | 《校歌》 | [koka](#koka) | 33 | 33 | 100% |
-| **合計** | **全 99 冊** | **2,371** | **2,467** | **96.1%** |
+| **合計** | **全 101 冊** | **2,373** | **2,469** | **96.1%** |
 
 ---
 
@@ -2103,6 +2105,12 @@
 - [x] **2-4-06 高嶺**（`G` / `4/4`）— [單曲頁](shintei_jido_shoka/koto_girls_2020.006.0849/2_4_06_takane/index.md) · [主譜 TMD](shintei_jido_shoka/koto_girls_2020.006.0849/2_4_06_takane/takane.tmd) · [伴奏 TMD](shintei_jido_shoka/koto_girls_2020.006.0849/2_4_06_takane/takane_piano.tmd) — scan_verified
 - [x] **2-4-07 浦のあけくれ**（`G` / `4/4`）— [單曲頁](shintei_jido_shoka/koto_girls_2020.006.0849/2_4_07_ura_no_akekure/index.md) · [主譜 TMD](shintei_jido_shoka/koto_girls_2020.006.0849/2_4_07_ura_no_akekure/ura_no_akekure.tmd) · [伴奏 TMD](shintei_jido_shoka/koto_girls_2020.006.0849/2_4_07_ura_no_akekure/ura_no_akekure_piano.tmd) — scan_verified
 
+## 《社會事業の友》〈子供の日行進歌〉
+
+### 《社會事業の友》第30號・昭和六年五月版（國臺圖 0705_77）（1 / 1 首） {#kodomo_no_hi_koshinka_1931}
+
+- [x] **01 子供の日行進歌**（`C` / `4/4`）— [單曲頁](kodomo_no_hi_koshinka_1931/01_kodomo_no_hi_koshinka/index.md) · [主譜 TMD](kodomo_no_hi_koshinka_1931/01_kodomo_no_hi_koshinka/kodomo_no_hi_koshinka.tmd) · [伴奏 TMD](kodomo_no_hi_koshinka_1931/01_kodomo_no_hi_koshinka/kodomo_no_hi_koshinka_piano.tmd) — scan_verified
+
 ## 《臺灣教育》〈農人讚唱〉
 
 ### 《臺灣教育》第350號・昭和六年九月版（國臺圖 0705_6）（1 / 1 首） {#nojin_sansho_1931}
@@ -2471,6 +2479,12 @@
 - [x] **23 傳書鳩**（`G` / `4/4`）— [單曲頁](kogakko_shoka/koto_2/23_denshobato/index.md) · [主譜 TMD](kogakko_shoka/koto_2/23_denshobato/denshobato.tmd) · [伴奏 TMD](kogakko_shoka/koto_2/23_denshobato/denshobato_piano.tmd) — scan_verified
 - [x] **24 高嶺**（`G` / `4/4`）— [單曲頁](kogakko_shoka/koto_2/24_takane/index.md) · [主譜 TMD](kogakko_shoka/koto_2/24_takane/takane.tmd) · [伴奏 TMD](kogakko_shoka/koto_2/24_takane/takane_piano.tmd) — scan_verified
 - [x] **25 臺灣の歌**（`E,` / `4/4`）— [單曲頁](kogakko_shoka/koto_2/25_taiwan_no_uta/index.md) · [主譜 TMD](kogakko_shoka/koto_2/25_taiwan_no_uta/taiwan_no_uta.tmd) · [伴奏 TMD](kogakko_shoka/koto_2/25_taiwan_no_uta/taiwan_no_uta_piano.tmd) — scan_verified
+
+## 《理蕃の友》〈樂しき農夫〉
+
+### 《理蕃の友》第3年第3號・昭和九年三月版（國臺圖 0705_83）（1 / 1 首） {#tanoshiki_nofu_1934}
+
+- [x] **01 樂しき農夫**（`C` / `2/4`）— [單曲頁](tanoshiki_nofu_1934/01_tanoshiki_nofu/index.md) · [主譜 TMD](tanoshiki_nofu_1934/01_tanoshiki_nofu/tanoshiki_nofu.tmd) · [伴奏 TMD](tanoshiki_nofu_1934/01_tanoshiki_nofu/tanoshiki_nofu_piano.tmd) — scan_verified
 
 ## 《專賣通信》〈酒專賣行進曲〉
 

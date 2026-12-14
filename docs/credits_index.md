@@ -4,7 +4,7 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 ---
 # 詞曲作者索引
 
-> 本頁由 `scripts/generate_credits_index.py` 產生；目前掃描 2468 首歌曲、整理 2956 筆作者標註，並自動合併同作者異體字／敬稱（如 `氏`、`君`、括號註記）與跨冊重複收錄曲目。
+> 本頁由 `scripts/generate_credits_index.py` 產生；目前掃描 2469 首歌曲、整理 2958 筆作者標註，並自動合併同作者異體字／敬稱（如 `氏`、`君`、括號註記）與跨冊重複收錄曲目。
 
 ## 作詞者
 
@@ -586,6 +586,10 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 ### 島崎青峡（1 首）
 
 - [落葉（落葉）](shokacho/vol_07/p256_ochiba/index.md)
+
+### 嵩原繁（1 首）
+
+- [子供の日行進歌](kodomo_no_hi_koshinka_1931/01_kodomo_no_hi_koshinka/index.md)
 
 ### 巖谷小波（4 首，跨冊 6 筆）
 
@@ -2585,11 +2589,12 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 - **青年の歌**（2 冊收錄）：[《臺中州下青年團用 青年唱歌集》](seinen_shokashu_1939/28_seinen_no_uta/index.md) ／ [《新定兒童唱歌》高等科男子用（2020.006.0848）](shintei_jido_shoka/koto_boys_2020.006.0848/2_3_06_seinen_no_uta/index.md)
 - [青春の皇國](seinen_shokashu_1939/63_seishun_no_kokoku/index.md)
 
-### 岡本新市（8 首）
+### 岡本新市（9 首）
 
 - [タロコ探勝の歌](kayocho_taiwan_angya/07_taroko_tansho_no_uta/index.md)
 - [三十一里の旅（東海バスの歌）](kayocho_taiwan_angya/08_sanjuichiri_no_tabi/index.md)
 - [國語を習ひませう](kyoyusho_shoka_1935/8_05_kokugo_o_naraimasho/index.md)
+- [子供の日行進歌](kodomo_no_hi_koshinka_1931/01_kodomo_no_hi_koshinka/index.md)
 - [秀姑巒溪の歌](kayocho_taiwan_angya/03_shukorankei_no_uta/index.md)
 - [花蓮港名所づくし](kayocho_taiwan_angya/06_karenko_meisho_zukushi/index.md)
 - [花蓮港小唄](kayocho_taiwan_angya/05_karenko_kouta/index.md)

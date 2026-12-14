@@ -42,9 +42,11 @@ COLLECTIONS_ORDER: list[tuple[str, str]] = [
     ("taiwan_seinen_ka_1930", "新作臺灣青年歌（《社會教育》昭和五年／1930）"),
     ("koto_shogaku_shoka", "高等小學唱歌（文部省／昭和五年／1930）"),
     ("shintei_jido_shoka", "新定兒童唱歌（昭和五年／1930）"),
+    ("kodomo_no_hi_koshinka_1931", "子供の日行進歌（《社會事業の友》第 30 號／1931）"),
     ("nojin_sansho_1931", "農人讚唱（《臺灣教育》第 350 號／1931）"),
     ("shintei_jinjo_shoka", "新訂尋常小學唱歌 伴奏附（文部省／昭和七至八年／1932–1933）"),
     ("kogakko_shoka", "公學校唱歌（昭和九年至昭和十七年／1934–1942）"),
+    ("tanoshiki_nofu_1934", "樂しき農夫（《理蕃の友》昭和九年／1934）"),
     ("sake_senbai_koshinkyoku_1934", "酒專賣行進曲（《專賣通信》昭和九年／1934）"),
     ("kyoyusho_shoka_1935", "教育所用唱歌教材集（昭和十年／1935）"),
     ("taiwan_banzoku_no_uta_1935", "台灣蕃族の歌（竹中重雄著／昭和十年／1935）"),
@@ -84,7 +86,9 @@ COLLECTION_TITLES: dict[str, str] = {
     "rittaishirei_1916": "《臺灣教育》〈立太子禮奉祝行進歌〉",
     "meiji_tenno_hotoka_1914": "《臺灣教育》〈明治天皇奉悼歌〉",
     "taiko_tenno_hotoka_1927": "《臺灣教育》〈大行天皇奉悼歌〉",
+    "kodomo_no_hi_koshinka_1931": "《社會事業の友》〈子供の日行進歌〉",
     "nojin_sansho_1931": "《臺灣教育》〈農人讚唱〉",
+    "tanoshiki_nofu_1934": "《理蕃の友》〈樂しき農夫〉",
     "sake_senbai_koshinkyoku_1934": "《專賣通信》〈酒專賣行進曲〉",
     "kitashirakawanomiya_hogei_1926": "〈北白川宮大妃殿下奉迎歌〉",
     "sayon_no_kane_1942": "《皇國の道》〈サヨンの鐘〉",
@@ -143,7 +147,9 @@ VOLUME_TITLES: dict[str, str] = {
     "rittaishirei_1916": "《臺灣教育》第173號・大正五年版（國臺圖 0705_6）",
     "meiji_tenno_hotoka_1914": "《臺灣教育》第125號（國臺圖 0705_6）",
     "taiko_tenno_hotoka_1927": "《臺灣教育》第296號・昭和二年三月版（國臺圖 0705_6）",
+    "kodomo_no_hi_koshinka_1931": "《社會事業の友》第30號・昭和六年五月版（國臺圖 0705_77）",
     "nojin_sansho_1931": "《臺灣教育》第350號・昭和六年九月版（國臺圖 0705_6）",
+    "tanoshiki_nofu_1934": "《理蕃の友》第3年第3號・昭和九年三月版（國臺圖 0705_83）",
     "sake_senbai_koshinkyoku_1934": "《專賣通信》第13卷第9號・昭和九年九月版（國臺圖 0705_94）",
     "kitashirakawanomiya_hogei_1926": "臺北市役所寄贈本・大正十五年十月版（國臺圖 0786 5）",
     "sayon_no_kane_1942": "《皇國の道》七月號・昭和十七年版（國臺圖 0718_23）",
@@ -1482,7 +1488,9 @@ FLAT_TABLE_FIRST_COL: dict[str, str] = {
     "rittaishirei_1916": "曲次",
     "meiji_tenno_hotoka_1914": "曲次",
     "taiko_tenno_hotoka_1927": "曲次",
+    "kodomo_no_hi_koshinka_1931": "曲次",
     "nojin_sansho_1931": "曲次",
+    "tanoshiki_nofu_1934": "曲次",
     "sake_senbai_koshinkyoku_1934": "曲次",
     "kitashirakawanomiya_hogei_1926": "曲次",
     "sayon_no_kane_1942": "曲次",
@@ -1646,7 +1654,13 @@ FLAT_NUMBER_FORMATTERS: dict[str, Callable[[str, list[str]], str]] = {
     "taiko_tenno_hotoka_1927": lambda _, parts: (
         f"第 {int(parts[0])} 曲" if parts[0].isdigit() else parts[0]
     ),
+    "kodomo_no_hi_koshinka_1931": lambda _, parts: (
+        f"第 {int(parts[0])} 曲" if parts[0].isdigit() else parts[0]
+    ),
     "nojin_sansho_1931": lambda _, parts: (
+        f"第 {int(parts[0])} 曲" if parts[0].isdigit() else parts[0]
+    ),
+    "tanoshiki_nofu_1934": lambda _, parts: (
         f"第 {int(parts[0])} 曲" if parts[0].isdigit() else parts[0]
     ),
     "sake_senbai_koshinkyoku_1934": lambda _, parts: (

@@ -142,6 +142,7 @@ nav:
       - 人物總覽: people/index.md
       - 一條慎三郎（宮島慎三郎）年譜: people/ichijo_shinzaburo/index.md
       - 赤尾寅吉年譜: people/akao_torakichi/index.md
+      - 岡本新市年譜: people/okamoto_shinichi/index.md
   - 小學唱歌集（文部省音樂取調掛／明治十四年至十七年／1881–1884）:
       - 第二編（1883）:
           - 總覽: shogaku_shokashu/dai2hen_992052/index.md
@@ -2117,6 +2118,9 @@ nav:
           - "2-4-05 埴生の宿": shintei_jido_shoka/koto_girls_2020.006.0849/2_4_05_hanyu_no_yado/index.md
           - "2-4-06 高嶺": shintei_jido_shoka/koto_girls_2020.006.0849/2_4_06_takane/index.md
           - "2-4-07 浦のあけくれ": shintei_jido_shoka/koto_girls_2020.006.0849/2_4_07_ura_no_akekure/index.md
+  - 子供の日行進歌（《社會事業の友》第 30 號／1931）:
+      - 總覽: kodomo_no_hi_koshinka_1931/index.md
+      - "01 子供の日行進歌": kodomo_no_hi_koshinka_1931/01_kodomo_no_hi_koshinka/index.md
   - 農人讚唱（《臺灣教育》第 350 號／1931）:
       - 總覽: nojin_sansho_1931/index.md
       - "01 農人讚唱": nojin_sansho_1931/01_nojin_sansho/index.md
@@ -2491,6 +2495,9 @@ nav:
           - "23 傳書鳩": kogakko_shoka/koto_2/23_denshobato/index.md
           - "24 高嶺": kogakko_shoka/koto_2/24_takane/index.md
           - "25 臺灣の歌": kogakko_shoka/koto_2/25_taiwan_no_uta/index.md
+  - 樂しき農夫（《理蕃の友》昭和九年／1934）:
+      - 總覽: tanoshiki_nofu_1934/index.md
+      - "01 樂しき農夫": tanoshiki_nofu_1934/01_tanoshiki_nofu/index.md
   - 酒專賣行進曲（《專賣通信》昭和九年／1934）:
       - 總覽: sake_senbai_koshinkyoku_1934/index.md
       - "01 酒專賣行進曲": sake_senbai_koshinkyoku_1934/01_sake_senbai_koshinkyoku/index.md
