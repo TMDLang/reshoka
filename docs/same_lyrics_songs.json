@@ -1,6 +1,6 @@
 {
-  "total_corpus_songs": 2458,
-  "same_lyrics_different_melody_group_count": 83,
+  "total_corpus_songs": 2467,
+  "same_lyrics_different_melody_group_count": 84,
   "groups": [
     {
       "lyrics": "ああかぐはしくすのふたもとああたえせじみなとがはなみのおとともにぞしむなるそのあはれそのいさおちゅうしんああちゅうしんきようだいのひとちゅうしんああちゅうしんた",
@@ -515,6 +515,40 @@
               "book_label": "《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）",
               "raw_title": "仰げば尊し",
               "year": 1935
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lyrics": "あまそそるつぎたかのれいほうははるかにひいずるほとりぎらんのかはせとこしなへにげんせんこんこんつきせぬところおくやおしめてそびゆるいらかこれぞたのしきわがまなび",
+      "titles": [
+        "臺北州立宜蘭農林學校校歌"
+      ],
+      "versions": [
+        {
+          "id": "koka/22_giran_norin_koka",
+          "year": 9999,
+          "occurrences": [
+            {
+              "rel_dir": "koka/22_giran_norin_koka",
+              "md_file": "koka/22_giran_norin_koka/index.md",
+              "book_label": "《校歌》",
+              "raw_title": "臺北州立宜蘭農林學校校歌（第二版）",
+              "year": 9999
+            }
+          ]
+        },
+        {
+          "id": "koka/32_giran_norin_koka_v1",
+          "year": 9999,
+          "occurrences": [
+            {
+              "rel_dir": "koka/32_giran_norin_koka_v1",
+              "md_file": "koka/32_giran_norin_koka_v1/index.md",
+              "book_label": "《校歌》",
+              "raw_title": "臺北州立宜蘭農林學校校歌（第一版）",
+              "year": 9999
             }
           ]
         }

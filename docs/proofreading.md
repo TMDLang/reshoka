@@ -1,6 +1,6 @@
 # 人工校對進度紀錄（Proofreading Checklist）
 
-本頁追蹤全站 **99 冊、2,458 首**歷史曲目之校對進度（目前已校對 **2,362 / 2,458** 首，完成率 **96.1%**；由 `scripts/generate_proofreading.py` 同步 `.tmd` `evidence:scan_verified` 與既有人工紀錄產生）。
+本頁追蹤全站 **99 冊、2,467 首**歷史曲目之校對進度（目前已校對 **2,371 / 2,467** 首，完成率 **96.1%**；由 `scripts/generate_proofreading.py` 同步 `.tmd` `evidence:scan_verified` 與既有人工紀錄產生）。
 
 ## 校對檢核要點
 
@@ -114,8 +114,8 @@
 | 《初等科音樂》（臺灣總督府編） | [v1](#shotoka_ongaku_v1) | 22 | 27 | 81% |
 | 《うたのほん》（唱歌課本） | [下卷（初等科第二學年）](#utanohon_ge_2006.006.0878) | 20 | 20 | 100% |
 | 皇民奉公會《新建設》選定歌 | [shinkensetsu_1943_1944](#shinkensetsu_1943_1944) | 3 | 3 | 100% |
-| 《校歌》 | [koka](#koka) | 24 | 24 | 100% |
-| **合計** | **全 99 冊** | **2,362** | **2,458** | **96.1%** |
+| 《校歌》 | [koka](#koka) | 33 | 33 | 100% |
+| **合計** | **全 99 冊** | **2,371** | **2,467** | **96.1%** |
 
 ---
 
@@ -2939,7 +2939,7 @@
 
 ## 《校歌》
 
-### 日治時期臺灣各校校歌（24 / 24 首） {#koka}
+### 日治時期臺灣各校校歌（33 / 33 首） {#koka}
 
 - [x] **01 太平公學校校歌**（`G` / `4/4`）— [單曲頁](koka/01_taihei_kogakko_koka/index.md) · [主譜 TMD](koka/01_taihei_kogakko_koka/taihei_kogakko_koka.tmd) · [伴奏 TMD](koka/01_taihei_kogakko_koka/taihei_kogakko_koka_piano.tmd) — scan_verified
 - [x] **01b 臺北市太平國民小學校歌（F 大調伴奏手抄譜）**（`F` / `4/4`）— [單曲頁](koka/01b_taiping_guoxiao_koka/index.md) · [主譜 TMD](koka/01b_taiping_guoxiao_koka/taiping_guoxiao_koka.tmd) · [伴奏 TMD](koka/01b_taiping_guoxiao_koka/taiping_guoxiao_koka_piano.tmd) — scan_verified
@@ -2965,3 +2965,12 @@
 - [x] **21 臺北州蕃童教育所校歌（蕃童教育所の歌）**（`F` / `4/4`）— [單曲頁](koka/21_taipei_bando_kyoikusho_koka/index.md) · [主譜 TMD](koka/21_taipei_bando_kyoikusho_koka/taipei_bando_kyoikusho_koka.tmd) · [伴奏 TMD](koka/21_taipei_bando_kyoikusho_koka/taipei_bando_kyoikusho_koka_piano.tmd) — scan_verified
 - [x] **22 臺北州立宜蘭農林學校校歌（第二版）**（`F` / `4/4`）— [單曲頁](koka/22_giran_norin_koka/index.md) · [主譜 TMD](koka/22_giran_norin_koka/giran_norin_koka.tmd) — scan_verified
 - [x] **23 臺北州立臺北第二中學校歌**（`D` / `2/4`）— [單曲頁](koka/23_taihoku_daini_chugakko_koka/index.md) · [主譜 TMD](koka/23_taihoku_daini_chugakko_koka/taihoku_daini_chugakko_koka.tmd) · [伴奏 TMD](koka/23_taihoku_daini_chugakko_koka/taihoku_daini_chugakko_koka_piano.tmd) — scan_verified
+- [x] **24 花蓮港高等女學校校歌**（`E,` / `4/4`）— [單曲頁](koka/24_karenko_koto_jogakko_koka/index.md) · [主譜 TMD](koka/24_karenko_koto_jogakko_koka/karenko_koto_jogakko_koka.tmd) · [伴奏 TMD](koka/24_karenko_koto_jogakko_koka/karenko_koto_jogakko_koka_piano.tmd) — scan_verified
+- [x] **25 花蓮港中學校校歌**（`D` / `4/4`）— [單曲頁](koka/25_karenko_chugakko_koka/index.md) · [主譜 TMD](koka/25_karenko_chugakko_koka/karenko_chugakko_koka.tmd) · [伴奏 TMD](koka/25_karenko_chugakko_koka/karenko_chugakko_koka_piano.tmd) — scan_verified
+- [x] **26 蘭陽高等女學校校歌（附戰後省立蘭女校歌譜）**（`F` / `4/4`）— [單曲頁](koka/26_ranyo_koto_jogakko_koka/index.md) · [主譜 TMD](koka/26_ranyo_koto_jogakko_koka/ranyo_koto_jogakko_koka.tmd) · [伴奏 TMD](koka/26_ranyo_koto_jogakko_koka/ranyo_koto_jogakko_koka_piano.tmd) — scan_verified
+- [x] **27 彰化高等女學校校歌**（`G` / `4/4`）— [單曲頁](koka/27_shoka_koto_jogakko_koka/index.md) · [主譜 TMD](koka/27_shoka_koto_jogakko_koka/shoka_koto_jogakko_koka.tmd) · [伴奏 TMD](koka/27_shoka_koto_jogakko_koka/shoka_koto_jogakko_koka_piano.tmd) — scan_verified
+- [x] **28 彰化高等女學校寮歌**（`C` / `4/4`）— [單曲頁](koka/28_shoka_koto_jogakko_ryoka/index.md) · [主譜 TMD](koka/28_shoka_koto_jogakko_ryoka/shoka_koto_jogakko_ryoka.tmd) · [伴奏 TMD](koka/28_shoka_koto_jogakko_ryoka/shoka_koto_jogakko_ryoka_piano.tmd) — scan_verified
+- [x] **29 梧棲公學校校歌（梧棲國小校歌）**（`C` / `4/4`）— [單曲頁](koka/29_gosei_kogakko_koka/index.md) · [主譜 TMD](koka/29_gosei_kogakko_koka/gosei_kogakko_koka.tmd) · [伴奏 TMD](koka/29_gosei_kogakko_koka/gosei_kogakko_koka_piano.tmd) — scan_verified
+- [x] **30 臺南州立臺南專修工業學校々歌（第一校歌）**（`D` / `4/4`）— [單曲頁](koka/30_tainan_senshu_kogyo_koka_1/index.md) · [主譜 TMD](koka/30_tainan_senshu_kogyo_koka_1/tainan_senshu_kogyo_koka_1.tmd) · [伴奏 TMD](koka/30_tainan_senshu_kogyo_koka_1/tainan_senshu_kogyo_koka_1_piano.tmd) — scan_verified
+- [x] **31 若人の歌（臺南州立臺南專修工業學校第二校歌）**（`G` / `2/4`）— [單曲頁](koka/31_tainan_senshu_kogyo_koka_2/index.md) · [主譜 TMD](koka/31_tainan_senshu_kogyo_koka_2/tainan_senshu_kogyo_koka_2.tmd) · [伴奏 TMD](koka/31_tainan_senshu_kogyo_koka_2/tainan_senshu_kogyo_koka_2_piano.tmd) — scan_verified
+- [x] **32 臺北州立宜蘭農林學校校歌（第一版）**（`F` / `4/4`）— [單曲頁](koka/32_giran_norin_koka_v1/index.md) · [主譜 TMD](koka/32_giran_norin_koka_v1/giran_norin_koka_v1.tmd) · [伴奏 TMD](koka/32_giran_norin_koka_v1/giran_norin_koka_v1_piano.tmd) — scan_verified
