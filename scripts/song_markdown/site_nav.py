@@ -531,6 +531,7 @@ def update_site_indexes_and_mkdocs(docs_dir: Path, mkdocs_path: Path) -> None:
             ),
             ("《第一教育》木戶春市〈小公學校唱歌科唱謠教材の研究〉（1928–1930）", "archives/kido_haruichi_1928_1930/index.md"),
             ("赤尾寅吉編《拔萃兒童唱歌集》（1933）", "archives/akao_torakichi_1933/index.md"),
+            ("《臺灣藝術新報》土禮美波〈島都樂人巷戲語〉（1935）", "archives/shito_gakujin_1935/index.md"),
             ("延伸館藏與日本國會圖書館調查筆記", "archives/index.md"),
         ]
     )
@@ -546,6 +547,7 @@ def update_site_indexes_and_mkdocs(docs_dir: Path, mkdocs_path: Path) -> None:
         ("赤尾寅吉年譜", "people/akao_torakichi/index.md"),
         ("岡本新市年譜", "people/okamoto_shinichi/index.md"),
         ("郭明峯（原名郭水返）年譜", "people/guo_mingfeng/index.md"),
+        ("高梨寬之助年譜", "people/takanashi_kannosuke/index.md"),
     ]
     people_lines = _format_extra_nav_items(people_items, docs_dir, indent_level=6)
     if people_lines:
@@ -753,6 +755,7 @@ def update_site_indexes_and_mkdocs(docs_dir: Path, mkdocs_path: Path) -> None:
         ),
         ("《第一教育》木戶春市〈小公學校唱歌科唱謠教材の研究〉（1928–1930）", "archives/kido_haruichi_1928_1930/index.md"),
         ("赤尾寅吉編《拔萃兒童唱歌集》（1933）", "archives/akao_torakichi_1933/index.md"),
+        ("《臺灣藝術新報》土禮美波〈島都樂人巷戲語〉（1935）", "archives/shito_gakujin_1935/index.md"),
         ("延伸館藏與日本國會圖書館調查筆記", "archives/index.md"),
     ]
     archive_lines = _format_extra_nav_items(
