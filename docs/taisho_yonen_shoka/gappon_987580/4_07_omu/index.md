@@ -4,7 +4,7 @@ song_title: "鸚鵡"
 song_id: "taisho_yonen_shoka_gappon_987580_4_07_omu"
 collection: "taisho_yonen_shoka"
 volume: "gappon_987580"
-description: "〈鸚鵡〉收錄於日治時期臺灣《大正幼年唱歌》（合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580））（作曲：梁田貞），調號拍號：C 2/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：鸚鵡が機嫌の善い時は、 人の眞似して口を利く。…"
+description: "〈鸚鵡〉收錄於日治時期臺灣《大正幼年唱歌》（合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580））（作曲：梁田貞），調號拍號：C 2/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：鸚鵡が機嫌の善い時は、 人の眞似して口を利く。…"
 keywords: "鸚鵡, 大正幼年唱歌, 合本（第一～十二集）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 梁田貞"
 schema_type: "MusicComposition"
 is_part_of: "《大正幼年唱歌》 合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580）"
@@ -21,6 +21,9 @@ audio:
   - id: "omu"
     label: "鋼琴伴奏版"
     file: "omu.mp3"
+  - id: "omu_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "omu_neutrino.mp3"
 tmd_source:
   - "omu.tmd"
   - "omu_piano.tmd"
@@ -31,6 +34,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="omu.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="omu_neutrino.mp3"></audio>
 
 - 作曲：梁田貞
 - 出處：小松耕輔・梁田貞・葛原𦱳共編《大正幼年唱歌》合本（大正十四年／1925年11月，東京目黑書店，NDL PID 987580）第四集 第7曲（掃描 P048.jpg）

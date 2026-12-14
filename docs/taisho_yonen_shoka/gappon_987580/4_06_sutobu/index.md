@@ -4,7 +4,7 @@ song_title: "ストーヴ"
 song_id: "taisho_yonen_shoka_gappon_987580_4_06_sutobu"
 collection: "taisho_yonen_shoka"
 volume: "gappon_987580"
-description: "〈ストーヴ〉收錄於日治時期臺灣《大正幼年唱歌》（合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580））（作曲：梁田貞），調號拍號：F 2/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：廊下は寒い風が吹く、 お庭は雪が降つてます。…"
+description: "〈ストーヴ〉收錄於日治時期臺灣《大正幼年唱歌》（合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580））（作曲：梁田貞），調號拍號：F 2/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：廊下は寒い風が吹く、 お庭は雪が降つてます。…"
 keywords: "ストーヴ, 大正幼年唱歌, 合本（第一～十二集）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 梁田貞"
 schema_type: "MusicComposition"
 is_part_of: "《大正幼年唱歌》 合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580）"
@@ -21,6 +21,9 @@ audio:
   - id: "sutobu"
     label: "鋼琴伴奏版"
     file: "sutobu.mp3"
+  - id: "sutobu_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "sutobu_neutrino.mp3"
 tmd_source:
   - "sutobu.tmd"
   - "sutobu_piano.tmd"
@@ -31,6 +34,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="sutobu.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="sutobu_neutrino.mp3"></audio>
 
 - 作曲：梁田貞
 - 出處：小松耕輔・梁田貞・葛原𦱳共編《大正幼年唱歌》合本（大正十四年／1925年11月，東京目黑書店，NDL PID 987580）第四集 第6曲（掃描 P047.jpg）

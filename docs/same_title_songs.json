@@ -1,6 +1,6 @@
 {
-  "total_corpus_songs": 2458,
-  "same_title_group_count": 240,
+  "total_corpus_songs": 2467,
+  "same_title_group_count": 241,
   "groups": [
     {
       "title_key": "あさがお",
@@ -8432,6 +8432,38 @@
               "md_file": "banjin_no_ongaku/vol_03_paiwan_bunun_tayal/01_kosakuka_no_isshu/index.md",
               "book_label": "《蕃人ノ音樂》 vol_03_paiwan_bunun_tayal",
               "raw_title": "耕作歌の一種（卑南社）",
+              "year": 9999
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title_key": "たいほくしゅうりつぎらんのうりんがっこうこうか",
+      "title": "臺北州立宜蘭農林學校校歌",
+      "versions": [
+        {
+          "id": "single:koka/22_giran_norin_koka",
+          "year": 9999,
+          "occurrences": [
+            {
+              "rel_dir": "koka/22_giran_norin_koka",
+              "md_file": "koka/22_giran_norin_koka/index.md",
+              "book_label": "《校歌》",
+              "raw_title": "臺北州立宜蘭農林學校校歌（第二版）",
+              "year": 9999
+            }
+          ]
+        },
+        {
+          "id": "single:koka/32_giran_norin_koka_v1",
+          "year": 9999,
+          "occurrences": [
+            {
+              "rel_dir": "koka/32_giran_norin_koka_v1",
+              "md_file": "koka/32_giran_norin_koka_v1/index.md",
+              "book_label": "《校歌》",
+              "raw_title": "臺北州立宜蘭農林學校校歌（第一版）",
               "year": 9999
             }
           ]

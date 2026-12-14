@@ -4,7 +4,7 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 ---
 # 詞曲作者索引
 
-> 本頁由 `scripts/generate_credits_index.py` 產生；目前掃描 2459 首歌曲、整理 2941 筆作者標註，並自動合併同作者異體字／敬稱（如 `氏`、`君`、括號註記）與跨冊重複收錄曲目。
+> 本頁由 `scripts/generate_credits_index.py` 產生；目前掃描 2468 首歌曲、整理 2956 筆作者標註，並自動合併同作者異體字／敬稱（如 `氏`、`君`、括號註記）與跨冊重複收錄曲目。
 
 ## 作詞者
 
@@ -120,9 +120,13 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 - [地理歷史 山形唱歌 第三編 庄内地方（全四一節）](yamagata_shoka/3_shonai/index.md)
 - [地理歷史 山形唱歌 第二編 置賜地方（全八〇節）](yamagata_shoka/2_okitama/index.md)
 
-### 井芹善藏（1 首）
+### 井上正男（1 首）
 
-- [臺北州立宜蘭農林學校校歌（第二版）](koka/22_giran_norin_koka/index.md)
+- [花蓮港高等女學校校歌](koka/24_karenko_koto_jogakko_koka/index.md)
+
+### 井芹善藏（1 首，跨冊 2 筆）
+
+- **臺北州立宜蘭農林學校校歌（第一版）**（2 冊收錄）：[臺北州立宜蘭農林學校校歌（第一版）](koka/32_giran_norin_koka_v1/index.md) ／ [臺北州立宜蘭農林學校校歌（第二版）](koka/22_giran_norin_koka/index.md)
 
 ### 今中楓溪（1 首）
 
@@ -1025,6 +1029,11 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 
 - **ガクタイアソビ／がくたいあそび／樂隊遊**（2 冊收錄）：[《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/2_21_gakutai_asobi/index.md) ／ [《新定兒童唱歌》尋常科第一學年用（2020.006.0847.0001）](shintei_jido_shoka/grade_1_2020.006.0847.0001/3_01_gakutai_asobi/index.md)
 
+### 本多正策（2 首）
+
+- [臺南州立臺南專修工業學校々歌（第一校歌）](koka/30_tainan_senshu_kogyo_koka_1/index.md)
+- [若人の歌（臺南州立臺南專修工業學校第二校歌）](koka/31_tainan_senshu_kogyo_koka_2/index.md)
+
 ### 本居豐穎（2 首）
 
 - [明治天皇奉悼歌](meiji_tenno_hotoka_1914/01_meiji_tenno_hotoka/index.md)
@@ -1300,11 +1309,12 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 
 - [なんの非常時この意氣で](tomin_kayo/08_nan_no_hijoji_kono_iki_de/index.md)
 
-### 矢野峰人（3 首）
+### 矢野峰人（4 首）
 
 - [北白川宮能久親王殿下御事蹟奉讚歌](tomin_kayo/10_kitashirakawanomiya_honsanka/index.md)
 - [大詔奉戴日の歌](shinkensetsu_1943_1944/02_taisho_hotaibi_no_uta/index.md)
 - [島民歌 米英擊滅の歌](shinkensetsu_1943_1944/01_beiei_gekimetsu_no_uta/index.md)
+- [花蓮港中學校校歌](koka/25_karenko_chugakko_koka/index.md)
 
 ### 石原和三郎（23 首，跨冊 36 筆）
 
@@ -1335,6 +1345,10 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 ### 石原平三郎（1 首）
 
 - [ガクカウ（學校）](shintei_jido_shoka/grade_1_2020.006.0847.0001/4_01_gakko/index.md)
+
+### 石原昌秀（1 首）
+
+- [梧棲公學校校歌（梧棲國小校歌）](koka/29_gosei_kogakko_koka/index.md)
 
 ### 石川彥太郎（1 首）
 
@@ -1616,6 +1630,14 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 
 - [亞細亞行進曲](seinen_shokashu_1939/59_ajia_koshinkyoku/index.md)
 
+### 陳子城（戰後中文詞）；日治時期原詞未署作者（1 首）
+
+- [蘭陽高等女學校校歌（附戰後省立蘭女校歌譜）](koka/26_ranyo_koto_jogakko_koka/index.md)
+
+### 陳翠黛（1 首）
+
+- [梧棲公學校校歌（梧棲國小校歌）](koka/29_gosei_kogakko_koka/index.md)
+
 ### 陳英聲（1 首）
 
 - [牛よ牛よ（1922 年版）](shokacho/vol_appendix/01_ushi_yo_ushi_yo_1922/index.md)
@@ -1623,6 +1645,10 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 ### 陸軍省新聞班（1 首）
 
 - [陸軍記念日を祝ふ歌](seinen_shokashu_1939/22_rikugun_kinenbi_o_iwau_uta/index.md)
+
+### 隈部至德（1 首）
+
+- [彰化高等女學校寮歌](koka/28_shoka_koto_jogakko_ryoka/index.md)
 
 ### 青木存義（2 首）
 
@@ -2209,6 +2235,11 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 
 - [秋の野](shintei_jido_shoka/grade_4_2020.006.0847.0004/4_09_aki_no_no/index.md)
 
+### 內藤彰一（2 首）
+
+- [臺南州立臺南專修工業學校々歌（第一校歌）](koka/30_tainan_senshu_kogyo_koka_1/index.md)
+- [若人の歌（臺南州立臺南專修工業學校第二校歌）](koka/31_tainan_senshu_kogyo_koka_2/index.md)
+
 ### 勝山文吾（1 首）
 
 - [讚へんかな台灣](tomin_kayo/02_tataen_kana_taiwan/index.md)
@@ -2554,7 +2585,7 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 - **青年の歌**（2 冊收錄）：[《臺中州下青年團用 青年唱歌集》](seinen_shokashu_1939/28_seinen_no_uta/index.md) ／ [《新定兒童唱歌》高等科男子用（2020.006.0848）](shintei_jido_shoka/koto_boys_2020.006.0848/2_3_06_seinen_no_uta/index.md)
 - [青春の皇國](seinen_shokashu_1939/63_seishun_no_kokoku/index.md)
 
-### 岡本新市（7 首）
+### 岡本新市（8 首）
 
 - [タロコ探勝の歌](kayocho_taiwan_angya/07_taroko_tansho_no_uta/index.md)
 - [三十一里の旅（東海バスの歌）](kayocho_taiwan_angya/08_sanjuichiri_no_tabi/index.md)
@@ -2563,6 +2594,7 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 - [花蓮港名所づくし](kayocho_taiwan_angya/06_karenko_meisho_zukushi/index.md)
 - [花蓮港小唄](kayocho_taiwan_angya/05_karenko_kouta/index.md)
 - [花蓮港音頭](kayocho_taiwan_angya/04_karenko_ondo/index.md)
+- [花蓮港高等女學校校歌](koka/24_karenko_koto_jogakko_koka/index.md)
 
 ### 岡野貞一（7 首，跨冊 16 筆）
 
@@ -3196,6 +3228,10 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 - [皇軍を讚ふる歌](seinen_shokashu_1939/07_kogun_o_tatauru_uta/index.md)
 - [臺中州聯合青年團歌](seinen_shokashu_1939/05_taichu_shu_rengo_seinendanka/index.md)
 
+### 清野健（1 首）
+
+- [彰化高等女學校寮歌](koka/28_shoka_koto_jogakko_ryoka/index.md)
+
 ### 澤崎定之（1 首）
 
 - [犬と猫](shoka_kyozai_shu_1923/grade_1_2/54_inu_to_neko/index.md)
@@ -3315,9 +3351,17 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 
 - [第十三回記念祭歌](taihoku_koko_kashu_1940/13_dai_13_kai_kinensaika/index.md)
 
+### 省立蘭女中音樂研究會（1 首）
+
+- [蘭陽高等女學校校歌（附戰後省立蘭女校歌譜）](koka/26_ranyo_koto_jogakko_koka/index.md)
+
 ### 石原和三郎（1 首，跨冊 2 筆）
 
 - **國旗**（2 冊收錄）：[《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/4_28_kokki/index.md) ／ [《新定兒童唱歌》尋常科第四學年用（2020.006.0847.0004）](shintei_jido_shoka/grade_4_2020.006.0847.0004/3_01_kokki/index.md)
+
+### 石原昌秀（1 首）
+
+- [梧棲公學校校歌（梧棲國小校歌）](koka/29_gosei_kogakko_koka/index.md)
 
 ### 福井直秋（2 首）
 
@@ -3445,6 +3489,10 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 
 - **螢の光**（2 冊收錄）：[《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/0_11_hotaru_no_hikari/index.md) ／ [楊金土手抄《唱歌帖》第 3 冊・I（2020.006.0843）](shokacho/vol_03/p042_hotaru_no_hikari/index.md)
 - [行けども](shokacho/vol_03/p043_yukedomo/index.md)
+
+### 蘇耀邦（1 首）
+
+- [臺北州立宜蘭農林學校校歌（第一版）](koka/32_giran_norin_koka_v1/index.md)
 
 ### 西洋曲（4 首，跨冊 6 筆）
 

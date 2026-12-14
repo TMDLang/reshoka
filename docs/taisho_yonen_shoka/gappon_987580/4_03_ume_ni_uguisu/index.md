@@ -4,7 +4,7 @@ song_title: "梅に鶯"
 song_id: "taisho_yonen_shoka_gappon_987580_4_03_ume_ni_uguisu"
 collection: "taisho_yonen_shoka"
 volume: "gappon_987580"
-description: "〈梅に鶯〉收錄於日治時期臺灣《大正幼年唱歌》（合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580））（作曲：小松耕輔），調號拍號：D 2/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：梅の木の枝に、梅の花が咲いた。 いくつも…"
+description: "〈梅に鶯〉收錄於日治時期臺灣《大正幼年唱歌》（合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580））（作曲：小松耕輔），調號拍號：D 2/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：梅の木の枝に、梅の花が咲いた。 いくつも…"
 keywords: "梅に鶯, 大正幼年唱歌, 合本（第一～十二集）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 小松耕輔"
 schema_type: "MusicComposition"
 is_part_of: "《大正幼年唱歌》 合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580）"
@@ -21,6 +21,9 @@ audio:
   - id: "ume_ni_uguisu"
     label: "鋼琴伴奏版"
     file: "ume_ni_uguisu.mp3"
+  - id: "ume_ni_uguisu_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "ume_ni_uguisu_neutrino.mp3"
 tmd_source:
   - "ume_ni_uguisu.tmd"
   - "ume_ni_uguisu_piano.tmd"
@@ -31,6 +34,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="ume_ni_uguisu.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="ume_ni_uguisu_neutrino.mp3"></audio>
 
 - 作曲：小松耕輔
 - 出處：小松耕輔・梁田貞・葛原𦱳共編《大正幼年唱歌》合本（大正十四年／1925年11月，東京目黑書店，NDL PID 987580）第四集 第3曲（掃描 P044.jpg）

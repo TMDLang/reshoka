@@ -21,6 +21,22 @@ schema_type: "HistoricalDocument"
 
 ---
 
+## 已尋獲公開曲譜並完成轉錄收錄之校歌（共 7 組／9 首）
+
+以下各校校歌／寮歌均已取得公開五線譜並完成數位化轉錄收錄：
+
+| 校名／曲名 | 詞曲署名 | 公開曲譜來源與本站收錄 |
+| :--- | :--- | :--- |
+| [**花蓮港高等女學校校歌**](../24_karenko_koto_jogakko_koka/index.md) | 井上正男作詞／**岡本新市**作曲 | [花蓮女中百年校慶公開 PDF](https://www.hlgs.hlc.edu.tw/wp-content/uploads/sites/74/2026/06/%E8%8A%B1%E8%93%AE%E6%B8%AF%E9%AB%98%E7%AD%89%E5%A5%B3%E5%AD%A6%E6%A0%A1%E6%A0%A1%E6%AD%8Cv2.pdf)（第 1–3 頁歌詞、簡譜與鋼琴譜；[校慶專區](https://www.hlgs.hlc.edu.tw/%E7%99%BE%E5%B9%B4%E6%A0%A1%E6%85%B6%E5%B0%88%E5%8D%80-2/#:~:text=%E6%A0%A1%E6%AD%8C%E8%81%86%E8%B3%9E) 所附音檔為 AI 演唱，非歷史錄音） |
+| [**花蓮港中學校校歌**](../25_karenko_chugakko_koka/index.md)（今花蓮高中） | 矢野峰人作詞 | [花蓮高中校史論文（PDF p. 261）](https://www.hlhs.hlc.edu.tw/static/webroot/G159859774867529/application/NW163073738951459.pdf#page=261) 手寫五線譜與三段日文詞 |
+| [**蘭陽高等女學校校歌**](../26_ranyo_koto_jogakko_koka/index.md) | 陳子城詞／省立蘭女中音樂研究會曲（譜面署名）；併錄 1938–1945 日文原詞 | [蘭陽女中校友刊物（PDF p. 14）](https://nlygsha.uncma.net/u4/20230423/20230223important.pdf#page=14) |
+| [**彰化高等女學校校歌**](../27_shoka_koto_jogakko_koka/index.md)・[**寮歌**](../28_shoka_koto_jogakko_ryoka/index.md)（2 首） | 校歌待考；寮歌隈部至德詞／清野健曲 | [彰化女中校友會校史文獻頁](https://www.chgsh.chc.edu.tw/%E5%85%AC%E5%91%8A%E8%A8%8A%E6%81%AF/%E5%BD%B0%E5%8C%96%E5%A5%B3%E4%B8%AD%E6%A0%A1%E5%8F%8B%E6%9C%83/%E6%A0%A1%E5%8F%8B%E6%9C%83%E6%A0%A1%E5%8F%B2%E6%96%87%E7%8D%BB/#:~:text=%E6%97%A5%E6%96%87%E6%A0%A1%E6%AD%8C) |
+| [**梧棲公學校校歌**](../29_gosei_kogakko_koka/index.md) | 石原昌秀詞曲原作／陳翠黛戰後填詞 | [梧棲國小日文五線譜 PDF](https://wcies.tc.edu.tw/var/file/326/1326/img/2073/643660510.pdf)（校方重繪版） |
+| [**臺南專修工業學校第一校歌**](../30_tainan_senshu_kogyo_koka_1/index.md)・[**第二校歌（若人の歌）**](../31_tainan_senshu_kogyo_koka_2/index.md)（2 首） | 本多正策作詞／內藤彰一作曲（1939-08-06） | [成功大學校刊（PDF p. 2 圖 2）](https://magazine.web2.ncku.edu.tw/var/file/70/1070/img/4380/441053790.pdf#page=2)（非臺南高等工業學校校歌） |
+| [**臺北州立宜蘭農林學校校歌（第一版）**](../32_giran_norin_koka_v1/index.md) | 井芹善藏作詞／**蘇耀邦**作曲（1928） | [國立宜蘭大學校史（PDF p. 21）](https://lic.niu.edu.tw/var/file/10/1010/img/8/274136787.pdf#page=21) 手寫五線譜，與[第二版（一條愼三郎曲）](../22_giran_norin_koka/index.md)同詞異曲 |
+
+---
+
 ## 史料來源整理：〈我れ等のスクール〉（1936 年 1 月）
 
 - **原刊出處**：《臺灣婦人界》（昭和 11 年／1936 年 1 月號，〈我れ等のスクール〉，pp. 176–180）

@@ -4,7 +4,7 @@ song_title: "活動寫眞"
 song_id: "taisho_yonen_shoka_gappon_987580_4_08_katsudo_shashin"
 collection: "taisho_yonen_shoka"
 volume: "gappon_987580"
-description: "〈活動寫眞〉收錄於日治時期臺灣《大正幼年唱歌》（合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580））（作曲：小松耕輔），調號拍號：D 6/8。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：出て來る、出て來る、いろんな人が。 あれ、あれ、小さな犬まで來るよ。…"
+description: "〈活動寫眞〉收錄於日治時期臺灣《大正幼年唱歌》（合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580））（作曲：小松耕輔），調號拍號：D 6/8。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：出て來る、出て來る、いろんな人が。 あれ、あれ、小さな犬まで來るよ。…"
 keywords: "活動寫眞, 大正幼年唱歌, 合本（第一～十二集）, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 小松耕輔"
 schema_type: "MusicComposition"
 is_part_of: "《大正幼年唱歌》 合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580）"
@@ -21,6 +21,9 @@ audio:
   - id: "katsudo_shashin"
     label: "鋼琴伴奏版"
     file: "katsudo_shashin.mp3"
+  - id: "katsudo_shashin_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "katsudo_shashin_neutrino.mp3"
 tmd_source:
   - "katsudo_shashin.tmd"
   - "katsudo_shashin_piano.tmd"
@@ -31,6 +34,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="katsudo_shashin.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="katsudo_shashin_neutrino.mp3"></audio>
 
 - 作曲：小松耕輔
 - 出處：小松耕輔・梁田貞・葛原𦱳共編《大正幼年唱歌》合本（大正十四年／1925年11月，東京目黑書店，NDL PID 987580）第四集 第8曲（掃描 P049.jpg）
