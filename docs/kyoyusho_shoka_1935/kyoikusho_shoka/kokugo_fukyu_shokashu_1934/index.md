@@ -36,9 +36,9 @@ schema_type: HistoricalDocument
 | 1（pp. 2–3） | **國語普及の歌** | 貳等（萱島保之） | 萱島保之作詞／[高梨寛之助](../../../people/takanashi_kannosuke/index.md)作曲 | G 大調 2/4、`♩=88` | 8-06 [**清く明るき**](../../8_06_kiyoku_akaruki/index.md)（改題） |
 | 2（pp. 4–5） | **國語普及の歌** | 佳作 1（上村牡丹） | 上村叱月作詞／[高梨寛之助](../../../people/takanashi_kannosuke/index.md)作曲 | F 大調 2/4、`♩=96` | 8-03 [**もしもあなたが往來で**](../../8_03_moshimo_anata_ga_orai_de/index.md)（改題） |
 | 3（pp. 6–7） | **國語オボエテ** | 貳等（酒森光平） | 酒森光平作詞／[一條愼三郎](../../../people/ichijo_shinzaburo/index.md)作曲 | G 大調 2/4、`愉快ニ ♩=126` | 8-01 [**國語おぼえて**](../../8_01_kokugo_oboete/index.md)（1935 版作詞署酒森元平） |
-| 4（pp. 8–9） | **アイウエオ** | 佳作 5（吉村敏） | 吉村敏作詞／岩田泉作曲 | F 大調 2/4 | 8-02 [**アイウエオ**](../../8_02_aiueo/index.md) |
+| 4（pp. 8–9） | **アイウエオ** | 佳作 5（吉村敏） | 吉村敏作詞／[岩田泉](../../../people/iwata_izumi/index.md)作曲 | F 大調 2/4 | 8-02 [**アイウエオ**](../../8_02_aiueo/index.md) |
 | 5（pp. 10–11） | **國語を習ひませう** | 壹等（岡本新市） | 岡本新市作詞／岡本新市作曲 | E♭ 大調 2/4、`步速度` | 8-05 [**國語を習ひませう**](../../8_05_kokugo_o_naraimasho/index.md) |
-| 6（pp. 12–13） | **お稽古の夜** | 佳作 3（莊傳沛，臺籍） | 莊傳沛作詞／岩田泉作曲 | C 大調 4/4 → 2/4 → 4/4 | 8-04 [**お稽古の夜**](../../8_04_okeiko_no_yoru/index.md) |
+| 6（pp. 12–13） | **お稽古の夜** | 佳作 3（莊傳沛，臺籍） | 莊傳沛作詞／[岩田泉](../../../people/iwata_izumi/index.md)作曲 | C 大調 4/4 → 2/4 → 4/4 | 8-04 [**お稽古の夜**](../../8_04_okeiko_no_yoru/index.md) |
 | 7（pp. 14–15） | **國語講習所の歌** | 佳作 2（與水武） | 輿水武作詞／[赤尾寅吉](../../../people/akao_torakichi/index.md)作曲 | F 大調 2/4、`快活ニ` | 8-07 [**國語夜學會の歌**](../../8_07_kokugo_yagakukai_no_uta/index.md)（改題） |
 
 ### 關鍵版本異文與考證要點
@@ -107,7 +107,7 @@ schema_type: HistoricalDocument
 | :---: | :--- | :--- | :--- | :--- |
 | 1 | **習つた國語** | 中山安一 | **勝山文吾** | 勝山文吾亦為[《島民歌謠》第 2 輯〈讚へんかな台灣〉](../../../tomin_kayo/02_tataen_kana_taiwan/index.md)及 1938 年[〈時局青年歌謠〉](../../../seinen_shokashu_1939/jikyoku_seinen_kayo_1938/index.md)作曲者 |
 | 2 | **ほんにうれしい** | 綿貫多助 | **[高梨寬之助](../../../people/takanashi_kannosuke/index.md)** | 同 1934 年首輯〈國語普及の歌〉2 首作曲者（即《教育所用》[8-03](../../8_03_moshimo_anata_ga_orai_de/index.md)、[8-06](../../8_06_kiyoku_akaruki/index.md)） |
-| 3 | **歸り途** | **山口扶美** | **岩田泉** | 岩田泉同 1934 年首輯[〈アイウエオ〉](../../8_02_aiueo/index.md)、[〈お稽古の夜〉](../../8_04_okeiko_no_yoru/index.md)及[〈キヤンプの唄〉](../../6_17_kyanpu_no_uta/index.md)作曲者；山口扶美亦為[〈彌生の空に〉](../../../seinen_shokashu_1939/81_yayoi_no_sora_ni/index.md)作詞者 |
+| 3 | **歸り途** | **山口扶美** | **[岩田泉](../../../people/iwata_izumi/index.md)** | 岩田泉同 1934 年首輯[〈アイウエオ〉](../../8_02_aiueo/index.md)、[〈お稽古の夜〉](../../8_04_okeiko_no_yoru/index.md)及[〈キヤンプの唄〉](../../6_17_kyanpu_no_uta/index.md)作曲者；山口扶美亦為[〈彌生の空に〉](../../../seinen_shokashu_1939/81_yayoi_no_sora_ni/index.md)作詞者 |
 | 4 | **心は踊る** | 山田椰子 | **勝山文吾** | 勝山文吾本輯第 2 首作品 |
 | 5 | **日本晴** | 野上照生 | **高梨寬之助** | 高梨寬之助本輯第 2 首作品 |
 | 6 | **光の日の民** | 更家龜吉 | **岩田泉** | 岩田泉本輯第 2 首作品 |

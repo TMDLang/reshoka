@@ -548,6 +548,7 @@ def update_site_indexes_and_mkdocs(docs_dir: Path, mkdocs_path: Path) -> None:
         ("岡本新市年譜", "people/okamoto_shinichi/index.md"),
         ("郭明峯（原名郭水返）年譜", "people/guo_mingfeng/index.md"),
         ("高梨寬之助年譜", "people/takanashi_kannosuke/index.md"),
+        ("岩田泉（原名川邊泉）年譜", "people/iwata_izumi/index.md"),
     ]
     people_lines = _format_extra_nav_items(people_items, docs_dir, indent_level=6)
     if people_lines:
