@@ -1,6 +1,6 @@
 {
-  "total_corpus_songs": 2480,
-  "same_melody_different_lyrics_group_count": 33,
+  "total_corpus_songs": 2481,
+  "same_melody_different_lyrics_group_count": 34,
   "groups": [
     {
       "versions": [
@@ -580,6 +580,45 @@
     {
       "versions": [
         {
+          "id": "kyoka_togo_chugaku_shoka/kan_1_855554/15_shukuka",
+          "lyrics": "ばんばんばんももとりなきはなもさきいではるのこえそらにみちはるのいろよもにみつおもへぼうれしやきょうのひのとものほまれおもへばたのしやわざおへしとものさちいはへ",
+          "titles": [
+            "祝歌"
+          ],
+          "year": 1910,
+          "occurrences": [
+            {
+              "rel_dir": "kyoka_togo_chugaku_shoka/kan_1_855554/15_shukuka",
+              "md_file": "kyoka_togo_chugaku_shoka/kan_1_855554/15_shukuka/index.md",
+              "book_label": "《教科統合 中學唱歌》 第壹卷・第一學年用（NDL PID 855554，明治43年／1910）",
+              "raw_title": "祝歌",
+              "year": 1910
+            }
+          ]
+        },
+        {
+          "id": "nojin_sansho_1931/02_shukuka",
+          "lyrics": "やまべものべもかすみわたりはなわらひとりゅうたふきみがよのはるのひにかつらおおりえしわがとものそのこうえいおもへばそのみのこうえいのみかみよのひかりみくにのさか",
+          "titles": [
+            "祝歌"
+          ],
+          "year": 9999,
+          "occurrences": [
+            {
+              "rel_dir": "nojin_sansho_1931/02_shukuka",
+              "md_file": "nojin_sansho_1931/02_shukuka/index.md",
+              "book_label": "《臺灣教育》〈農人讚唱〉・〈祝歌〉",
+              "raw_title": "祝歌",
+              "year": 9999
+            }
+          ]
+        }
+      ],
+      "id": "012_15_shukuka"
+    },
+    {
+      "versions": [
+        {
           "id": "kyoka_togo_chugaku_shoka/kan_2_855555/10_yaei_no_tsuki",
           "lyrics": "やえいのかがりびおぐらくなりてしずかにふけゆくよるほうしみつおもふもいさましきのふのたたかひほまれおのこしてたふれしせんいうそのからいずこぞ",
           "titles": [
@@ -621,7 +660,7 @@
           ]
         }
       ],
-      "id": "012_10_yaei_no_tsuki"
+      "id": "013_10_yaei_no_tsuki"
     },
     {
       "versions": [
@@ -682,7 +721,7 @@
           ]
         }
       ],
-      "id": "013_14_kiku_no_hana"
+      "id": "014_14_kiku_no_hana"
     },
     {
       "versions": [
@@ -759,7 +798,7 @@
           ]
         }
       ],
-      "id": "014_1_meiji_tenno_gyosei"
+      "id": "015_1_meiji_tenno_gyosei"
     },
     {
       "versions": [
@@ -798,7 +837,7 @@
           ]
         }
       ],
-      "id": "015_19_sotsugyo_no_uta"
+      "id": "016_19_sotsugyo_no_uta"
     },
     {
       "versions": [
@@ -845,7 +884,7 @@
           ]
         }
       ],
-      "id": "016_1_03_nawatobi"
+      "id": "017_1_03_nawatobi"
     },
     {
       "versions": [
@@ -884,7 +923,7 @@
           ]
         }
       ],
-      "id": "017_10_gakko"
+      "id": "018_10_gakko"
     },
     {
       "versions": [
@@ -923,7 +962,7 @@
           ]
         }
       ],
-      "id": "018_19_botandai"
+      "id": "019_19_botandai"
     },
     {
       "versions": [
@@ -962,7 +1001,7 @@
           ]
         }
       ],
-      "id": "019_08_oryokko"
+      "id": "020_08_oryokko"
     },
     {
       "versions": [
@@ -1001,7 +1040,7 @@
           ]
         }
       ],
-      "id": "020_14_keijo"
+      "id": "021_14_keijo"
     },
     {
       "versions": [
@@ -1040,7 +1079,7 @@
           ]
         }
       ],
-      "id": "021_18_aki_no_yama"
+      "id": "022_18_aki_no_yama"
     },
     {
       "versions": [
@@ -1086,7 +1125,7 @@
           ]
         }
       ],
-      "id": "022_19_fusanko"
+      "id": "023_19_fusanko"
     },
     {
       "versions": [
@@ -1149,7 +1188,7 @@
           ]
         }
       ],
-      "id": "023_22_yuki_no_ashita"
+      "id": "024_22_yuki_no_ashita"
     },
     {
       "versions": [
@@ -1195,7 +1234,7 @@
           ]
         }
       ],
-      "id": "024_18_kongosan"
+      "id": "025_18_kongosan"
     },
     {
       "versions": [
@@ -1241,7 +1280,7 @@
           ]
         }
       ],
-      "id": "025_p069_osaru"
+      "id": "026_p069_osaru"
     },
     {
       "versions": [
@@ -1288,7 +1327,7 @@
           ]
         }
       ],
-      "id": "026_20_dosokai"
+      "id": "027_20_dosokai"
     },
     {
       "versions": [
@@ -1327,7 +1366,7 @@
           ]
         }
       ],
-      "id": "027_p043_yukedomo"
+      "id": "028_p043_yukedomo"
     },
     {
       "versions": [
@@ -1390,7 +1429,7 @@
           ]
         }
       ],
-      "id": "028_p044_kotaishi_denka_hogei_no_uta"
+      "id": "029_p044_kotaishi_denka_hogei_no_uta"
     },
     {
       "versions": [
@@ -1429,7 +1468,7 @@
           ]
         }
       ],
-      "id": "029_p053_rikugun_kinembi_koshinka"
+      "id": "030_p053_rikugun_kinembi_koshinka"
     },
     {
       "versions": [
@@ -1482,7 +1521,7 @@
           ]
         }
       ],
-      "id": "030_11_04_kabin_no_hana"
+      "id": "031_11_04_kabin_no_hana"
     },
     {
       "versions": [
@@ -1528,7 +1567,7 @@
           ]
         }
       ],
-      "id": "031_1_2_05_yamato_damashii"
+      "id": "032_1_2_05_yamato_damashii"
     },
     {
       "versions": [
@@ -1567,7 +1606,7 @@
           ]
         }
       ],
-      "id": "032_1_3_05_sakuradamon_gai"
+      "id": "033_1_3_05_sakuradamon_gai"
     },
     {
       "versions": [
@@ -1623,7 +1662,7 @@
           ]
         }
       ],
-      "id": "033_1_murayama"
+      "id": "034_1_murayama"
     }
   ]
 }

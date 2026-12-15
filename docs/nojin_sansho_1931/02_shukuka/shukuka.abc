@@ -1,0 +1,25 @@
+X:1
+T:祝歌
+C:曲：ベリニー（Vincenzo Bellini）原曲
+M:4/4
+L:1/16
+Q:1/4=104
+K:C
+V:V1 name="Piano" snm="Pia"
+[V:V1]
+z4 z4 z4 C3 E | G4 E3 G c4 G3 c | e12 d3 e | f3 e d3 c d3 c B3 A |
+w: 萬 ー | 歳 萬 ー 歳 萬 ー | 歳 ヤ マ | ベ モ ノ ベ モ カ ス ミ
+G6 E2 E2 z2 A3 G | G6 F2 D2 z2 A3 G | G6 E2 C2 z2 c3 B | A3 A A3 B c3 B c3 d |
+w: ワ タ リ ハ ナ | ワ ラ ヒ ト リ | ウ タ フ キ ミ | ガ ヨ ノ ー ハ ル ノ ヒ
+G8 z4 G3 G | A4 A4 A3 ^G A3 B | c8 G2 z2 A3 G | F3 E F3 G A3 B c3 d |
+w: ニ カ ツ | ラ ヲ オ ー リ ー | エ シ ワ ガ | ト モ ノ ー ソ ノ コ ウ
+e8 c2 z2 G3 G | A4 A4 A3 ^G A3 B | c8 G2 z2 A3 G | F3 E F3 G A3 B c3 d |
+w: エ イ オ モ | ヘ バ ソ ー ノ ー | ミ ノ コ ウ | エ ー イ ー ノ ー ミ ー
+e8 z4 c3 c | c8 z4 c3 c | d8 z4 d3 d | e4 c4 d4 B4 |
+w: カ ミ ヨ | ノ ヒ カ | リ ミ ク | ニ ノ サ カ
+c8 z4 c3 c | c8 z4 c3 c | d8 z4 d3 d | e4 c4 d4 B4 |
+w: エ ハ ナ | モ ト リ | モ イ ワ | エ ヤ イ ワ
+c4 z4 c4 z4 | c4 z4 B4 z4 | c4 z4 c4 z4 | f8 d8 |
+w: エ ア | ア ア | ア ア | 萬 萬
+c8 z4 z4 |]
+w: 歳

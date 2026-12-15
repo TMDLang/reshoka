@@ -4,7 +4,7 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 ---
 # 詞曲作者索引
 
-> 本頁由 `scripts/generate_credits_index.py` 產生；目前掃描 2481 首歌曲、整理 2981 筆作者標註，並自動合併同作者異體字／敬稱（如 `氏`、`君`、括號註記）與跨冊重複收錄曲目。
+> 本頁由 `scripts/generate_credits_index.py` 產生；目前掃描 2482 首歌曲、整理 2983 筆作者標註，並自動合併同作者異體字／敬稱（如 `氏`、`君`、括號註記）與跨冊重複收錄曲目。
 
 ## 作詞者
 
@@ -49,6 +49,10 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 ### 三角錫子（1 首）
 
 - [七里が濱（女子大學校歌）](shokacho/vol_01/p153_shichirigahama/index.md)
+
+### 三輪義方（1 首）
+
+- [祝歌](nojin_sansho_1931/02_shukuka/index.md)
 
 ### 上村一仁（1 首，跨冊 2 筆）
 
@@ -362,7 +366,7 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 
 - [海ゆかば](seinen_shokashu_1939/13_umi_yukaba/index.md)
 
-### 大和田建樹（28 首，跨冊 35 筆）
+### 大和田建樹（29 首，跨冊 35 筆）
 
 - [カザグルマトコドモ（風車與孩子）](shintei_jido_shoka/grade_1_2020.006.0847.0001/1_09_kazaguruma_to_kodomo/index.md)
 - [俊寛僧都](shintei_jido_shoka/koto_boys_2020.006.0848/2_1_05_shunkan_sozu/index.md)
@@ -384,7 +388,8 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 - [燕](shintei_jido_shoka/koto_girls_2020.006.0849/1_5_02_tsubame/index.md)
 - [琵琶湖](shoka_kyozai_shu_1923/grade_3_4/43_biwako/index.md)
 - [皇祖](shintei_jido_shoka/koto_boys_2020.006.0848/2_1_04_koso/index.md)
-- **祝歌**（2 冊收錄）：[祝歌](kyoka_togo_chugaku_shoka/kan_1_855554/15_shukuka/index.md) ／ [祝歌](shintei_jido_shoka/koto_girls_2020.006.0849/1_3_07_shukuka/index.md)
+- [祝歌](kyoka_togo_chugaku_shoka/kan_1_855554/15_shukuka/index.md)
+- [祝歌](shintei_jido_shoka/koto_girls_2020.006.0849/1_3_07_shukuka/index.md)
 - [秋の實（二部輪唱）](shoka_kyozai_shu_1923/koto_1_2/05_aki_no_mi/index.md)
 - [突貫](shintei_jido_shoka/koto_boys_2020.006.0848/2_3_04_tokkan/index.md)
 - [菅公（菅原道真）](shokacho/vol_08/p011_kanko/index.md)
@@ -2020,6 +2025,10 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 ### ブリス（1 首）
 
 - [勇氣](shintei_jido_shoka/grade_6_2020.006.0847.0006/4_13_yuki/index.md)
+
+### ベリニー（Vincenzo Bellini）原曲（1 首）
+
+- [祝歌](nojin_sansho_1931/02_shukuka/index.md)
 
 ### ベルグ（1 首）
 

@@ -104,10 +104,22 @@ def parse_part_model_overrides(values: list[str]) -> dict[str, str]:
     return overrides
 
 
+def _find_section_stanzas(tmd_text: str) -> dict[str, list[int]]:
+    """找出每個 section 所包含的歌詞段落編號（例如 {'PartA': [1], 'PartB': [1]}）。"""
+    section_stanzas: dict[str, set[int]] = {}
+    for match in ENTRY_HEADER_RE.finditer(tmd_text):
+        section, body = match.group(1), match.group(3)
+        lyric_matches = LYRIC_LINE_RE.findall(body)
+        nums = [int(num) for num in lyric_matches if num.isdigit()]
+        if nums:
+            section_stanzas.setdefault(section, set()).update(nums)
+    return {sec: sorted(nums) for sec, nums in section_stanzas.items()}
+
+
 def ensure_stanza_playback_selectors(tmd_text: str, stanzas: list[int], target_repeats: int | None = None) -> str:
     """
-    若軌道內有多段歌詞 (L1|, L2|...)，但播放順序僅寫 `-> Section -> #` 或 `-> Section -> Section -> #`，
-    自動補齊為 `-> Section[L1] -> Section[L2] -> #` 以供匯出完整歌詞。
+    若軌道內有編號歌詞 (L1|, L2|...)，但播放順序未寫 `[L...]` 選擇器，
+    自動補齊段落選擇器，且絕對保留原始 ABA / 多段落播放順序（不可重排或刪減段落）。
     """
     if not stanzas:
         return tmd_text
@@ -128,14 +140,40 @@ def ensure_stanza_playback_selectors(tmd_text: str, stanzas: list[int], target_r
     if not tokens:
         return tmd_text
 
-    section_name = tokens[-1]
-    prefix_tokens = [t for t in tokens if t != section_name]
-    section_count = sum(1 for t in tokens if t == section_name)
+    section_stanzas = _find_section_stanzas(tmd_text)
 
+    # 情況 1：只有單段編號歌詞 (例如 L1)，或在多段結構中尾段與前面段落交錯（例如 PartA -> PartB -> PartA）
+    # 必須嚴格保留原始播放順序，逐一在原位補上對應的 [L...]
+    section_name = tokens[-1]
+    trailing_count = 0
+    for tok in reversed(tokens):
+        if tok == section_name:
+            trailing_count += 1
+        else:
+            break
+    prefix_tokens = tokens[: len(tokens) - trailing_count]
+    is_interleaved = section_name in prefix_tokens
+
+    if len(stanzas) <= 1 or is_interleaved:
+        seen_counts: dict[str, int] = {}
+        ordered: list[str] = []
+        for tok in tokens:
+            sec_stanzas = section_stanzas.get(tok, [])
+            if sec_stanzas:
+                idx = seen_counts.get(tok, 0)
+                seen_counts[tok] = idx + 1
+                chosen = sec_stanzas[min(idx, len(sec_stanzas) - 1)]
+                ordered.append(f"{tok}[L{chosen}]")
+            else:
+                ordered.append(tok)
+        new_play = "-> " + " -> ".join(ordered) + " -> #"
+        return tmd_text[: m_play.start()] + new_play + tmd_text[m_play.end() :]
+
+    # 情況 2：多段歌詞且尾段連續出現（例如 Intro -> Main 或 Main -> Main）
     if target_repeats is not None and target_repeats > 1:
         selected_stanzas = stanzas[:target_repeats]
-    elif section_count > 1:
-        selected_stanzas = stanzas[:section_count]
+    elif trailing_count > 1:
+        selected_stanzas = stanzas[:trailing_count]
     else:
         selected_stanzas = stanzas
 

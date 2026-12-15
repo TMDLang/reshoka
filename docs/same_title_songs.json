@@ -1,5 +1,5 @@
 {
-  "total_corpus_songs": 2480,
+  "total_corpus_songs": 2481,
   "same_title_group_count": 242,
   "groups": [
     {
@@ -7763,7 +7763,7 @@
       "title": "祝歌",
       "versions": [
         {
-          "id": "single:kyoka_togo_chugaku_shoka/kan_1_855554/15_shukuka",
+          "id": "same-song:shukuka:kyoka_togo_chugaku_shoka/kan_1_855554/15_shukuka",
           "year": 1910,
           "occurrences": [
             {
@@ -7772,6 +7772,13 @@
               "book_label": "《教科統合 中學唱歌》 第壹卷・第一學年用（NDL PID 855554，明治43年／1910）",
               "raw_title": "祝歌",
               "year": 1910
+            },
+            {
+              "rel_dir": "nojin_sansho_1931/02_shukuka",
+              "md_file": "nojin_sansho_1931/02_shukuka/index.md",
+              "book_label": "《臺灣教育》〈農人讚唱〉・〈祝歌〉",
+              "raw_title": "祝歌",
+              "year": 9999
             }
           ]
         },
