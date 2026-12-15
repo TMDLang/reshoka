@@ -26,7 +26,7 @@ description: "日治時期臺灣《新編 小學校・公學校 唱歌教材集�
 | (15) | [**お人形やく家**](15_oningyo_yaku_ie/index.md) | 詞：野口雨情 / 曲：本居長世 | `?=F` `<2/4>` `!=84` | P158.jpg, P159.jpg |
 | (16) | [**花賣少女**](16_hanauri_shojo/index.md) | — | `?=B,` `<2/4>` `!=96` | P160.jpg, P161.jpg |
 | (17) | [**兎の餅つき**](17_usagi_no_mochitsuki/index.md) | 詞：吉丸一昌（原書未署名；依歌詞首句查國立音樂大學附屬圖書館《童謡・唱歌索引》確認：https://www.lib.kunitachi.ac.jp/songindex/detail/1143） / 曲：與田甚二郎（原書未署名；依歌詞首句查國立音樂大學附屬圖書館《童謡・唱歌索引》確認：https://www.lib.kunitachi.ac.jp/songindex/detail/1143） | `?=F` `<2/4>` `!=96` | P162.jpg, P163.jpg |
-| (18) | [**夕立**](18_yudachi/index.md) | — | `?=D` `<2/4>` `!=100` | P164.jpg, P165.jpg |
+| (18) | [**夕立**](18_yudachi/index.md) | 作曲：小松耕輔 | `?=D` `<2/4>` `!=100` | P164.jpg, P165.jpg |
 | (19) | [**夏休**](19_natsuyasumi/index.md) | 詞：文部省（自他冊反查） / 曲：文部省（自他冊反查） | `?=F` `<2/4>` `!=108` | P166.jpg, P167.jpg |
 | (20) | [**木の葉**](20_ki_no_ha/index.md) | 詞：吉丸一昌 / 曲：梁田貞 | `?=D` `<2/4>` `!=96` | P168.jpg, P169.jpg |
 | (21) | [**雁**](21_kari/index.md) | 詞：文部省（自他冊反查） / 曲：文部省（自他冊反查） | `?=G` `<4/4>` `!=104` | P170.jpg, P171.jpg |
