@@ -4,7 +4,7 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 ---
 # 詞曲作者索引
 
-> 本頁由 `scripts/generate_credits_index.py` 產生；目前掃描 2469 首歌曲、整理 2958 筆作者標註，並自動合併同作者異體字／敬稱（如 `氏`、`君`、括號註記）與跨冊重複收錄曲目。
+> 本頁由 `scripts/generate_credits_index.py` 產生；目前掃描 2469 首歌曲、整理 2959 筆作者標註，並自動合併同作者異體字／敬稱（如 `氏`、`君`、括號註記）與跨冊重複收錄曲目。
 
 ## 作詞者
 
@@ -2454,7 +2454,7 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 
 - [臺北第一高等女學校寮歌](koka/18_taihoku_daiichi_koto_jogakko_ryoka/index.md)
 
-### 小松耕輔（63 首，跨冊 79 筆）
+### 小松耕輔（63 首，跨冊 80 筆）
 
 - [お山](taisho_yonen_shoka/gappon_987580/5_04_oyama/index.md)
 - **お庭の草花**（2 冊收錄）：[《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/4_05_oniwa_no_kusabana/index.md) ／ [《大正幼年唱歌》 合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580）](taisho_yonen_shoka/gappon_987580/1_07_oniwa_no_kusabana/index.md)
@@ -2482,7 +2482,7 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 - [兎と狸](shoka_kyozai_shu_1923/grade_1_2/30_usagi_to_tanuki/index.md)
 - [夏の朝](kyoyusho_shoka_1935/4_06_natsu_no_asa/index.md)
 - [夕やけ](kyoyusho_shoka_1935/1_19_yuyake/index.md)
-- [夕立](taisho_yonen_shoka/gappon_987580/6_07_yudachi/index.md)
+- **夕立**（2 冊收錄）：[夕立](shoka_kyozai_shu_1923/grade_3_4/18_yudachi/index.md) ／ [夕立](taisho_yonen_shoka/gappon_987580/6_07_yudachi/index.md)
 - [大砲](taisho_yonen_shoka/gappon_987580/8_10_taiho/index.md)
 - [天の岩屋](shintei_jido_shoka/grade_3_2020.006.0847.0003/1_02_ama_no_iwaya/index.md)
 - [天長節](taisho_yonen_shoka/gappon_987580/3_04_tenchosetsu/index.md)
