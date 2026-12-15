@@ -54,6 +54,7 @@ COLLECTIONS_ORDER: list[tuple[str, str]] = [
     ("kayocho_taiwan_angya", "歌謠調臺灣行腳（《臺灣鐵道》昭和十三年／1938）"),
     ("taipei_shiminka", "臺北市民歌（臺北市役所／1920 制定・1938–1940 刊本）"),
     ("seinen_shokashu_1939", "臺中州下青年團用 青年唱歌集（昭和十四年／1939）"),
+    ("rakusei_aikoku_seinendanka_1939", "樂生愛國青年團歌（《萬壽果》昭和十四年／1939）"),
     ("taihoku_koko_kashu_1940", "臺北高等學校 歌曲集（昭和十五年／1940）"),
     ("tomin_kayo", "島民歌謠（社團法人臺灣放送協會／昭和十五至十六年／1940–1941）"),
     ("sayon_no_kane_1942", "サヨンの鐘（《皇國の道》昭和十七年／1942）"),
@@ -100,6 +101,7 @@ COLLECTION_TITLES: dict[str, str] = {
     "taiwan_banzoku_no_uta_1935": "《台灣蕃族の歌》",
     "kayocho_taiwan_angya": "《臺灣鐵道》〈歌謠調臺灣行腳〉",
     "seinen_shokashu_1939": "《臺中州下青年團用 青年唱歌集》",
+    "rakusei_aikoku_seinendanka_1939": "《萬壽果》〈樂生愛國青年團歌〉",
     "taihoku_koko_kashu_1940": "《臺北高等學校 歌曲集》",
     "tomin_kayo": "《島民歌謠》",
     "shintei_jido_shoka": "《新定兒童唱歌》",
@@ -161,6 +163,7 @@ VOLUME_TITLES: dict[str, str] = {
     "taiwan_banzoku_no_uta_1935": "第一集・ツウオ族（阿里山鄒族）（昭和10年／1935，竹中重雄著，國臺圖 0786-13）",
     "kayocho_taiwan_angya": "西川榮一編・《臺灣鐵道》第309–311號（昭和13年／1938，國臺圖 0705-12）",
     "seinen_shokashu_1939": "臺中州教化聯合會發行・昭和十四年版（國臺圖 0728 117）",
+    "rakusei_aikoku_seinendanka_1939": "樂生院慰安會《萬壽果》・昭和十四年四月版（頁 32）",
     "taihoku_koko_kashu_1940": "臺北高等學校七星寮編纂發行・昭和十五年版（國臺圖 0726-53）",
     "tomin_kayo": "社團法人臺灣放送協會選定・昭和十五至十六年版（國臺圖 0786-16，第 1、2、4、5、8、9、10 輯）",
     "grade_1": "尋常科 第一學年用（國臺圖 0729 73）",
@@ -1496,6 +1499,7 @@ FLAT_TABLE_FIRST_COL: dict[str, str] = {
     "tanoshiki_nofu_1934": "曲次",
     "kodomo_no_hi_no_uta_1934": "曲次",
     "sake_senbai_koshinkyoku_1934": "曲次",
+    "rakusei_aikoku_seinendanka_1939": "曲次",
     "kitashirakawanomiya_hogei_1926": "曲次",
     "sayon_no_kane_1942": "曲次",
     "shinkensetsu_1943_1944": "曲次",
@@ -1671,6 +1675,9 @@ FLAT_NUMBER_FORMATTERS: dict[str, Callable[[str, list[str]], str]] = {
         f"第 {int(parts[0])} 曲" if parts[0].isdigit() else parts[0]
     ),
     "sake_senbai_koshinkyoku_1934": lambda _, parts: (
+        f"第 {int(parts[0])} 曲" if parts[0].isdigit() else parts[0]
+    ),
+    "rakusei_aikoku_seinendanka_1939": lambda _, parts: (
         f"第 {int(parts[0])} 曲" if parts[0].isdigit() else parts[0]
     ),
     "kitashirakawanomiya_hogei_1926": lambda _, parts: (

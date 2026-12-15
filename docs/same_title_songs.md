@@ -1,12 +1,12 @@
 ---
 title: 同一歌名的多個版本（241 組）
-description: 全站 100 冊、2468 首曲目中，具有相同歌名但不同旋律或歌詞版本的歌曲。
+description: 全站 103 冊、2471 首曲目中，具有相同歌名但不同旋律或歌詞版本的歌曲。
 keywords: 同名歌曲, 歌曲版本, 歷史歌曲
 ---
 
 # 同一歌名的多個版本
 
-本表先以歌名的日文讀音正規化分組，再排除跨教材重印的同曲版本，只保留同歌名但旋律或歌詞不同的歌曲。全站 **100 冊、2468 首曲目**共找出 **241 組**。
+本表先以歌名的日文讀音正規化分組，再排除跨教材重印的同曲版本，只保留同歌名但旋律或歌詞不同的歌曲。全站 **103 冊、2471 首曲目**共找出 **241 組**。
 
 | # | 歌名 | 版本與出現處 |
 | :---: | :--- | :--- |
@@ -143,7 +143,7 @@ keywords: 同名歌曲, 歌曲版本, 歷史歌曲
 | 131 | **桃太郎／モモタラウ／ももたらう** | **版本 1** **文部省《尋常小學唱歌》第一學年用（明治44年／1911）**：[〈桃太郎〉](jinjo_shogaku_shoka/grade_1_4103/9_momotaro/index.md)、**《標準唱歌學習帖》第一學年 兒童用（昭和2年／1927，國臺圖 0729 47）**：[〈桃太郎〉](hyojun_shoka_gakushucho/grade_1/06_momotarau/index.md)、**《新訂尋常小學唱歌 伴奏附》 第一學年用（廣島大學圖書館 ID 4085，昭和7年／1932）**：[〈桃太郎〉](shintei_jinjo_shoka/grade_1_4085/13_momotaro/index.md)、**《公學校唱歌》第一學年用（昭和10年／1935）**：[〈モモタラウ（桃太郎）〉](kogakko_shoka/grade_1/15_momotaro/index.md)、**《うたのほん》（唱歌課本）下卷（2006.006.0878）**：[〈モモタラウ（桃太郎）〉](utanohon/ge_2006.006.0878/2_momotaro/index.md)<br>**版本 2** **《普通學校唱歌書》 第一學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）**：[〈桃太郎〉](futsu_gakko_shokasho/grade_1_1920/20_momotaro/index.md)、**《新定兒童唱歌》尋常科第二學年用（2020.006.0847.0002）**：[〈ももたらう（桃太郎）〉](shintei_jido_shoka/grade_2_2020.006.0847.0002/2_04_momotaro/index.md)、**《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）**：[〈桃太郎〉](kyoyusho_shoka_1935/3_21_momotaro/index.md) |
 | 132 | **梅に鶯** | **版本 1** **文部省《尋常小學唱歌》第二學年用（明治44年／1911）**：[〈梅に鶯〉](jinjo_shogaku_shoka/grade_2_4102/18_ume_ni_uguisu/index.md)<br>**版本 2** **《大正幼年唱歌》 合本・第一集至第十二集（大正14年／1925，東京目黑書店，NDL PID 987580）**：[〈梅に鶯〉](taisho_yonen_shoka/gappon_987580/4_03_ume_ni_uguisu/index.md)、**《新定兒童唱歌》尋常科第三學年用（2020.006.0847.0003）**：[〈梅に鶯〉](shintei_jido_shoka/grade_3_2020.006.0847.0003/4_16_ume_ni_uguisu/index.md)<br>**版本 3** **《新訂尋常小學唱歌 伴奏附》 第二學年用（廣島大學圖書館 ID 4086，昭和7年／1932）**：[〈梅に鶯〉](shintei_jinjo_shoka/grade_2_4086/25_ume_ni_uguisu/index.md) |
 | 133 | **樂しき我が家／樂しき我家／樂シキ我家** | **版本 1** **《共益商社唱歌教科書》卷四・教師用（明治33年／1900）**：[〈樂しき我家〉](kyoeki_shoka/kan_4_854865/12_tanoshiki_wagaya/index.md)、**《新編小公學校唱歌教材集》高等一、二學年（大正12年／1923，國臺圖 0725-41）**：[〈樂しき我家〉](shoka_kyozai_shu_1923/koto_1_2/23_tanoshiki_wagaya/index.md)、**《新定兒童唱歌》尋常科第六學年用（2020.006.0847.0006）**：[〈樂しき我家〉](shintei_jido_shoka/grade_6_2020.006.0847.0006/3_04_tanoshiki_wagaya/index.md)、**《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）**：[〈樂しき我が家〉](kyoyusho_shoka_1935/5_09_tanoshiki_wagaya/index.md)、**《公學校唱歌》第六學年用（昭和15年／1940，國臺圖 523.37 4322-4）**：[〈樂しき我が家〉](kogakko_shoka/grade_6/15_tanoshiki_wagaya/index.md)<br>**版本 2** **楊金土手抄《唱歌帖》第 2 冊・II（2020.006.0843）**：[〈樂しき我家（快樂的我家）〉](shokacho/vol_02/p102_tanoshiki_wagaya/index.md)<br>**版本 3** **楊金土手抄《唱歌帖》第 8 冊・VIII（2020.006.0843）**：[〈樂シキ我家（快樂的我家）〉](shokacho/vol_08/p027_tanoshiki_waga_ie/index.md) |
-| 134 | **樂しき農夫／たのしき農夫** | **版本 1** **《標準唱歌學習帖》第六學年 兒童用（昭和2年／1927，國臺圖 0729 47）**：[〈樂しき農夫〉](hyojun_shoka_gakushucho/grade_6/06_tanoshiki_nofu/index.md)<br>**版本 2** **《公學校高等科唱歌》第二學年用（昭和11年／1936，國臺圖 0729 74）**：[〈たのしき農夫〉](kogakko_shoka/koto_2/13_tanoshiki_nofu/index.md)、**《臺中州下青年團用 青年唱歌集》**：[〈樂しき農夫〉](seinen_shokashu_1939/84_tanoshiki_nofu/index.md) |
+| 134 | **樂しき農夫／たのしき農夫** | **版本 1** **《標準唱歌學習帖》第六學年 兒童用（昭和2年／1927，國臺圖 0729 47）**：[〈樂しき農夫〉](hyojun_shoka_gakushucho/grade_6/06_tanoshiki_nofu/index.md)<br>**版本 2** **《公學校高等科唱歌》第二學年用（昭和11年／1936，國臺圖 0729 74）**：[〈たのしき農夫〉](kogakko_shoka/koto_2/13_tanoshiki_nofu/index.md)、**《臺中州下青年團用 青年唱歌集》**：[〈樂しき農夫〉](seinen_shokashu_1939/84_tanoshiki_nofu/index.md)<br>**版本 3** **《理蕃の友》〈樂しき農夫〉**：[〈樂しき農夫〉](tanoshiki_nofu_1934/01_tanoshiki_nofu/index.md) |
 | 135 | **橘中佐** | **版本 1** **文部省《尋常小學唱歌》第四學年用（大正元年／1912）**：[〈橘中佐〉](jinjo_shogaku_shoka/grade_4_4080/20_tachibana_chusa/index.md)<br>**版本 2** **《新訂尋常小學唱歌 伴奏附》 第四學年用（廣島大學圖書館 ID 4088，昭和8年／1933）**：[〈橘中佐〉](shintei_jinjo_shoka/grade_4_4088/27_tachibana_chusa/index.md)<br>**版本 3** **《臺中州下青年團用 青年唱歌集》**：[〈橘中佐〉](seinen_shokashu_1939/20_tachibana_chusa/index.md) |
 | 136 | **歌／歲暮歌／歌謠** | **版本 1** **《小學唱歌》巻四（明治26年／1893）**：[〈歌（三部輪唱）〉](izawa_shogaku_shoka/kan_4_3151/12_uta/index.md)<br>**版本 2** **《小學唱歌》巻四（明治26年／1893）**：[〈歲暮歌〉](izawa_shogaku_shoka/kan_4_3151/8_saibo_no_uta/index.md)<br>**版本 3** **《小學唱歌》巻六（明治26年／1893）**：[〈歲暮歌〉](izawa_shogaku_shoka/kan_6_3153/9_seibo/index.md)<br>**版本 4** **《新定兒童唱歌》高等科女子用（2020.006.0849）**：[〈歌謠〉](shintei_jido_shoka/koto_girls_2020.006.0849/1_5_04_kayo/index.md) |
 | 137 | **歡迎ノ歌／拔齒ノ歌** | **版本 1** **《蕃人ノ音樂》 vol_01_suisha**：[〈歡迎ノ歌〉](banjin_no_ongaku/vol_01_suisha/04_kangei_no_uta/index.md)<br>**版本 2** **《蕃人ノ音樂》 vol_01_suisha**：[〈拔齒ノ歌〉](banjin_no_ongaku/vol_01_suisha/13_basshi_no_uta/index.md) |

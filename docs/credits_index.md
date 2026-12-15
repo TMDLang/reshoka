@@ -4,7 +4,7 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 ---
 # 詞曲作者索引
 
-> 本頁由 `scripts/generate_credits_index.py` 產生；目前掃描 2469 首歌曲、整理 2959 筆作者標註，並自動合併同作者異體字／敬稱（如 `氏`、`君`、括號註記）與跨冊重複收錄曲目。
+> 本頁由 `scripts/generate_credits_index.py` 產生；目前掃描 2472 首歌曲、整理 2965 筆作者標註，並自動合併同作者異體字／敬稱（如 `氏`、`君`、括號註記）與跨冊重複收錄曲目。
 
 ## 作詞者
 
@@ -109,6 +109,10 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 ### 久保田與市（1 首）
 
 - [島の船出](tomin_kayo/05_shima_no_funade/index.md)
+
+### 久布白玲（1 首）
+
+- [「子供の日」の歌](kodomo_no_hi_no_uta_1934/01_kodomo_no_hi_no_uta/index.md)
 
 ### 二見孝平（1 首）
 
@@ -559,12 +563,13 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 - **卒業式／卒業式歌**（3 冊收錄）：[《新編小公學校唱歌教材集》第一、二學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_1_2/59_sotsugyoshiki/index.md) ／ [《新編小公學校唱歌教材集》第五、六學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_5_6/49_sotsugyoshiki/index.md) ／ [《新定兒童唱歌》尋常科第一學年用（2020.006.0847.0001）](shintei_jido_shoka/grade_1_2020.006.0847.0001/0_08_sotsugyoshiki_uta/index.md)
 - [敵は幾萬](kogakko_shoka/grade_5/16_teki_wa_ikuman/index.md)
 
-### 岡本新市（6 首）
+### 岡本新市（7 首）
 
 - [タロコ探勝の歌](kayocho_taiwan_angya/07_taroko_tansho_no_uta/index.md)
 - [ペタコ（白頭翁）](kogakko_shoka/grade_2/5_petako/index.md)
 - [國語を習ひませう](kyoyusho_shoka_1935/8_05_kokugo_o_naraimasho/index.md)
 - [日々草](kogakko_shoka/koto_1/6_nichinichiso/index.md)
+- [樂しき農夫](tanoshiki_nofu_1934/01_tanoshiki_nofu/index.md)
 - [秀姑巒溪の歌](kayocho_taiwan_angya/03_shukorankei_no_uta/index.md)
 - [花蓮港名所づくし](kayocho_taiwan_angya/06_karenko_meisho_zukushi/index.md)
 
@@ -1078,6 +1083,10 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 ### 東宮鐵眞呂（1 首）
 
 - [日本男兒](shintei_jido_shoka/grade_4_2020.006.0847.0004/4_18_nihon_danji/index.md)
+
+### 松井卓夫（1 首）
+
+- [樂生愛國青年團歌](rakusei_aikoku_seinendanka_1939/01_rakusei_aikoku_seinendanka/index.md)
 
 ### 松井實（2 首）
 
@@ -2244,8 +2253,9 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 - [臺南州立臺南專修工業學校々歌（第一校歌）](koka/30_tainan_senshu_kogyo_koka_1/index.md)
 - [若人の歌（臺南州立臺南專修工業學校第二校歌）](koka/31_tainan_senshu_kogyo_koka_2/index.md)
 
-### 勝山文吾（1 首）
+### 勝山文吾（2 首）
 
+- [樂生愛國青年團歌](rakusei_aikoku_seinendanka_1939/01_rakusei_aikoku_seinendanka/index.md)
 - [讚へんかな台灣](tomin_kayo/02_tataen_kana_taiwan/index.md)
 
 ### 北川義雄（1 首）
@@ -2589,12 +2599,13 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 - **青年の歌**（2 冊收錄）：[《臺中州下青年團用 青年唱歌集》](seinen_shokashu_1939/28_seinen_no_uta/index.md) ／ [《新定兒童唱歌》高等科男子用（2020.006.0848）](shintei_jido_shoka/koto_boys_2020.006.0848/2_3_06_seinen_no_uta/index.md)
 - [青春の皇國](seinen_shokashu_1939/63_seishun_no_kokoku/index.md)
 
-### 岡本新市（9 首）
+### 岡本新市（10 首）
 
 - [タロコ探勝の歌](kayocho_taiwan_angya/07_taroko_tansho_no_uta/index.md)
 - [三十一里の旅（東海バスの歌）](kayocho_taiwan_angya/08_sanjuichiri_no_tabi/index.md)
 - [國語を習ひませう](kyoyusho_shoka_1935/8_05_kokugo_o_naraimasho/index.md)
 - [子供の日行進歌](kodomo_no_hi_koshinka_1931/01_kodomo_no_hi_koshinka/index.md)
+- [樂しき農夫](tanoshiki_nofu_1934/01_tanoshiki_nofu/index.md)
 - [秀姑巒溪の歌](kayocho_taiwan_angya/03_shukorankei_no_uta/index.md)
 - [花蓮港名所づくし](kayocho_taiwan_angya/06_karenko_meisho_zukushi/index.md)
 - [花蓮港小唄](kayocho_taiwan_angya/05_karenko_kouta/index.md)
@@ -2611,8 +2622,9 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 - **水師營の會見**（3 冊收錄）：[《普通學校唱歌書》 第四學年用（大正9年／1920，朝鮮總督府編纂，韓國國立中央圖書館 CNTS-00048001928）](futsu_gakko_shokasho/grade_4_1920/12_suishiei_no_kaiken/index.md) ／ [文部省《尋常小學唱歌》第五學年用（大正2年／1913）](jinjo_shogaku_shoka/grade_5_4100/15_suishiei_no_kaiken/index.md) ／ [《公學校唱歌》第六學年用（昭和15年／1940，國臺圖 523.37 4322-4）](kogakko_shoka/grade_6/12_suishiei_no_kaiken/index.md)
 - [臺北第二師範學校校歌](koka/16_taihoku_daini_shihan_koka/index.md)
 
-### 岩田泉（3 首，跨冊 4 筆）
+### 岩田泉（4 首，跨冊 5 筆）
 
+- [「子供の日」の歌](kodomo_no_hi_no_uta_1934/01_kodomo_no_hi_no_uta/index.md)
 - [お稽古の夜](kyoyusho_shoka_1935/8_04_okeiko_no_yoru/index.md)
 - [アイウエオ](kyoyusho_shoka_1935/8_02_aiueo/index.md)
 - **キヤンプの唄**（2 冊收錄）：[《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/6_17_kyanpu_no_uta/index.md) ／ [《臺中州下青年團用 青年唱歌集》](seinen_shokashu_1939/77_kyanpu_no_uta/index.md)

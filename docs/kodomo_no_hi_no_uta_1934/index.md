@@ -9,4 +9,4 @@ description: "日治時期臺灣《臺灣教育》〈「子供の日」の歌〉
 
 | 曲次 | 曲名 | 詞曲 / 出處 | 調號・拍號・速度 | 掃描頁 |
 | :--- | :--- | :--- | :--- | :--- |
-| 第 1 曲 | [**「子供の日」の歌**](01_kodomo_no_hi_no_uta/index.md) | 作詞：久布白玲 / 作曲：岩田泉 | `?=D` `<2/4>` `!=108` | P101.jpg |
+| 第 1 曲 | [**「子供の日」の歌**](01_kodomo_no_hi_no_uta/index.md) | 作詞：久布白玲子 / 作曲：岩田泉 | `?=D` `<2/4>` `!=108` | P001_shakai_jigyo_radio.jpg, P002_shakai_jigyo_score.jpg, P003_shakai_jigyo_lyrics.jpg, P101.jpg |

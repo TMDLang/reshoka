@@ -593,6 +593,7 @@ def update_site_indexes_and_mkdocs(docs_dir: Path, mkdocs_path: Path) -> None:
             "taiwan_banzoku_no_uta_1935",
             "kayocho_taiwan_angya",
             "seinen_shokashu_1939",
+            "rakusei_aikoku_seinendanka_1939",
             "taihoku_koko_kashu_1940",
             "tomin_kayo",
             "koka",

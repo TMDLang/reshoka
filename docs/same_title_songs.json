@@ -1,5 +1,5 @@
 {
-  "total_corpus_songs": 2468,
+  "total_corpus_songs": 2471,
   "same_title_group_count": 241,
   "groups": [
     {
@@ -6245,6 +6245,19 @@
               "rel_dir": "seinen_shokashu_1939/84_tanoshiki_nofu",
               "md_file": "seinen_shokashu_1939/84_tanoshiki_nofu/index.md",
               "book_label": "《臺中州下青年團用 青年唱歌集》",
+              "raw_title": "樂しき農夫",
+              "year": 9999
+            }
+          ]
+        },
+        {
+          "id": "single:tanoshiki_nofu_1934/01_tanoshiki_nofu",
+          "year": 9999,
+          "occurrences": [
+            {
+              "rel_dir": "tanoshiki_nofu_1934/01_tanoshiki_nofu",
+              "md_file": "tanoshiki_nofu_1934/01_tanoshiki_nofu/index.md",
+              "book_label": "《理蕃の友》〈樂しき農夫〉",
               "raw_title": "樂しき農夫",
               "year": 9999
             }
