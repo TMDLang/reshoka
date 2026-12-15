@@ -4,7 +4,7 @@ song_title: "「子供の日」の歌"
 song_id: "kodomo_no_hi_no_uta_1934_kodomo_no_hi_no_uta_1934_01_kodomo_no_hi_no_uta"
 collection: "kodomo_no_hi_no_uta_1934"
 volume: "kodomo_no_hi_no_uta_1934"
-description: "〈「子供の日」の歌〉收錄於日治時期臺灣《臺灣教育》〈「子供の日」の歌〉（《臺灣教育》第382號・昭和九年五月版（國臺圖 0705_6））（作詞：久布白玲子、作曲：岩田泉），調號拍號：D 2/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版、kodomo_no_hi_no_uta_piano等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：・雙刊同日並出（昭和 9 年／1934 年 5 月 1 日）： (1) 臺灣社會事業協會《社會事業の友》第 66 號（國…"
+description: "〈「子供の日」の歌〉收錄於日治時期臺灣《臺灣教育》〈「子供の日」の歌〉（《臺灣教育》第382號・昭和九年五月版（國臺圖 0705_6））（作詞：久布白玲子、作曲：岩田泉），調號拍號：D 2/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：・雙刊同日並出（昭和 9 年／1934 年 5 月 1 日）： (1) 臺灣社會事業協會《社會事業の友》第 66 號（國…"
 keywords: "「子供の日」の歌, 臺灣教育》〈「子供の日」の歌〉, kodomo_no_hi_no_uta_1934, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 久布白玲子, 岩田泉"
 schema_type: "MusicComposition"
 is_part_of: "《臺灣教育》〈「子供の日」の歌〉 《臺灣教育》第382號・昭和九年五月版（國臺圖 0705_6）"
@@ -28,9 +28,6 @@ audio:
   - id: "kodomo_no_hi_no_uta_neutrino"
     label: "NEUTRINO 歌聲合成版"
     file: "kodomo_no_hi_no_uta_neutrino.mp3"
-  - id: "kodomo_no_hi_no_uta_piano"
-    label: "kodomo_no_hi_no_uta_piano"
-    file: "kodomo_no_hi_no_uta_piano.mp3"
 tmd_source:
   - "kodomo_no_hi_no_uta.tmd"
   - "kodomo_no_hi_no_uta_piano.tmd"
@@ -42,7 +39,6 @@ tmd_source:
 
 - **鋼琴伴奏版**：<br><audio controls src="kodomo_no_hi_no_uta.mp3"></audio>
 - **NEUTRINO 歌聲合成版**：<br><audio controls src="kodomo_no_hi_no_uta_neutrino.mp3"></audio>
-- **kodomo_no_hi_no_uta_piano**：<br><audio controls src="kodomo_no_hi_no_uta_piano.mp3"></audio>
 
 - 作詞：久布白玲子
 - 作曲：岩田泉

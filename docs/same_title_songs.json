@@ -1,6 +1,6 @@
 {
-  "total_corpus_songs": 2471,
-  "same_title_group_count": 241,
+  "total_corpus_songs": 2475,
+  "same_title_group_count": 242,
   "groups": [
     {
       "title_key": "あさがお",
@@ -1509,6 +1509,38 @@
               "book_label": "楊金土手抄《唱歌帖》第 7 冊・VII（2020.006.0843）",
               "raw_title": "しゃぼん玉（肥皂泡）",
               "year": 1923
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title_key": "じやんく",
+      "title": "ジヤンク",
+      "versions": [
+        {
+          "id": "single:shintei_jido_shoka/grade_4_2020.006.0847.0004/1_03_janku",
+          "year": 1934,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jido_shoka/grade_4_2020.006.0847.0004/1_03_janku",
+              "md_file": "shintei_jido_shoka/grade_4_2020.006.0847.0004/1_03_janku/index.md",
+              "book_label": "《新定兒童唱歌》尋常科第四學年用（2020.006.0847.0004）",
+              "raw_title": "ジヤンク",
+              "year": 1934
+            }
+          ]
+        },
+        {
+          "id": "single:taiwan_doyo_kyokushu_1933/02_janku",
+          "year": 9999,
+          "occurrences": [
+            {
+              "rel_dir": "taiwan_doyo_kyokushu_1933/02_janku",
+              "md_file": "taiwan_doyo_kyokushu_1933/02_janku/index.md",
+              "book_label": "《台湾童謠曲集》（勝山文吾著）",
+              "raw_title": "ジヤンク",
+              "year": 9999
             }
           ]
         }

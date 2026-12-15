@@ -4,7 +4,7 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 ---
 # 詞曲作者索引
 
-> 本頁由 `scripts/generate_credits_index.py` 產生；目前掃描 2472 首歌曲、整理 2965 筆作者標註，並自動合併同作者異體字／敬稱（如 `氏`、`君`、括號註記）與跨冊重複收錄曲目。
+> 本頁由 `scripts/generate_credits_index.py` 產生；目前掃描 2476 首歌曲、整理 2973 筆作者標註，並自動合併同作者異體字／敬稱（如 `氏`、`君`、括號註記）與跨冊重複收錄曲目。
 
 ## 作詞者
 
@@ -110,7 +110,7 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 
 - [島の船出](tomin_kayo/05_shima_no_funade/index.md)
 
-### 久布白玲（1 首）
+### 久布白玲子（1 首）
 
 - [「子供の日」の歌](kodomo_no_hi_no_uta_1934/01_kodomo_no_hi_no_uta/index.md)
 
@@ -481,6 +481,10 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 
 - **蓬萊小唄**（2 冊收錄）：[蓬萊小唄](taiwan_no_uta/11_horai_kouta/index.md) ／ [蓬萊小唄](taiwan_no_uta_1930/03_horai_kouta/index.md)
 
+### 小松明（1 首）
+
+- [ガジユマルさん](taiwan_doyo_kyokushu_1933/04_gajumaru_san/index.md)
+
 ### 小松耕輔（3 首，跨冊 4 筆）
 
 - [幼稚園](taisho_yonen_shoka/gappon_987580/1_01_yochien/index.md)
@@ -517,13 +521,15 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 
 - [瀧鶴臺の妻](shintei_jido_shoka/grade_5_2020.006.0847.0005/1_06_taki_kakudai_no_tsuma/index.md)
 
-### 山口充一（5 首，跨冊 7 筆）
+### 山口充一（7 首，跨冊 9 筆）
 
 - [どんこ節](taiwan_no_uta/9_donko_bushi/index.md)
 - [南の風](kyoyusho_shoka_1935/5_16_minami_no_kaze/index.md)
 - [娘ごろ](kyoyusho_shoka_1935/7_10_musumegoro/index.md)
+- [媽祖祭](taiwan_doyo_kyokushu_1933/03_maso_matsuri/index.md)
 - **臺灣行進歌**（3 冊收錄）：[《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/6_14_taiwan_koshinka/index.md) ／ [《新定兒童唱歌》尋常科第三學年用（2020.006.0847.0003）](shintei_jido_shoka/grade_3_2020.006.0847.0003/2_07_taiwan_koshinka/index.md) ／ [《臺灣の歌》（昭和4年／1929，國臺圖 0786 8）](taiwan_no_uta/6_taiwan_koshinka/index.md)
 - [臺灣青年歌](taiwan_seinen_ka_1930/01_taiwan_seinen_ka/index.md)
+- [轎](taiwan_doyo_kyokushu_1933/01_kyo/index.md)
 
 ### 山口扶美（1 首）
 
@@ -1514,6 +1520,10 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 - [新高山](hyojun_shoka_gakushucho/grade_6/10_niitakayama/index.md)
 - **新高山**（2 冊收錄）：[《新編小公學校唱歌教材集》高等一、二學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/koto_1_2/17_niitakayama/index.md) ／ [楊金土手抄《唱歌帖》第 10 冊・X（2020.006.0843）](shokacho/vol_10/p202_niitakayama/index.md)
 
+### 藤江恭（1 首）
+
+- [ジヤンク](taiwan_doyo_kyokushu_1933/02_janku/index.md)
+
 ### 藤田福乎（1 首）
 
 - [第四回寮祭歌（旅の子）](taihoku_koko_kashu_1940/05_dai_4_kai_ryosaika_tabi_no_ko/index.md)
@@ -2253,10 +2263,14 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 - [臺南州立臺南專修工業學校々歌（第一校歌）](koka/30_tainan_senshu_kogyo_koka_1/index.md)
 - [若人の歌（臺南州立臺南專修工業學校第二校歌）](koka/31_tainan_senshu_kogyo_koka_2/index.md)
 
-### 勝山文吾（2 首）
+### 勝山文吾（6 首）
 
+- [ガジユマルさん](taiwan_doyo_kyokushu_1933/04_gajumaru_san/index.md)
+- [ジヤンク](taiwan_doyo_kyokushu_1933/02_janku/index.md)
+- [媽祖祭](taiwan_doyo_kyokushu_1933/03_maso_matsuri/index.md)
 - [樂生愛國青年團歌](rakusei_aikoku_seinendanka_1939/01_rakusei_aikoku_seinendanka/index.md)
 - [讚へんかな台灣](tomin_kayo/02_tataen_kana_taiwan/index.md)
+- [轎](taiwan_doyo_kyokushu_1933/01_kyo/index.md)
 
 ### 北川義雄（1 首）
 

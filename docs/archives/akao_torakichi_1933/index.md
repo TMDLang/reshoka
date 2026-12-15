@@ -82,6 +82,6 @@ schema_type: HistoricalDocument
 ## 五、關聯專題與延伸閱讀
 
 - [延伸館藏與日本國會圖書館（NDL）數位影像調查筆記](../index.md)
-- [《楊金土手抄唱歌帖》七冊總覽與歷史考釋](../../shokacho/index.md)
+- [《楊金土手抄唱歌帖》七冊總覽與歷史考釋](../../shokacho/research_notes.md)
 - [日本教育唱歌研究會編《新定兒童唱歌》全八冊總覽](../../shintei_jido_shoka/index.md)
 - [《小學校唱歌教授書》分卷文獻典藏](../kogakko_shoka_kyoju/index.md)

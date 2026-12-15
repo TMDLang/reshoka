@@ -45,6 +45,7 @@ COLLECTIONS_ORDER: list[tuple[str, str]] = [
     ("kodomo_no_hi_koshinka_1931", "子供の日行進歌（《社會事業の友》第 30 號／1931）"),
     ("nojin_sansho_1931", "農人讚唱（《臺灣教育》第 350 號／1931）"),
     ("shintei_jinjo_shoka", "新訂尋常小學唱歌 伴奏附（文部省／昭和七至八年／1932–1933）"),
+    ("taiwan_doyo_kyokushu_1933", "台湾童謠曲集（勝山文吾著／昭和八年／1933）"),
     ("kogakko_shoka", "公學校唱歌（昭和九年至昭和十七年／1934–1942）"),
     ("tanoshiki_nofu_1934", "樂しき農夫（《理蕃の友》昭和九年／1934）"),
     ("kodomo_no_hi_no_uta_1934", "「子供の日」の歌（《臺灣教育》第 382 號／1934）"),
@@ -90,6 +91,7 @@ COLLECTION_TITLES: dict[str, str] = {
     "taiko_tenno_hotoka_1927": "《臺灣教育》〈大行天皇奉悼歌〉",
     "kodomo_no_hi_koshinka_1931": "《社會事業の友》〈子供の日行進歌〉",
     "nojin_sansho_1931": "《臺灣教育》〈農人讚唱〉",
+    "taiwan_doyo_kyokushu_1933": "《台湾童謠曲集》（勝山文吾著）",
     "tanoshiki_nofu_1934": "《理蕃の友》〈樂しき農夫〉",
     "kodomo_no_hi_no_uta_1934": "《臺灣教育》〈「子供の日」の歌〉",
     "sake_senbai_koshinkyoku_1934": "《專賣通信》〈酒專賣行進曲〉",
@@ -153,6 +155,7 @@ VOLUME_TITLES: dict[str, str] = {
     "taiko_tenno_hotoka_1927": "《臺灣教育》第296號・昭和二年三月版（國臺圖 0705_6）",
     "kodomo_no_hi_koshinka_1931": "《社會事業の友》第30號・昭和六年五月版（國臺圖 0705_77）",
     "nojin_sansho_1931": "《臺灣教育》第350號・昭和六年九月版（國臺圖 0705_6）",
+    "taiwan_doyo_kyokushu_1933": "日本樂器會社台灣出張所・昭和八年七月版（勝山文吾著・金子常光裝禎・國臺圖 0786 18）",
     "tanoshiki_nofu_1934": "《理蕃の友》第3年第3號・昭和九年三月版（國臺圖 0705_83）",
     "kodomo_no_hi_no_uta_1934": "《臺灣教育》第382號・昭和九年五月版（國臺圖 0705_6）",
     "sake_senbai_koshinkyoku_1934": "《專賣通信》第13卷第9號・昭和九年九月版（國臺圖 0705_94）",
@@ -1496,6 +1499,7 @@ FLAT_TABLE_FIRST_COL: dict[str, str] = {
     "taiko_tenno_hotoka_1927": "曲次",
     "kodomo_no_hi_koshinka_1931": "曲次",
     "nojin_sansho_1931": "曲次",
+    "taiwan_doyo_kyokushu_1933": "曲次",
     "tanoshiki_nofu_1934": "曲次",
     "kodomo_no_hi_no_uta_1934": "曲次",
     "sake_senbai_koshinkyoku_1934": "曲次",
@@ -1666,6 +1670,9 @@ FLAT_NUMBER_FORMATTERS: dict[str, Callable[[str, list[str]], str]] = {
         f"第 {int(parts[0])} 曲" if parts[0].isdigit() else parts[0]
     ),
     "nojin_sansho_1931": lambda _, parts: (
+        f"第 {int(parts[0])} 曲" if parts[0].isdigit() else parts[0]
+    ),
+    "taiwan_doyo_kyokushu_1933": lambda _, parts: (
         f"第 {int(parts[0])} 曲" if parts[0].isdigit() else parts[0]
     ),
     "tanoshiki_nofu_1934": lambda _, parts: (

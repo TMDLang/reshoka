@@ -583,6 +583,7 @@ def update_site_indexes_and_mkdocs(docs_dir: Path, mkdocs_path: Path) -> None:
             "taiko_tenno_hotoka_1927",
             "kodomo_no_hi_koshinka_1931",
             "nojin_sansho_1931",
+            "taiwan_doyo_kyokushu_1933",
             "tanoshiki_nofu_1934",
             "kodomo_no_hi_no_uta_1934",
             "sake_senbai_koshinkyoku_1934",
