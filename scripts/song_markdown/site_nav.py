@@ -485,7 +485,6 @@ def update_site_indexes_and_mkdocs(docs_dir: Path, mkdocs_path: Path) -> None:
         ("資料來源與各冊導覽", "sources.md"),
         ("詞曲作者索引", "credits_index.md"),
         ("內容產生過程", "workflow.md"),
-        ("人工校對進度", "proofreading.md"),
         ("工具與腳本手冊", "tooling_and_scripts.md"),
         ("唱歌教材的流動與變化", "shoka_genealogy.md"),
         ("全站臺灣主題歌曲專題", "taiwan_themed_songs.md"),
