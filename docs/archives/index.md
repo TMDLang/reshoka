@@ -62,25 +62,10 @@ image: images/20200060842_I003.jpg
     - 高解析原圖（`JPG`）：
     `https://collections.culture.tw/files/11/JPG/20060060878_P001.jpg` ～ `https://collections.culture.tw/files/11/JPG/20060060878_P061.jpg`
 
-### 2. 臺史博其他《公學校唱歌》相關館藏（目前僅公開外觀／局部照）
+### 2. 國立臺灣文學館藏《詩歌（選本附白話字）》
 
-| 館藏號 | 國家文化記憶庫 ID | 館藏名稱 | 說明與圖檔狀態 |
-| :--- | :--- | :--- | :--- |
-| **[`2019.014.0641`](https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2019.014.0641)** | [`11000172589`](https://tcmb.culture.tw/zh-tw/detail?indexCode=MOCCOLLECTIONS&id=11000172589) | **臺灣唱歌研究會編著《公學校唱歌 伴奏及解說》** | 對應總督府《公學校唱歌》之教師用雙手風琴／鋼琴伴奏譜與教學解說（線上公開 5 張局部照 `I001`–`I005`） |
-| **[`2020.014.0007`](https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2020.014.0007)** | — | **臺灣總督府《公學校唱歌》第三學年用（1935 二版）** | 士林公學校學生「郭燦坤」舊藏（5 張外觀照） |
-| **[`2004.007.0365`](https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2004.007.0365)** | [`11000028571`](https://tcmb.culture.tw/zh-tw/detail?indexCode=MOCCOLLECTIONS&id=11000028571) | **臺灣總督府《公學校唱歌》第四學年用** | 紅黑鳳梨小鳥封面，舊藏者「劉永富」（3 張外觀照） |
-| **[`2004.007.0366`](https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2004.007.0366)** | [`11000028573`](https://tcmb.culture.tw/zh-tw/detail?indexCode=MOCCOLLECTIONS&id=11000028573) | **臺灣總督府《公學校唱歌》第五學年用** | 紅黑鳳梨小鳥封面（3 張外觀照） |
-| **[`2004.007.0367`](https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2004.007.0367)** | — | **臺灣總督府《公學校唱歌》第六學年用** | 紅黑鳳梨小鳥封面，舊藏者「劉永富」（3 張外觀照） |
-| **[`2022.027.0010`](https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2022.027.0010)** | [`11000200036`](https://tcmb.culture.tw/zh-tw/detail?indexCode=MOCCOLLECTIONS&id=11000200036) | **《公學校唱歌》第六學年用（歌詞本）** | 收錄〈明治天皇御製〉、〈瀨戶內海〉、〈胡蝶蘭〉等 20 首歌詞（4 張外觀照） |
-
-### 3. 國立臺灣圖書館（日治時期圖書影像系統）与國立臺灣文學館
-
-- **大正 4 年（1915）臺灣總督府發行、一條慎三郎（宮島慎三郎）主編《公學校唱歌集》（全一冊，共 46 首）**：
-    - 典藏於**國立臺灣圖書館**（原臺灣總督府圖書館舊藏，[臺灣學數位圖書館書目 `xItem=16172`](https://wwwacc.ntl.edu.tw/sp.asp?xdurl=MP15AP/BOOK_CP.asp&xItem=16172&ctNode=1427&mp=15)）。
-    - 全書收錄六個學年共 46 首曲目（29 首選自日本內地唱歌集、17 首為臺灣新編曲目，多由一條慎三郎作曲），為臺灣史上第一部官頒音樂教科書。
-- **國立臺灣文學館藏《詩歌（選本附白話字）》**：
-    - 國家文化記憶庫連結：[`26000255952`](https://tcmb.culture.tw/zh-tw/detail?indexCode=MOCCOLLECTIONS&id=26000255952)（臺文館典藏號 `NMTL20080360303`，線上共有 **101 張全頁掃描圖檔**）。
-    - 內容前半部為 50 首漢字福音詩歌（四部合唱五線譜＋第一部數字簡譜對照），後半部為其中 44 首之**臺語白話字（Pe̍h-ōe-jī）歌詞與單聲部簡譜**（註：记忆庫標示圖片授權為「僅限公開瀏覽」）。
+- **國家文化記憶庫連結**：[`26000255952`](https://tcmb.culture.tw/zh-tw/detail?indexCode=MOCCOLLECTIONS&id=26000255952)（臺文館典藏號 `NMTL20080360303`，線上共有 **101 張全頁掃描圖檔**）。
+- **內容概要**：前半部為 50 首漢字福音詩歌（四部合唱五線譜＋第一部數字簡譜對照），後半部為其中 44 首之**臺語白話字（Pe̍h-ōe-jī）歌詞與單聲部簡譜**（註：記憶庫標示圖片授權為「僅限公開瀏覽」）。
 
 ---
 
