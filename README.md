@@ -141,7 +141,6 @@ python3 scripts/generate_same_title_songs.py   # 同名多版本
 python3 scripts/generate_same_melody_songs.py  # 同曲異詞
 python3 scripts/generate_same_lyrics_songs.py  # 同詞異曲
 python3 scripts/generate_credits_index.py      # 作詞／作曲／編曲人名索引
-python3 scripts/generate_proofreading.py       # 全站校對進度清單（docs/proofreading.md）
 ```
 
 ### 樂譜與資料品質驗證工具

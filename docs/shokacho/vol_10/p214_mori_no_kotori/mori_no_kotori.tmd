@@ -15,6 +15,8 @@
 <2/4>
 ~ "公學校唱歌帳 (P214, 277頁, 昭和2年1月29日)"
 
+/* 版本說明：對讀德國學生歌〈Studio auf einer Reis’〉：[Böhme《Volksthümliche Lieder der Deutschen》](https://archive.org/details/BoehmeVtLieder1895)（1895，p. 424，No. 564，譜題〈Wandermarsch der Studenten〉）及其數位轉錄 [Essen Folksong Collection，B0564](https://github.com/ccarh/essen-folksong-collection/blob/main/europa/deutschl/boehme/deut2755.krn)。本曲、[1910 年〈郵便車〉](../../../kyoka_togo_chugaku_shoka/kan_2_855555/03_yubinsha/index.md)與德文譜均為 G 大調、2/4 拍、20 小節；力度不計，前 8 小節的音高與時值一致。第 9–12 小節在兩首日語唱歌的處理不同：〈郵便車〉仍保留德文譜第 11–12 小節，〈森の小鳥〉則改寫整個樂句。這說明兩首共用德國曲調，不足以證明彼此直接改編或所據德文刊本。 另見[1923 年教材〈森の小鳥〉](../../../shoka_kyozai_shu_1923/grade_5_6/26_mori_no_kotori/index.md)及[國立音樂大學唱歌索引](https://www.lib.kunitachi.ac.jp/songindex/detail/11272)的大和田建樹署名。 */
+
 /*
    歌詞：
    一、

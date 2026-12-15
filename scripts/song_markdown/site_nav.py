@@ -135,6 +135,7 @@ def _format_extra_nav_items(
 
 
 COLLECTION_EXTRA_NAV_ITEMS: dict[str, list[NavItem]] = {
+    "taihoku_koko_kashu_1940": [("詞曲作者考證", "taihoku_koko_kashu_1940/authors.md")],
     "jinjo_shogaku_shoka": [("專題統計", "jinjo_shogaku_shoka/index.md")],
     "shintei_jido_shoka": [
         ("專題統計", "shintei_jido_shoka/index.md"),

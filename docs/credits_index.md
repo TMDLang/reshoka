@@ -2381,10 +2381,6 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 
 - [汽車](shokacho/vol_02/p071_kisha/index.md)
 
-### 大正幼年唱歌第二集廿九頁（1 首）
-
-- [軍艦](shokacho/vol_02/p074_gunkan/index.md)
-
 ### 大正幼年唱歌第五集（2 首）
 
 - [カタツムリ](shokacho/vol_02/p079_katatsumuri/index.md)
@@ -3099,7 +3095,7 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 
 - **常夏の島**（3 冊收錄）：[《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/6_12_tokonatsu_no_shima/index.md) ／ [《新定兒童唱歌》尋常科第三學年用（2020.006.0847.0003）](shintei_jido_shoka/grade_3_2020.006.0847.0003/3_07_tokonatsu_no_shima/index.md) ／ [《臺灣の歌》（昭和4年／1929，國臺圖 0786 8）](taiwan_no_uta/5_tokonatsu_no_shima/index.md)
 
-### 梁田貞（70 首，跨冊 85 筆）
+### 梁田貞（70 首，跨冊 86 筆）
 
 - [あられ](taisho_yonen_shoka/gappon_987580/8_06_arare/index.md)
 - [おべんたう](taisho_yonen_shoka/gappon_987580/5_05_obento/index.md)
@@ -3156,7 +3152,7 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 - [蜜蜂](taisho_yonen_shoka/gappon_987580/9_06_mitsubachi/index.md)
 - [象](taisho_yonen_shoka/gappon_987580/7_06_zo/index.md)
 - [赤いポスト](shoka_kyozai_shu_1923/grade_5_6/25_akai_posuto/index.md)
-- [軍艦](taisho_yonen_shoka/gappon_987580/8_09_gunkan/index.md)
+- **軍艦**（2 冊收錄）：[軍艦](shokacho/vol_02/p074_gunkan/index.md) ／ [軍艦](taisho_yonen_shoka/gappon_987580/8_09_gunkan/index.md)
 - **近眼のしくじり**（2 冊收錄）：[楊金土手抄《唱歌帖》第 2 冊・II（2020.006.0843）](shokacho/vol_02/p080_kingan_no_shikujiri/index.md) ／ [楊金土手抄《唱歌帖》第 7 冊・VII（2020.006.0843）](shokacho/vol_07/p257_chikame_no_shikujiri/index.md)
 - **進軍**（2 冊收錄）：[進軍](shintei_jido_shoka/grade_3_2020.006.0847.0003/4_17_shingun/index.md) ／ [進軍](taisho_yonen_shoka/gappon_987580/10_09_shingun/index.md)
 - [運動會の朝](taisho_yonen_shoka/gappon_987580/3_07_undokai_no_asa/index.md)
