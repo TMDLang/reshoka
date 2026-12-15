@@ -4,7 +4,7 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 ---
 # 詞曲作者索引
 
-> 本頁由 `scripts/generate_credits_index.py` 產生；目前掃描 2476 首歌曲、整理 2973 筆作者標註，並自動合併同作者異體字／敬稱（如 `氏`、`君`、括號註記）與跨冊重複收錄曲目。
+> 本頁由 `scripts/generate_credits_index.py` 產生；目前掃描 2481 首歌曲、整理 2981 筆作者標註，並自動合併同作者異體字／敬稱（如 `氏`、`君`、括號註記）與跨冊重複收錄曲目。
 
 ## 作詞者
 
@@ -401,8 +401,9 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 
 - [女子青年團歌](seinen_shokashu_1939/29_joshi_seinendanka/index.md)
 
-### 大木俊九郎（1 首）
+### 大木俊九郎（2 首）
 
+- [新竹中學校第一校歌](koka/35_shinchiku_chugakko_koka_1/index.md)
 - [皇太子殿下奉迎唱歌（臺中第一小學校）](togu_gyokei_1923/03_taichu_daiichi_hogei_shoka/index.md)
 
 ### 大村民子（1 首）
@@ -1094,8 +1095,9 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 
 - [樂生愛國青年團歌](rakusei_aikoku_seinendanka_1939/01_rakusei_aikoku_seinendanka/index.md)
 
-### 松井實（2 首）
+### 松井實（3 首）
 
+- [新竹中學校第二校歌](koka/36_shinchiku_chugakko_koka_2/index.md)
 - [皇太子殿下奉迎の歌（附屬小學校）](togu_gyokei_1923/04_fuzoku_shogakko_hogei_no_uta/index.md)
 - [秩父宮殿下奉迎行進歌](shokacho/vol_03/p057_chichibunomiya_denka_hogei_koshinka/index.md)
 
@@ -1327,6 +1329,10 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 ### 矢口賢之助（1 首）
 
 - [なんの非常時この意氣で](tomin_kayo/08_nan_no_hijoji_kono_iki_de/index.md)
+
+### 矢野峯人（1 首）
+
+- [臺東廳立臺東中學校校歌](koka/33_taito_chugakko_koka/index.md)
 
 ### 矢野峰人（4 首）
 
@@ -2245,8 +2251,9 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 
 - **秋の風**（2 冊收錄）：[《新編小公學校唱歌教材集》第三、四學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_3_4/46_aki_no_kaze/index.md) ／ [楊金土手抄《唱歌帖》第 1 冊（2020.006.0843）](shokacho/vol_01/p148_aki_no_kaze/index.md)
 
-### 信時潔（2 首，跨冊 5 筆）
+### 信時潔（3 首，跨冊 6 筆）
 
+- [新竹中學校第一校歌](koka/35_shinchiku_chugakko_koka_1/index.md)
 - [海ゆかば](seinen_shokashu_1939/13_umi_yukaba/index.md)
 - **臺灣の歌**（4 冊收錄）：[《公學校高等科唱歌》第二學年用（昭和11年／1936，國臺圖 0729 74）](kogakko_shoka/koto_2/25_taiwan_no_uta/index.md) ／ [《新定兒童唱歌》高等科男子用（2020.006.0848）](shintei_jido_shoka/koto_boys_2020.006.0848/1_2_09_taiwan_no_uta/index.md) ／ [《新定兒童唱歌》高等科女子用（2020.006.0849）](shintei_jido_shoka/koto_girls_2020.006.0849/1_2_09_taiwan_no_uta/index.md) ／ [《臺灣の歌》（昭和4年／1929，國臺圖 0786 8）](taiwan_no_uta/1_taiwan_no_uta/index.md)
 
@@ -2263,12 +2270,13 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 - [臺南州立臺南專修工業學校々歌（第一校歌）](koka/30_tainan_senshu_kogyo_koka_1/index.md)
 - [若人の歌（臺南州立臺南專修工業學校第二校歌）](koka/31_tainan_senshu_kogyo_koka_2/index.md)
 
-### 勝山文吾（6 首）
+### 勝山文吾（7 首）
 
 - [ガジユマルさん](taiwan_doyo_kyokushu_1933/04_gajumaru_san/index.md)
 - [ジヤンク](taiwan_doyo_kyokushu_1933/02_janku/index.md)
 - [媽祖祭](taiwan_doyo_kyokushu_1933/03_maso_matsuri/index.md)
 - [樂生愛國青年團歌](rakusei_aikoku_seinendanka_1939/01_rakusei_aikoku_seinendanka/index.md)
+- [臺東廳立臺東中學校校歌](koka/33_taito_chugakko_koka/index.md)
 - [讚へんかな台灣](tomin_kayo/02_tataen_kana_taiwan/index.md)
 - [轎](taiwan_doyo_kyokushu_1933/01_kyo/index.md)
 
@@ -2608,6 +2616,10 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 - [陸軍記念日を祝ふ歌](seinen_shokashu_1939/22_rikugun_kinenbi_o_iwau_uta/index.md)
 - **青年の歌**（2 冊收錄）：[《臺中州下青年團用 青年唱歌集》](seinen_shokashu_1939/28_seinen_no_uta/index.md) ／ [《新定兒童唱歌》高等科男子用（2020.006.0848）](shintei_jido_shoka/koto_boys_2020.006.0848/2_3_06_seinen_no_uta/index.md)
 - [青春の皇國](seinen_shokashu_1939/63_seishun_no_kokoku/index.md)
+
+### 山縣寧（1 首）
+
+- [新竹中學校第二校歌](koka/36_shinchiku_chugakko_koka_2/index.md)
 
 ### 岡本新市（10 首）
 
