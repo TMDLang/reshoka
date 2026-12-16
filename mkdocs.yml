@@ -109,28 +109,29 @@ nav:
           - 009 三都／靖國神社: same_melody_songs/009_16_santo.md
           - 010 我國兵士／我が國兵士: same_melody_songs/010_05_wagakuni_heishi.md
           - 011 進軍／御國の民: same_melody_songs/011_10_shingun.md
-          - 012 野營の月／陣營の月: same_melody_songs/012_10_yaei_no_tsuki.md
-          - 013 菊の花／花／ハナ: same_melody_songs/013_14_kiku_no_hana.md
-          - 014 明治天皇御製: same_melody_songs/014_1_meiji_tenno_gyosei.md
-          - 015 卒業の歌: same_melody_songs/015_19_sotsugyo_no_uta.md
-          - 016 なはとび／繩飛び／トモダチ: same_melody_songs/016_1_03_nawatobi.md
-          - 017 ガッコウ／ガクカウ: same_melody_songs/017_10_gakko.md
-          - 018 牡丹臺／舊友: same_melody_songs/018_19_botandai.md
-          - 019 鴨綠江／揚子江: same_melody_songs/019_08_oryokko.md
-          - 020 京城／漁船: same_melody_songs/020_14_keijo.md
-          - 021 秋の山／故郷の空: same_melody_songs/021_18_aki_no_yama.md
-          - 022 釜山港／港: same_melody_songs/022_19_fusanko.md
-          - 023 雪の朝／雲雀の歌／夏の海: same_melody_songs/023_22_yuki_no_ashita.md
-          - 024 金剛山／松島: same_melody_songs/024_18_kongosan.md
-          - 025 オサル／おさる: same_melody_songs/025_p069_osaru.md
-          - 026 同窓會／同窓會（二部合唱）／誠實: same_melody_songs/026_20_dosokai.md
-          - 027 行けども／樂シキ我家: same_melody_songs/027_p043_yukedomo.md
-          - 028 皇太子殿下奉迎の歌／皇太子殿下御成婚奉祝提燈行列進行歌／北白川宮大妃殿下奉迎歌: same_melody_songs/028_p044_kotaishi_denka_hogei_no_uta.md
-          - 029 陸軍記念日行進歌／橘中佐: same_melody_songs/029_p053_rikugun_kinembi_koshinka.md
-          - 030 花瓶の花／一日の終: same_melody_songs/030_11_04_kabin_no_hana.md
-          - 031 大和魂／殖民の歌: same_melody_songs/031_1_2_05_yamato_damashii.md
-          - 032 櫻田門外／進軍: same_melody_songs/032_1_3_05_sakuradamon_gai.md
-          - 033 地理歷史 山形唱歌 第一編 村山地方／地理歷史 山形唱歌 第二編 置賜地方／地理歷史 山形唱歌 第三編 庄内地方: same_melody_songs/033_1_murayama.md
+          - 012 祝歌: same_melody_songs/012_15_shukuka.md
+          - 013 野營の月／陣營の月: same_melody_songs/013_10_yaei_no_tsuki.md
+          - 014 菊の花／花／ハナ: same_melody_songs/014_14_kiku_no_hana.md
+          - 015 明治天皇御製: same_melody_songs/015_1_meiji_tenno_gyosei.md
+          - 016 卒業の歌: same_melody_songs/016_19_sotsugyo_no_uta.md
+          - 017 なはとび／繩飛び／トモダチ: same_melody_songs/017_1_03_nawatobi.md
+          - 018 ガッコウ／ガクカウ: same_melody_songs/018_10_gakko.md
+          - 019 牡丹臺／舊友: same_melody_songs/019_19_botandai.md
+          - 020 鴨綠江／揚子江: same_melody_songs/020_08_oryokko.md
+          - 021 京城／漁船: same_melody_songs/021_14_keijo.md
+          - 022 秋の山／故郷の空: same_melody_songs/022_18_aki_no_yama.md
+          - 023 釜山港／港: same_melody_songs/023_19_fusanko.md
+          - 024 雪の朝／雲雀の歌／夏の海: same_melody_songs/024_22_yuki_no_ashita.md
+          - 025 金剛山／松島: same_melody_songs/025_18_kongosan.md
+          - 026 オサル／おさる: same_melody_songs/026_p069_osaru.md
+          - 027 同窓會／同窓會（二部合唱）／誠實: same_melody_songs/027_20_dosokai.md
+          - 028 行けども／樂シキ我家: same_melody_songs/028_p043_yukedomo.md
+          - 029 皇太子殿下奉迎の歌／皇太子殿下御成婚奉祝提燈行列進行歌／北白川宮大妃殿下奉迎歌: same_melody_songs/029_p044_kotaishi_denka_hogei_no_uta.md
+          - 030 陸軍記念日行進歌／橘中佐: same_melody_songs/030_p053_rikugun_kinembi_koshinka.md
+          - 031 花瓶の花／一日の終: same_melody_songs/031_11_04_kabin_no_hana.md
+          - 032 大和魂／殖民の歌: same_melody_songs/032_1_2_05_yamato_damashii.md
+          - 033 櫻田門外／進軍: same_melody_songs/033_1_3_05_sakuradamon_gai.md
+          - 034 地理歷史 山形唱歌 第一編 村山地方／地理歷史 山形唱歌 第二編 置賜地方／地理歷史 山形唱歌 第三編 庄内地方: same_melody_songs/034_1_murayama.md
       - 《小學校唱歌教授書》:
           - 原始分卷 PDF 典藏: archives/kogakko_shoka_kyoju/index.md
           - 《臺灣教育》第179號參考歌曲改作與正誤表（1917年5月）: archives/kogakko_shoka_kyoju/taiwan_kyoiku_1917_n179/index.md
