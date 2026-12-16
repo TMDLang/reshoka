@@ -4,7 +4,7 @@ song_title: "新竹中學校第二校歌"
 song_id: "koka_koka_36_shinchiku_chugakko_koka_2"
 collection: "koka"
 volume: "koka"
-description: "〈新竹中學校第二校歌〉收錄於日治時期臺灣《校歌》（日治時期臺灣各校校歌）（作詞：松井實、作曲：山縣寧），調號拍號：G 4/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：1. 聲樂第 15 小節第 1 音（ミ，D4）原手抄鉛版漏印附點，依第 4 小節同型終止式 （D4. B4 A4. A4…"
+description: "〈新竹中學校第二校歌〉收錄於日治時期臺灣《校歌》（日治時期臺灣各校校歌）（作詞：松井實、作曲：山縣寧），調號拍號：G 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：1. 聲樂第 15 小節第 1 音（ミ，D4）原手抄鉛版漏印附點，依第 4 小節同型終止式 （D4. B4 A4. A4…"
 keywords: "新竹中學校第二校歌, 校歌, koka, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 松井實, 山縣寧"
 schema_type: "MusicComposition"
 is_part_of: "《校歌》 日治時期臺灣各校校歌"
@@ -22,6 +22,9 @@ audio:
   - id: "shinchiku_chugakko_koka_2"
     label: "鋼琴伴奏版"
     file: "shinchiku_chugakko_koka_2.mp3"
+  - id: "shinchiku_chugakko_koka_2_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "shinchiku_chugakko_koka_2_neutrino.mp3"
 tmd_source:
   - "shinchiku_chugakko_koka_2.tmd"
   - "shinchiku_chugakko_koka_2_piano.tmd"
@@ -32,6 +35,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="shinchiku_chugakko_koka_2.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="shinchiku_chugakko_koka_2_neutrino.mp3"></audio>
 
 - 作詞：松井實
 - 作曲：山縣寧
