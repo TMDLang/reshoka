@@ -1,6 +1,6 @@
 {
-  "total_corpus_songs": 2481,
-  "same_title_group_count": 242,
+  "total_corpus_songs": 2484,
+  "same_title_group_count": 243,
   "groups": [
     {
       "title_key": "あさがお",
@@ -3559,6 +3559,38 @@
               "book_label": "《新編小公學校唱歌教材集》第三、四學年（大正12年／1923，國臺圖 0725-41）",
               "raw_title": "地久節",
               "year": 1923
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title_key": "きいるんこうた",
+      "title": "基隆小唄",
+      "versions": [
+        {
+          "id": "single:keelung_no_uta_1935/02_keelung_kouta_1",
+          "year": 9999,
+          "occurrences": [
+            {
+              "rel_dir": "keelung_no_uta_1935/02_keelung_kouta_1",
+              "md_file": "keelung_no_uta_1935/02_keelung_kouta_1/index.md",
+              "book_label": "《附錄 基隆の歌》",
+              "raw_title": "基隆小唄（その一）",
+              "year": 9999
+            }
+          ]
+        },
+        {
+          "id": "single:keelung_no_uta_1935/03_keelung_kouta_2",
+          "year": 9999,
+          "occurrences": [
+            {
+              "rel_dir": "keelung_no_uta_1935/03_keelung_kouta_2",
+              "md_file": "keelung_no_uta_1935/03_keelung_kouta_2/index.md",
+              "book_label": "《附錄 基隆の歌》",
+              "raw_title": "基隆小唄（その二）",
+              "year": 9999
             }
           ]
         }

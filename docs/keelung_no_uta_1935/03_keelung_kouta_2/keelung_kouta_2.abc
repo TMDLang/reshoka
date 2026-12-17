@@ -1,0 +1,24 @@
+X:1
+T:基隆小唄（その二）
+M:2/4
+L:1/16
+Q:1/4=92
+K:Em
+V:V1 name="Piano" snm="Pia"
+[V:V1]
+G2 G G E E E E | G G B B d2 z z | B2 B B G G G G | B B E E E2 d d |
+w: * * * * * * * | * * * * * | * * * * * * * | * * * * * ノ ボ
+d4 d2 G G | A3 G E4- | E6 G G | A2 G2 A2 A G |
+w: リ ー ク ダ | リ ー ノ | _ ド ラ | イ ブ ー マ ー
+G3 E G4- | G6 B B | B4 B2 d d | e2 e2 z z B B |
+w: チ ー ハ | _ ナ ガ | メ ー セ ン | リヤ ウ エ ノ
+G2 G2 G2 G E | E3 D E4- | E6 d2 | e2 e e d2 e d |
+w: ヨ ナ ー ミ ー | ナ ー ト | _ イ | ソ ニ ヤ フ ダ ー
+B2 G2 z z d d | B3 B d2 B2- | B2 B A G4- | G6 B2 |
+w: ン ノ ハ ー | ナ サ ヘ サ | _ イ ー テ | _ コ
+G2 G2 G2 A G | E2 E2 z z D D | E6 d d | e4 e2 E E |
+w: コ ハ ク ニ ー | ヘ ノ デ イ | リ グ ー | チ ー ホ ン
+E2 G E E2 G G | B2 B2 A2 G G | B2 B2 B4- | B2 A G G4- |
+w: ニ キ ー ルン ヨ イ | ト コ ロ ア ラ | ヨ イ ミ | _ ナ ー ト
+G8- | G6 d d | e e e e d2 B B | E E E E E2 z z |]
+w: _ | _ * * | * * * * * * * | * * * * *

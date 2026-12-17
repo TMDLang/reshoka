@@ -51,6 +51,7 @@ COLLECTIONS_ORDER: list[tuple[str, str]] = [
     ("kodomo_no_hi_no_uta_1934", "「子供の日」の歌（《臺灣教育》第 382 號／1934）"),
     ("sake_senbai_koshinkyoku_1934", "酒專賣行進曲（《專賣通信》昭和九年／1934）"),
     ("kyoyusho_shoka_1935", "教育所用唱歌教材集（昭和十年／1935）"),
+    ("keelung_no_uta_1935", "附錄 基隆の歌（《基隆社會教育》附錄／昭和十年／1935）"),
     ("taiwan_banzoku_no_uta_1935", "台灣蕃族の歌（竹中重雄著／昭和十年／1935）"),
     ("kayocho_taiwan_angya", "歌謠調臺灣行腳（《臺灣鐵道》昭和十三年／1938）"),
     ("taipei_shiminka", "臺北市民歌（臺北市役所／1920 制定・1938–1940 刊本）"),
@@ -100,6 +101,7 @@ COLLECTION_TITLES: dict[str, str] = {
     "shinkensetsu_1943_1944": "皇民奉公會《新建設》選定歌",
     "kogakko_shoka": "《公學校唱歌》",
     "kyoyusho_shoka_1935": "《教育所用 唱歌教材集》",
+    "keelung_no_uta_1935": "《附錄 基隆の歌》",
     "taiwan_banzoku_no_uta_1935": "《台灣蕃族の歌》",
     "kayocho_taiwan_angya": "《臺灣鐵道》〈歌謠調臺灣行腳〉",
     "seinen_shokashu_1939": "《臺中州下青年團用 青年唱歌集》",
@@ -163,6 +165,7 @@ VOLUME_TITLES: dict[str, str] = {
     "sayon_no_kane_1942": "《皇國の道》七月號・昭和十七年版（國臺圖 0718_23）",
     "shinkensetsu_1943_1944": "《新建設》第二至三卷・昭和十八至十九年版（國臺圖藏本）",
     "kyoyusho_shoka_1935": "昭和十年版・蕃地教育所用（國臺圖 0725 148）",
+    "keelung_no_uta_1935": "《基隆社會教育》附錄・昭和十年版（國立中央圖書館臺灣分館藏）",
     "taiwan_banzoku_no_uta_1935": "第一集・ツウオ族（阿里山鄒族）（昭和10年／1935，竹中重雄著，國臺圖 0786-13）",
     "kayocho_taiwan_angya": "西川榮一編・《臺灣鐵道》第309–311號（昭和13年／1938，國臺圖 0705-12）",
     "seinen_shokashu_1939": "臺中州教化聯合會發行・昭和十四年版（國臺圖 0728 117）",
@@ -1508,6 +1511,7 @@ FLAT_TABLE_FIRST_COL: dict[str, str] = {
     "sayon_no_kane_1942": "曲次",
     "shinkensetsu_1943_1944": "曲次",
     "taiwan_banzoku_no_uta_1935": "曲次",
+    "keelung_no_uta_1935": "曲次",
     "koto_shogaku_shoka": "曲次",
     "koka": "曲次",
 }
@@ -1682,6 +1686,9 @@ FLAT_NUMBER_FORMATTERS: dict[str, Callable[[str, list[str]], str]] = {
         f"第 {int(parts[0])} 曲" if parts[0].isdigit() else parts[0]
     ),
     "sake_senbai_koshinkyoku_1934": lambda _, parts: (
+        f"第 {int(parts[0])} 曲" if parts[0].isdigit() else parts[0]
+    ),
+    "keelung_no_uta_1935": lambda _, parts: (
         f"第 {int(parts[0])} 曲" if parts[0].isdigit() else parts[0]
     ),
     "rakusei_aikoku_seinendanka_1939": lambda _, parts: (

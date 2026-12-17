@@ -4,7 +4,7 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 ---
 # 詞曲作者索引
 
-> 本頁由 `scripts/generate_credits_index.py` 產生；目前掃描 2482 首歌曲、整理 2983 筆作者標註，並自動合併同作者異體字／敬稱（如 `氏`、`君`、括號註記）與跨冊重複收錄曲目。
+> 本頁由 `scripts/generate_credits_index.py` 產生；目前掃描 2485 首歌曲、整理 2989 筆作者標註，並自動合併同作者異體字／敬稱（如 `氏`、`君`、括號註記）與跨冊重複收錄曲目。
 
 ## 作詞者
 
@@ -215,9 +215,10 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 
 - [さよなら](kyoyusho_shoka_1935/1_25_sayonara/index.md)
 
-### 加藤春城（2 首）
+### 加藤春城（3 首）
 
 - [北投公學校校歌](koka/02_hokuto_kogakko_koka/index.md)
+- [基隆市歌](keelung_no_uta_1935/01_keelung_shika/index.md)
 - [宜蘭公學校校歌](koka/11_giran_kogakko_koka/index.md)
 
 ### 加藤義清（2 首，跨冊 3 筆）
@@ -1131,6 +1132,10 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 
 - [大竹公學校校歌](koka/10_otake_kogakko_koka/index.md)
 
+### 松橋由於（1 首）
+
+- [基隆小唄（その二）](keelung_no_uta_1935/03_keelung_kouta_2/index.md)
+
 ### 林吉之助（1 首）
 
 - [時は金](shoka_kyozai_shu_1923/koto_1_2/09_toki_wa_kane/index.md)
@@ -1463,6 +1468,10 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 ### 莊倩沛（1 首）
 
 - [お稽古の夜](kyoyusho_shoka_1935/8_04_okeiko_no_yoru/index.md)
+
+### 菊地新太郎（1 首）
+
+- [基隆小唄（その一）](keelung_no_uta_1935/02_keelung_kouta_1/index.md)
 
 ### 萱島保之（2 首，跨冊 4 筆）
 
@@ -2078,7 +2087,7 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 
 - [夏の夜半](hyojun_shoka_gakushucho/grade_5/03_natsu_no_yowa/index.md)
 
-### 一條愼三郎（舊姓宮島）（40 首，跨冊 65 筆）
+### 一條愼三郎（舊姓宮島）（41 首，跨冊 66 筆）
 
 - **かめ／龜**（2 冊收錄）：[《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）](kogakko_shokashu_1915/1_02_kame/index.md) ／ [《新編小公學校唱歌教材集》第一、二學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_1_2/06_kame/index.md)
 - [こだま](kogakko_shokashu_1915/3_03_kodama/index.md)
@@ -2096,6 +2105,7 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 - [地理歷史 山形唱歌 第一編 村山地方（全一七三節）](yamagata_shoka/1_murayama/index.md)
 - [地理歷史 山形唱歌 第三編 庄内地方（全四一節）](yamagata_shoka/3_shonai/index.md)
 - [地理歷史 山形唱歌 第二編 置賜地方（全八〇節）](yamagata_shoka/2_okitama/index.md)
+- [基隆市歌](keelung_no_uta_1935/01_keelung_shika/index.md)
 - **夕立**（5 冊收錄）：[《公學校唱歌》第四學年用（昭和12年／1937）](kogakko_shoka/grade_4/7_yudachi/index.md) ／ [《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）](kogakko_shokashu_1915/4_04_yudachi/index.md) ／ [《新定兒童唱歌》尋常科第四學年用（2020.006.0847.0004）](shintei_jido_shoka/grade_4_2020.006.0847.0004/1_08_yudachi/index.md) ／ [《新編小公學校唱歌教材集》第三、四學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_3_4/28_yudachi_2/index.md) ／ [楊金土手抄《唱歌帖》第 1 冊（2020.006.0843）](shokacho/vol_01/p128_yudachi/index.md)
 - **始政紀念日／始政記念日**（5 冊收錄）：[《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）](kogakko_shokashu_1915/5_01_shisei_kinenbi/index.md) ／ [《新編小公學校唱歌教材集》第三、四學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_3_4/27_shisei_kinenbi/index.md) ／ [楊金土手抄《唱歌帖》第 3 冊・I（2020.006.0843）](shokacho/vol_03/p047_shisei_kinembi/index.md) ／ [《標準唱歌學習帖》第一學年 兒童用（昭和2年／1927，國臺圖 0729 47）](hyojun_shoka_gakushucho/grade_1/14_shisei_kinenbi/index.md) ／ [《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/0_09_shisei_kinenbi/index.md)
 - [宜蘭公學校校歌](koka/11_giran_kogakko_koka/index.md)
@@ -3634,6 +3644,10 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 - [子猫](taisho_yonen_shoka/gappon_987580/12_05_koneko/index.md)
 - [蠅と蜘蛛](taisho_yonen_shoka/gappon_987580/12_02_hae_to_kumo/index.md)
 - [鷄](taisho_yonen_shoka/gappon_987580/12_03_hina/index.md)
+
+### 青木久（1 首，跨冊 2 筆）
+
+- **基隆小唄（その一）**（2 冊收錄）：[基隆小唄（その一）](keelung_no_uta_1935/02_keelung_kouta_1/index.md) ／ [基隆小唄（その二）](keelung_no_uta_1935/03_keelung_kouta_2/index.md)
 
 ### 飯田三郎（1 首）
 

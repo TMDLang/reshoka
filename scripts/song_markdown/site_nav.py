@@ -592,6 +592,7 @@ def update_site_indexes_and_mkdocs(docs_dir: Path, mkdocs_path: Path) -> None:
             "sayon_no_kane_1942",
             "shinkensetsu_1943_1944",
             "kyoyusho_shoka_1935",
+            "keelung_no_uta_1935",
             "taiwan_banzoku_no_uta_1935",
             "kayocho_taiwan_angya",
             "seinen_shokashu_1939",
