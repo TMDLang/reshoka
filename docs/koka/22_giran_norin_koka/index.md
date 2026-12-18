@@ -4,7 +4,7 @@ song_title: "臺北州立宜蘭農林學校校歌（第二版）"
 song_id: "koka_koka_22_giran_norin_koka"
 collection: "koka"
 volume: "koka"
-description: "〈臺北州立宜蘭農林學校校歌（第二版）〉收錄於日治時期臺灣《校歌》（日治時期臺灣各校校歌）（作詞：井芹善藏、作曲：一條愼三郎），調號拍號：F 4/4。提供原曲伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：原譜資訊與歌詞全文（對應 giran_norin_koka.jpg）： ・原譜標記：題「校歌」、右上方署「一條真一郎作曲…"
+description: "〈臺北州立宜蘭農林學校校歌（第二版）〉收錄於日治時期臺灣《校歌》（日治時期臺灣各校校歌）（作詞：井芹善藏、作曲：一條愼三郎），調號拍號：F 4/4。提供原曲伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：原譜資訊與歌詞全文（對應 giran_norin_koka.jpg）： ・原譜標記：題「校歌」、右上方署「一條真一郎作曲…"
 keywords: "臺北州立宜蘭農林學校校歌（第二版）, 校歌, koka, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 井芹善藏, 一條愼三郎"
 schema_type: "MusicComposition"
 is_part_of: "《校歌》 日治時期臺灣各校校歌"
@@ -22,6 +22,9 @@ audio:
   - id: "giran_norin_koka"
     label: "原曲伴奏版"
     file: "giran_norin_koka.mp3"
+  - id: "giran_norin_koka_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "giran_norin_koka_neutrino.mp3"
 tmd_source:
   - "giran_norin_koka.tmd"
 ---
@@ -31,6 +34,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **原曲伴奏版**：<br><audio controls src="giran_norin_koka.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="giran_norin_koka_neutrino.mp3"></audio>
 
 - 作詞：井芹善藏
 - 作曲：一條愼三郎

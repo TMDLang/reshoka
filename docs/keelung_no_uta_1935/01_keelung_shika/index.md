@@ -4,7 +4,7 @@ song_title: "基隆市歌"
 song_id: "keelung_no_uta_1935_keelung_no_uta_1935_01_keelung_shika"
 collection: "keelung_no_uta_1935"
 volume: "keelung_no_uta_1935"
-description: "〈基隆市歌〉收錄於日治時期臺灣《附錄 基隆の歌》（《基隆社會教育》附錄・昭和十年版（國立中央圖書館臺灣分館藏））（作詞：加藤春城、作曲：一條愼三郎），調號拍號：G 2/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版、keelung_shika_piano等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：（一） 天然成せる　良港に…"
+description: "〈基隆市歌〉收錄於日治時期臺灣《附錄 基隆の歌》（《基隆社會教育》附錄・昭和十年版（國立中央圖書館臺灣分館藏））（作詞：加藤春城、作曲：一條愼三郎），調號拍號：G 2/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：（一） 天然成せる　良港に…"
 keywords: "基隆市歌, 附錄 基隆の歌, keelung_no_uta_1935, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 加藤春城, 一條愼三郎"
 schema_type: "MusicComposition"
 is_part_of: "《附錄 基隆の歌》 《基隆社會教育》附錄・昭和十年版（國立中央圖書館臺灣分館藏）"
@@ -26,9 +26,6 @@ audio:
   - id: "keelung_shika_neutrino"
     label: "NEUTRINO 歌聲合成版"
     file: "keelung_shika_neutrino.mp3"
-  - id: "keelung_shika_piano"
-    label: "keelung_shika_piano"
-    file: "keelung_shika_piano.mp3"
 tmd_source:
   - "keelung_shika.tmd"
   - "keelung_shika_piano.tmd"
@@ -40,7 +37,6 @@ tmd_source:
 
 - **鋼琴伴奏版**：<br><audio controls src="keelung_shika.mp3"></audio>
 - **NEUTRINO 歌聲合成版**：<br><audio controls src="keelung_shika_neutrino.mp3"></audio>
-- **keelung_shika_piano**：<br><audio controls src="keelung_shika_piano.mp3"></audio>
 
 - 作詞：加藤春城
 - 作曲：一條愼三郎

@@ -4,7 +4,7 @@ song_title: "基隆小唄（その一）"
 song_id: "keelung_no_uta_1935_keelung_no_uta_1935_02_keelung_kouta_1"
 collection: "keelung_no_uta_1935"
 volume: "keelung_no_uta_1935"
-description: "〈基隆小唄（その一）〉收錄於日治時期臺灣《附錄 基隆の歌》（《基隆社會教育》附錄・昭和十年版（國立中央圖書館臺灣分館藏））（作詞：菊地新太郎、作曲：青木久），調號拍號：G 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版、keelung_kouta_1_piano等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：波がどんと來る　千疊敷に 昔偲ぶの　蕃字洞…"
+description: "〈基隆小唄（その一）〉收錄於日治時期臺灣《附錄 基隆の歌》（《基隆社會教育》附錄・昭和十年版（國立中央圖書館臺灣分館藏））（作詞：菊地新太郎、作曲：青木久），調號拍號：G 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：波がどんと來る　千疊敷に 昔偲ぶの　蕃字洞…"
 keywords: "基隆小唄（その一）, 附錄 基隆の歌, keelung_no_uta_1935, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 菊地新太郎, 青木久"
 schema_type: "MusicComposition"
 is_part_of: "《附錄 基隆の歌》 《基隆社會教育》附錄・昭和十年版（國立中央圖書館臺灣分館藏）"
@@ -26,9 +26,6 @@ audio:
   - id: "keelung_kouta_1_neutrino"
     label: "NEUTRINO 歌聲合成版"
     file: "keelung_kouta_1_neutrino.mp3"
-  - id: "keelung_kouta_1_piano"
-    label: "keelung_kouta_1_piano"
-    file: "keelung_kouta_1_piano.mp3"
 tmd_source:
   - "keelung_kouta_1.tmd"
   - "keelung_kouta_1_piano.tmd"
@@ -40,7 +37,6 @@ tmd_source:
 
 - **鋼琴伴奏版**：<br><audio controls src="keelung_kouta_1.mp3"></audio>
 - **NEUTRINO 歌聲合成版**：<br><audio controls src="keelung_kouta_1_neutrino.mp3"></audio>
-- **keelung_kouta_1_piano**：<br><audio controls src="keelung_kouta_1_piano.mp3"></audio>
 
 - 作詞：菊地新太郎
 - 作曲：青木久

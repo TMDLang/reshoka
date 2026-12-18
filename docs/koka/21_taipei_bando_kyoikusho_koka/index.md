@@ -4,7 +4,7 @@ song_title: "臺北州蕃童教育所校歌（蕃童教育所の歌）"
 song_id: "koka_koka_21_taipei_bando_kyoikusho_koka"
 collection: "koka"
 volume: "koka"
-description: "〈臺北州蕃童教育所校歌（蕃童教育所の歌）〉收錄於日治時期臺灣《校歌》（日治時期臺灣各校校歌）（作詞：臺北州理蕃課、作曲：一條慎三郎），調號拍號：F 4/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：原刊資訊與歌詞全文（對應 P213.jpg 頁 213 報導、P214.jpg 頁 214 樂譜）： ・原刊報導標題：「…"
+description: "〈臺北州蕃童教育所校歌（蕃童教育所の歌）〉收錄於日治時期臺灣《校歌》（日治時期臺灣各校校歌）（作詞：臺北州理蕃課、作曲：一條慎三郎），調號拍號：F 4/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：原刊資訊與歌詞全文（對應 P213.jpg 頁 213 報導、P214.jpg 頁 214 樂譜）： ・原刊報導標題：「…"
 keywords: "臺北州蕃童教育所校歌（蕃童教育所の歌）, 校歌, koka, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, 臺北州理蕃課, 一條慎三郎"
 schema_type: "MusicComposition"
 is_part_of: "《校歌》 日治時期臺灣各校校歌"
@@ -23,6 +23,9 @@ audio:
   - id: "taipei_bando_kyoikusho_koka"
     label: "鋼琴伴奏版"
     file: "taipei_bando_kyoikusho_koka.mp3"
+  - id: "taipei_bando_kyoikusho_koka_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "taipei_bando_kyoikusho_koka_neutrino.mp3"
 tmd_source:
   - "taipei_bando_kyoikusho_koka.tmd"
   - "taipei_bando_kyoikusho_koka_piano.tmd"
@@ -33,6 +36,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="taipei_bando_kyoikusho_koka.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="taipei_bando_kyoikusho_koka_neutrino.mp3"></audio>
 
 - 作詞：臺北州理蕃課
 - 作曲：一條慎三郎
