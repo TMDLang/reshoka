@@ -899,6 +899,7 @@ def main() -> None:
                 "composers": composers,
                 "cer": 1 if cer else 0,
                 "shichigo": '~ "tag: lyric_meter:shichigo"' in _extract_header_text(raw_text).splitlines(),
+                "shichigo_variant": '~ "tag: lyric_meter:shichigo_variant"' in _extract_header_text(raw_text).splitlines(),
             }
         )
 
@@ -979,8 +980,10 @@ def main() -> None:
                 node["cr"] = item["cr"]
             if item["cer"]:
                 node["cer"] = 1
-            if item["shichigo"]:
+            if item["shichigo"] or item["shichigo_variant"]:
                 node["shichigo"] = 1
+            if item["shichigo_variant"]:
+                node["shichigoVariant"] = 1
             nodes.append(node)
             id_to_idx[item["id"]] = idx
 
@@ -1232,6 +1235,7 @@ def main() -> None:
         "stats": {
             "totalSongs": len(nodes),
             "shichigoSongs": sum(n.get("shichigo", 0) for n in nodes),
+            "shichigoVariantSongs": sum(n.get("shichigoVariant", 0) for n in nodes),
             "nonCerSongs": len(non_cer_nodes),
             "cerSongs": len(nodes) - len(non_cer_nodes),
             "galaxyCount": len(galaxies),

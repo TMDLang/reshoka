@@ -5,6 +5,8 @@
 ~ "tag: provenance:printed_text"
 ~ "tag: evidence:editorial"
 ~ "tag: version:source_transcription"
+~ "tag: lyric_meter:shichigo"
+~ "tag: lyric_meter:shichigo_variant"
 ~ "tag: theme:history"
 ~ "tag: origin:meiji_textbook"
 ~ "tag: orthography:historical_kana"

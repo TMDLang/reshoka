@@ -7,6 +7,7 @@
 ~ "tag: evidence:scan_verified"
 ~ "tag: version:source_transcription"
 ~ "tag: lyric_meter:shichigo"
+~ "tag: lyric_meter:shichigo_variant"
 ~ "tag: orthography:historical_kana"
 ~ "tag: theme:place"
 ~ "tag: theme:history"
