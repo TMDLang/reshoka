@@ -27,7 +27,7 @@ from scripts.song_markdown.catalog import (
     get_volume_nav_title,
     resolve_col_and_vol,
 )
-from scripts.song_markdown.tmd_parser import parse_metadata
+from scripts.song_markdown.tmd_parser import _extract_header_text, parse_metadata
 from scripts.generate_credits_index import (
     _split_outside_parens,
     normalize_person_name,
@@ -898,6 +898,7 @@ def main() -> None:
                 "lyricists": lyricists,
                 "composers": composers,
                 "cer": 1 if cer else 0,
+                "shichigo": '~ "tag: lyric_meter:shichigo"' in _extract_header_text(raw_text).splitlines(),
             }
         )
 
@@ -978,6 +979,8 @@ def main() -> None:
                 node["cr"] = item["cr"]
             if item["cer"]:
                 node["cer"] = 1
+            if item["shichigo"]:
+                node["shichigo"] = 1
             nodes.append(node)
             id_to_idx[item["id"]] = idx
 
@@ -1228,6 +1231,7 @@ def main() -> None:
         "spectralModes": SPECTRAL_MODES,
         "stats": {
             "totalSongs": len(nodes),
+            "shichigoSongs": sum(n.get("shichigo", 0) for n in nodes),
             "nonCerSongs": len(non_cer_nodes),
             "cerSongs": len(nodes) - len(non_cer_nodes),
             "galaxyCount": len(galaxies),
