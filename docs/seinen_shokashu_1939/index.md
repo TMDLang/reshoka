@@ -49,7 +49,7 @@ image: "0_book_info/colophon.jpg"
 | (21) | [**つはものの歌**](21_tsuwamono_no_uta/index.md) | — | `?=F` `<2/4>` `!=108` | P021.jpg |
 | (22) | [**陸軍記念日を祝ふ歌**](22_rikugun_kinenbi_o_iwau_uta/index.md) | lyricist: 陸軍省新聞班 / composer: 山田耕作 | `?=C` `<4/4>` `!=108` | P022.jpg |
 | (23) | [**海軍記念日の歌**](23_kaigun_kinenbi_no_uta/index.md) | lyricist: 海軍軍事普及會 / composer: 海軍軍樂隊 | `?=F` `<2/4>` `!=112` | P023.jpg |
-| (24) | [**爆彈三勇士**](24_bakudan_sanyushi/index.md) | lyricist: 與謝野寬 / composer: 戸山學校軍樂隊 | `?=C` `<2/4>` `!=112` | P024.jpg |
+| (24) | [**爆彈三勇士**](24_bakudan_sanyushi/index.md) | lyricist: 與謝野寬 / composer: 陸軍戸山學校軍樂隊 | `?=C` `<2/4>` `!=112` | P024.jpg |
 | (25) | [**凱旋**](25_gaisen/index.md) | lyricist: 佐々木信綱 / composer: 納所辨次郎 | `?=G` `<4/4>` `!=108` | P025.jpg |
 
 ## 青年歌（共 10 首）

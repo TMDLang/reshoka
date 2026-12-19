@@ -11,4 +11,4 @@ description: "日治時期臺灣《皇國の道》〈サヨンの鐘〉 《皇�
 
 | 曲次 | 曲名 | 詞曲 / 出處 | 調號・拍號・速度 | 掃描頁 |
 | :--- | :--- | :--- | :--- | :--- |
-| 第 1 曲 | [**サヨンの鐘**](01_sayon_no_kane/index.md) | 作詞：田淵武吉 / 作曲：鷲山文吾 | `?=F` `<6/8>` `!=72` | P086_lyrics.jpg, P087_score.jpg, P088_postscript.jpg |
+| 第 1 曲 | [**サヨンの鐘**](01_sayon_no_kane/index.md) | 作詞：田淵武吉 / 作曲：勝山文吾 | `?=F` `<6/8>` `!=72` | P086_lyrics.jpg, P087_score.jpg, P088_postscript.jpg |

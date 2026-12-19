@@ -2289,9 +2289,10 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 - [臺南州立臺南專修工業學校々歌（第一校歌）](koka/30_tainan_senshu_kogyo_koka_1/index.md)
 - [若人の歌（臺南州立臺南專修工業學校第二校歌）](koka/31_tainan_senshu_kogyo_koka_2/index.md)
 
-### 勝山文吾（7 首）
+### 勝山文吾（8 首）
 
 - [ガジユマルさん](taiwan_doyo_kyokushu_1933/04_gajumaru_san/index.md)
+- [サヨンの鐘](sayon_no_kane_1942/01_sayon_no_kane/index.md)
 - [ジヤンク](taiwan_doyo_kyokushu_1933/02_janku/index.md)
 - [媽祖祭](taiwan_doyo_kyokushu_1933/03_maso_matsuri/index.md)
 - [樂生愛國青年團歌](rakusei_aikoku_seinendanka_1939/01_rakusei_aikoku_seinendanka/index.md)
@@ -2719,10 +2720,6 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 - [フタリノヘイタイサン（兩個小兵）](shintei_jido_shoka/grade_1_2020.006.0847.0001/4_10_futari_no_heitaisan/index.md)
 - [世界の平和](shintei_jido_shoka/koto_girls_2020.006.0849/2_3_06_sekai_no_heiwa/index.md)
 - [野川のしらべ](shintei_jido_shoka/koto_girls_2020.006.0849/2_1_02_nogawa_no_shirabe/index.md)
-
-### 戶山學校軍樂隊（1 首）
-
-- [爆彈三勇士](seinen_shokashu_1939/24_bakudan_sanyushi/index.md)
 
 ### 教育幼稚唱歌集（1 首）
 
@@ -3629,8 +3626,9 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 
 - **お祭日／おまつり日**（4 冊收錄）：[《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/3_20_omatsuribi/index.md) ／ [《公學校唱歌》第三學年（昭和10年／1935）](kogakko_shoka/grade_3/8_omatsuribi/index.md) ／ [《臺灣の歌》（昭和4年／1929，國臺圖 0786 8）](taiwan_no_uta/2_omatsuribi/index.md) ／ [《新定兒童唱歌》尋常科第三學年用（2020.006.0847.0003）](shintei_jido_shoka/grade_3_2020.006.0847.0003/2_04_omatsuribi/index.md)
 
-### 陸軍戶山學校軍樂隊（2 首）
+### 陸軍戶山學校軍樂隊（3 首）
 
+- [爆彈三勇士](seinen_shokashu_1939/24_bakudan_sanyushi/index.md)
 - [臺灣軍の歌](kyoyusho_shoka_1935/6_11_taiwangun_no_uta/index.md)
 - [進軍の曲](seinen_shokashu_1939/14_shingun_no_kyoku/index.md)
 
@@ -3667,10 +3665,6 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 ### 鳥居忱（1 首，跨冊 2 筆）
 
 - **軍艦**（2 冊收錄）：[《新編小公學校唱歌教材集》高等一、二學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/koto_1_2/37_gunkan/index.md) ／ [楊金土手抄《唱歌帖》第 8 冊・VIII（2020.006.0843）](shokacho/vol_08/p012_gunkan/index.md)
-
-### 鷲山文吾（1 首）
-
-- [サヨンの鐘](sayon_no_kane_1942/01_sayon_no_kane/index.md)
 
 ### 黑澤隆朝（2 首）
 

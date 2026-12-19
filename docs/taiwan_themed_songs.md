@@ -282,7 +282,7 @@ xychart-beta
 
 | 曲名 | 年代 | 冊別 | 詞曲／出處 |
 | :--- | :---: | :--- | :--- |
-| [サヨンの鐘](sayon_no_kane_1942/01_sayon_no_kane/index.md) | 1942 | sayon_no_kane_1942 | 作詞：田淵武吉 ／ 作曲：鷲山文吾 |
+| [サヨンの鐘](sayon_no_kane_1942/01_sayon_no_kane/index.md) | 1942 | sayon_no_kane_1942 | 作詞：田淵武吉 ／ 作曲：勝山文吾 |
 
 ## 五、戰時臺灣動員與島民歌謠（1935–1944）（20 首） {#wartime}
 
