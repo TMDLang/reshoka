@@ -671,6 +671,9 @@
       <span class="divider-v"></span>
       <button class="pill active" data-filter="all">全部曲目</button>
       <button class="pill" data-filter="cross">跨書目存活</button>
+      <button class="pill" data-filter="shichigo" title="包含已標記的七五調變格。未標記不等於非七五調；同曲在不同書目分開計。">七五調</button>
+      <button class="pill" data-filter="shichigoVariant" title="主體是七五，少數句子或副歌有變格。">七五變格</button>
+      <button class="pill" data-filter="shichigoOther" title="已標為七五調、未另標變格的曲目；不代表都已逐句確認。">七五（未標變格）</button>
       <button class="pill" data-filter="span15">≥ 15 年</button>
       <button class="pill" data-filter="span25">≥ 25 年長壽經典</button>
       <span class="divider-v"></span>
@@ -862,7 +865,7 @@
 
     // Interaction & filter state
     const state = {
-      filter: "all",        // all | cross | span15 | span25
+      filter: "all",        // all | cross | span15 | span25 | shichigo | shichigoVariant | shichigoOther
       spectralMode: "origin", // origin | theme | scale | meter | range | life | lyricist | composer
       showCer: false,       // default OFF
       showMel: false,
@@ -1010,6 +1013,9 @@
       if (!nodeVisible(n)) return false;
       if (state.originFilter && getNodeSpecVal(n) !== state.originFilter) return false;
       if (state.searchQuery && !state.searchMatches.has(n.i)) return false;
+      if (state.filter === "shichigo") return n.shichigo === 1;
+      if (state.filter === "shichigoVariant") return n.shichigoVariant === 1;
+      if (state.filter === "shichigoOther") return n.shichigo === 1 && n.shichigoVariant !== 1;
       if (state.filter === "cross") return (n.cnt || 1) >= 2;
       if (state.filter === "span15") return (n.span || 0) >= 15 && (n.cnt || 1) >= 2;
       if (state.filter === "span25") return (n.span || 0) >= 25 && (n.cnt || 1) >= 2;
@@ -2683,6 +2689,7 @@
         document.querySelectorAll(".pill[data-filter]").forEach((b) => b.classList.remove("active"));
         btn.classList.add("active");
         state.filter = btn.dataset.filter;
+        if (DATA) updateStatsHeader();
         requestDraw();
       });
     });
@@ -2850,7 +2857,18 @@
       const st = DATA.stats;
       const shown = state.showCer ? st.totalSongs : st.nonCerSongs;
       const cerNote = state.showCer ? "含儀式歌" : `已隱藏 ${st.cerSongs} 首儀式歌`;
-      document.getElementById("stats-sub").textContent =
+      const header = document.getElementById("stats-sub");
+      if (["shichigo", "shichigoVariant", "shichigoOther"].includes(state.filter)) {
+        const visible = DATA.nodes.filter(nodeMatchesFilter).length;
+        const all = st.shichigoSongs ?? 0;
+        const variant = st.shichigoVariantSongs ?? 0;
+        const [label, count] = state.filter === "shichigoVariant" ? ["七五變格", variant]
+          : state.filter === "shichigoOther" ? ["七五（未標變格）", all - variant]
+          : ["七五調（含變格）", all];
+        header.textContent = `${label} ${count} 筆／${st.totalSongs} 筆 · 目前符合 ${visible} 筆（${cerNote}）`;
+        return;
+      }
+      header.textContent =
         `${st.galaxyCount} 種書目星系 · ${shown} 首曲目（${cerNote}）· ${st.crossTextbookGroups} 組跨書目存活`;
     }
 
