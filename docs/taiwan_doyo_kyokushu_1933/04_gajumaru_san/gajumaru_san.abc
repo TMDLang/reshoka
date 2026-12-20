@@ -5,7 +5,10 @@ L:1/16
 Q:1/4=96
 K:G
 V:V1 name="Piano" snm="Pia"
+V:V2 name="PianoRH" snm="Pia"
 [V:V1]
+z8 | z8 | z8 | z8 |
+z8 | z8 | z8 | z8 ||
 |:D2 G4 A2 | B2 A2 G2 E2 | D2 B2 A2 G2 | A6 z2 |
 w: 1.~お と し | め し た か | ガ ジュ マ ル | さん
 w: 2.~ウ マ レ | マ シ タ カ | ガ ジュ マ ル | サン
@@ -18,3 +21,9 @@ d2 B2 d2 B2- | B2 A2 G2 E2 | D2 D2 E2 G2 | G6 z2 :|
 w: 1.~ふ ら ふ ら | _ か ぜ に | ゆ ら れ て | る
 w: 2.~オ ヒ ゲ ノ | _ ソ バ デ | ノ ゾ イ テ | ル
 w: 3.~み ど り の | _ わ か ば | す ー く す | く
+[V:V2]
+d2 B d e2 d2 | B2 G B A4 | z G A B d2 B A | d6 z2 |
+d'2 b d' e'2 d'2 | b2 g b a4 | z g a b d'2 b a | g6 z2 ||
+z8 | z8 | z8 | z8 |
+z8 | z8 | z8 | z8 |
+z8 | z8 | z8 | z8 |]

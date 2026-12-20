@@ -4,7 +4,7 @@ song_title: "モウ メヲ サマセ（無題）"
 song_id: "kokko_001_1932_kokko_001_1932_01_mou_me_wo_samase"
 collection: "kokko_001_1932"
 volume: "kokko_001_1932"
-description: "〈モウ メヲ サマセ（無題）〉收錄於日治時期臺灣《國光》第 1 號樂譜（《國光》第1號・昭和七年六月（國臺圖 0705-144）），調號拍號：F 2/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。"
+description: "〈モウ メヲ サマセ（無題）〉收錄於日治時期臺灣《國光》第 1 號樂譜（《國光》第1號・昭和七年六月（國臺圖 0705-144）），調號拍號：F 2/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。"
 keywords: "モウ メヲ サマセ（無題）, 國光》第 1 號樂譜, kokko_001_1932, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD"
 schema_type: "MusicComposition"
 is_part_of: "《國光》第 1 號樂譜 《國光》第1號・昭和七年六月（國臺圖 0705-144）"
@@ -20,6 +20,9 @@ audio:
   - id: "mou_me_wo_samase"
     label: "鋼琴伴奏版"
     file: "mou_me_wo_samase.mp3"
+  - id: "mou_me_wo_samase_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "mou_me_wo_samase_neutrino.mp3"
 tmd_source:
   - "mou_me_wo_samase.tmd"
   - "mou_me_wo_samase_piano.tmd"
@@ -30,6 +33,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="mou_me_wo_samase.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="mou_me_wo_samase_neutrino.mp3"></audio>
 
 - 臺灣教育會社會教育部《國光》第 1 號（創刊號，昭和 7 年／1932 年 6 月 15 日），頁 16
 - 館藏：國立臺灣圖書館 0705-144（jpli2008-pd-sxt_0705_144_n001-016_no15_j）

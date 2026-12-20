@@ -79,7 +79,7 @@ tmd_source:
 
 ## TMD 檔案連結
 
-- [主旋律 TMD 檔案](gajumaru_san.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqScwsT8yLT8mvzI_PrszPLi3OKI03tDQ2VoKrLsvPKc1NJUZlcX5pUXKqVXJmWWZyfEFpUk5mciLIFnQV8QWJ6alWAQaGZrpAwiI-p7IoM7kYoaqgKL8sNS8xD2hWQVFmXklqSnxJakUJQkFqWWZKKki6OBnopLLUosy0zNQUJCenFhWDfAe1rqQoMa84uSizANUxYGvjc1NLUousijMykzMy0_MRsvlFJRn56UWJBRmVVhmZxSX5QMWJOfHZiXmJyIoy0zPhoViSmpickVqEkC7JSIWHHLpoXmJJaVEqWPTJ3jkvVs57v2fW0w39z-buezajDyb8bPYmkHD33KcbNz6b1v50wj4lLi0thcdNax437XjcvOxx87zHzasfN0593DRZQUuLS9FWwdKMy95WwZ0rO7USRNkY6ZvYgUx72r7rxcypaKa9mDj9cUPX0_4Nz3bue7566Ys1C4A2vpzd9rih-_2ejmcz1j6d1GPxdOeW93v6QVENZJk_m9NhZPBs-tL3e3petO962jP96Y4mIPfZnDXPVjQ9nbni2Zzm50v2AY183rgYaOfTPVufdTYAFb9c0Gho8qhhsqEZkPN0TjdI85xpCgbmFmYKhhbv98x-2jf_xdo5L1bsBrrxcfPkx03rHzftf9y853Ez0LObwYxOBVMjUwuj93s6lbi49LUUbKkFuBQUFID2P5u948Xm9hcrul50tD9b2wOMlKetK4AhBQwL3MEE8pkCwmvP-pqf9fc_WzVFAZTA9bIK0h83NAKZ5ggmLMWDRIB-AfoXZP_j5t1AC4EGP9-76emEXuTk8GLlSmAMIEccUNnjhiaotqdTNj7vbH85swUSeJCAfLmw58mObqAIUP_jhh6QFwgF6uMGoK0djgov5y563rQLGKNALz5fs0bBUAFsXceLvUCTgM4FKoRZ_WLV_mcNy0HB1d37YuZ8cNR1vJy6HSgONMpd4emS5WAmUFcPMCUqAJWBoh8YqkB_Nu1SsFAAevL5-oaX3XueT9jytLP36dJ-oMan-3oUTGBSq2c8bV39dNcyBYuyRLBJ3YZGUDlgJAE9_2zdVqCe51umQGx7smvKi8ZNL-dvfjmrD-pYsGsbJkCi-MmOTqAOSPw-bpgIknuyowEYNWBVjV3AVP60fw0owBpXPG6c_ripEWQKkNE4_3FjN9a8B9IJ9DVYz6rHjcDQBmpoAZr1uHHT48ZJj5smPW5c8Lip83ETUGQqUARi1VaQEJh8uWgFWHP348Y5YM2rHze1gTX0PG5c9ripG-yFJ7t6oM58PgUY1kD1bY8b94HUg5TtI-zGx437HzeuBLti3YvupS8mAkOz43FTP9jiDWCDgC5d-LgJaDTQ-SteLAOVA0BdYDfNhgYQ1FON6x43zgVqe9y4HMyeB9aDcOwOYNCDHfts1kSwKU2PG5eADQLaBwwloGKgrWtxOvbpnl1gbUuAzoEE6PM5854uAaUPsGeBRkCMW_dy5l6wILCwBPngaf90SOCAZScC3QQOsm0LIH6BhABEJ_ZAaJwJdiOIBOmkvHyBAgUtfS4u30RgjRGQmZiX71BjUFMNskDBxkLLDszAVqgpAPMgMIG-WNijoJGrZwgsaEw0sagCmg0yoUbBNB6YY3UVjIBMYyBpqGAWDxGF8GqApC4QGijUgDX4GNaAIhWIVwBFgWkIqAKY5sEsYHIC4m6wyBogBkbTUmC2nwfEq0GCkIoHZBrQCohpRiC1y8CKgKY1rwEpA2lo2g7E-4EYrBGraU1bHzdvRjXNGGRJExAvAbutH2zpKiBuAbsLmHyIdBv-0N3VAw1dU2DoWuANXWMFUyA0BgcjcuCCwxdX6IJc3AN02B6wy2HhvQmIJwFdPgkssgDI6gRikMxUsMgkzJBtBsYHsMR-3Aw0sbkPHLbrwWH6uHkCEG8CizQ-bl4OFFwCZHaAtYCCaDeWgAWqaAKpQDhrH9SxQJnGdWARoCOBDgRmJiCeCBZZRmSg7uiEBqolqG40wp9mweEKClVQwkUJVSATFKygJI0erFshQQalQXohiWIOEENSFNDV4EAFBj7Q3SCRbizJFRSYoIgA-hUcqEBzmvZCg7QdHKR9QBFg2IDDtA0sshpLeAKTd-NKaBSCQg9kTj_UTRvAYTcTGtog0ZlgkX64ObVcXLp2CqDiQQFIK3MBAA)]
+- [主旋律 TMD 檔案](gajumaru_san.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqScwsT8yLT8mvzI_PrszPLi3OKI03tDQ2VoKrLsvPKc1NJUZlcX5pUXKqVXJmWWZyfEFpUk5mciLIFnQV8QWJ6alWAQaGZrpAwiI-p7IoM7kYoaqgKL8sNS8xD2hWQVFmXklqSnxJakUJQkFqWWZKKki6OBnopLLUosy0zNQUJCenFhWDfAe1rqQoMa84uSizANUxYGvjc1NLUousijMykzMy0_MRsvlFJRn56UWJBRmVVhmZxSX5QMWJOfHZiXmJyIoy0zPhoViSmpickVqEkC7JSIWHHLpoXmJJaVEqWPTJ3jkvVs57v2fW0w39z-buezajDyb8bPYmkHD33KcbNz6b1v50wj4lLi0thcdNax437XjcvOxx87zHzasfN0593DRZQUuLS9FWwdKMy95WwZ0rO7USRNkY6ZvYgUx72r7rxcypaKa9mDj9cUPX0_4Nz3bue7566Ys1C4A2vpzd9rih-_2ejmcz1j6d1GPxdOeW93v6QVENZJk_m9NhZPBs-tL3e3petO962jP96Y4mIPfZnDXPVjQ9nbni2Zzm50v2AY183rgYaOfTPVufdTYAFb9c0Gho8qhhsqEZkPN0TjdI85xpCgbmFmYKhhbv98x-2jf_xdo5L1bsBrrxcfPkx03rHzftf9y853Ez0LObwYxOBVMjUwuj93s6lbi49LUUbKkFuBQUFID2P5u948Xm9hcrul50tD9b2wOMlKetK4AhBQwL3MEE8pkCwmvP-pqf9fc_WzVFAZTA9bIK0h83NAKZ5ggmLMWDRIB-AfoXZP_j5t1AC4EGP9-76emEXuTk8GLlSmAMIEccUNnjhiaotqdTNj7vbH85swUSeJCAfLmw58mObqAIUP_jhh6QFwgF6uMGoK0djgov5y563rQLGKNALz5fs0bBUAFsXceLvUCTgM4FKoRZ_WLV_mcNy0HB1d37YuZ8cNR1vJy6HSgONMpd4emS5WAmUFcPMCUqAJWBoh8YqkB_Nu1SsFAAevL5-oaX3XueT9jytLP36dJ-oMan-3oUTGBSq2c8bV39dNcyBYuyRLBJ3YZGUDlgJAE9_2zdVqCe51umQGx7smvKi8ZNL-dvfjmrD-pYsGsbJkCi-MmOTqAOSPw-bpgIknuyowEYNWBVjV3AVP60fw0owBpXPG6c_ripEWQKkNE4_3FjN9a8B9IJ9DVYz6rHjcDQBmpoAZr1uHHT48ZJj5smPW5c8Lip83ETUGQqUARi1VaQEJh8uWgFWHP348Y5YM2rHze1gTX0PG5c9ripG-yFJ7t6oM58PgUY1kD1bY8b94HUg5TtI-zGx437HzeuBLti3YvupS8mAkOz43FTP9jiDWCDgC5d-LgJaDTQ-SteLAOVA0BdYDfNhgYQ1FON6x43zgVqe9y4HMyeB9aDcOwOYNCDHfts1kSwKU2PG5eADQLaBwwloGKgrWtxOvbpnl1gbUuAzoEE6PM5854uAaUPsGeBRkCMW_dy5l6wILCwBPngaf90SOCAZScC3QQOsm0LIH6BhABEJ_ZAaJwJdiOIBOmkvHyBAgUtfS4uz7ySonyrgMzEvPwgD4cag5pqkB0KNoZmWnZgVo2CqYKugjGQNAPSIHYNkKcLzIbGCkZAGgRrFAyAfCOwKpBaI6guGDQAqYGZFgdSEgeizUBMMB9oJIgyjAPRRiAm3FgwH6IerA_IqwGJoptey8Xlmwis_cBeQfKIBdQf2ApoBWB5AsxsLxb2KGjk6hkCC00TTSyqgOEEdXs80Ju6YO-BPGmoYBYPEYXwaqABYgD1rI9hDSiBAvEKoCgwPwBVAPMvmAXMGkDcDRZZA8TAJLcUWITNA-LVIEFIJQoyDWgFxDQjkNplYEVA05rXgJSBNDRtB-L9QAzWiNW0pq2PmzejmmYMsqQJiJeA3dYPtnQVELeA3QXMCkS6DX_o7uqBhq4pMHQt8IYuKPWYAklQMCIHLjh8cYUuyMU9QIftAbscFt6bgHgS0OWTwCILgKxOIAbJTAWLTMIM2WZgfABrn8fNQBOb-8Bhux4cpo-bJwDxJrBI4-Pm5UDBJUBmB1gLKIh2YwlYoIomkAqEs_ZBHQuUaVwHFgE6EuhAYMEAxBPBIsuIDNQdndBAtQTV80b40yw4XEGhCkq4KKEKZIKCFZSk0YN1KyTIoDRILyRRzAFiSIoCuhocqMDAB7obJNKNJbmCAhMUEUC_ggMVaE7TXmiQtoODtA8oAgwbcJi2gUVWYwlPYPJuXAmNQlDogczph7ppAzjsZkJDGyQ6EyzSDzcHWDbo2imAizoFIANUToBoZS4A)]
 - [鋼琴伴奏 TMD 檔案](gajumaru_san_piano.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqScwsT8yLT8mvzI_PrszPLi3OKI03tDQ2VoKrLsvPKc1NJUZlcX5pUXKqVXJmWWZyfEFpUk5mciLIFnQV8QWJ6alWAQaGZrpAwiI-p7IoM7kYoaqgKL8sNS8xD2hWQVFmXklqSnxJakUJQkFqWWZKKkg6MTk5P7cgMS8zNzUPSb4stagY5LuCzMS8_HgcivKLSjLy04sSCzIqrXLzU1KL8uILMvLzUksyk5EVZaZnwoOpJDUxOSO1CCFdkpEKDxp00bzEktKiVLDok71zXqyc937PrKcb-p_N3fdsRh9M-NnsTSDh7rlPN258Nq396YR9SlxaWgqPm9Y8btrxuHnZ4-Z5j5tXP26c-rhp8vs9HS-79zyfsOXJni1Pl_Y_7-x4v6dTQUuLS9FWwdKMy95WwZ0rO7USRNkY6ZvYgax42r7rxcypaFa8mDj9cUPX0_4Nz3bue7566Ys1C4DOeDm77XFDN9COZzPWPp3UY_F055b3e_pBEQxkmT-b02Fk8Gz60vd7el4uaDQ0edQw2dDs_Z7ZTyesfto3_9nsHQoWCkDPPV_fAHHi085eoBNfdLRD3Ap0qBIXl2deSVG-VQAoUoI8HGoMaqq5FIDAxtBMyw7MqlEwVdBVMAaSZkAaxK4B8nQVDIGkEZAGwRoFAyDfCKwKpNYIqgsGDUBqYKbFgZTEgWgzEBPMBxoJogzjQLQRiAk3FsyHqAfrA_JqQKLoptei-MUH2S8WcK8YxitEG8bCKDjfNB5Im8aDROBMJDGELgO4N6hhEtDJvonAlIwZ-jAX62sp2KIDhedr1jzZ0fBiYY-CRq6eITDWTTSxqNLShwV4PDBudMFxAooZQwWzeIgohFcDjUWY13wMaxQeN3YB8Qqg6OPG6UAVj5sawazHjfOBuBsk0tgDxDMeN7UCqX1ABRBBUJYAmwa0AmKaEUi4DawIaFpTD1gZUAN5phmDhJuAeAnYbf1gZauAuAVs0uPGtUSahj90d_VAQ9cUGLoWeEMXlORNgSQoGJEDFxy-uEIX5GKgG5v3gF0OC-9NQDwJzAaJLAA6vBOIQTJTwSKTsITsfiBeCVW1DhxT_dCQ2AA3aeHjpnZoEK0AawEJzsYSsEuA2jtQnAWKKJBjgTIQ48GOBFkGitKJYJFlRAbqjk5ooFqCCioj_GkWHK6gUAUlXJRQBTJBwQpK0ujBuhUSZFAapBcSFHOAeDU4cICuBgcqKIEsA4t0YwlU5MgA-RpkzlxokC4H-3kdEM-DhilWc8DhiR45oAyAiB6QipnQ0AaJzgSL9MPNQSkdSCvPcPJRyiSChRm1jYFrw6ICWh7q2imAS3EFIAPk-2gfoDScbYTENgazlbkA)]
 
 ## 分析
@@ -88,23 +88,24 @@ tmd_source:
 ================================================================================
 📊 TMD Song Profile: [ ガジユマルさん ]
 ================================================================================
-⏱  Duration:       0:15 (15.0s), 12 measures total
+⏱  Duration:       0:25 (25.0s), 20 measures total
 🎼 Key & Tempo:    首調基準 G, != 96.0 BPM, <2/4>
    - 分析範圍：      由實際發聲的音符與和弦推測調性；播放脈絡另行呈現
 🎤 人聲音域:    D4 (MIDI 62) – D5 (MIDI 74) [跨度: 12 個半音 / 1.0 個八度, 難度: easy]
-   - 最低音:  D4 in [Main #1 @ m.1, 0:00]
-   - 最高音: D5 in [Main #1 @ m.5, 0:05]
+   - 最低音:  D4 in [Intro #1 @ m.9, 0:10]
+   - 最高音: D5 in [Main #1 @ m.13, 0:15]
    - 適合: soprano, mezzo-soprano, contralto, tenor, baritone, bass
-🏛  結構:      Main (15.0s)
+🏛  結構:      Intro (10.0s) -> Main (15.0s)
 ⚡ 編曲密度:        Peak 1 軌道同時演奏
-🗝  調性診斷：       D 調性不明確（純淨自然大調，未偵測到可信轉調）
+🗝  調性診斷：       D 大調（純淨自然大調，未偵測到可信轉調）
    - 風格氣質:    純淨自然大調（陽光明朗、易唱易記，無明顯調外色彩）
    - 轉調歷程:    全曲維持單一推測調性（未偵測到可信轉調）
-   - 核心骨幹音:  A, G, D, B, E
-   - 調性數值:    D 調性不明確 [相關度: 0.79, 穩定度: Ambiguous, 自然音純度: 100.0%]
-   - 候選調性 (K-S): D 大調 (0.79), G 大調 (0.78), B 小調 (0.53)
-   - 五度圈歷程:   +2
+   - 核心骨幹音:  D, A, G, B, E
+   - 調性數值:    D 大調 [相關度: 0.83, 穩定度: Moderate, 自然音純度: 100.0%]
+   - 候選調性 (K-S): D 大調 (0.83), G 大調 (0.78), B 小調 (0.61)
+   - 五度圈歷程:   +2 -> +2
    - 各段落調性細節:
+     • [Intro #1]: D 大調 (r: 0.86, 自然音純度: 100.0%)
      • [Main #1]: D 調性不明確 (r: 0.79, 自然音純度: 100.0%)
 
   [ 五度圈游移軌跡 ]
@@ -120,19 +121,20 @@ tmd_source:
   [ 十二半音累積音高分佈 ]
      C  :                            0.0%
      C# :                            0.0%
-     D  : ████████████████████      22.2%
+     D  : ████████████████████████  27.0%
      D# :                            0.0%
-     E  : ████████                   8.9%
+     E  : ███████                    8.1%
      F  :                            0.0%
      F# :                            0.0%
-     G  : ██████████████████████    24.4%
+     G  : ███████████████████       21.6%
      G# :                            0.0%
-     A  : ████████████████████████  26.7%
+     A  : ██████████████████████    24.3%
      A# :                            0.0%
-     B  : ████████████████          17.8%
+     B  : █████████████████         18.9%
 --------------------------------------------------------------------------------
 Assignment 軌道音域：
   - Piano         : D4 – D5 (12 個半音 / 1.0 個八度, 37 個音符)
+  - PianoRH       : G4 – E6 (21 個半音 / 1.8 個八度, 32 個音符)
 ================================================================================
 ```
 
