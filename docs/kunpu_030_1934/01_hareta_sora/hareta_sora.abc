@@ -1,0 +1,18 @@
+X:1
+T:晴れた空
+M:2/4
+L:1/16
+Q:1/4=104
+K:F
+V:V1 name="Piano" snm="Pia"
+[V:V1]
+A4 G2 F2 | G2 A F G2 z2 | D4 D2 F2 | G2 c2 A4 |
+w: ミ エ タ | ミ エ _ タ | ア オ イ | オ ソ ラ
+G2 A A F D C2 | D2 F2 G2 A2 | c3 d c2 A2 | G2 A2 F2 z2 |
+w: ア キ バ レ _ _ | オ ソ ラ ニ | ト ブ ア カ | ト ン ボ
+A A G G F4 | A G F F F4 | c2 A c2 A3 | G A G2 F2 D2 |
+w: ソ レ ヒ ト ツ | ソ レ フ タ ツ | ソ レ ソ レ | ミ ツ _ ヨ ツ
+C2 F2 A3 F | G2 A2 c2 z2 | d4 c4 | A G F G A4 |
+w: ミ ン ナ ガ | ナ ラ ン | オ オ | ミ _ エ _ タ
+c3 d c2 A2 | G2 G2 F4 |]
+w: ハ レ タ _ | オ ソ ラ

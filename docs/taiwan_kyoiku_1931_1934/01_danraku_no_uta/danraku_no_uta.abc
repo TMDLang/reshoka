@@ -1,0 +1,18 @@
+X:1
+T:團欒の歌
+M:4/4
+L:1/16
+Q:1/4=112
+K:D
+V:V1 name="Piano" snm="Pia"
+[V:V1]
+z12 A,2 A,2 || D4 D4 D6 F G | A8 z4 G2 F2 | E4 E4 A2 G2 F2 E2 |
+w: ハ ナ | サ ク ニ ハ ベ | ニ ツ キ | テ ル コ _ カ ゲ
+!mf! F8 z4 A2 A2 | D4 D4 D2 E2 F2 G2 | !f! A8 z4 A2 A2 | B2 A2 G2 F2 E2 F2 G2 E2 |
+w: ニ コ コ | ロ モ ノ _ ド _ | カ カ タ | ラ _ ヒ _ ム _ ツ _
+!mp! D8 z4 E2 F2 | E6 A2 A4 G2 F2 | E6 A2 A4 B2 B2 | !f! e6 d2 c2 B2 A2 ^G2 |
+w: ブ イ ヘ | ピ ト ノ タ ノ | シ サ モ ス メ | ラ ギ ノ _ メ グ
+A8 z4 B2 c2 | d6 A2 F4 G2 A2 | B6 G2 E4 F2 G2 | A4 B4 G2 F2 E4 |
+w: ミ タ フ | ト シ ヤ ソ ノ | メ グ ミ ア ア | ソ ノ ミ メ グ
+D12 z4 |]
+w: ミ

@@ -584,10 +584,14 @@ def update_site_indexes_and_mkdocs(docs_dir: Path, mkdocs_path: Path) -> None:
             "taiko_tenno_hotoka_1927",
             "kodomo_no_hi_koshinka_1931",
             "nojin_sansho_1931",
+            "taiwan_kyoiku_1931_1934",
+            "shakai_jigyo_no_tomo_042",
+            "kokko_001_1932",
             "taiwan_doyo_kyokushu_1933",
             "tanoshiki_nofu_1934",
             "kodomo_no_hi_no_uta_1934",
             "sake_senbai_koshinkyoku_1934",
+            "kunpu_030_1934",
             "kitashirakawanomiya_hogei_1926",
             "sayon_no_kane_1942",
             "shinkensetsu_1943_1944",
@@ -736,9 +740,24 @@ def update_site_indexes_and_mkdocs(docs_dir: Path, mkdocs_path: Path) -> None:
                         f'              - "{label}": {col_slug}/{vol_dir.name}/{sdir.name}/index.md'
                     )
             else:
-                for sdir in song_dirs:
-                    main_tmd = choose_main_tmd(sdir)
-                    title, _, _, _ = parse_metadata(main_tmd.read_text(encoding="utf-8"))
+                nav_dirs = sorted(
+                    (
+                        d
+                        for d in vol_dir.iterdir()
+                        if d.is_dir()
+                        and d.name != "0_book_info"
+                        and (list(d.glob("*.tmd")) or (d / "index.md").is_file())
+                    ),
+                    key=lambda d: natural_sort_key(d.name),
+                )
+                for sdir in nav_dirs:
+                    if list(sdir.glob("*.tmd")):
+                        main_tmd = choose_main_tmd(sdir)
+                        title, _, _, _ = parse_metadata(main_tmd.read_text(encoding="utf-8"))
+                    else:
+                        idx_text = (sdir / "index.md").read_text(encoding="utf-8")
+                        m_h1 = re.search(r"^#\s+(.+)$", idx_text, re.M)
+                        title = m_h1.group(1).strip() if m_h1 else sdir.name
                     prefix = _format_song_nav_prefix(col_slug, sdir.name)
                     label = f"{prefix} {title}".replace(":", "：").replace('"', '\\"')
                     nav_lines.append(

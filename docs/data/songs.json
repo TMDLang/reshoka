@@ -3870,6 +3870,12 @@
     "url": "koka/37_taihoku_daiichi_chugakko_koka/"
   },
   {
+    "title": "モウ メヲ サマセ（無題）",
+    "collection": "《國光》第 1 號樂譜",
+    "volume": "《國光》第1號・昭和七年六月（國臺圖 0705-144）",
+    "url": "kokko_001_1932/01_mou_me_wo_samase/"
+  },
+  {
     "title": "日本帝國",
     "collection": "《高等小學唱歌》",
     "volume": "全一冊（廣島大學圖書館 ID 4109，昭和5年／1930）",
@@ -4042,6 +4048,12 @@
     "collection": "《高等小學唱歌》",
     "volume": "全一冊（廣島大學圖書館 ID 4109，昭和5年／1930）",
     "url": "koto_shogaku_shoka/koto_4109/29_kokumin_no_uta/"
+  },
+  {
+    "title": "晴れた空",
+    "collection": "《薰風》第 30 號〈晴れた空〉",
+    "volume": "《薰風》第30號・昭和九年十一月（國臺圖 0705_142）",
+    "url": "kunpu_030_1934/01_hareta_sora/"
   },
   {
     "title": "櫻",
@@ -6436,6 +6448,18 @@
     "collection": "《臺中州下青年團用 青年唱歌集》",
     "volume": "臺中州教化聯合會發行・昭和十四年版（國臺圖 0728 117）",
     "url": "seinen_shokashu_1939/89_rinto_bushi/"
+  },
+  {
+    "title": "端午",
+    "collection": "《社會事業の友》第 42 號樂譜",
+    "volume": "《社會事業の友》第42號・昭和七年五月（國臺圖 0705_77）",
+    "url": "shakai_jigyo_no_tomo_042/01_tango/"
+  },
+  {
+    "title": "いとしの吾子よ",
+    "collection": "《社會事業の友》第 42 號樂譜",
+    "volume": "《社會事業の友》第42號・昭和七年五月（國臺圖 0705_77）",
+    "url": "shakai_jigyo_no_tomo_042/02_itoshi_no_ako_yo/"
   },
   {
     "title": "島民歌 米英擊滅の歌",
@@ -13774,6 +13798,84 @@
     "collection": "《臺灣警察協會雜誌》〈臺灣警察歌〉",
     "volume": "《臺灣警察協會雜誌》第139號・昭和四年版（國臺圖 0705_28）",
     "url": "taiwan_keisatsuka/02_bankai_kinmu_no_uta/"
+  },
+  {
+    "title": "團欒の歌",
+    "collection": "《臺灣教育》刊載唱歌補遺（1931–1934）",
+    "volume": "《臺灣教育》第352–382號・昭和六至九年（國臺圖 0705_6）",
+    "url": "taiwan_kyoiku_1931_1934/01_danraku_no_uta/"
+  },
+  {
+    "title": "歲暮",
+    "collection": "《臺灣教育》刊載唱歌補遺（1931–1934）",
+    "volume": "《臺灣教育》第352–382號・昭和六至九年（國臺圖 0705_6）",
+    "url": "taiwan_kyoiku_1931_1934/02_seibo/"
+  },
+  {
+    "title": "昭和の光",
+    "collection": "《臺灣教育》刊載唱歌補遺（1931–1934）",
+    "volume": "《臺灣教育》第352–382號・昭和六至九年（國臺圖 0705_6）",
+    "url": "taiwan_kyoiku_1931_1934/03_showa_no_hikari/"
+  },
+  {
+    "title": "紅葉狩",
+    "collection": "《臺灣教育》刊載唱歌補遺（1931–1934）",
+    "volume": "《臺灣教育》第352–382號・昭和六至九年（國臺圖 0705_6）",
+    "url": "taiwan_kyoiku_1931_1934/04_momijigari/"
+  },
+  {
+    "title": "私のうち",
+    "collection": "《臺灣教育》刊載唱歌補遺（1931–1934）",
+    "volume": "《臺灣教育》第352–382號・昭和六至九年（國臺圖 0705_6）",
+    "url": "taiwan_kyoiku_1931_1934/05_watashi_no_uchi/"
+  },
+  {
+    "title": "臺灣軍軍歌",
+    "collection": "《臺灣教育》刊載唱歌補遺（1931–1934）",
+    "volume": "《臺灣教育》第352–382號・昭和六至九年（國臺圖 0705_6）",
+    "url": "taiwan_kyoiku_1931_1934/06_taiwangun_gunka/"
+  },
+  {
+    "title": "日本産業歌",
+    "collection": "《臺灣教育》刊載唱歌補遺（1931–1934）",
+    "volume": "《臺灣教育》第352–382號・昭和六至九年（國臺圖 0705_6）",
+    "url": "taiwan_kyoiku_1931_1934/07_nihon_sangyoka/"
+  },
+  {
+    "title": "オリンピツク應援歌",
+    "collection": "《臺灣教育》刊載唱歌補遺（1931–1934）",
+    "volume": "《臺灣教育》第352–382號・昭和六至九年（國臺圖 0705_6）",
+    "url": "taiwan_kyoiku_1931_1934/08_olympic_oenka/"
+  },
+  {
+    "title": "パパヤの子供",
+    "collection": "《臺灣教育》刊載唱歌補遺（1931–1934）",
+    "volume": "《臺灣教育》第352–382號・昭和六至九年（國臺圖 0705_6）",
+    "url": "taiwan_kyoiku_1931_1934/09_papaya_no_kodomo/"
+  },
+  {
+    "title": "日本國民の歌",
+    "collection": "《臺灣教育》刊載唱歌補遺（1931–1934）",
+    "volume": "《臺灣教育》第352–382號・昭和六至九年（國臺圖 0705_6）",
+    "url": "taiwan_kyoiku_1931_1934/10_nihon_kokumin_no_uta/"
+  },
+  {
+    "title": "キヤンプ小唄",
+    "collection": "《臺灣教育》刊載唱歌補遺（1931–1934）",
+    "volume": "《臺灣教育》第352–382號・昭和六至九年（國臺圖 0705_6）",
+    "url": "taiwan_kyoiku_1931_1934/11_camp_kouta/"
+  },
+  {
+    "title": "吳鳳公の歌",
+    "collection": "《臺灣教育》刊載唱歌補遺（1931–1934）",
+    "volume": "《臺灣教育》第352–382號・昭和六至九年（國臺圖 0705_6）",
+    "url": "taiwan_kyoiku_1931_1934/12_goho_ko_no_uta/"
+  },
+  {
+    "title": "僕等の日本",
+    "collection": "《臺灣教育》刊載唱歌補遺（1931–1934）",
+    "volume": "《臺灣教育》第352–382號・昭和六至九年（國臺圖 0705_6）",
+    "url": "taiwan_kyoiku_1931_1934/13_bokura_no_nihon/"
   },
   {
     "title": "朝顏",

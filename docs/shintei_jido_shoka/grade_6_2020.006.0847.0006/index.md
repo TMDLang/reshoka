@@ -68,7 +68,7 @@ image: "0_book_info/P001.jpg"
 | (11) | [**埴生の宿**](4_11_hanyu_no_yado/index.md) | 詞：里見義 / 曲：Henry Rowley Bishop | `?=E,` `<4/4>` `!=88` | P074.jpg, P075.jpg |
 | (12) | [**小菊**](4_12_kogiku/index.md) | composer: リヒター（獨） | `?=F` `<4/4>` `!=92` | P076.jpg |
 | (13) | [**勇氣**](4_13_yuki/index.md) | composer: ブリス（米） | `?=F` `<3/4>` `!=108` | P077.jpg |
-| (14) | [**子守唄**](4_14_komoriuta/index.md) | composer: 田中銀之助 | `?=E,` `<4/4>` `!=74` | P078.jpg, P079.jpg |
+| (14) | [**子守唄**](4_14_komoriuta/index.md) | composer: 田中銀之助 | `?=E,` `<4/4>` `!=74` | P078.jpg, P079.jpg, ref_taiwan_kyoiku_352_p163.png |
 | (15) | [**揚子江**](4_15_yosuko/index.md) | composer: イスパニヤ國風曲 | `?=G` `<3/4>` `!=92` | P080.jpg |
 | (16) | [**軍港**](4_16_gunko/index.md) | composer: 獨國風歌 | `?=G` `<2/4>` `!=100` | P081.jpg |
 | (17) | [**御稜威の光**](4_17_miitsu_no_hikari/index.md) | composer: マクノートン | `?=G` `<4/4>` `!=104` | P082.jpg |

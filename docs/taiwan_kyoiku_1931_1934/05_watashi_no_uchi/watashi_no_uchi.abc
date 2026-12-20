@@ -1,0 +1,16 @@
+X:1
+T:私のうち
+M:4/4
+L:1/16
+Q:1/4=100
+K:C
+V:V1 name="Piano" snm="Pia"
+[V:V1]
+!mp! C4 C4 E8 | F2 G2 c4 !breath!G8 | G6 A2 G4 F4 | E2 F2 G4 D4 z4 |
+w: も え る | き の め に | は る か ぜ | ふ _ _ け
+E2 F2 G12 | A2 B2 c4 !breath!A8 | G6 A2 G2 F2 E2 C2 | D4 G4 C4 z4 |
+w: ば _ _ | う ち の ま | わ り の う め も | さ く ら
+G4 G4 G8 | G2 A2 G4 !breath!G8 | !mp! A4 A4 A6 A2 | A2 B2 A4 A4 z4 |
+w: か は る | が _ は る | は な さ き | み _ だ れ
+!f! c4 d4 e6 d2 | c4 A4 c4 z4 | !mf! A6 A2 G2 E2 D2 C2 | D4 G4 z8 |]
+w: ひ と も き | て 見 る | こ と り _ も _ | う た

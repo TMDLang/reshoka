@@ -1,0 +1,18 @@
+X:1
+T:昭和の光
+M:6/8
+L:1/16
+Q:3/8=72
+K:Ab
+V:V1 name="Piano" snm="Pia"
+[V:V1]
+z8 E2 F2 || E2 C2 E2 C2 A4 | B4 B2 !breath!e4 z2 | c4 A2 B3 d c2 |
+w: ミ ー | ヨ ヤ ミ ヨ ヤ | カ ノ キ | ミ カ ノ _ _
+B3 B z2 z2 E2 F2 | E2 C2 E2 C2 A4 | B4 B2 !breath!e4 z2 | c2 A2 B3 c B4 |
+w: ギ ク ア サ | ヒ ノ イ ロ ニ | ハ ユ ル | キ ミ ガ ミ _
+A3 A z2 E6 | B2 E2 c2 A6 | d2 B2 E2 !breath!c4 z2 | f2 e2 d3 c B4 |
+w: ク ニ タ | ミ ノ ム ネ | ニ サ キ テ | ヤ _ チ ヨ _
+e3 e z2 E2 F4 | E2 C2 E2 C2 A4 | B4 B2 !breath!e4 z2 | c2 A2 B3 c B4 |
+w: カ ラ ン ヤ | チ ヨ ニ カ ラ | ン ヤ チ | ヨ ニ カ ラ _
+A4 A8 |]
+w: _ _

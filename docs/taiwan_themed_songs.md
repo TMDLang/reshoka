@@ -1,11 +1,11 @@
 ---
 title: "全站臺灣主題歌曲專題（1910–1944）"
-description: "Re:shoka 全站臺灣主題歌曲總整理：涵蓋 35 套書目、260 首不重複臺灣主題曲目（共 322 篇次），依山川地誌、歷史儀式、臺灣風物、原住民族音樂、戰時島民歌謠與臺灣校歌七大主題分類索引。"
+description: "Re:shoka 全站臺灣主題歌曲總整理：涵蓋 36 套書目、273 首不重複臺灣主題曲目（共 335 篇次），依山川地誌、歷史儀式、臺灣風物、原住民族音樂、戰時島民歌謠與臺灣校歌七大主題分類索引。"
 ---
 
 # 全站臺灣主題歌曲專題（1910–1944）
 
-> 本專題由 `scripts/generate_taiwan_themed_songs.py` 依據全站 `.tmd` 曲目、歌詞關鍵意象與跨書目去重資料自動彙整。全站共收錄 **260 首**不重複臺灣主題歌曲（跨書目累計 **322 篇次**），橫跨 **35 套**日治時期臺灣與日本書目（1910–1944）。
+> 本專題由 `scripts/generate_taiwan_themed_songs.py` 依據全站 `.tmd` 曲目、歌詞關鍵意象與跨書目去重資料自動彙整。全站共收錄 **273 首**不重複臺灣主題歌曲（跨書目累計 **335 篇次**），橫跨 **36 套**日治時期臺灣與日本書目（1910–1944）。
 
 ## 一覽統計
 
@@ -13,19 +13,19 @@ description: "Re:shoka 全站臺灣主題歌曲總整理：涵蓋 35 套書目�
 | :--- | ---: | ---: | :--- |
 | [山川地誌與臺灣讚歌](#landscape) | **35** | 49 | 詠唱臺灣山海風光、新高山、阿里山神木、淡水河、州歌市民歌與環島地誌。 |
 | [歷史記憶、神社與殖民儀式](#history) | **26** | 49 | 涵蓋鄭成功、六氏先生、芝山巖、臺灣神社、始政紀念日、皇室奉迎歌、警察歌與青年歌。 |
-| [臺灣風物、動植物與日常交通](#local_life) | **53** | 75 | 以水牛、八哥（カアレン）、白頭翁（ペタコ）、榕樹、九重葛、鳳梨、臺車、戎克船與臺灣校園日常為核心。 |
+| [臺灣風物、動植物與日常交通](#local_life) | **66** | 88 | 以水牛、八哥（カアレン）、白頭翁（ペタコ）、榕樹、九重葛、鳳梨、臺車、戎克船與臺灣校園日常為核心。 |
 | [原住民族音樂採集與相關歌謠](#indigenous) | **59** | 59 | 田邊尚雄《蕃人ノ音樂》、臺灣總督府《台灣蕃族の歌》採譜及〈サヨンの鐘〉等。 |
 | [戰時臺灣動員與島民歌謠（1935–1944）](#wartime) | **20** | 23 | 1930 年代後期至戰時皇民化時期的島民歌謠、防衛歌、總動員歌與國語普及歌。 |
 | [校園記憶：臺灣各校校歌與臺北高等學校歌曲集](#campus) | **65** | 65 | 收錄全臺公學校、中學校、師範學校校歌，以及臺北高等學校校歌・寮歌・部歌。 |
 | [附錄：日本內地官定教材中的「臺灣」](#mainland_view) | **2** | 2 | 文部省《尋常小學唱歌》中自帝國視角提及臺灣與澎湖的曲目。 |
-| **合計** | **260** | **322** | 涵蓋 35 套書目 |
+| **合計** | **273** | **335** | 涵蓋 36 套書目 |
 
 ```mermaid
 xychart-beta
     title "全站臺灣主題歌曲分類分布（不重複曲目數）"
     x-axis ["山川地誌", "歷史儀式", "臺灣風物", "原住民音樂", "戰時歌謠", "臺灣校歌", "內地教材"]
-    y-axis "曲目數" 0 --> 75
-    bar [35, 26, 53, 59, 20, 65, 2]
+    y-axis "曲目數" 0 --> 76
+    bar [35, 26, 66, 59, 20, 65, 2]
 ```
 
 ## 跨書目長青臺灣名曲（收錄於 2 套以上書目）
@@ -141,7 +141,7 @@ xychart-beta
 | **臺中州聯合青年團歌** | 1939 | ニヒタカ、新高山、臺中 | 詞：臺中州選歌 ／ 曲：海軍軍樂隊作曲 | [青年唱歌集(1939)](seinen_shokashu_1939/05_taichu_shu_rengo_seinendanka/index.md) |
 | **臺灣神社** | 1941 | 基隆、臺灣 | — | [公學校唱歌(1934–42)](kogakko_shoka/koto_1/13_taiwan_jinja/index.md) |
 
-## 三、臺灣風物、動植物與日常交通（53 首） {#local_life}
+## 三、臺灣風物、動植物與日常交通（66 首） {#local_life}
 
 以水牛、八哥（カアレン）、白頭翁（ペタコ）、榕樹、九重葛、鳳梨、臺車、戎克船與臺灣校園日常為核心。
 
@@ -173,6 +173,19 @@ xychart-beta
 | **大行天皇奉悼歌** | 1930 | 臺灣 | 詞：文部省（芳賀矢一） ／ 曲：東京音樂學校 | [taiko_tenno_hotoka_1927](taiko_tenno_hotoka_1927/01_taiko_tenno_hotoka/index.md) |
 | **ジヤンク** | 1930 | ジャンク、ジヤンク | 作詞：藤江恭 ／ 作曲：勝山文吾 | [taiwan_doyo_kyokushu_1933](taiwan_doyo_kyokushu_1933/02_janku/index.md) |
 | **ガジユマルさん** | 1930 | ガジュマル | 作詞：小松明 ／ 作曲：勝山文吾 | [taiwan_doyo_kyokushu_1933](taiwan_doyo_kyokushu_1933/04_gajumaru_san/index.md) |
+| **團欒の歌** | 1930 | 臺灣 | lyricist: 大桑いよ ／ composer: 田中銀之助 | [taiwan_kyoiku_1931_1934](taiwan_kyoiku_1931_1934/01_danraku_no_uta/index.md) |
+| **歲暮** | 1930 | 臺灣 | lyricist: 犬童球溪 ／ composer: シューベルト | [taiwan_kyoiku_1931_1934](taiwan_kyoiku_1931_1934/02_seibo/index.md) |
+| **昭和の光** | 1930 | 臺灣 | — | [taiwan_kyoiku_1931_1934](taiwan_kyoiku_1931_1934/03_showa_no_hikari/index.md) |
+| **紅葉狩** | 1930 | 臺灣 | lyricist: 中村秋香 ／ composer: アプト | [taiwan_kyoiku_1931_1934](taiwan_kyoiku_1931_1934/04_momijigari/index.md) |
+| **私のうち** | 1930 | 臺灣 | lyricist: 國定教科書より ／ composer: 黑澤隆朝 | [taiwan_kyoiku_1931_1934](taiwan_kyoiku_1931_1934/05_watashi_no_uchi/index.md) |
+| **臺灣軍軍歌** | 1930 | たいわん、臺灣 | lyricist: 白坂義直 ／ composer: 勝山文吾 | [taiwan_kyoiku_1931_1934](taiwan_kyoiku_1931_1934/06_taiwangun_gunka/index.md) |
+| **日本産業歌** | 1930 | 臺灣 | lyricist: 山口白陽 ／ composer: 弘田龍太郎 | [taiwan_kyoiku_1931_1934](taiwan_kyoiku_1931_1934/07_nihon_sangyoka/index.md) |
+| **オリンピツク應援歌** | 1930 | 臺灣 | lyricist: 齋藤龍 ／ composer: 山田耕筰 | [taiwan_kyoiku_1931_1934](taiwan_kyoiku_1931_1934/08_olympic_oenka/index.md) |
+| **パパヤの子供** | 1930 | 臺灣 | lyricist: 城戸讓二 ／ composer: 弘田龍太郎 | [taiwan_kyoiku_1931_1934](taiwan_kyoiku_1931_1934/09_papaya_no_kodomo/index.md) |
+| **日本國民の歌** | 1930 | 臺灣 | lyricist: 北原白秋 ／ composer: 山田耕筰 | [taiwan_kyoiku_1931_1934](taiwan_kyoiku_1931_1934/10_nihon_kokumin_no_uta/index.md) |
+| **キヤンプ小唄** | 1930 | 臺灣 | lyricist: 島田芳文 ／ composer: 古賀政男 | [taiwan_kyoiku_1931_1934](taiwan_kyoiku_1931_1934/11_camp_kouta/index.md) |
+| **吳鳳公の歌** | 1930 | 吳鳳、臺灣 | lyricist: 賴宗祈 ／ composer: 陳崑福 | [taiwan_kyoiku_1931_1934](taiwan_kyoiku_1931_1934/12_goho_ko_no_uta/index.md) |
+| **僕等の日本** | 1930 | 臺灣 | lyricist: 根岸千里 ／ composer: 根岸千里 | [taiwan_kyoiku_1931_1934](taiwan_kyoiku_1931_1934/13_bokura_no_nihon/index.md) |
 | **樂しき農夫** | 1930 | ぺたこ、水牛 | 作詞：岡本新市 ／ 作曲：岡本新市 | [tanoshiki_nofu_1934](tanoshiki_nofu_1934/01_tanoshiki_nofu/index.md) |
 | **カアレン（加令／八哥）** | 1934 | カアレン | 江尚文 作詞（新竹女子公學校・懸賞募集入選） | [公學校唱歌(1934–42)](kogakko_shoka/grade_1/11_karen/index.md)、[うたのほん下卷(1943)](utanohon/ge_2006.006.0878/9_kaaren/index.md) |
 | **コスズメ（小麻雀）** | 1934 | 臺灣風物（榕樹・1933 懸賞） | 杉内一喜 作詞（懸賞募集入選原題〈子すずめ〉） | [公學校唱歌(1934–42)](kogakko_shoka/grade_1/13_kosuzume/index.md)、[教育所用唱歌教材集(1935)](kyoyusho_shoka_1935/2_23_kosuzume/index.md) |

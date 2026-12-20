@@ -1,6 +1,6 @@
 {
-  "total_corpus_songs": 2484,
-  "same_lyrics_different_melody_group_count": 84,
+  "total_corpus_songs": 2501,
+  "same_lyrics_different_melody_group_count": 86,
   "groups": [
     {
       "lyrics": "ああかぐはしくすのふたもとああたえせじみなとがはなみのおとともにぞしむなるそのあはれそのいさおちゅうしんああちゅうしんきようだいのひとちゅうしんああちゅうしんた",
@@ -2337,6 +2337,41 @@
       ]
     },
     {
+      "lyrics": "のぼるあさひにくもはれてやしのはひかるみんなみのへいわのしまにあだなみおよせじとまもるたいわんぐん",
+      "titles": [
+        "臺灣軍の歌",
+        "臺灣軍軍歌"
+      ],
+      "versions": [
+        {
+          "id": "taiwan_kyoiku_1931_1934/06_taiwangun_gunka",
+          "year": 1931,
+          "occurrences": [
+            {
+              "rel_dir": "taiwan_kyoiku_1931_1934/06_taiwangun_gunka",
+              "md_file": "taiwan_kyoiku_1931_1934/06_taiwangun_gunka/index.md",
+              "book_label": "《臺灣教育》刊載唱歌補遺（1931–1934）",
+              "raw_title": "臺灣軍軍歌",
+              "year": 1931
+            }
+          ]
+        },
+        {
+          "id": "kyoyusho_shoka_1935/6_11_taiwangun_no_uta",
+          "year": 1935,
+          "occurrences": [
+            {
+              "rel_dir": "kyoyusho_shoka_1935/6_11_taiwangun_no_uta",
+              "md_file": "kyoyusho_shoka_1935/6_11_taiwangun_no_uta/index.md",
+              "book_label": "《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）",
+              "raw_title": "臺灣軍の歌",
+              "year": 1935
+            }
+          ]
+        }
+      ]
+    },
+    {
       "lyrics": "のやまもかすむはるさめのはれてなごりのみずかさにくるまはげしやふじのはなしぶきにぬれてひにはゆる",
       "titles": [
         "藤の花"
@@ -3387,6 +3422,40 @@
               "book_label": "《新訂尋常小學唱歌 伴奏附》 第五學年用（廣島大學圖書館 ID 4081，昭和8年／1933）",
               "raw_title": "八岐の大蛇",
               "year": 1933
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lyrics": "もえるきのめにはるかぜふけぼうちのまはりのうめももさくらかはるがはるにはなさきみだれひともきてみることりもうたふ",
+      "titles": [
+        "私のうち"
+      ],
+      "versions": [
+        {
+          "id": "taiwan_kyoiku_1931_1934/05_watashi_no_uchi",
+          "year": 1931,
+          "occurrences": [
+            {
+              "rel_dir": "taiwan_kyoiku_1931_1934/05_watashi_no_uchi",
+              "md_file": "taiwan_kyoiku_1931_1934/05_watashi_no_uchi/index.md",
+              "book_label": "《臺灣教育》刊載唱歌補遺（1931–1934）",
+              "raw_title": "私のうち",
+              "year": 1931
+            }
+          ]
+        },
+        {
+          "id": "shintei_jinjo_shoka/grade_3_4087/26_watashi_no_uchi",
+          "year": 1932,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jinjo_shoka/grade_3_4087/26_watashi_no_uchi",
+              "md_file": "shintei_jinjo_shoka/grade_3_4087/26_watashi_no_uchi/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第三學年用（廣島大學圖書館 ID 4087，昭和7年／1932）",
+              "raw_title": "私のうち",
+              "year": 1932
             }
           ]
         }

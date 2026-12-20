@@ -115,7 +115,7 @@ image: "0_book_info/colophon.jpg"
 | (72) | [**村の道ぶしん**](72_mura_no_michibushin/index.md) | — | `?=F` `<2/4>` `!=104` | P072.jpg |
 | (73) | [**月下の營火**](73_gekka_no_eika/index.md) | 詞：中村知 / 曲：英國スカウトソング | `?=B,` `<4/4>` `!=84` | P073.jpg |
 | (74) | [**乙女の唄**](74_otome_no_uta/index.md) | 詞：北原白秋 / 曲：町田嘉章 | `?=C` `<2/4>` `!=96` | P074.jpg |
-| (75) | [**呼ぶは地平か**](75_yobu_wa_chihei_ka/index.md) | 詞：北原白秋 / 曲：中山晋平 | `?=C` `<2/2>` `!=112` | P075.jpg |
+| (75) | [**呼ぶは地平か**](75_yobu_wa_chihei_ka/index.md) | 詞：北原白秋 / 曲：中山晋平 | `?=C` `<2/2>` `!=112` | P075.jpg, ref_taiwan_kyoiku_359_p134.png |
 | (76) | [**平和な村**](76_heiwa_na_mura/index.md) | 詞：土川五郎 / 曲：梁田貞 | `?=C` `<2/4>` `!=88` | P076.jpg |
 | (77) | [**キヤンプの唄**](77_kyanpu_no_uta/index.md) | 詞：石川眞澄 / 曲：岩田泉 | `?=C` `<2/4>` `!=104` | P077.jpg |
 | (78) | [**野の幸**](78_no_no_sachi/index.md) | 詞：葛原しげる / 曲：小松耕輔 | `?=C` `<4/4>` `!=108` | P078.jpg |

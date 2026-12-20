@@ -129,9 +129,10 @@ nav:
           - 029 皇太子殿下奉迎の歌／皇太子殿下御成婚奉祝提燈行列進行歌／北白川宮大妃殿下奉迎歌: same_melody_songs/029_p044_kotaishi_denka_hogei_no_uta.md
           - 030 陸軍記念日行進歌／橘中佐: same_melody_songs/030_p053_rikugun_kinembi_koshinka.md
           - 031 花瓶の花／一日の終: same_melody_songs/031_11_04_kabin_no_hana.md
-          - 032 大和魂／殖民の歌: same_melody_songs/032_1_2_05_yamato_damashii.md
-          - 033 櫻田門外／進軍: same_melody_songs/033_1_3_05_sakuradamon_gai.md
-          - 034 地理歷史 山形唱歌 第一編 村山地方／地理歷史 山形唱歌 第二編 置賜地方／地理歷史 山形唱歌 第三編 庄内地方: same_melody_songs/034_1_murayama.md
+          - 032 歲暮／吉野懷古: same_melody_songs/032_02_seibo.md
+          - 033 大和魂／殖民の歌: same_melody_songs/033_1_2_05_yamato_damashii.md
+          - 034 櫻田門外／進軍: same_melody_songs/034_1_3_05_sakuradamon_gai.md
+          - 035 地理歷史 山形唱歌 第一編 村山地方／地理歷史 山形唱歌 第二編 置賜地方／地理歷史 山形唱歌 第三編 庄内地方: same_melody_songs/035_1_murayama.md
       - 《小學校唱歌教授書》:
           - 原始分卷 PDF 典藏: archives/kogakko_shoka_kyoju/index.md
           - 《臺灣教育》第179號參考歌曲改作與正誤表（1917年5月）: archives/kogakko_shoka_kyoju/taiwan_kyoiku_1917_n179/index.md
@@ -500,6 +501,7 @@ nav:
           - "01 學友": kyoka_togo_chugaku_shoka/kan_1_855554/01_gakuyu/index.md
           - "02 遠足": kyoka_togo_chugaku_shoka/kan_1_855554/02_ensoku/index.md
           - "03 雲雀": kyoka_togo_chugaku_shoka/kan_1_855554/03_hibari/index.md
+          - "04 歸省（原書缺樂譜頁）": kyoka_togo_chugaku_shoka/kan_1_855554/04_kisei/index.md
           - "05 我國兵士": kyoka_togo_chugaku_shoka/kan_1_855554/05_wagakuni_heishi/index.md
           - "06 漁火": kyoka_togo_chugaku_shoka/kan_1_855554/06_isaribi/index.md
           - "07 兎狩": kyoka_togo_chugaku_shoka/kan_1_855554/07_usagigari/index.md
@@ -2129,6 +2131,21 @@ nav:
       - 總覽: nojin_sansho_1931/index.md
       - "01 農人讚唱": nojin_sansho_1931/01_nojin_sansho/index.md
       - "02 祝歌": nojin_sansho_1931/02_shukuka/index.md
+  - 《臺灣教育》刊載唱歌補遺（第 352–382 號／1931–1934）:
+      - 總覽: taiwan_kyoiku_1931_1934/index.md
+      - "01 團欒の歌": taiwan_kyoiku_1931_1934/01_danraku_no_uta/index.md
+      - "02 歲暮": taiwan_kyoiku_1931_1934/02_seibo/index.md
+      - "03 昭和の光": taiwan_kyoiku_1931_1934/03_showa_no_hikari/index.md
+      - "04 紅葉狩": taiwan_kyoiku_1931_1934/04_momijigari/index.md
+      - "05 私のうち": taiwan_kyoiku_1931_1934/05_watashi_no_uchi/index.md
+      - "06 臺灣軍軍歌": taiwan_kyoiku_1931_1934/06_taiwangun_gunka/index.md
+      - "07 日本産業歌": taiwan_kyoiku_1931_1934/07_nihon_sangyoka/index.md
+      - "08 オリンピツク應援歌": taiwan_kyoiku_1931_1934/08_olympic_oenka/index.md
+      - "09 パパヤの子供": taiwan_kyoiku_1931_1934/09_papaya_no_kodomo/index.md
+      - "10 日本國民の歌": taiwan_kyoiku_1931_1934/10_nihon_kokumin_no_uta/index.md
+      - "11 キヤンプ小唄": taiwan_kyoiku_1931_1934/11_camp_kouta/index.md
+      - "12 吳鳳公の歌": taiwan_kyoiku_1931_1934/12_goho_ko_no_uta/index.md
+      - "13 僕等の日本": taiwan_kyoiku_1931_1934/13_bokura_no_nihon/index.md
   - 新訂尋常小學唱歌 伴奏附（文部省／昭和七至八年／1932–1933）:
       - 第一學年用:
           - 總覽: shintei_jinjo_shoka/grade_1_4085/index.md
@@ -2310,6 +2327,13 @@ nav:
           - "25 夜の梅": shintei_jinjo_shoka/grade_6_4082/25_yoru_no_ume/index.md
           - "26 齋藤實盛": shintei_jinjo_shoka/grade_6_4082/26_saito_sanemori/index.md
           - "27 卒業の歌": shintei_jinjo_shoka/grade_6_4082/27_sotsugyo_no_uta/index.md
+  - 《社會事業の友》第 42 號樂譜（1932）:
+      - 總覽: shakai_jigyo_no_tomo_042/index.md
+      - "01 端午": shakai_jigyo_no_tomo_042/01_tango/index.md
+      - "02 いとしの吾子よ": shakai_jigyo_no_tomo_042/02_itoshi_no_ako_yo/index.md
+  - 《國光》第 1 號樂譜（1932）:
+      - 總覽: kokko_001_1932/index.md
+      - "01 モウ メヲ サマセ（無題）": kokko_001_1932/01_mou_me_wo_samase/index.md
   - 台湾童謠曲集（勝山文吾著／昭和八年／1933）:
       - 總覽: taiwan_doyo_kyokushu_1933/index.md
       - 書訊與掃描頁: taiwan_doyo_kyokushu_1933/0_book_info/index.md
@@ -2516,6 +2540,9 @@ nav:
   - 酒專賣行進曲（《專賣通信》昭和九年／1934）:
       - 總覽: sake_senbai_koshinkyoku_1934/index.md
       - "01 酒專賣行進曲": sake_senbai_koshinkyoku_1934/01_sake_senbai_koshinkyoku/index.md
+  - 《薰風》第 30 號〈晴れた空〉（1934）:
+      - 總覽: kunpu_030_1934/index.md
+      - "01 晴れた空": kunpu_030_1934/01_hareta_sora/index.md
   - 教育所用唱歌教材集（昭和十年／1935）:
       - 選曲特色與專題考證: kyoyusho_shoka_1935/analysis.md
       - 教材統計專題: kyoyusho_shoka_1935/statistics.md

@@ -1,0 +1,24 @@
+X:1
+T:日本國民の歌
+M:4/4
+L:1/16
+Q:1/4=108
+K:C
+V:V1 name="Piano" snm="Pia"
+[V:V1]
+C2 C2 E3 G G4 G4 | A3 G F2 E2 D2 D2 D4 | z2 D2 E2 G2 A3 c c4 | c2 d2 c2 A2 G2 E2 D2 C2 |
+w: ウ チ カ ツ ル _ | タ イ ヨ ウ ス デ ニ | ソ ノ ナ カ バ _ | テ リ カ ガ ヤ ケ リ _
+z2 C2 C3 E G4 G4 | A2 c2 B3 A G8 | c2 B3 c d2 c2 B2 A4 | G4 z2 G10 |
+w: タ ウ ト ウ ト | フ キ ヒ ラ ク | ア サ ノ ア ラ _ シ | サ ウ
+A2 A2 A2 A2 B8 | c4 G2 G2 A2 d2 c B A2 | G4 z2 G2 e3 d5 | c4 c2 d2 c2 A6 |
+w: ゾ ウ ノ ハ ル | ア ザ ヤ カ ニ _ _ _ | ニ ホ ン ヨ | _ ソ コ ク ノ
+G8 z2 A6 | G3 A B2 c2 d2 G6 | c4 z2 G2 e3 d5 | c4 c2 d2 c2 A6 |
+w: チ ハ | モ エ ザ カ レ リ | コ ユ ベ シ | チ キ ユ ツ ノ
+G8 z2 A6 | G3 A B2 c2 d2 G6 | c8 z8 | c2 c2 c2 c2 c2 c2 c2 c2 |
+w: _ カ | ヒ ロ キ コ ノ カ | タ | マ タ キ カ ノ ソ ラ ミ
+c2 c2 c2 c2 c2 c2 d2 e2 | z2 G2 e3 G9 | c4 c2 d2 c2 A6 | G2 G2 G3 c9 |
+w: チ ミ ツ ワ ウ ド ウ _ | ア フ ゲ | ヨ ヒ ト シ ク | ニ ホ ン コ
+e2 e2 c2 c2 d8 | c4 z2 c2 c2 c6 | c2 c2 c2 d2 c2 B2 A4 | B2 A2 G2 z2 G2 E6 |
+w: ク ミ ン _ _ | レ ラ ワ レ | ラ タ テ リ ワ レ ラ | タ テ リ ワ レ
+G3 A B2 c2 e2 d6 | c8 z8 |]
+w: _ ラ _ _ _ _ | _

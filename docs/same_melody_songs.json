@@ -1,6 +1,6 @@
 {
-  "total_corpus_songs": 2484,
-  "same_melody_different_lyrics_group_count": 34,
+  "total_corpus_songs": 2501,
+  "same_melody_different_lyrics_group_count": 35,
   "groups": [
     {
       "versions": [
@@ -1526,6 +1526,45 @@
     {
       "versions": [
         {
+          "id": "taiwan_kyoiku_1931_1934/02_seibo",
+          "lyrics": "ゆきてかへらぬとしつきおひとひとひとくらしきてことしもいまはなるゆびにらしむひかぞえてなりにけりなりにけりなりにけり",
+          "titles": [
+            "歲暮"
+          ],
+          "year": 1931,
+          "occurrences": [
+            {
+              "rel_dir": "taiwan_kyoiku_1931_1934/02_seibo",
+              "md_file": "taiwan_kyoiku_1931_1934/02_seibo/index.md",
+              "book_label": "《臺灣教育》刊載唱歌補遺（1931–1934）",
+              "raw_title": "歲暮",
+              "year": 1931
+            }
+          ]
+        },
+        {
+          "id": "shintei_jido_shoka/koto_boys_2020.006.0848/2_1_02_yoshino_kaiko",
+          "lyrics": "はなにかくれしよろひすがたありしもののふかげやいずこくもよしらくもゆきよふぶきあとおうずめどきえぬまこときえぬおもい",
+          "titles": [
+            "吉野懷古"
+          ],
+          "year": 1934,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jido_shoka/koto_boys_2020.006.0848/2_1_02_yoshino_kaiko",
+              "md_file": "shintei_jido_shoka/koto_boys_2020.006.0848/2_1_02_yoshino_kaiko/index.md",
+              "book_label": "《新定兒童唱歌》高等科男子用（2020.006.0848）",
+              "raw_title": "吉野懷古",
+              "year": 1934
+            }
+          ]
+        }
+      ],
+      "id": "032_02_seibo"
+    },
+    {
+      "versions": [
+        {
           "id": "kogakko_shoka/koto_1/21_yamato_damashii",
           "lyrics": "おおきみのみたみとうまれしからはつつこそかたにせねたちこそはかねくにおもふこころますらおにおとらじなはげめはげめまこともてたゆみなくはげめはげめくにのためひとす",
           "titles": [
@@ -1567,7 +1606,7 @@
           ]
         }
       ],
-      "id": "032_1_2_05_yamato_damashii"
+      "id": "033_1_2_05_yamato_damashii"
     },
     {
       "versions": [
@@ -1606,7 +1645,7 @@
           ]
         }
       ],
-      "id": "033_1_3_05_sakuradamon_gai"
+      "id": "034_1_3_05_sakuradamon_gai"
     },
     {
       "versions": [
@@ -1662,7 +1701,7 @@
           ]
         }
       ],
-      "id": "034_1_murayama"
+      "id": "035_1_murayama"
     }
   ]
 }

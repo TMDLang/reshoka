@@ -1,6 +1,6 @@
 {
-  "total_corpus_songs": 2484,
-  "same_title_group_count": 243,
+  "total_corpus_songs": 2501,
+  "same_title_group_count": 244,
   "groups": [
     {
       "title_key": "あさがお",
@@ -7824,6 +7824,38 @@
               "book_label": "《新定兒童唱歌》高等科女子用（2020.006.0849）",
               "raw_title": "祝歌",
               "year": 1934
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title_key": "わたくしのうち",
+      "title": "私のうち",
+      "versions": [
+        {
+          "id": "single:taiwan_kyoiku_1931_1934/05_watashi_no_uchi",
+          "year": 1931,
+          "occurrences": [
+            {
+              "rel_dir": "taiwan_kyoiku_1931_1934/05_watashi_no_uchi",
+              "md_file": "taiwan_kyoiku_1931_1934/05_watashi_no_uchi/index.md",
+              "book_label": "《臺灣教育》刊載唱歌補遺（1931–1934）",
+              "raw_title": "私のうち",
+              "year": 1931
+            }
+          ]
+        },
+        {
+          "id": "single:shintei_jinjo_shoka/grade_3_4087/26_watashi_no_uchi",
+          "year": 1932,
+          "occurrences": [
+            {
+              "rel_dir": "shintei_jinjo_shoka/grade_3_4087/26_watashi_no_uchi",
+              "md_file": "shintei_jinjo_shoka/grade_3_4087/26_watashi_no_uchi/index.md",
+              "book_label": "《新訂尋常小學唱歌 伴奏附》 第三學年用（廣島大學圖書館 ID 4087，昭和7年／1932）",
+              "raw_title": "私のうち",
+              "year": 1932
             }
           ]
         }
