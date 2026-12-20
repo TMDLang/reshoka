@@ -53,4 +53,4 @@ Main:Piano@|0|{
     L2| い - を - て - - ら - さ - - | ん - - - - - - - - - - - |
 }
 
--> Pickup[L1] -> Main[L1] ->#
+-> Pickup[L1] -> Main ->#
