@@ -1,11 +1,14 @@
 <!DOCTYPE html>
 <html lang="zh-Hant">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>歌謠星圖（1892–1945）— Re:shōka 日治時期臺灣唱歌教材數位重建計畫</title>
-  <meta name="description" content="Re:shōka 日治時期臺灣與日本唱歌書目 2D／3D 互動歌謠星圖：依時代展開 21 種書目星系、1,952 首曲目、8 大曲源光譜，並以跨書目生命軌跡連線看見哪些歌跨越數十年活了下來。" />
-  <meta name="keywords" content="歌謠星圖, Re:shoka, 日治時期, 臺灣音樂史, 唱歌教材, 公學校唱歌, 新定兒童唱歌, 尋常小學唱歌, 大正幼年唱歌, 楊金土手抄唱歌帖, 教育所用唱歌教材集, 梁田貞, 陳英聲, 資料視覺化, 3D 星圖" />
+  <meta name="description"
+    content="Re:shōka 日治時期臺灣與日本唱歌書目 2D／3D 互動歌謠星圖：依時代展開 21 種書目星系、1,952 首曲目、8 大曲源光譜，並以跨書目生命軌跡連線看見哪些歌跨越數十年活了下來。" />
+  <meta name="keywords"
+    content="歌謠星圖, Re:shoka, 日治時期, 臺灣音樂史, 唱歌教材, 公學校唱歌, 新定兒童唱歌, 尋常小學唱歌, 大正幼年唱歌, 楊金土手抄唱歌帖, 教育所用唱歌教材集, 梁田貞, 陳英聲, 資料視覺化, 3D 星圖" />
   <meta name="author" content="Weizhong Yang (zonble)" />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
   <meta name="theme-color" content="#080c16" />
@@ -55,17 +58,17 @@
   </script>
   <!-- Google tag (gtag.js) -->
   <script>
-    (function() {
+    (function () {
       var hostname = window.location.hostname;
       var isLocalhost = hostname === "localhost" ||
-                        hostname === "127.0.0.1" ||
-                        hostname === "[::1]" ||
-                        hostname.endsWith(".localhost") ||
-                        window.location.protocol === "file:";
+        hostname === "127.0.0.1" ||
+        hostname === "[::1]" ||
+        hostname.endsWith(".localhost") ||
+        window.location.protocol === "file:";
 
       if (isLocalhost) {
         window["ga-disable-G-7XECRF6SXK"] = true;
-        window.gtag = function() {};
+        window.gtag = function () { };
         return;
       }
 
@@ -97,8 +100,14 @@
       --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC", "Noto Sans TC", sans-serif;
     }
 
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    html, body {
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html,
+    body {
       width: 100%;
       height: 100%;
       overflow: hidden;
@@ -117,8 +126,14 @@
       cursor: grab;
       touch-action: none;
     }
-    #sky.dragging { cursor: grabbing; }
-    #sky.pointer { cursor: pointer; }
+
+    #sky.dragging {
+      cursor: grabbing;
+    }
+
+    #sky.pointer {
+      cursor: pointer;
+    }
 
     /* Top HUD */
     .hud-top {
@@ -133,6 +148,7 @@
       gap: 10px;
       pointer-events: none;
     }
+
     .hud-card {
       pointer-events: auto;
       background: var(--panel-bg);
@@ -149,6 +165,7 @@
       align-items: center;
       gap: 12px;
     }
+
     .back-link {
       color: var(--gold);
       text-decoration: none;
@@ -160,7 +177,11 @@
       transition: background 0.15s;
       white-space: nowrap;
     }
-    .back-link:hover { background: rgba(235, 194, 107, 0.14); }
+
+    .back-link:hover {
+      background: rgba(235, 194, 107, 0.14);
+    }
+
     .brand-title {
       font-family: var(--serif);
       font-size: 16px;
@@ -169,6 +190,7 @@
       color: var(--ivory);
       white-space: nowrap;
     }
+
     .brand-sub {
       font-size: 11.5px;
       color: var(--muted);
@@ -183,6 +205,7 @@
       padding: 4px 10px;
       gap: 6px;
     }
+
     .search-wrap input {
       background: transparent;
       border: none;
@@ -191,7 +214,11 @@
       font-size: 13px;
       width: 190px;
     }
-    .search-wrap input::placeholder { color: #71809e; }
+
+    .search-wrap input::placeholder {
+      color: #71809e;
+    }
+
     .search-clear {
       background: none;
       border: none;
@@ -200,7 +227,11 @@
       font-size: 14px;
       display: none;
     }
-    .search-clear.visible { display: inline; }
+
+    .search-clear.visible {
+      display: inline;
+    }
+
     .search-results {
       position: absolute;
       top: calc(100% + 6px);
@@ -215,7 +246,11 @@
       display: none;
       z-index: 40;
     }
-    .search-results.open { display: block; }
+
+    .search-results.open {
+      display: block;
+    }
+
     .search-item {
       padding: 8px 12px;
       cursor: pointer;
@@ -224,15 +259,27 @@
       align-items: center;
       gap: 8px;
     }
-    .search-item:hover { background: rgba(235, 194, 107, 0.12); }
+
+    .search-item:hover {
+      background: rgba(235, 194, 107, 0.12);
+    }
+
     .search-dot {
       width: 8px;
       height: 8px;
       border-radius: 50%;
       flex-shrink: 0;
     }
-    .search-item-title { font-size: 13px; color: var(--ivory); }
-    .search-item-meta { font-size: 11px; color: var(--muted); }
+
+    .search-item-title {
+      font-size: 13px;
+      color: var(--ivory);
+    }
+
+    .search-item-meta {
+      font-size: 11px;
+      color: var(--muted);
+    }
 
     /* Filter bar */
     .controls-bar {
@@ -241,6 +288,7 @@
       align-items: center;
       gap: 6px;
     }
+
     .pill {
       background: rgba(255, 255, 255, 0.04);
       border: 1px solid rgba(255, 255, 255, 0.12);
@@ -252,13 +300,19 @@
       transition: all 0.15s;
       white-space: nowrap;
     }
-    .pill:hover { border-color: rgba(235, 194, 107, 0.5); color: var(--ivory); }
+
+    .pill:hover {
+      border-color: rgba(235, 194, 107, 0.5);
+      color: var(--ivory);
+    }
+
     .pill.active {
       background: rgba(235, 194, 107, 0.2);
       border-color: var(--gold);
       color: var(--gold);
       font-weight: 600;
     }
+
     .mode-switch {
       display: inline-flex;
       background: rgba(0, 0, 0, 0.32);
@@ -267,6 +321,7 @@
       padding: 2px;
       gap: 2px;
     }
+
     .mode-btn {
       background: transparent;
       border: none;
@@ -278,24 +333,29 @@
       transition: all 0.18s;
       white-space: nowrap;
     }
+
     .mode-btn.active {
       background: rgba(235, 194, 107, 0.26);
       color: var(--gold);
       font-weight: 600;
       box-shadow: 0 0 10px rgba(235, 194, 107, 0.22);
     }
+
     .orbit-btn {
       display: none;
     }
+
     .orbit-btn.visible {
       display: inline-flex;
     }
+
     .divider-v {
       width: 1px;
       height: 18px;
       background: rgba(255, 255, 255, 0.14);
       margin: 0 2px;
     }
+
     .toggle-lbl {
       display: inline-flex;
       align-items: center;
@@ -308,8 +368,15 @@
       border-radius: 6px;
       white-space: nowrap;
     }
-    .toggle-lbl:hover { background: rgba(255, 255, 255, 0.05); }
-    .toggle-lbl input { accent-color: var(--gold); cursor: pointer; }
+
+    .toggle-lbl:hover {
+      background: rgba(255, 255, 255, 0.05);
+    }
+
+    .toggle-lbl input {
+      accent-color: var(--gold);
+      cursor: pointer;
+    }
 
     /* Bottom-left spectral legend */
     .legend-box {
@@ -320,12 +387,14 @@
       max-width: 420px;
       padding: 10px 13px;
     }
+
     .spectral-tabs {
       display: flex;
       flex-wrap: wrap;
       gap: 4px;
       margin-bottom: 8px;
     }
+
     .spec-tab {
       background: rgba(255, 255, 255, 0.04);
       border: 1px solid rgba(255, 255, 255, 0.13);
@@ -336,13 +405,19 @@
       cursor: pointer;
       transition: all 0.15s;
     }
-    .spec-tab:hover { border-color: rgba(235, 194, 107, 0.5); color: var(--ivory); }
+
+    .spec-tab:hover {
+      border-color: rgba(235, 194, 107, 0.5);
+      color: var(--ivory);
+    }
+
     .spec-tab.active {
       background: rgba(235, 194, 107, 0.22);
       border-color: var(--gold);
       color: var(--gold);
       font-weight: 600;
     }
+
     .legend-header {
       display: flex;
       align-items: center;
@@ -350,12 +425,14 @@
       margin-bottom: 7px;
       gap: 10px;
     }
+
     .legend-title {
       font-family: var(--serif);
       font-size: 12.5px;
       color: var(--gold);
       letter-spacing: 0.08em;
     }
+
     .legend-reset {
       background: none;
       border: none;
@@ -364,13 +441,21 @@
       cursor: pointer;
       display: none;
     }
-    .legend-reset.visible { display: inline; }
-    .legend-reset:hover { color: var(--gold); }
+
+    .legend-reset.visible {
+      display: inline;
+    }
+
+    .legend-reset:hover {
+      color: var(--gold);
+    }
+
     .legend-grid {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 4px 10px;
     }
+
     .legend-item {
       display: flex;
       align-items: center;
@@ -382,9 +467,20 @@
       border-radius: 5px;
       transition: background 0.15s, opacity 0.15s;
     }
-    .legend-item:hover { background: rgba(255, 255, 255, 0.07); }
-    .legend-item.dimmed { opacity: 0.34; }
-    .legend-item.selected { background: rgba(235, 194, 107, 0.15); color: var(--ivory); }
+
+    .legend-item:hover {
+      background: rgba(255, 255, 255, 0.07);
+    }
+
+    .legend-item.dimmed {
+      opacity: 0.34;
+    }
+
+    .legend-item.selected {
+      background: rgba(235, 194, 107, 0.15);
+      color: var(--ivory);
+    }
+
     .legend-dot {
       width: 9px;
       height: 9px;
@@ -392,6 +488,7 @@
       flex-shrink: 0;
       box-shadow: 0 0 8px currentColor;
     }
+
     .legend-hint {
       margin-top: 7px;
       padding-top: 6px;
@@ -413,6 +510,7 @@
       gap: 6px;
       padding: 6px;
     }
+
     .zoom-btn {
       width: 32px;
       height: 32px;
@@ -426,8 +524,17 @@
       align-items: center;
       justify-content: center;
     }
-    .zoom-btn:hover { border-color: var(--gold); color: var(--gold); }
-    .zoom-btn.wide { width: auto; padding: 0 10px; font-size: 12px; }
+
+    .zoom-btn:hover {
+      border-color: var(--gold);
+      color: var(--gold);
+    }
+
+    .zoom-btn.wide {
+      width: auto;
+      padding: 0 10px;
+      font-size: 12px;
+    }
 
     /* Inspector drawer */
     .inspector {
@@ -443,7 +550,11 @@
       overflow: hidden;
       padding: 0;
     }
-    .inspector.open { display: flex; }
+
+    .inspector.open {
+      display: flex;
+    }
+
     .insp-head {
       padding: 14px 16px 12px;
       border-bottom: 1px solid rgba(255, 255, 255, 0.1);
@@ -452,12 +563,14 @@
       justify-content: space-between;
       gap: 10px;
     }
+
     .insp-title {
       font-family: var(--serif);
       font-size: 20px;
       line-height: 1.3;
       color: var(--ivory);
     }
+
     .insp-close {
       background: none;
       border: none;
@@ -467,18 +580,24 @@
       cursor: pointer;
       padding: 2px 4px;
     }
-    .insp-close:hover { color: var(--ivory); }
+
+    .insp-close:hover {
+      color: var(--ivory);
+    }
+
     .insp-body {
       padding: 13px 16px 16px;
       overflow-y: auto;
       flex: 1;
     }
+
     .badges {
       display: flex;
       flex-wrap: wrap;
       gap: 6px;
       margin-bottom: 10px;
     }
+
     .badge {
       font-size: 11px;
       padding: 3px 8px;
@@ -487,24 +606,29 @@
       color: var(--cream);
       background: rgba(255, 255, 255, 0.05);
     }
+
     .badge.gold {
       border-color: rgba(235, 194, 107, 0.55);
       color: var(--gold);
       background: rgba(235, 194, 107, 0.12);
     }
+
     .insp-meta {
       font-size: 12.5px;
       color: var(--cream);
       line-height: 1.6;
       margin-bottom: 12px;
     }
+
     .insp-actions {
       display: flex;
       flex-wrap: wrap;
       gap: 8px;
       margin-bottom: 12px;
     }
-    .btn-primary, .btn-secondary {
+
+    .btn-primary,
+    .btn-secondary {
       font-size: 12.5px;
       padding: 6px 12px;
       border-radius: 7px;
@@ -515,19 +639,28 @@
       gap: 5px;
       transition: all 0.15s;
     }
+
     .btn-primary {
       background: rgba(235, 194, 107, 0.2);
       border: 1px solid var(--gold);
       color: var(--gold);
       font-weight: 600;
     }
-    .btn-primary:hover { background: rgba(235, 194, 107, 0.32); }
+
+    .btn-primary:hover {
+      background: rgba(235, 194, 107, 0.32);
+    }
+
     .btn-secondary {
       background: rgba(255, 255, 255, 0.05);
       border: 1px solid rgba(255, 255, 255, 0.18);
       color: var(--ivory);
     }
-    .btn-secondary:hover { border-color: var(--gold); color: var(--gold); }
+
+    .btn-secondary:hover {
+      border-color: var(--gold);
+      color: var(--gold);
+    }
 
     .audio-box {
       margin-bottom: 14px;
@@ -537,9 +670,21 @@
       border: 1px solid rgba(255, 255, 255, 0.09);
       display: none;
     }
-    .audio-box.visible { display: block; }
-    .audio-label { font-size: 11px; color: var(--muted); margin-bottom: 5px; }
-    .audio-box audio { width: 100%; height: 32px; }
+
+    .audio-box.visible {
+      display: block;
+    }
+
+    .audio-label {
+      font-size: 11px;
+      color: var(--muted);
+      margin-bottom: 5px;
+    }
+
+    .audio-box audio {
+      width: 100%;
+      height: 32px;
+    }
 
     .section-h {
       font-family: var(--serif);
@@ -557,6 +702,7 @@
       position: relative;
       padding-left: 16px;
     }
+
     .timeline::before {
       content: "";
       position: absolute;
@@ -566,6 +712,7 @@
       width: 1.5px;
       background: linear-gradient(to bottom, var(--gold), rgba(235, 194, 107, 0.2));
     }
+
     .tl-item {
       position: relative;
       padding: 5px 8px;
@@ -574,8 +721,15 @@
       cursor: pointer;
       transition: background 0.15s;
     }
-    .tl-item:hover { background: rgba(255, 255, 255, 0.06); }
-    .tl-item.current { background: rgba(235, 194, 107, 0.14); }
+
+    .tl-item:hover {
+      background: rgba(255, 255, 255, 0.06);
+    }
+
+    .tl-item.current {
+      background: rgba(235, 194, 107, 0.14);
+    }
+
     .tl-item::before {
       content: "";
       position: absolute;
@@ -587,16 +741,33 @@
       background: var(--gold);
       box-shadow: 0 0 8px var(--gold);
     }
-    .tl-year { font-size: 11px; color: var(--gold); font-weight: 600; }
-    .tl-book { font-size: 12.5px; color: var(--ivory); }
-    .tl-sub { font-size: 11px; color: var(--muted); }
+
+    .tl-year {
+      font-size: 11px;
+      color: var(--gold);
+      font-weight: 600;
+    }
+
+    .tl-book {
+      font-size: 12.5px;
+      color: var(--ivory);
+    }
+
+    .tl-sub {
+      font-size: 11px;
+      color: var(--muted);
+    }
+
     .tl-link {
       font-size: 11px;
       color: #7cc4ff;
       text-decoration: none;
       margin-left: 6px;
     }
-    .tl-link:hover { text-decoration: underline; }
+
+    .tl-link:hover {
+      text-decoration: underline;
+    }
 
     /* Galaxy composition bar */
     .comp-bar {
@@ -607,6 +778,7 @@
       background: rgba(255, 255, 255, 0.08);
       margin-bottom: 8px;
     }
+
     .comp-list {
       font-size: 11.5px;
       color: var(--cream);
@@ -629,18 +801,45 @@
       max-width: 280px;
       display: none;
     }
-    .tooltip.visible { display: block; }
-    .tt-title { font-family: var(--serif); font-size: 14px; color: var(--ivory); }
-    .tt-meta { font-size: 11.5px; color: var(--cream); margin-top: 2px; }
-    .tt-span { font-size: 11px; color: var(--gold); margin-top: 3px; }
+
+    .tooltip.visible {
+      display: block;
+    }
+
+    .tt-title {
+      font-family: var(--serif);
+      font-size: 14px;
+      color: var(--ivory);
+    }
+
+    .tt-meta {
+      font-size: 11.5px;
+      color: var(--cream);
+      margin-top: 2px;
+    }
+
+    .tt-span {
+      font-size: 11px;
+      color: var(--gold);
+      margin-top: 3px;
+    }
 
     @media (max-width: 820px) {
-      .legend-box { display: none; }
-      .search-wrap input { width: 130px; }
-      .brand-sub { display: none; }
+      .legend-box {
+        display: none;
+      }
+
+      .search-wrap input {
+        width: 130px;
+      }
+
+      .brand-sub {
+        display: none;
+      }
     }
   </style>
 </head>
+
 <body>
   <canvas id="sky"></canvas>
 
@@ -670,27 +869,27 @@
       <button class="pill orbit-btn" id="btn-reset-3d" title="重置 3D 鏡頭角度與位置（快速鍵 R）">↺ 重置視角</button>
       <span class="divider-v"></span>
       <button class="pill active" data-filter="all">全部曲目</button>
-      <button class="pill" data-filter="cross">跨書目存活</button>
+      <button class="pill" data-filter="cross">跨書目</button>
       <button class="pill" data-filter="shichigo" title="包含已標記的七五調變格。未標記不等於非七五調；同曲在不同書目分開計。">七五調</button>
       <button class="pill" data-filter="shichigoVariant" title="主體是七五，少數句子或副歌有變格。">七五變格</button>
-      <button class="pill" data-filter="shichigoOther" title="已標為七五調、未另標變格的曲目；不代表都已逐句確認。">七五（未標變格）</button>
+      <button class="pill" data-filter="shichigoOther" title="已標為七五調、未另標變格的曲目；不代表都已逐句確認。">純七五調</button>
       <button class="pill" data-filter="span15">≥ 15 年</button>
-      <button class="pill" data-filter="span25">≥ 25 年長壽經典</button>
+      <button class="pill" data-filter="span25">≥ 25 年</button>
       <span class="divider-v"></span>
       <label class="toggle-lbl" title="國家與學校祝日大祭日儀式歌（預設顯示）">
         <input type="checkbox" id="toggle-cer" checked /> 顯示儀式歌
       </label>
       <label class="toggle-lbl" title="同一旋律重新填詞">
-        <input type="checkbox" id="toggle-mel" /> 換詞續命
+        <input type="checkbox" id="toggle-mel" /> 換詞
       </label>
       <label class="toggle-lbl" title="同一歌詞重新譜曲">
-        <input type="checkbox" id="toggle-lyr" /> 重新譜曲
+        <input type="checkbox" id="toggle-lyr" /> 換曲
       </label>
       <label class="toggle-lbl" title="未掃描但已考證為館藏源頭的歷史刊物（暗星）">
         <input type="checkbox" id="toggle-ghost" /> 未收錄源頭
       </label>
       <label class="toggle-lbl" title="在各星系內依目前光譜類別分區排列星體（關閉則依原書冊序）">
-        <input type="checkbox" id="toggle-spec-sort" checked /> 星系光譜排序
+        <input type="checkbox" id="toggle-spec-sort" checked /> 光譜排序
       </label>
     </div>
   </div>
@@ -737,611 +936,1017 @@
   <div class="tooltip" id="tooltip"></div>
 
   <script>
-  (() => {
-    const canvas = document.getElementById("sky");
-    const ctx = canvas.getContext("2d");
+    (() => {
+      const canvas = document.getElementById("sky");
+      const ctx = canvas.getContext("2d");
 
-    let DATA = null;
-    let spectralMap = {};
-    let activeSpectralCfg = null;
-    let galaxyMap = {};
-    let ghostMap = {};
-    let bgStars = [];
+      let DATA = null;
+      let spectralMap = {};
+      let activeSpectralCfg = null;
+      let galaxyMap = {};
+      let ghostMap = {};
+      let bgStars = [];
 
-    function getNodeSpecVal(n) {
-      const f = activeSpectralCfg ? activeSpectralCfg.field : "o";
-      return n[f] || "other";
-    }
-    function getNodeSpec(n) {
-      const val = getNodeSpecVal(n);
-      return spectralMap[val] || { id: val, label: "其他", color: "#94A3B8" };
-    }
+      function getNodeSpecVal(n) {
+        const f = activeSpectralCfg ? activeSpectralCfg.field : "o";
+        return n[f] || "other";
+      }
+      function getNodeSpec(n) {
+        const val = getNodeSpecVal(n);
+        return spectralMap[val] || { id: val, label: "其他", color: "#94A3B8" };
+      }
 
-    // Camera state (2D)
-    const cam = { tx: 0, ty: 0, scale: 0.45, minScale: 0.2, maxScale: 3.6 };
+      // Camera state (2D)
+      const cam = { tx: 0, ty: 0, scale: 0.45, minScale: 0.2, maxScale: 3.6 };
 
-    // 3D Orbit Camera state
-    const cam3 = {
-      px: 1700, py: 900, pz: 0,           // pivot target in world coords
-      yaw: -0.32, pitch: 0.34,            // radians
-      dist: 2450, minDist: 280, maxDist: 5600,
-      fov: 1100,
-      autoOrbit: false,
-      panMode: false,
-    };
+      // 3D Orbit Camera state
+      const cam3 = {
+        px: 1700, py: 900, pz: 0,           // pivot target in world coords
+        yaw: -0.32, pitch: 0.34,            // radians
+        dist: 2450, minDist: 280, maxDist: 5600,
+        fov: 1100,
+        autoOrbit: false,
+        panMode: false,
+      };
 
-    // Cached 3D screen projections for accurate hit-testing
-    let projNodes = [];
-    let projGalLabels = [];
-    let projGhostLabels = [];
+      // Cached 3D screen projections for accurate hit-testing
+      let projNodes = [];
+      let projGalLabels = [];
+      let projGhostLabels = [];
 
-    // Smooth animation state (2D <-> 3D morph & fly-to)
-    let mode = "2d";        // "2d" | "3d"
-    let morph = 0;          // 0 = pure 2D, 1 = full 3D
-    let morphTarget = 0;
-    let flyTarget = null;   // { px, py, pz, dist }
-    let animRunning = false;
-    let layoutAnimating = false;
+      // Smooth animation state (2D <-> 3D morph & fly-to)
+      let mode = "2d";        // "2d" | "3d"
+      let morph = 0;          // 0 = pure 2D, 1 = full 3D
+      let morphTarget = 0;
+      let flyTarget = null;   // { px, py, pz, dist }
+      let animRunning = false;
+      let layoutAnimating = false;
 
-    function layoutGalaxies(animate = true) {
-      if (!DATA) return;
-      const classes = activeSpectralCfg ? activeSpectralCfg.classes : DATA.spectral;
-      const classOrder = {};
-      classes.forEach((c, idx) => { classOrder[c.id] = idx; });
+      function layoutGalaxies(animate = true) {
+        if (!DATA) return;
+        const classes = activeSpectralCfg ? activeSpectralCfg.classes : DATA.spectral;
+        const classOrder = {};
+        classes.forEach((c, idx) => { classOrder[c.id] = idx; });
 
-      if (!state.sortBySpectrum) {
-        for (const n of DATA.nodes) {
-          n.tx = n.ox;
-          n.tpy = n.opy;
-          if (!animate) { n.x = n.tx; n.py = n.tpy; }
+        if (!state.sortBySpectrum) {
+          for (const n of DATA.nodes) {
+            n.tx = n.ox;
+            n.tpy = n.opy;
+            if (!animate) { n.x = n.tx; n.py = n.tpy; }
+          }
+          layoutAnimating = animate;
+          if (animate) ensureAnimLoop();
+          else requestDraw();
+          return;
         }
+
+        // Group nodes by galaxy
+        const byGal = new Map();
+        for (const n of DATA.nodes) {
+          if (!byGal.has(n.c)) byGal.set(n.c, []);
+          byGal.get(n.c).push(n);
+        }
+
+        const golden = Math.PI * (3 - Math.sqrt(5));
+        for (const g of DATA.galaxies) {
+          const list = byGal.get(g.id);
+          if (!list || !list.length) continue;
+
+          // Bucket by spectral class in legend order
+          const buckets = new Map();
+          for (const n of list) {
+            const sv = getNodeSpecVal(n);
+            const ci = sv in classOrder ? classOrder[sv] : classes.length;
+            if (!buckets.has(ci)) buckets.set(ci, []);
+            buckets.get(ci).push(n);
+          }
+
+          const total = list.length;
+          const maxR = g.r;
+          const sortedKeys = Array.from(buckets.keys()).sort((a, b) => a - b);
+          let angleCursor = -Math.PI / 2;
+
+          for (const ci of sortedKeys) {
+            const group = buckets.get(ci);
+            // Longer-lived / cross-textbook classics sit slightly closer to outer-mid ring for readability
+            group.sort((a, b) => (b.cnt || 1) - (a.cnt || 1) || (b.span || 0) - (a.span || 0) || a.i - b.i);
+            const m = group.length;
+            const sweep = (m / total) * Math.PI * 2;
+            const pad = sortedKeys.length > 1 ? Math.min(0.06, sweep * 0.12) : 0;
+            const aStart = angleCursor + pad * 0.5;
+            const aSpan = Math.max(0.02, sweep - pad);
+
+            for (let j = 0; j < m; j++) {
+              const n = group[j];
+              // Area-uniform radial distribution within the wedge
+              const fracR = (j + 0.55) / m;
+              const r = maxR * (0.18 + 0.82 * Math.sqrt(fracR));
+              // Quasi-random golden ratio fill across the wedge's angular span
+              const u = ((j * 0.61803398875) % 1);
+              const theta = aStart + (m === 1 ? aSpan * 0.5 : u * aSpan);
+              const jx = Math.cos(j * golden) * 2.5;
+              const jy = Math.sin(j * golden) * 2.5;
+              n.tx = g.cx + r * Math.cos(theta) * 1.12 + jx;
+              n.tpy = g.cy + r * Math.sin(theta) * 0.88 + jy;
+              if (!animate) {
+                n.x = n.tx;
+                n.py = n.tpy;
+              }
+            }
+            angleCursor += sweep;
+          }
+        }
+
         layoutAnimating = animate;
         if (animate) ensureAnimLoop();
         else requestDraw();
-        return;
       }
 
-      // Group nodes by galaxy
-      const byGal = new Map();
-      for (const n of DATA.nodes) {
-        if (!byGal.has(n.c)) byGal.set(n.c, []);
-        byGal.get(n.c).push(n);
+      // Interaction & filter state
+      const state = {
+        filter: "all",        // all | cross | span15 | span25 | shichigo | shichigoVariant | shichigoOther
+        spectralMode: "origin", // origin | theme | scale | meter | range | life | lyricist | composer
+        showCer: document.getElementById("toggle-cer").checked,
+        showMel: false,
+        showLyr: false,
+        showGhost: false,     // un-scanned source publications (暗星)
+        sortBySpectrum: true, // group stars by active spectral class inside each galaxy
+        originFilter: null,   // null or active spectral class id
+        searchQuery: "",
+        searchMatches: new Set(),
+        hoverNode: null,
+        hoverGalaxy: null,
+        hoverGhost: null,
+        selectedNode: null,
+        selectedGalaxy: null,
+        selectedGhost: null,
+      };
+
+      let dpr = Math.min(window.devicePixelRatio || 1, 2);
+      let viewW = window.innerWidth;
+      let viewH = window.innerHeight;
+
+      function resize() {
+        dpr = Math.min(window.devicePixelRatio || 1, 2);
+        viewW = window.innerWidth;
+        viewH = window.innerHeight;
+        canvas.width = Math.floor(viewW * dpr);
+        canvas.height = Math.floor(viewH * dpr);
+        canvas.style.width = viewW + "px";
+        canvas.style.height = viewH + "px";
+        cam3.fov = Math.max(760, Math.min(1350, Math.min(viewW, viewH) * 1.15));
+        requestDraw();
       }
 
-      const golden = Math.PI * (3 - Math.sqrt(5));
-      for (const g of DATA.galaxies) {
-        const list = byGal.get(g.id);
-        if (!list || !list.length) continue;
+      function fitCamera() {
+        if (!DATA) return;
+        const cw = DATA.canvas.width;
+        const ch = DATA.canvas.height;
+        const padX = 40;
+        const padTop = 86;
+        const padBot = 36;
+        const sx = (viewW - padX * 2) / cw;
+        const sy = (viewH - padTop - padBot) / ch;
+        cam.scale = Math.max(cam.minScale, Math.min(sx, sy));
+        cam.tx = (viewW - cw * cam.scale) / 2;
+        cam.ty = padTop + (viewH - padTop - padBot - ch * cam.scale) / 2;
 
-        // Bucket by spectral class in legend order
-        const buckets = new Map();
-        for (const n of list) {
-          const sv = getNodeSpecVal(n);
-          const ci = sv in classOrder ? classOrder[sv] : classes.length;
-          if (!buckets.has(ci)) buckets.set(ci, []);
-          buckets.get(ci).push(n);
+        cam3.px = cw / 2;
+        cam3.py = ch / 2 + 20;
+        cam3.pz = 0;
+        cam3.yaw = -0.30;
+        cam3.pitch = 0.34;
+        const idealDist = Math.max(cw / Math.max(viewW, 400), ch / Math.max(viewH, 400)) * cam3.fov * 0.98;
+        cam3.dist = Math.max(1350, Math.min(3600, idealDist));
+        flyTarget = null;
+        requestDraw();
+      }
+
+      function assign3DDepths() {
+        if (!DATA) return;
+        const hash01 = (str) => {
+          let h = 2166136261;
+          for (let i = 0; i < str.length; i++) {
+            h ^= str.charCodeAt(i);
+            h = Math.imul(h, 16777619) >>> 0;
+          }
+          return (h & 0xFFFF) / 65535;
+        };
+
+        // Assign gentle Z-depth to each galaxy for parallax separation
+        DATA.galaxies.forEach((g, idx) => {
+          const wave = ((idx % 3) - 1) * 135;
+          const regionOffset = g.region === "japan" ? -95 : (g.region === "korea" ? 0 : 85);
+          g.cz = wave + regionOffset + (hash01(g.id) - 0.5) * 90;
+        });
+
+        // Assign spiral-disk / core-bulge 3D Z coordinate to every star
+        for (const n of DATA.nodes) {
+          const g = galaxyMap[n.c];
+          const distNorm = Math.min(1, Math.hypot(n.x - g.cx, n.py - g.cy) / Math.max(g.r, 1));
+          const thickness = (1 - distNorm * 0.65) * Math.min(115, g.r * 0.85 + 22);
+          const h1 = hash01(n.id) - 0.5;
+          const h2 = hash01(n.v + ":" + n.id) - 0.5;
+          n.pz = g.cz + (h1 * 1.4 + h2 * 0.6) * thickness;
         }
+      }
 
-        const total = list.length;
-        const maxR = g.r;
-        const sortedKeys = Array.from(buckets.keys()).sort((a, b) => a - b);
-        let angleCursor = -Math.PI / 2;
+      function project3D(wx, wy, wz) {
+        const m = morph;
+        const x = wx - cam3.px;
+        const y = wy - cam3.py;
+        const z = wz * m - cam3.pz;
 
-        for (const ci of sortedKeys) {
-          const group = buckets.get(ci);
-          // Longer-lived / cross-textbook classics sit slightly closer to outer-mid ring for readability
-          group.sort((a, b) => (b.cnt || 1) - (a.cnt || 1) || (b.span || 0) - (a.span || 0) || a.i - b.i);
-          const m = group.length;
-          const sweep = (m / total) * Math.PI * 2;
-          const pad = sortedKeys.length > 1 ? Math.min(0.06, sweep * 0.12) : 0;
-          const aStart = angleCursor + pad * 0.5;
-          const aSpan = Math.max(0.02, sweep - pad);
+        const yaw = cam3.yaw * m;
+        const pitch = cam3.pitch * m;
+        const cosY = Math.cos(yaw), sinY = Math.sin(yaw);
+        const cosP = Math.cos(pitch), sinP = Math.sin(pitch);
 
-          for (let j = 0; j < m; j++) {
-            const n = group[j];
-            // Area-uniform radial distribution within the wedge
-            const fracR = (j + 0.55) / m;
-            const r = maxR * (0.18 + 0.82 * Math.sqrt(fracR));
-            // Quasi-random golden ratio fill across the wedge's angular span
-            const u = ((j * 0.61803398875) % 1);
-            const theta = aStart + (m === 1 ? aSpan * 0.5 : u * aSpan);
-            const jx = Math.cos(j * golden) * 2.5;
-            const jy = Math.sin(j * golden) * 2.5;
-            n.tx = g.cx + r * Math.cos(theta) * 1.12 + jx;
-            n.tpy = g.cy + r * Math.sin(theta) * 0.88 + jy;
-            if (!animate) {
-              n.x = n.tx;
-              n.py = n.tpy;
+        const x1 = x * cosY - z * sinY;
+        const z1 = x * sinY + z * cosY;
+        const y2 = y * cosP - z1 * sinP;
+        const z2 = y * sinP + z1 * cosP;
+
+        const depth = cam3.dist + z2;
+        if (depth < 70) return null;
+        const p = cam3.fov / depth;
+        return {
+          sx: viewW / 2 + x1 * p,
+          sy: viewH / 2 + y2 * p,
+          depth,
+          p,
+        };
+      }
+
+      function worldToScreen(wx, wy) {
+        return [wx * cam.scale + cam.tx, wy * cam.scale + cam.ty];
+      }
+      function screenToWorld(sx, sy) {
+        return [(sx - cam.tx) / cam.scale, (sy - cam.ty) / cam.scale];
+      }
+
+      function initBgStars() {
+        bgStars = [];
+        let seed = 421922;
+        const rand = () => {
+          seed = (seed * 1664525 + 1013904223) >>> 0;
+          return seed / 4294967296;
+        };
+        for (let i = 0; i < 480; i++) {
+          bgStars.push({
+            x: (rand() - 0.1) * 4080,
+            y: (rand() - 0.1) * 2160,
+            z: (rand() - 0.5) * 2400,
+            r: 0.4 + rand() * 1.15,
+            a: 0.08 + rand() * 0.28,
+          });
+        }
+      }
+
+      function galaxySongCount(g) {
+        if (!state.showCer && g.cerCount) {
+          return `顯示 ${g.count - g.cerCount}/${g.count} 首`;
+        }
+        return `${g.count} 首`;
+      }
+
+      function nodeVisible(n) {
+        if (!state.showCer && n.cer) return false;
+        return true;
+      }
+
+      function nodeMatchesFilter(n) {
+        if (!nodeVisible(n)) return false;
+        if (state.originFilter && getNodeSpecVal(n) !== state.originFilter) return false;
+        if (state.searchQuery && !state.searchMatches.has(n.i)) return false;
+        if (state.filter === "shichigo") return n.shichigo === 1;
+        if (state.filter === "shichigoVariant") return n.shichigoVariant === 1;
+        if (state.filter === "shichigoOther") return n.shichigo === 1 && n.shichigoVariant !== 1;
+        if (state.filter === "cross") return (n.cnt || 1) >= 2;
+        if (state.filter === "span15") return (n.span || 0) >= 15 && (n.cnt || 1) >= 2;
+        if (state.filter === "span25") return (n.span || 0) >= 25 && (n.cnt || 1) >= 2;
+        return true;
+      }
+
+      function linkVisible(lk) {
+        const a = DATA.nodes[lk.s];
+        const b = DATA.nodes[lk.t];
+        if (!nodeVisible(a) || !nodeVisible(b)) return false;
+        if (lk.k === "mel" && !state.showMel) return false;
+        if (lk.k === "lyr" && !state.showLyr) return false;
+        return true;
+      }
+
+      function getFocusSets() {
+        const focusNodes = new Set();
+        const focusLinks = new Set();
+
+        const activeNode = state.selectedNode !== null ? state.selectedNode : state.hoverNode;
+        if (activeNode !== null) {
+          const n = DATA.nodes[activeNode];
+          focusNodes.add(n.i);
+          if (n.dg && DATA.groups[n.dg]) {
+            for (const m of DATA.groups[n.dg].m) {
+              if (nodeVisible(DATA.nodes[m])) focusNodes.add(m);
             }
           }
-          angleCursor += sweep;
+          DATA.links.forEach((lk, idx) => {
+            if (!linkVisible(lk)) return;
+            if (
+              (n.dg && lk.g === n.dg) ||
+              lk.s === n.i ||
+              lk.t === n.i
+            ) {
+              focusLinks.add(idx);
+              focusNodes.add(lk.s);
+              focusNodes.add(lk.t);
+            }
+          });
+          return { hasFocus: true, focusNodes, focusLinks };
         }
+
+        const activeGal = state.selectedGalaxy || state.hoverGalaxy;
+        if (activeGal) {
+          const hasFilter =
+            state.filter !== "all" || !!state.originFilter || !!state.searchQuery;
+          const galNodePasses = (n) =>
+            hasFilter ? nodeMatchesFilter(n) : nodeVisible(n);
+          for (const n of DATA.nodes) {
+            if (n.c === activeGal && galNodePasses(n)) focusNodes.add(n.i);
+          }
+          DATA.links.forEach((lk, idx) => {
+            if (!linkVisible(lk)) return;
+            const a = DATA.nodes[lk.s];
+            const b = DATA.nodes[lk.t];
+            const aInGal = a.c === activeGal && galNodePasses(a);
+            const bInGal = b.c === activeGal && galNodePasses(b);
+            if (aInGal || bInGal) {
+              focusLinks.add(idx);
+              focusNodes.add(a.i);
+              focusNodes.add(b.i);
+            }
+          });
+          return { hasFocus: true, focusNodes, focusLinks };
+        }
+
+        const activeGhost = state.selectedGhost || state.hoverGhost;
+        if (activeGhost && state.showGhost && ghostMap[activeGhost]) {
+          const gh = ghostMap[activeGhost];
+          const hasFilter =
+            state.filter !== "all" || !!state.originFilter || !!state.searchQuery;
+          for (const tidx of gh.targets) {
+            const tn = DATA.nodes[tidx];
+            if (tn && (hasFilter ? nodeMatchesFilter(tn) : nodeVisible(tn))) {
+              focusNodes.add(tidx);
+            }
+          }
+          return { hasFocus: true, focusNodes, focusLinks };
+        }
+
+        return { hasFocus: false, focusNodes, focusLinks };
       }
 
-      layoutAnimating = animate;
-      if (animate) ensureAnimLoop();
-      else requestDraw();
-    }
-
-    // Interaction & filter state
-    const state = {
-      filter: "all",        // all | cross | span15 | span25 | shichigo | shichigoVariant | shichigoOther
-      spectralMode: "origin", // origin | theme | scale | meter | range | life | lyricist | composer
-      showCer: document.getElementById("toggle-cer").checked,
-      showMel: false,
-      showLyr: false,
-      showGhost: false,     // un-scanned source publications (暗星)
-      sortBySpectrum: true, // group stars by active spectral class inside each galaxy
-      originFilter: null,   // null or active spectral class id
-      searchQuery: "",
-      searchMatches: new Set(),
-      hoverNode: null,
-      hoverGalaxy: null,
-      hoverGhost: null,
-      selectedNode: null,
-      selectedGalaxy: null,
-      selectedGhost: null,
-    };
-
-    let dpr = Math.min(window.devicePixelRatio || 1, 2);
-    let viewW = window.innerWidth;
-    let viewH = window.innerHeight;
-
-    function resize() {
-      dpr = Math.min(window.devicePixelRatio || 1, 2);
-      viewW = window.innerWidth;
-      viewH = window.innerHeight;
-      canvas.width = Math.floor(viewW * dpr);
-      canvas.height = Math.floor(viewH * dpr);
-      canvas.style.width = viewW + "px";
-      canvas.style.height = viewH + "px";
-      cam3.fov = Math.max(760, Math.min(1350, Math.min(viewW, viewH) * 1.15));
-      requestDraw();
-    }
-
-    function fitCamera() {
-      if (!DATA) return;
-      const cw = DATA.canvas.width;
-      const ch = DATA.canvas.height;
-      const padX = 40;
-      const padTop = 86;
-      const padBot = 36;
-      const sx = (viewW - padX * 2) / cw;
-      const sy = (viewH - padTop - padBot) / ch;
-      cam.scale = Math.max(cam.minScale, Math.min(sx, sy));
-      cam.tx = (viewW - cw * cam.scale) / 2;
-      cam.ty = padTop + (viewH - padTop - padBot - ch * cam.scale) / 2;
-
-      cam3.px = cw / 2;
-      cam3.py = ch / 2 + 20;
-      cam3.pz = 0;
-      cam3.yaw = -0.30;
-      cam3.pitch = 0.34;
-      const idealDist = Math.max(cw / Math.max(viewW, 400), ch / Math.max(viewH, 400)) * cam3.fov * 0.98;
-      cam3.dist = Math.max(1350, Math.min(3600, idealDist));
-      flyTarget = null;
-      requestDraw();
-    }
-
-    function assign3DDepths() {
-      if (!DATA) return;
-      const hash01 = (str) => {
-        let h = 2166136261;
-        for (let i = 0; i < str.length; i++) {
-          h ^= str.charCodeAt(i);
-          h = Math.imul(h, 16777619) >>> 0;
-        }
-        return (h & 0xFFFF) / 65535;
-      };
-
-      // Assign gentle Z-depth to each galaxy for parallax separation
-      DATA.galaxies.forEach((g, idx) => {
-        const wave = ((idx % 3) - 1) * 135;
-        const regionOffset = g.region === "japan" ? -95 : (g.region === "korea" ? 0 : 85);
-        g.cz = wave + regionOffset + (hash01(g.id) - 0.5) * 90;
-      });
-
-      // Assign spiral-disk / core-bulge 3D Z coordinate to every star
-      for (const n of DATA.nodes) {
-        const g = galaxyMap[n.c];
-        const distNorm = Math.min(1, Math.hypot(n.x - g.cx, n.py - g.cy) / Math.max(g.r, 1));
-        const thickness = (1 - distNorm * 0.65) * Math.min(115, g.r * 0.85 + 22);
-        const h1 = hash01(n.id) - 0.5;
-        const h2 = hash01(n.v + ":" + n.id) - 0.5;
-        n.pz = g.cz + (h1 * 1.4 + h2 * 0.6) * thickness;
+      function drawCurve(a, b, liftSign = 1) {
+        const mx = (a.x + b.x) / 2;
+        const my = (a.py + b.py) / 2;
+        const dx = b.x - a.x;
+        const dy = b.py - a.py;
+        const dist = Math.hypot(dx, dy) || 1;
+        const bend = Math.min(130, dist * 0.16) * liftSign;
+        const nx = -dy / dist;
+        const ny = dx / dist;
+        const cpx = mx + nx * bend;
+        const cpy = my + ny * bend;
+        ctx.beginPath();
+        ctx.moveTo(a.x, a.py);
+        ctx.quadraticCurveTo(cpx, cpy, b.x, b.py);
+        ctx.stroke();
+        return { cpx, cpy };
       }
-    }
 
-    function project3D(wx, wy, wz) {
-      const m = morph;
-      const x = wx - cam3.px;
-      const y = wy - cam3.py;
-      const z = wz * m - cam3.pz;
-
-      const yaw = cam3.yaw * m;
-      const pitch = cam3.pitch * m;
-      const cosY = Math.cos(yaw), sinY = Math.sin(yaw);
-      const cosP = Math.cos(pitch), sinP = Math.sin(pitch);
-
-      const x1 = x * cosY - z * sinY;
-      const z1 = x * sinY + z * cosY;
-      const y2 = y * cosP - z1 * sinP;
-      const z2 = y * sinP + z1 * cosP;
-
-      const depth = cam3.dist + z2;
-      if (depth < 70) return null;
-      const p = cam3.fov / depth;
-      return {
-        sx: viewW / 2 + x1 * p,
-        sy: viewH / 2 + y2 * p,
-        depth,
-        p,
-      };
-    }
-
-    function worldToScreen(wx, wy) {
-      return [wx * cam.scale + cam.tx, wy * cam.scale + cam.ty];
-    }
-    function screenToWorld(sx, sy) {
-      return [(sx - cam.tx) / cam.scale, (sy - cam.ty) / cam.scale];
-    }
-
-    function initBgStars() {
-      bgStars = [];
-      let seed = 421922;
-      const rand = () => {
-        seed = (seed * 1664525 + 1013904223) >>> 0;
-        return seed / 4294967296;
-      };
-      for (let i = 0; i < 480; i++) {
-        bgStars.push({
-          x: (rand() - 0.1) * 4080,
-          y: (rand() - 0.1) * 2160,
-          z: (rand() - 0.5) * 2400,
-          r: 0.4 + rand() * 1.15,
-          a: 0.08 + rand() * 0.28,
+      let rafPending = false;
+      function requestDraw() {
+        if (rafPending || animRunning) return;
+        rafPending = true;
+        requestAnimationFrame(() => {
+          rafPending = false;
+          draw();
         });
       }
-    }
 
-    function galaxySongCount(g) {
-      if (!state.showCer && g.cerCount) {
-        return `顯示 ${g.count - g.cerCount}/${g.count} 首`;
+      function ensureAnimLoop() {
+        if (animRunning) return;
+        animRunning = true;
+        const tick = () => {
+          let needMore = false;
+          const dm = morphTarget - morph;
+          if (Math.abs(dm) > 0.002) {
+            morph += dm * 0.14;
+            needMore = true;
+          } else {
+            morph = morphTarget;
+          }
+
+          if (flyTarget) {
+            cam3.px += (flyTarget.px - cam3.px) * 0.14;
+            cam3.py += (flyTarget.py - cam3.py) * 0.14;
+            cam3.pz += (flyTarget.pz - cam3.pz) * 0.14;
+            cam3.dist += (flyTarget.dist - cam3.dist) * 0.14;
+            if (
+              Math.hypot(flyTarget.px - cam3.px, flyTarget.py - cam3.py, flyTarget.pz - cam3.pz) < 1.5 &&
+              Math.abs(flyTarget.dist - cam3.dist) < 2
+            ) {
+              flyTarget = null;
+            } else {
+              needMore = true;
+            }
+          }
+
+          if (layoutAnimating && DATA) {
+            let maxDelta = 0;
+            for (const n of DATA.nodes) {
+              if (n.tx === undefined) continue;
+              const dx = n.tx - n.x;
+              const dy = n.tpy - n.py;
+              const d = Math.abs(dx) + Math.abs(dy);
+              if (d > maxDelta) maxDelta = d;
+              if (d > 0.3) {
+                n.x += dx * 0.16;
+                n.py += dy * 0.16;
+              } else {
+                n.x = n.tx;
+                n.py = n.tpy;
+              }
+            }
+            if (maxDelta > 0.3) needMore = true;
+            else layoutAnimating = false;
+          }
+
+          if (cam3.autoOrbit && mode === "3d") {
+            cam3.yaw += 0.0022;
+            needMore = true;
+          }
+
+          draw();
+          if (needMore) {
+            requestAnimationFrame(tick);
+          } else {
+            animRunning = false;
+          }
+        };
+        requestAnimationFrame(tick);
       }
-      return `${g.count} 首`;
-    }
 
-    function nodeVisible(n) {
-      if (!state.showCer && n.cer) return false;
-      return true;
-    }
+      function setMode(nextMode) {
+        if (mode === nextMode) return;
+        mode = nextMode;
+        if (typeof window.reshokaTrackEvent === "function") {
+          window.reshokaTrackEvent("starmap_mode", { view_mode: nextMode });
+        }
+        morphTarget = mode === "3d" ? 1 : 0;
+        document.getElementById("btn-mode-2d").classList.toggle("active", mode === "2d");
+        document.getElementById("btn-mode-3d").classList.toggle("active", mode === "3d");
+        const orbitBtn = document.getElementById("btn-auto-orbit");
+        const panBtn = document.getElementById("btn-pan-3d");
+        const reset3dBtn = document.getElementById("btn-reset-3d");
+        orbitBtn.classList.toggle("visible", mode === "3d");
+        panBtn.classList.toggle("visible", mode === "3d");
+        reset3dBtn.classList.toggle("visible", mode === "3d");
+        if (mode === "2d") {
+          cam3.autoOrbit = false;
+          cam3.panMode = false;
+          orbitBtn.classList.remove("active");
+          panBtn.classList.remove("active");
+        }
+        const hint = document.getElementById("legend-hint");
+        if (hint) {
+          hint.innerHTML = mode === "3d"
+            ? `<span>左鍵旋轉 · ✥平移/空白鍵拖曳/WASD移動</span><span>滾輪飛入星系</span>`
+            : `<span>北天：日本內地 ／ 中天：朝鮮半島 ／ 南天：臺灣在地</span><span>點選星體或書目看詳情</span>`;
+        }
+        ensureAnimLoop();
+      }
 
-    function nodeMatchesFilter(n) {
-      if (!nodeVisible(n)) return false;
-      if (state.originFilter && getNodeSpecVal(n) !== state.originFilter) return false;
-      if (state.searchQuery && !state.searchMatches.has(n.i)) return false;
-      if (state.filter === "shichigo") return n.shichigo === 1;
-      if (state.filter === "shichigoVariant") return n.shichigoVariant === 1;
-      if (state.filter === "shichigoOther") return n.shichigo === 1 && n.shichigoVariant !== 1;
-      if (state.filter === "cross") return (n.cnt || 1) >= 2;
-      if (state.filter === "span15") return (n.span || 0) >= 15 && (n.cnt || 1) >= 2;
-      if (state.filter === "span25") return (n.span || 0) >= 25 && (n.cnt || 1) >= 2;
-      return true;
-    }
+      function draw3D() {
+        ctx.save();
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        ctx.clearRect(0, 0, viewW, viewH);
 
-    function linkVisible(lk) {
-      const a = DATA.nodes[lk.s];
-      const b = DATA.nodes[lk.t];
-      if (!nodeVisible(a) || !nodeVisible(b)) return false;
-      if (lk.k === "mel" && !state.showMel) return false;
-      if (lk.k === "lyr" && !state.showLyr) return false;
-      return true;
-    }
+        // 1. 3D ambient starfield
+        for (const s of bgStars) {
+          const pr = project3D(s.x, s.y, s.z);
+          if (!pr) continue;
+          if (pr.sx < -10 || pr.sx > viewW + 10 || pr.sy < -10 || pr.sy > viewH + 10) continue;
+          const depthFade = Math.max(0.15, Math.min(1, 2800 / pr.depth));
+          ctx.fillStyle = `rgba(218, 228, 250, ${(s.a * depthFade).toFixed(3)})`;
+          ctx.beginPath();
+          ctx.arc(pr.sx, pr.sy, Math.max(0.5, s.r * pr.p * 1.4), 0, Math.PI * 2);
+          ctx.fill();
+        }
 
-    function getFocusSets() {
-      const focusNodes = new Set();
-      const focusLinks = new Set();
+        const cw = DATA.canvas.width;
+        const ch = DATA.canvas.height;
 
-      const activeNode = state.selectedNode !== null ? state.selectedNode : state.hoverNode;
-      if (activeNode !== null) {
-        const n = DATA.nodes[activeNode];
-        focusNodes.add(n.i);
-        if (n.dg && DATA.groups[n.dg]) {
-          for (const m of DATA.groups[n.dg].m) {
-            if (nodeVisible(DATA.nodes[m])) focusNodes.add(m);
+        // 2. 3D Era meridian lines & North/South celestial equator
+        ctx.save();
+        ctx.strokeStyle = "rgba(235, 214, 167, 0.10)";
+        ctx.lineWidth = 1;
+        ctx.setLineDash([6, 8]);
+        for (const era of DATA.eras) {
+          const p1 = project3D(era.x1, 70, 0);
+          const p2 = project3D(era.x1, ch - 40, 0);
+          if (p1 && p2) {
+            ctx.beginPath();
+            ctx.moveTo(p1.sx, p1.sy);
+            ctx.lineTo(p2.sx, p2.sy);
+            ctx.stroke();
           }
         }
-        DATA.links.forEach((lk, idx) => {
-          if (!linkVisible(lk)) return;
-          if (
-            (n.dg && lk.g === n.dg) ||
-            lk.s === n.i ||
-            lk.t === n.i
-          ) {
-            focusLinks.add(idx);
-            focusNodes.add(lk.s);
-            focusNodes.add(lk.t);
-          }
-        });
-        return { hasFocus: true, focusNodes, focusLinks };
-      }
+        const eq1 = project3D(60, 655, 0);
+        const eq2 = project3D(cw - 40, 655, 0);
+        if (eq1 && eq2) {
+          ctx.strokeStyle = "rgba(124, 196, 255, 0.18)";
+          ctx.beginPath();
+          ctx.moveTo(eq1.sx, eq1.sy);
+          ctx.lineTo(eq2.sx, eq2.sy);
+          ctx.stroke();
+        }
+        const eq3 = project3D(60, 985, 0);
+        const eq4 = project3D(cw - 40, 985, 0);
+        if (eq3 && eq4) {
+          ctx.strokeStyle = "rgba(110, 231, 183, 0.20)";
+          ctx.beginPath();
+          ctx.moveTo(eq3.sx, eq3.sy);
+          ctx.lineTo(eq4.sx, eq4.sy);
+          ctx.stroke();
+        }
+        ctx.setLineDash([]);
 
-      const activeGal = state.selectedGalaxy || state.hoverGalaxy;
-      if (activeGal) {
-        const hasFilter =
-          state.filter !== "all" || !!state.originFilter || !!state.searchQuery;
-        const galNodePasses = (n) =>
-          hasFilter ? nodeMatchesFilter(n) : nodeVisible(n);
+        // Era titles in 3D space
+        ctx.textAlign = "center";
+        for (const era of DATA.eras) {
+          const ex = (era.x1 + era.x2) / 2;
+          const pe = project3D(ex, 108, 0);
+          if (!pe) continue;
+          const fz = Math.max(11, Math.min(22, 22 * pe.p * 1.6));
+          ctx.fillStyle = "rgba(235, 194, 107, 0.72)";
+          ctx.font = `600 ${fz}px "Hiragino Mincho ProN", serif`;
+          ctx.fillText(era.label, pe.sx, pe.sy);
+          ctx.fillStyle = "rgba(180, 192, 218, 0.55)";
+          ctx.font = `400 ${fz * 0.65}px -apple-system, sans-serif`;
+          ctx.fillText(era.years, pe.sx, pe.sy + fz * 0.95);
+        }
+
+        // Hemisphere labels
+        const pN = project3D(110, 634, -75);
+        const pK = project3D(110, 686, 0);
+        const pS = project3D(110, 1018, 65);
+        ctx.textAlign = "left";
+        if (pN) {
+          ctx.fillStyle = "rgba(124, 196, 255, 0.48)";
+          ctx.font = `600 ${Math.max(10, Math.min(16, 17 * pN.p * 1.5))}px "Hiragino Mincho ProN", serif`;
+          ctx.fillText("▲ 北天 · 日本內地書目與童謠集", pN.sx, pN.sy);
+        }
+        if (pK) {
+          ctx.fillStyle = "rgba(110, 231, 183, 0.56)";
+          ctx.font = `600 ${Math.max(10, Math.min(16, 17 * pK.p * 1.5))}px "Hiragino Mincho ProN", serif`;
+          ctx.fillText("◆ 中天 · 朝鮮半島書目", pK.sx, pK.sy);
+        }
+        if (pS) {
+          ctx.fillStyle = "rgba(235, 194, 107, 0.54)";
+          ctx.font = `600 ${Math.max(10, Math.min(16, 17 * pS.p * 1.5))}px "Hiragino Mincho ProN", serif`;
+          ctx.fillText("▼ 南天 · 臺灣在地書目與手抄本", pS.sx, pS.sy);
+        }
+        ctx.restore();
+
+        const { hasFocus, focusNodes, focusLinks } = getFocusSets();
+        const filterActive = state.filter !== "all" || !!state.originFilter || !!state.searchQuery;
+
+        // 3. Project galaxies & draw far-to-near nebulae + 3D orbital rings
+        const galEntries = [];
+        projGalLabels = [];
+        for (const g of DATA.galaxies) {
+          const pc = project3D(g.cx, g.cy, g.cz || 0);
+          if (!pc) continue;
+          galEntries.push({ g, pc });
+        }
+        galEntries.sort((a, b) => b.pc.depth - a.pc.depth);
+
+        for (const { g, pc } of galEntries) {
+          const isSelGal = state.selectedGalaxy === g.id || state.hoverGalaxy === g.id;
+          const rx = (g.r * 1.18 + 18) * pc.p;
+          const ry = (g.r * 0.94 + 18) * pc.p;
+
+          if (rx > 4) {
+            const haloR = Math.max(rx, ry) * 1.25;
+            const grad = ctx.createRadialGradient(pc.sx, pc.sy, 2, pc.sx, pc.sy, haloR);
+            const haloAlpha = isSelGal ? 0.18 : 0.08;
+            if (g.region === "japan") {
+              grad.addColorStop(0, `rgba(96, 165, 250, ${haloAlpha})`);
+              grad.addColorStop(1, "rgba(96, 165, 250, 0)");
+            } else if (g.region === "korea") {
+              grad.addColorStop(0, `rgba(52, 211, 153, ${haloAlpha * 1.15})`);
+              grad.addColorStop(1, "rgba(52, 211, 153, 0)");
+            } else {
+              grad.addColorStop(0, `rgba(235, 194, 107, ${haloAlpha})`);
+              grad.addColorStop(1, "rgba(235, 194, 107, 0)");
+            }
+            ctx.fillStyle = grad;
+            ctx.beginPath();
+            ctx.arc(pc.sx, pc.sy, haloR, 0, Math.PI * 2);
+            ctx.fill();
+
+            // True 3D projected elliptical ring around the galaxy plane
+            ctx.strokeStyle = isSelGal
+              ? "rgba(235, 194, 107, 0.62)"
+              : "rgba(235, 214, 167, 0.13)";
+            ctx.lineWidth = isSelGal ? 1.6 : 0.9;
+            ctx.beginPath();
+            const steps = 32;
+            const wrx = g.r * 1.18 + 18;
+            const wry = g.r * 0.94 + 18;
+            let started = false;
+            for (let s = 0; s <= steps; s++) {
+              const ang = (s / steps) * Math.PI * 2;
+              const rp = project3D(g.cx + Math.cos(ang) * wrx, g.cy + Math.sin(ang) * wry, g.cz || 0);
+              if (!rp) continue;
+              if (!started) { ctx.moveTo(rp.sx, rp.sy); started = true; }
+              else ctx.lineTo(rp.sx, rp.sy);
+            }
+            ctx.stroke();
+          }
+
+          // Galaxy label projected slightly below the galaxy rim
+          const pl = project3D(g.cx, g.cy + g.r * 0.94 + 34, g.cz || 0);
+          if (pl) {
+            const depthAlpha = Math.max(0.28, Math.min(1, 2900 / pl.depth));
+            const labelAlpha = (hasFocus && !isSelGal ? 0.36 : 0.92) * depthAlpha;
+            const titlePx = Math.max(9.5, Math.min(18, 16 * pl.p * 1.55));
+            ctx.textAlign = "center";
+            ctx.fillStyle = isSelGal ? "#f5d487" : `rgba(244, 238, 224, ${labelAlpha.toFixed(3)})`;
+            ctx.font = `600 ${titlePx}px "Hiragino Mincho ProN", serif`;
+            ctx.fillText(g.title, pl.sx, pl.sy);
+            ctx.fillStyle = `rgba(176, 188, 212, ${(labelAlpha * 0.78).toFixed(3)})`;
+            ctx.font = `400 ${titlePx * 0.76}px -apple-system, sans-serif`;
+            ctx.fillText(`${g.yearLabel} · ${galaxySongCount(g)}`, pl.sx, pl.sy + titlePx * 1.15);
+
+            projGalLabels.push({
+              id: g.id,
+              sx: pl.sx,
+              sy: pl.sy + titlePx * 0.35,
+              hw: Math.max(48, titlePx * g.title.length * 0.55),
+              hh: titlePx * 1.5,
+              depth: pl.depth,
+            });
+          }
+        }
+
+        // 3b. Ghost source galaxies (未收錄源頭 / 暗星) in 3D
+        projGhostLabels = [];
+        if (state.showGhost && DATA.ghosts) {
+          const activeGhost = state.selectedGhost || state.hoverGhost;
+          for (const gh of DATA.ghosts) {
+            const isSel = activeGhost === gh.id;
+            const pc = project3D(gh.cx, gh.cy, 0);
+            if (pc) {
+              const haloR = Math.max(14, (gh.r * 1.45) * pc.p);
+              const grad = ctx.createRadialGradient(pc.sx, pc.sy, 2, pc.sx, pc.sy, haloR);
+              grad.addColorStop(0, isSel ? "rgba(196, 181, 253, 0.24)" : "rgba(196, 181, 253, 0.10)");
+              grad.addColorStop(1, "rgba(196, 181, 253, 0)");
+              ctx.fillStyle = grad;
+              ctx.beginPath();
+              ctx.arc(pc.sx, pc.sy, haloR, 0, Math.PI * 2);
+              ctx.fill();
+
+              ctx.save();
+              ctx.setLineDash([5, 5]);
+              ctx.strokeStyle = isSel ? "rgba(221, 214, 254, 0.92)" : "rgba(196, 181, 253, 0.45)";
+              ctx.lineWidth = isSel ? 1.8 : 1.1;
+              ctx.beginPath();
+              const steps = 28;
+              const wrx = gh.r * 1.12;
+              const wry = gh.r * 0.92;
+              let started = false;
+              for (let s = 0; s <= steps; s++) {
+                const ang = (s / steps) * Math.PI * 2;
+                const rp = project3D(gh.cx + Math.cos(ang) * wrx, gh.cy + Math.sin(ang) * wry, 0);
+                if (!rp) continue;
+                if (!started) { ctx.moveTo(rp.sx, rp.sy); started = true; }
+                else ctx.lineTo(rp.sx, rp.sy);
+              }
+              ctx.stroke();
+              ctx.restore();
+            }
+            const pl = project3D(gh.cx, gh.cy + gh.r * 0.92 + 24, 0);
+            if (pl) {
+              const depthAlpha = Math.max(0.32, Math.min(1, 2900 / pl.depth));
+              const labelAlpha = (hasFocus && !isSel ? 0.35 : 0.90) * depthAlpha;
+              const titlePx = Math.max(9.5, Math.min(16, 14 * pl.p * 1.5));
+              ctx.textAlign = "center";
+              ctx.fillStyle = isSel ? "#e9d5ff" : `rgba(216, 206, 245, ${labelAlpha.toFixed(3)})`;
+              ctx.font = `600 ${titlePx}px "Hiragino Mincho ProN", serif`;
+              ctx.fillText(`◌ ${gh.title}`, pl.sx, pl.sy);
+              ctx.fillStyle = `rgba(176, 168, 208, ${(labelAlpha * 0.78).toFixed(3)})`;
+              ctx.font = `400 ${titlePx * 0.76}px -apple-system, sans-serif`;
+              ctx.fillText(`${gh.yearLabel} · 考證 ${gh.targets.length}首`, pl.sx, pl.sy + titlePx * 1.15);
+              projGhostLabels.push({
+                id: gh.id,
+                sx: pl.sx,
+                sy: pl.sy + titlePx * 0.3,
+                hw: Math.max(46, titlePx * (gh.title.length + 2) * 0.55),
+                hh: titlePx * 1.5,
+                depth: pl.depth,
+              });
+            }
+          }
+        }
+
+        // 4. Pre-project all visible nodes once (used by links, stars, and hit-testing)
+        const nodeProjById = new Array(DATA.nodes.length);
+        projNodes = [];
         for (const n of DATA.nodes) {
-          if (n.c === activeGal && galNodePasses(n)) focusNodes.add(n.i);
+          if (!nodeVisible(n)) continue;
+          const pr = project3D(n.x, n.py, n.pz || 0);
+          if (!pr) continue;
+          nodeProjById[n.i] = pr;
+          projNodes.push({ n, pr });
         }
+
+        // 4b. 3D Dashed links for ghost source galaxies (未收錄源頭)
+        if (state.showGhost && DATA.ghosts) {
+          const activeGhost = state.selectedGhost || state.hoverGhost;
+          for (const gh of DATA.ghosts) {
+            const isSel = activeGhost === gh.id;
+            if (hasFocus && !isSel) continue;
+            const pg = project3D(gh.cx, gh.cy, 0);
+            if (!pg) continue;
+            ctx.save();
+            ctx.setLineDash([5, 5]);
+            ctx.strokeStyle = isSel ? "rgba(216, 180, 254, 0.72)" : "rgba(196, 181, 253, 0.16)";
+            ctx.lineWidth = isSel ? 1.5 : 0.85;
+            for (const tidx of gh.targets) {
+              const pb = nodeProjById[tidx];
+              if (!pb) continue;
+              const tn = DATA.nodes[tidx];
+              if (filterActive && !nodeMatchesFilter(tn)) continue;
+              const mx = (gh.cx + tn.x) / 2;
+              const my = (gh.cy + tn.py) / 2 - 42;
+              const mz = ((tn.pz || 0) / 2) + 55;
+              const pm = project3D(mx, my, mz);
+              ctx.beginPath();
+              ctx.moveTo(pg.sx, pg.sy);
+              if (pm) ctx.quadraticCurveTo(pm.sx, pm.sy, pb.sx, pb.sy);
+              else ctx.lineTo(pb.sx, pb.sy);
+              ctx.stroke();
+            }
+            ctx.restore();
+          }
+        }
+
+        // 5. 3D Curved trajectory arcs
         DATA.links.forEach((lk, idx) => {
           if (!linkVisible(lk)) return;
           const a = DATA.nodes[lk.s];
           const b = DATA.nodes[lk.t];
-          const aInGal = a.c === activeGal && galNodePasses(a);
-          const bInGal = b.c === activeGal && galNodePasses(b);
-          if (aInGal || bInGal) {
-            focusLinks.add(idx);
-            focusNodes.add(a.i);
-            focusNodes.add(b.i);
+          const pa = nodeProjById[a.i];
+          const pb = nodeProjById[b.i];
+          if (!pa || !pb) return;
+
+          const isFocus = focusLinks.has(idx);
+          const aMatch = nodeMatchesFilter(a);
+          const bMatch = nodeMatchesFilter(b);
+
+          if (hasFocus && !isFocus) return;
+          if (!hasFocus && filterActive && !(aMatch && bMatch)) {
+            if (state.filter !== "all") return;
+            if (state.originFilter && !(aMatch || bMatch)) return;
           }
-        });
-        return { hasFocus: true, focusNodes, focusLinks };
-      }
 
-      const activeGhost = state.selectedGhost || state.hoverGhost;
-      if (activeGhost && state.showGhost && ghostMap[activeGhost]) {
-        const gh = ghostMap[activeGhost];
-        const hasFilter =
-          state.filter !== "all" || !!state.originFilter || !!state.searchQuery;
-        for (const tidx of gh.targets) {
-          const tn = DATA.nodes[tidx];
-          if (tn && (hasFilter ? nodeMatchesFilter(tn) : nodeVisible(tn))) {
-            focusNodes.add(tidx);
-          }
-        }
-        return { hasFocus: true, focusNodes, focusLinks };
-      }
+          // 3D parabolic control point arching gracefully in Y and Z
+          const mx = (a.x + b.x) / 2;
+          const my = (a.py + b.py) / 2;
+          const mz = ((a.pz || 0) + (b.pz || 0)) / 2;
+          const dist3 = Math.hypot(b.x - a.x, b.py - a.py, (b.pz || 0) - (a.pz || 0)) || 1;
+          const arcLift = Math.min(180, dist3 * 0.18);
+          const liftSign = (a.py < 665 && b.py < 665) ? -1 : 1;
+          const pMid = project3D(mx, my + liftSign * arcLift * 0.55, mz - arcLift * 0.9);
+          if (!pMid) return;
 
-      return { hasFocus: false, focusNodes, focusLinks };
-    }
+          ctx.save();
+          if (lk.k === "mel") ctx.setLineDash([6, 5]);
+          else if (lk.k === "lyr") ctx.setLineDash([2.5, 4.5]);
 
-    function drawCurve(a, b, liftSign = 1) {
-      const mx = (a.x + b.x) / 2;
-      const my = (a.py + b.py) / 2;
-      const dx = b.x - a.x;
-      const dy = b.py - a.py;
-      const dist = Math.hypot(dx, dy) || 1;
-      const bend = Math.min(130, dist * 0.16) * liftSign;
-      const nx = -dy / dist;
-      const ny = dx / dist;
-      const cpx = mx + nx * bend;
-      const cpy = my + ny * bend;
-      ctx.beginPath();
-      ctx.moveTo(a.x, a.py);
-      ctx.quadraticCurveTo(cpx, cpy, b.x, b.py);
-      ctx.stroke();
-      return { cpx, cpy };
-    }
+          const avgDepth = (pa.depth + pb.depth) / 2;
+          const depthFade = Math.max(0.25, Math.min(1, 2600 / avgDepth));
 
-    let rafPending = false;
-    function requestDraw() {
-      if (rafPending || animRunning) return;
-      rafPending = true;
-      requestAnimationFrame(() => {
-        rafPending = false;
-        draw();
-      });
-    }
-
-    function ensureAnimLoop() {
-      if (animRunning) return;
-      animRunning = true;
-      const tick = () => {
-        let needMore = false;
-        const dm = morphTarget - morph;
-        if (Math.abs(dm) > 0.002) {
-          morph += dm * 0.14;
-          needMore = true;
-        } else {
-          morph = morphTarget;
-        }
-
-        if (flyTarget) {
-          cam3.px += (flyTarget.px - cam3.px) * 0.14;
-          cam3.py += (flyTarget.py - cam3.py) * 0.14;
-          cam3.pz += (flyTarget.pz - cam3.pz) * 0.14;
-          cam3.dist += (flyTarget.dist - cam3.dist) * 0.14;
-          if (
-            Math.hypot(flyTarget.px - cam3.px, flyTarget.py - cam3.py, flyTarget.pz - cam3.pz) < 1.5 &&
-            Math.abs(flyTarget.dist - cam3.dist) < 2
-          ) {
-            flyTarget = null;
-          } else {
-            needMore = true;
-          }
-        }
-
-        if (layoutAnimating && DATA) {
-          let maxDelta = 0;
-          for (const n of DATA.nodes) {
-            if (n.tx === undefined) continue;
-            const dx = n.tx - n.x;
-            const dy = n.tpy - n.py;
-            const d = Math.abs(dx) + Math.abs(dy);
-            if (d > maxDelta) maxDelta = d;
-            if (d > 0.3) {
-              n.x += dx * 0.16;
-              n.py += dy * 0.16;
+          if (isFocus) {
+            const g = ctx.createLinearGradient(pa.sx, pa.sy, pb.sx, pb.sy);
+            const colA = getNodeSpec(a).color;
+            const colB = getNodeSpec(b).color;
+            if (lk.k === "dup") {
+              g.addColorStop(0, colA);
+              g.addColorStop(0.5, "#fff2c6");
+              g.addColorStop(1, colB);
+              ctx.strokeStyle = g;
+              ctx.lineWidth = 2.4;
+            } else if (lk.k === "mel") {
+              ctx.strokeStyle = "#fb923c";
+              ctx.lineWidth = 2.0;
             } else {
-              n.x = n.tx;
-              n.py = n.tpy;
+              ctx.strokeStyle = "#38bdf8";
+              ctx.lineWidth = 2.0;
+            }
+            ctx.shadowColor = lk.k === "dup" ? "rgba(235, 194, 107, 0.75)" : "rgba(56, 189, 248, 0.65)";
+            ctx.shadowBlur = 10;
+          } else {
+            const isLong = lk.span >= 20;
+            const baseAlpha = (filterActive
+              ? (isLong ? 0.54 : 0.30)
+              : (isLong ? 0.22 : 0.095)) * depthFade;
+            if (lk.k === "dup") {
+              ctx.strokeStyle = isLong
+                ? `rgba(245, 206, 118, ${baseAlpha.toFixed(3)})`
+                : `rgba(220, 205, 175, ${baseAlpha.toFixed(3)})`;
+              ctx.lineWidth = isLong ? 1.35 : 0.85;
+            } else if (lk.k === "mel") {
+              ctx.strokeStyle = `rgba(251, 146, 60, ${Math.max(baseAlpha, 0.28).toFixed(3)})`;
+              ctx.lineWidth = 1.2;
+            } else {
+              ctx.strokeStyle = `rgba(56, 189, 248, ${Math.max(baseAlpha, 0.28).toFixed(3)})`;
+              ctx.lineWidth = 1.2;
             }
           }
-          if (maxDelta > 0.3) needMore = true;
-          else layoutAnimating = false;
-        }
 
-        if (cam3.autoOrbit && mode === "3d") {
-          cam3.yaw += 0.0022;
-          needMore = true;
-        }
-
-        draw();
-        if (needMore) {
-          requestAnimationFrame(tick);
-        } else {
-          animRunning = false;
-        }
-      };
-      requestAnimationFrame(tick);
-    }
-
-    function setMode(nextMode) {
-      if (mode === nextMode) return;
-      mode = nextMode;
-      if (typeof window.reshokaTrackEvent === "function") {
-        window.reshokaTrackEvent("starmap_mode", { view_mode: nextMode });
-      }
-      morphTarget = mode === "3d" ? 1 : 0;
-      document.getElementById("btn-mode-2d").classList.toggle("active", mode === "2d");
-      document.getElementById("btn-mode-3d").classList.toggle("active", mode === "3d");
-      const orbitBtn = document.getElementById("btn-auto-orbit");
-      const panBtn = document.getElementById("btn-pan-3d");
-      const reset3dBtn = document.getElementById("btn-reset-3d");
-      orbitBtn.classList.toggle("visible", mode === "3d");
-      panBtn.classList.toggle("visible", mode === "3d");
-      reset3dBtn.classList.toggle("visible", mode === "3d");
-      if (mode === "2d") {
-        cam3.autoOrbit = false;
-        cam3.panMode = false;
-        orbitBtn.classList.remove("active");
-        panBtn.classList.remove("active");
-      }
-      const hint = document.getElementById("legend-hint");
-      if (hint) {
-        hint.innerHTML = mode === "3d"
-          ? `<span>左鍵旋轉 · ✥平移/空白鍵拖曳/WASD移動</span><span>滾輪飛入星系</span>`
-          : `<span>北天：日本內地 ／ 中天：朝鮮半島 ／ 南天：臺灣在地</span><span>點選星體或書目看詳情</span>`;
-      }
-      ensureAnimLoop();
-    }
-
-    function draw3D() {
-      ctx.save();
-      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-      ctx.clearRect(0, 0, viewW, viewH);
-
-      // 1. 3D ambient starfield
-      for (const s of bgStars) {
-        const pr = project3D(s.x, s.y, s.z);
-        if (!pr) continue;
-        if (pr.sx < -10 || pr.sx > viewW + 10 || pr.sy < -10 || pr.sy > viewH + 10) continue;
-        const depthFade = Math.max(0.15, Math.min(1, 2800 / pr.depth));
-        ctx.fillStyle = `rgba(218, 228, 250, ${(s.a * depthFade).toFixed(3)})`;
-        ctx.beginPath();
-        ctx.arc(pr.sx, pr.sy, Math.max(0.5, s.r * pr.p * 1.4), 0, Math.PI * 2);
-        ctx.fill();
-      }
-
-      const cw = DATA.canvas.width;
-      const ch = DATA.canvas.height;
-
-      // 2. 3D Era meridian lines & North/South celestial equator
-      ctx.save();
-      ctx.strokeStyle = "rgba(235, 214, 167, 0.10)";
-      ctx.lineWidth = 1;
-      ctx.setLineDash([6, 8]);
-      for (const era of DATA.eras) {
-        const p1 = project3D(era.x1, 70, 0);
-        const p2 = project3D(era.x1, ch - 40, 0);
-        if (p1 && p2) {
           ctx.beginPath();
-          ctx.moveTo(p1.sx, p1.sy);
-          ctx.lineTo(p2.sx, p2.sy);
+          ctx.moveTo(pa.sx, pa.sy);
+          ctx.quadraticCurveTo(pMid.sx, pMid.sy, pb.sx, pb.sy);
+          ctx.stroke();
+          ctx.restore();
+        });
+
+        // 6. Depth-sorted 3D stars (back to front)
+        projNodes.sort((a, b) => b.pr.depth - a.pr.depth);
+
+        for (const { n, pr } of projNodes) {
+          if (pr.sx < -40 || pr.sx > viewW + 40 || pr.sy < -40 || pr.sy > viewH + 40) continue;
+          const spec = getNodeSpec(n);
+          const isFocus = focusNodes.has(n.i);
+          const isMatched = nodeMatchesFilter(n);
+          const isSel = state.selectedNode === n.i || state.hoverNode === n.i;
+
+          const depthFade = Math.max(0.32, Math.min(1, 2900 / pr.depth));
+          let alpha = 0.94 * depthFade;
+          if (hasFocus) {
+            alpha = isFocus ? 1.0 : 0.13 * depthFade;
+          } else if (filterActive) {
+            alpha = isMatched ? 1.0 : 0.11 * depthFade;
+          }
+
+          const cnt = n.cnt || 1;
+          const span = n.span || 0;
+          const isBright = cnt >= 4 || span >= 20;
+          let baseR = 2.4 + Math.min(3.4, (cnt - 1) * 0.85) + (span >= 25 ? 1.2 : 0);
+          if (isSel) baseR += 2.2;
+          const r = Math.max(1.2, Math.min(16, baseR * pr.p * 1.75));
+
+          ctx.save();
+          ctx.globalAlpha = alpha;
+
+          if (isSel || isFocus || (isBright && alpha > 0.45)) {
+            const glowR = r * (isSel ? 4.4 : 2.8);
+            const gg = ctx.createRadialGradient(pr.sx, pr.sy, 0, pr.sx, pr.sy, glowR);
+            gg.addColorStop(0, spec.color);
+            gg.addColorStop(1, "rgba(0,0,0,0)");
+            ctx.fillStyle = gg;
+            ctx.beginPath();
+            ctx.arc(pr.sx, pr.sy, glowR, 0, Math.PI * 2);
+            ctx.fill();
+          }
+
+          ctx.fillStyle = isSel ? "#ffffff" : spec.color;
+          if (n.cer) {
+            ctx.beginPath();
+            ctx.moveTo(pr.sx, pr.sy - r * 1.25);
+            ctx.lineTo(pr.sx + r * 1.1, pr.sy);
+            ctx.lineTo(pr.sx, pr.sy + r * 1.25);
+            ctx.lineTo(pr.sx - r * 1.1, pr.sy);
+            ctx.closePath();
+            ctx.fill();
+          } else {
+            ctx.beginPath();
+            ctx.arc(pr.sx, pr.sy, r, 0, Math.PI * 2);
+            ctx.fill();
+          }
+
+          if ((isBright || isSel) && alpha > 0.45) {
+            const sp = r * (isSel ? 3.2 : 2.2);
+            ctx.strokeStyle = isSel ? "#fff8e1" : spec.color;
+            ctx.lineWidth = 0.9;
+            ctx.beginPath();
+            ctx.moveTo(pr.sx - sp, pr.sy);
+            ctx.lineTo(pr.sx + sp, pr.sy);
+            ctx.moveTo(pr.sx, pr.sy - sp);
+            ctx.lineTo(pr.sx, pr.sy + sp);
+            ctx.stroke();
+          }
+
+          // Labels for focused stars or close fly-in stars
+          if (isFocus || (pr.p > 1.25 && isMatched)) {
+            ctx.fillStyle = isSel ? "#fff6d6" : "rgba(246, 241, 229, 0.92)";
+            const fz = Math.max(10, Math.min(15, 11.5 * Math.pow(pr.p, 0.35)));
+            ctx.font = `${isSel ? 600 : 400} ${fz}px "Hiragino Mincho ProN", serif`;
+            ctx.textAlign = "left";
+            ctx.fillText(n.t, pr.sx + r + 5, pr.sy + fz * 0.35);
+          }
+
+          ctx.restore();
+        }
+
+        ctx.restore();
+      }
+
+      function draw() {
+        if (!DATA) return;
+        if (mode === "3d" || morph > 0.001) {
+          draw3D();
+          return;
+        }
+        ctx.save();
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        ctx.clearRect(0, 0, viewW, viewH);
+
+        ctx.translate(cam.tx, cam.ty);
+        ctx.scale(cam.scale, cam.scale);
+
+        // 1. Ambient background starfield
+        for (const s of bgStars) {
+          ctx.fillStyle = `rgba(218, 228, 250, ${s.a})`;
+          ctx.beginPath();
+          ctx.arc(s.x, s.y, s.r / Math.sqrt(cam.scale), 0, Math.PI * 2);
+          ctx.fill();
+        }
+
+        // 2. Era meridians & North/South celestial equator
+        const cw = DATA.canvas.width;
+        const ch = DATA.canvas.height;
+        ctx.save();
+        ctx.strokeStyle = "rgba(235, 214, 167, 0.09)";
+        ctx.lineWidth = 1.2 / cam.scale;
+        ctx.setLineDash([8 / cam.scale, 10 / cam.scale]);
+        for (const era of DATA.eras) {
+          ctx.beginPath();
+          ctx.moveTo(era.x1, 70);
+          ctx.lineTo(era.x1, ch - 40);
           ctx.stroke();
         }
-      }
-      const eq1 = project3D(60, 655, 0);
-      const eq2 = project3D(cw - 40, 655, 0);
-      if (eq1 && eq2) {
-        ctx.strokeStyle = "rgba(124, 196, 255, 0.18)";
+        // Celestial equators separating Japan (North Sky), Korea (Mid Sky), and Taiwan (South Sky)
+        ctx.strokeStyle = "rgba(124, 196, 255, 0.16)";
         ctx.beginPath();
-        ctx.moveTo(eq1.sx, eq1.sy);
-        ctx.lineTo(eq2.sx, eq2.sy);
+        ctx.moveTo(60, 655);
+        ctx.lineTo(cw - 40, 655);
         ctx.stroke();
-      }
-      const eq3 = project3D(60, 985, 0);
-      const eq4 = project3D(cw - 40, 985, 0);
-      if (eq3 && eq4) {
-        ctx.strokeStyle = "rgba(110, 231, 183, 0.20)";
+        ctx.strokeStyle = "rgba(110, 231, 183, 0.18)";
         ctx.beginPath();
-        ctx.moveTo(eq3.sx, eq3.sy);
-        ctx.lineTo(eq4.sx, eq4.sy);
+        ctx.moveTo(60, 985);
+        ctx.lineTo(cw - 40, 985);
         ctx.stroke();
-      }
-      ctx.setLineDash([]);
+        ctx.setLineDash([]);
 
-      // Era titles in 3D space
-      ctx.textAlign = "center";
-      for (const era of DATA.eras) {
-        const ex = (era.x1 + era.x2) / 2;
-        const pe = project3D(ex, 108, 0);
-        if (!pe) continue;
-        const fz = Math.max(11, Math.min(22, 22 * pe.p * 1.6));
-        ctx.fillStyle = "rgba(235, 194, 107, 0.72)";
-        ctx.font = `600 ${fz}px "Hiragino Mincho ProN", serif`;
-        ctx.fillText(era.label, pe.sx, pe.sy);
-        ctx.fillStyle = "rgba(180, 192, 218, 0.55)";
-        ctx.font = `400 ${fz * 0.65}px -apple-system, sans-serif`;
-        ctx.fillText(era.years, pe.sx, pe.sy + fz * 0.95);
-      }
+        // Era labels at top of chart
+        ctx.textAlign = "center";
+        for (const era of DATA.eras) {
+          const ex = (era.x1 + era.x2) / 2;
+          ctx.fillStyle = "rgba(235, 194, 107, 0.72)";
+          ctx.font = `600 ${Math.max(18, 24 / Math.pow(cam.scale, 0.35))}px "Hiragino Mincho ProN", serif`;
+          ctx.fillText(era.label, ex, 108);
+          ctx.fillStyle = "rgba(180, 192, 218, 0.55)";
+          ctx.font = `400 ${Math.max(13, 15 / Math.pow(cam.scale, 0.35))}px -apple-system, sans-serif`;
+          ctx.fillText(era.years, ex, 134);
+        }
 
-      // Hemisphere labels
-      const pN = project3D(110, 634, -75);
-      const pK = project3D(110, 686, 0);
-      const pS = project3D(110, 1018, 65);
-      ctx.textAlign = "left";
-      if (pN) {
+        // Sky hemisphere labels
+        ctx.textAlign = "left";
         ctx.fillStyle = "rgba(124, 196, 255, 0.48)";
-        ctx.font = `600 ${Math.max(10, Math.min(16, 17 * pN.p * 1.5))}px "Hiragino Mincho ProN", serif`;
-        ctx.fillText("▲ 北天 · 日本內地書目與童謠集", pN.sx, pN.sy);
-      }
-      if (pK) {
+        ctx.font = `600 18px "Hiragino Mincho ProN", serif`;
+        ctx.fillText("▲ 北天 · 日本內地書目與童謠集", 95, 636);
         ctx.fillStyle = "rgba(110, 231, 183, 0.56)";
-        ctx.font = `600 ${Math.max(10, Math.min(16, 17 * pK.p * 1.5))}px "Hiragino Mincho ProN", serif`;
-        ctx.fillText("◆ 中天 · 朝鮮半島書目", pK.sx, pK.sy);
-      }
-      if (pS) {
+        ctx.fillText("◆ 中天 · 朝鮮半島書目", 95, 686);
         ctx.fillStyle = "rgba(235, 194, 107, 0.54)";
-        ctx.font = `600 ${Math.max(10, Math.min(16, 17 * pS.p * 1.5))}px "Hiragino Mincho ProN", serif`;
-        ctx.fillText("▼ 南天 · 臺灣在地書目與手抄本", pS.sx, pS.sy);
-      }
-      ctx.restore();
+        ctx.fillText("▼ 南天 · 臺灣在地書目與手抄本", 95, 1016);
+        ctx.restore();
 
-      const { hasFocus, focusNodes, focusLinks } = getFocusSets();
-      const filterActive = state.filter !== "all" || !!state.originFilter || !!state.searchQuery;
+        const { hasFocus, focusNodes, focusLinks } = getFocusSets();
+        const filterActive = state.filter !== "all" || !!state.originFilter || !!state.searchQuery;
 
-      // 3. Project galaxies & draw far-to-near nebulae + 3D orbital rings
-      const galEntries = [];
-      projGalLabels = [];
-      for (const g of DATA.galaxies) {
-        const pc = project3D(g.cx, g.cy, g.cz || 0);
-        if (!pc) continue;
-        galEntries.push({ g, pc });
-      }
-      galEntries.sort((a, b) => b.pc.depth - a.pc.depth);
+        // 3. Galaxy nebulae & labels
+        for (const g of DATA.galaxies) {
+          const isSelGal = state.selectedGalaxy === g.id || state.hoverGalaxy === g.id;
+          const rx = g.r * 1.18 + 18;
+          const ry = g.r * 0.94 + 18;
 
-      for (const { g, pc } of galEntries) {
-        const isSelGal = state.selectedGalaxy === g.id || state.hoverGalaxy === g.id;
-        const rx = (g.r * 1.18 + 18) * pc.p;
-        const ry = (g.r * 0.94 + 18) * pc.p;
-
-        if (rx > 4) {
-          const haloR = Math.max(rx, ry) * 1.25;
-          const grad = ctx.createRadialGradient(pc.sx, pc.sy, 2, pc.sx, pc.sy, haloR);
-          const haloAlpha = isSelGal ? 0.18 : 0.08;
+          // Soft radial nebula glow
+          const grad = ctx.createRadialGradient(g.cx, g.cy, 6, g.cx, g.cy, rx * 1.2);
+          const haloAlpha = isSelGal ? 0.16 : 0.07;
           if (g.region === "japan") {
             grad.addColorStop(0, `rgba(96, 165, 250, ${haloAlpha})`);
             grad.addColorStop(1, "rgba(96, 165, 250, 0)");
@@ -1354,785 +1959,379 @@
           }
           ctx.fillStyle = grad;
           ctx.beginPath();
-          ctx.arc(pc.sx, pc.sy, haloR, 0, Math.PI * 2);
+          ctx.ellipse(g.cx, g.cy, rx * 1.2, ry * 1.2, 0, 0, Math.PI * 2);
           ctx.fill();
 
-          // True 3D projected elliptical ring around the galaxy plane
+          // Delicate orbital ellipse ring
           ctx.strokeStyle = isSelGal
-            ? "rgba(235, 194, 107, 0.62)"
-            : "rgba(235, 214, 167, 0.13)";
-          ctx.lineWidth = isSelGal ? 1.6 : 0.9;
+            ? "rgba(235, 194, 107, 0.58)"
+            : "rgba(235, 214, 167, 0.12)";
+          ctx.lineWidth = (isSelGal ? 1.8 : 1.0) / cam.scale;
           ctx.beginPath();
-          const steps = 32;
-          const wrx = g.r * 1.18 + 18;
-          const wry = g.r * 0.94 + 18;
-          let started = false;
-          for (let s = 0; s <= steps; s++) {
-            const ang = (s / steps) * Math.PI * 2;
-            const rp = project3D(g.cx + Math.cos(ang) * wrx, g.cy + Math.sin(ang) * wry, g.cz || 0);
-            if (!rp) continue;
-            if (!started) { ctx.moveTo(rp.sx, rp.sy); started = true; }
-            else ctx.lineTo(rp.sx, rp.sy);
-          }
+          ctx.ellipse(g.cx, g.cy, rx, ry, 0, 0, Math.PI * 2);
           ctx.stroke();
-        }
 
-        // Galaxy label projected slightly below the galaxy rim
-        const pl = project3D(g.cx, g.cy + g.r * 0.94 + 34, g.cz || 0);
-        if (pl) {
-          const depthAlpha = Math.max(0.28, Math.min(1, 2900 / pl.depth));
-          const labelAlpha = (hasFocus && !isSelGal ? 0.36 : 0.92) * depthAlpha;
-          const titlePx = Math.max(9.5, Math.min(18, 16 * pl.p * 1.55));
+          // Galaxy label below ellipse
+          const labelAlpha = hasFocus && !isSelGal ? 0.42 : 0.92;
           ctx.textAlign = "center";
-          ctx.fillStyle = isSelGal ? "#f5d487" : `rgba(244, 238, 224, ${labelAlpha.toFixed(3)})`;
+          ctx.fillStyle = isSelGal
+            ? "#f5d487"
+            : `rgba(244, 238, 224, ${labelAlpha})`;
+          const titlePx = Math.max(13, Math.min(20, 15 / Math.pow(cam.scale, 0.25)));
           ctx.font = `600 ${titlePx}px "Hiragino Mincho ProN", serif`;
-          ctx.fillText(g.title, pl.sx, pl.sy);
-          ctx.fillStyle = `rgba(176, 188, 212, ${(labelAlpha * 0.78).toFixed(3)})`;
+          ctx.fillText(g.title, g.cx, g.cy + ry + 20);
+          ctx.fillStyle = `rgba(176, 188, 212, ${labelAlpha * 0.78})`;
           ctx.font = `400 ${titlePx * 0.76}px -apple-system, sans-serif`;
-          ctx.fillText(`${g.yearLabel} · ${galaxySongCount(g)}`, pl.sx, pl.sy + titlePx * 1.15);
-
-          projGalLabels.push({
-            id: g.id,
-            sx: pl.sx,
-            sy: pl.sy + titlePx * 0.35,
-            hw: Math.max(48, titlePx * g.title.length * 0.55),
-            hh: titlePx * 1.5,
-            depth: pl.depth,
-          });
+          ctx.fillText(`${g.yearLabel} · ${galaxySongCount(g)}`, g.cx, g.cy + ry + 37);
         }
-      }
 
-      // 3b. Ghost source galaxies (未收錄源頭 / 暗星) in 3D
-      projGhostLabels = [];
-      if (state.showGhost && DATA.ghosts) {
-        const activeGhost = state.selectedGhost || state.hoverGhost;
-        for (const gh of DATA.ghosts) {
-          const isSel = activeGhost === gh.id;
-          const pc = project3D(gh.cx, gh.cy, 0);
-          if (pc) {
-            const haloR = Math.max(14, (gh.r * 1.45) * pc.p);
-            const grad = ctx.createRadialGradient(pc.sx, pc.sy, 2, pc.sx, pc.sy, haloR);
-            grad.addColorStop(0, isSel ? "rgba(196, 181, 253, 0.24)" : "rgba(196, 181, 253, 0.10)");
+        // 3b. Ghost source galaxies & dashed links (未收錄源頭 / 暗星) in 2D
+        if (state.showGhost && DATA.ghosts) {
+          const activeGhost = state.selectedGhost || state.hoverGhost;
+          for (const gh of DATA.ghosts) {
+            const isSel = activeGhost === gh.id;
+            // Dashed links to digitized songs
+            if (!hasFocus || isSel) {
+              ctx.save();
+              ctx.setLineDash([6 / cam.scale, 6 / cam.scale]);
+              ctx.strokeStyle = isSel ? "rgba(216, 180, 254, 0.65)" : "rgba(196, 181, 253, 0.16)";
+              ctx.lineWidth = (isSel ? 1.5 : 0.85) / cam.scale;
+              for (const tidx of gh.targets) {
+                const tn = DATA.nodes[tidx];
+                if (!tn || !nodeVisible(tn)) continue;
+                if (filterActive && !nodeMatchesFilter(tn)) continue;
+                ctx.beginPath();
+                drawCurve({ x: gh.cx, py: gh.cy }, tn, gh.region === "japan" ? -1 : 1);
+                ctx.stroke();
+              }
+              ctx.restore();
+            }
+
+            // Hollow dashed ghost circle + subtle violet halo
+            const rx = gh.r * 1.12;
+            const ry = gh.r * 0.92;
+            const grad = ctx.createRadialGradient(gh.cx, gh.cy, 4, gh.cx, gh.cy, rx * 1.35);
+            grad.addColorStop(0, isSel ? "rgba(196, 181, 253, 0.24)" : "rgba(196, 181, 253, 0.09)");
             grad.addColorStop(1, "rgba(196, 181, 253, 0)");
             ctx.fillStyle = grad;
             ctx.beginPath();
-            ctx.arc(pc.sx, pc.sy, haloR, 0, Math.PI * 2);
+            ctx.ellipse(gh.cx, gh.cy, rx * 1.35, ry * 1.35, 0, 0, Math.PI * 2);
             ctx.fill();
 
             ctx.save();
-            ctx.setLineDash([5, 5]);
-            ctx.strokeStyle = isSel ? "rgba(221, 214, 254, 0.92)" : "rgba(196, 181, 253, 0.45)";
-            ctx.lineWidth = isSel ? 1.8 : 1.1;
+            ctx.setLineDash([6 / cam.scale, 5 / cam.scale]);
+            ctx.strokeStyle = isSel ? "rgba(233, 213, 255, 0.92)" : "rgba(196, 181, 253, 0.48)";
+            ctx.lineWidth = (isSel ? 2.0 : 1.2) / cam.scale;
             ctx.beginPath();
-            const steps = 28;
-            const wrx = gh.r * 1.12;
-            const wry = gh.r * 0.92;
-            let started = false;
-            for (let s = 0; s <= steps; s++) {
-              const ang = (s / steps) * Math.PI * 2;
-              const rp = project3D(gh.cx + Math.cos(ang) * wrx, gh.cy + Math.sin(ang) * wry, 0);
-              if (!rp) continue;
-              if (!started) { ctx.moveTo(rp.sx, rp.sy); started = true; }
-              else ctx.lineTo(rp.sx, rp.sy);
-            }
+            ctx.ellipse(gh.cx, gh.cy, rx, ry, 0, 0, Math.PI * 2);
             ctx.stroke();
             ctx.restore();
-          }
-          const pl = project3D(gh.cx, gh.cy + gh.r * 0.92 + 24, 0);
-          if (pl) {
-            const depthAlpha = Math.max(0.32, Math.min(1, 2900 / pl.depth));
-            const labelAlpha = (hasFocus && !isSel ? 0.35 : 0.90) * depthAlpha;
-            const titlePx = Math.max(9.5, Math.min(16, 14 * pl.p * 1.5));
+
+            // Small hollow core star
+            ctx.strokeStyle = isSel ? "#f3e8ff" : "rgba(216, 180, 254, 0.72)";
+            ctx.lineWidth = 1.4 / cam.scale;
+            ctx.beginPath();
+            ctx.arc(gh.cx, gh.cy, 5 / cam.scale, 0, Math.PI * 2);
+            ctx.stroke();
+
+            // Label
+            const labelAlpha = hasFocus && !isSel ? 0.35 : 0.90;
             ctx.textAlign = "center";
-            ctx.fillStyle = isSel ? "#e9d5ff" : `rgba(216, 206, 245, ${labelAlpha.toFixed(3)})`;
+            ctx.fillStyle = isSel ? "#e9d5ff" : `rgba(216, 206, 245, ${labelAlpha})`;
+            const titlePx = Math.max(12, Math.min(18, 13.5 / Math.pow(cam.scale, 0.25)));
             ctx.font = `600 ${titlePx}px "Hiragino Mincho ProN", serif`;
-            ctx.fillText(`◌ ${gh.title}`, pl.sx, pl.sy);
-            ctx.fillStyle = `rgba(176, 168, 208, ${(labelAlpha * 0.78).toFixed(3)})`;
+            ctx.fillText(`◌ ${gh.title}`, gh.cx, gh.cy + ry + 18);
+            ctx.fillStyle = `rgba(176, 168, 208, ${labelAlpha * 0.78})`;
             ctx.font = `400 ${titlePx * 0.76}px -apple-system, sans-serif`;
-            ctx.fillText(`${gh.yearLabel} · 考證 ${gh.targets.length}首`, pl.sx, pl.sy + titlePx * 1.15);
-            projGhostLabels.push({
-              id: gh.id,
-              sx: pl.sx,
-              sy: pl.sy + titlePx * 0.3,
-              hw: Math.max(46, titlePx * (gh.title.length + 2) * 0.55),
-              hh: titlePx * 1.5,
-              depth: pl.depth,
-            });
+            ctx.fillText(`${gh.yearLabel} · 未收錄源頭（${gh.targets.length}首）`, gh.cx, gh.cy + ry + 34);
           }
         }
-      }
 
-      // 4. Pre-project all visible nodes once (used by links, stars, and hit-testing)
-      const nodeProjById = new Array(DATA.nodes.length);
-      projNodes = [];
-      for (const n of DATA.nodes) {
-        if (!nodeVisible(n)) continue;
-        const pr = project3D(n.x, n.py, n.pz || 0);
-        if (!pr) continue;
-        nodeProjById[n.i] = pr;
-        projNodes.push({ n, pr });
-      }
+        // 4. Cross-textbook trajectory links
+        DATA.links.forEach((lk, idx) => {
+          if (!linkVisible(lk)) return;
+          const a = DATA.nodes[lk.s];
+          const b = DATA.nodes[lk.t];
+          const isFocus = focusLinks.has(idx);
+          const aMatch = nodeMatchesFilter(a);
+          const bMatch = nodeMatchesFilter(b);
 
-      // 4b. 3D Dashed links for ghost source galaxies (未收錄源頭)
-      if (state.showGhost && DATA.ghosts) {
-        const activeGhost = state.selectedGhost || state.hoverGhost;
-        for (const gh of DATA.ghosts) {
-          const isSel = activeGhost === gh.id;
-          if (hasFocus && !isSel) continue;
-          const pg = project3D(gh.cx, gh.cy, 0);
-          if (!pg) continue;
+          if (hasFocus && !isFocus) return; // Keep focused view razor sharp
+          if (!hasFocus && filterActive && !(aMatch && bMatch)) {
+            if (state.filter !== "all") return;
+            if (state.originFilter && !(aMatch || bMatch)) return;
+          }
+
           ctx.save();
-          ctx.setLineDash([5, 5]);
-          ctx.strokeStyle = isSel ? "rgba(216, 180, 254, 0.72)" : "rgba(196, 181, 253, 0.16)";
-          ctx.lineWidth = isSel ? 1.5 : 0.85;
-          for (const tidx of gh.targets) {
-            const pb = nodeProjById[tidx];
-            if (!pb) continue;
-            const tn = DATA.nodes[tidx];
-            if (filterActive && !nodeMatchesFilter(tn)) continue;
-            const mx = (gh.cx + tn.x) / 2;
-            const my = (gh.cy + tn.py) / 2 - 42;
-            const mz = ((tn.pz || 0) / 2) + 55;
-            const pm = project3D(mx, my, mz);
+          if (lk.k === "mel") {
+            ctx.setLineDash([7 / cam.scale, 6 / cam.scale]);
+          } else if (lk.k === "lyr") {
+            ctx.setLineDash([2.5 / cam.scale, 5 / cam.scale]);
+          }
+
+          if (isFocus) {
+            const g = ctx.createLinearGradient(a.x, a.py, b.x, b.py);
+            const colA = getNodeSpec(a).color;
+            const colB = getNodeSpec(b).color;
+            if (lk.k === "dup") {
+              g.addColorStop(0, colA);
+              g.addColorStop(0.5, "#fff2c6");
+              g.addColorStop(1, colB);
+              ctx.strokeStyle = g;
+              ctx.lineWidth = 2.6 / cam.scale;
+            } else if (lk.k === "mel") {
+              ctx.strokeStyle = "#fb923c";
+              ctx.lineWidth = 2.2 / cam.scale;
+            } else {
+              ctx.strokeStyle = "#38bdf8";
+              ctx.lineWidth = 2.2 / cam.scale;
+            }
+            ctx.shadowColor = lk.k === "dup" ? "rgba(235, 194, 107, 0.7)" : "rgba(56, 189, 248, 0.6)";
+            ctx.shadowBlur = 10;
+          } else {
+            const isLong = lk.span >= 20;
+            const baseAlpha = filterActive
+              ? (isLong ? 0.52 : 0.28)
+              : (isLong ? 0.20 : 0.085);
+            if (lk.k === "dup") {
+              ctx.strokeStyle = isLong
+                ? `rgba(245, 206, 118, ${baseAlpha})`
+                : `rgba(220, 205, 175, ${baseAlpha})`;
+              ctx.lineWidth = (isLong ? 1.35 : 0.9) / cam.scale;
+            } else if (lk.k === "mel") {
+              ctx.strokeStyle = `rgba(251, 146, 60, ${Math.max(baseAlpha, 0.26)})`;
+              ctx.lineWidth = 1.2 / cam.scale;
+            } else {
+              ctx.strokeStyle = `rgba(56, 189, 248, ${Math.max(baseAlpha, 0.26)})`;
+              ctx.lineWidth = 1.2 / cam.scale;
+            }
+          }
+
+          const lift = (a.py < 665 && b.py < 665) ? -1 : 1;
+          drawCurve(a, b, lift);
+          ctx.restore();
+        });
+
+        // 5. Stars (Songs)
+        for (const n of DATA.nodes) {
+          if (!nodeVisible(n)) continue;
+          const spec = getNodeSpec(n);
+          const isFocus = focusNodes.has(n.i);
+          const isMatched = nodeMatchesFilter(n);
+          const isSel = state.selectedNode === n.i || state.hoverNode === n.i;
+
+          let alpha = 0.92;
+          if (hasFocus) {
+            alpha = isFocus ? 1.0 : 0.14;
+          } else if (filterActive) {
+            alpha = isMatched ? 1.0 : 0.12;
+          }
+
+          const cnt = n.cnt || 1;
+          const span = n.span || 0;
+          const isBright = cnt >= 4 || span >= 20;
+          let baseR = 2.6 + Math.min(3.4, (cnt - 1) * 0.85) + (span >= 25 ? 1.2 : 0);
+          if (isSel) baseR += 2.2;
+          const r = baseR / Math.pow(cam.scale, 0.22);
+
+          ctx.save();
+          ctx.globalAlpha = alpha;
+
+          // Glow for bright / focused stars
+          if (isSel || isFocus || (isBright && alpha > 0.5)) {
+            const glowR = r * (isSel ? 4.4 : 2.8);
+            const gg = ctx.createRadialGradient(n.x, n.py, 0, n.x, n.py, glowR);
+            gg.addColorStop(0, spec.color);
+            gg.addColorStop(1, "rgba(0,0,0,0)");
+            ctx.fillStyle = gg;
             ctx.beginPath();
-            ctx.moveTo(pg.sx, pg.sy);
-            if (pm) ctx.quadraticCurveTo(pm.sx, pm.sy, pb.sx, pb.sy);
-            else ctx.lineTo(pb.sx, pb.sy);
+            ctx.arc(n.x, n.py, glowR, 0, Math.PI * 2);
+            ctx.fill();
+          }
+
+          // Star core (diamond for ceremonial, circle for regular)
+          ctx.fillStyle = isSel ? "#ffffff" : spec.color;
+          if (n.cer) {
+            ctx.beginPath();
+            ctx.moveTo(n.x, n.py - r * 1.25);
+            ctx.lineTo(n.x + r * 1.1, n.py);
+            ctx.lineTo(n.x, n.py + r * 1.25);
+            ctx.lineTo(n.x - r * 1.1, n.py);
+            ctx.closePath();
+            ctx.fill();
+          } else {
+            ctx.beginPath();
+            ctx.arc(n.x, n.py, r, 0, Math.PI * 2);
+            ctx.fill();
+          }
+
+          // 4-point diffraction spikes for long-lived stars
+          if ((isBright || isSel) && alpha > 0.5) {
+            const sp = r * (isSel ? 3.2 : 2.2);
+            ctx.strokeStyle = isSel ? "#fff8e1" : spec.color;
+            ctx.lineWidth = 0.9 / Math.pow(cam.scale, 0.3);
+            ctx.beginPath();
+            ctx.moveTo(n.x - sp, n.py);
+            ctx.lineTo(n.x + sp, n.py);
+            ctx.moveTo(n.x, n.py - sp);
+            ctx.lineTo(n.x, n.py + sp);
             ctx.stroke();
           }
+
+          // Show song titles when zoomed in or when node is in focus
+          if (isFocus || (cam.scale >= 1.55 && isMatched)) {
+            ctx.fillStyle = isSel ? "#fff6d6" : "rgba(246, 241, 229, 0.92)";
+            const fz = Math.max(9.5, 11.5 / Math.pow(cam.scale, 0.45));
+            ctx.font = `${isSel ? 600 : 400} ${fz}px "Hiragino Mincho ProN", serif`;
+            ctx.textAlign = "left";
+            ctx.fillText(n.t, n.x + r + 5 / cam.scale, n.py + fz * 0.35);
+          }
+
           ctx.restore();
         }
-      }
-
-      // 5. 3D Curved trajectory arcs
-      DATA.links.forEach((lk, idx) => {
-        if (!linkVisible(lk)) return;
-        const a = DATA.nodes[lk.s];
-        const b = DATA.nodes[lk.t];
-        const pa = nodeProjById[a.i];
-        const pb = nodeProjById[b.i];
-        if (!pa || !pb) return;
-
-        const isFocus = focusLinks.has(idx);
-        const aMatch = nodeMatchesFilter(a);
-        const bMatch = nodeMatchesFilter(b);
-
-        if (hasFocus && !isFocus) return;
-        if (!hasFocus && filterActive && !(aMatch && bMatch)) {
-          if (state.filter !== "all") return;
-          if (state.originFilter && !(aMatch || bMatch)) return;
-        }
-
-        // 3D parabolic control point arching gracefully in Y and Z
-        const mx = (a.x + b.x) / 2;
-        const my = (a.py + b.py) / 2;
-        const mz = ((a.pz || 0) + (b.pz || 0)) / 2;
-        const dist3 = Math.hypot(b.x - a.x, b.py - a.py, (b.pz || 0) - (a.pz || 0)) || 1;
-        const arcLift = Math.min(180, dist3 * 0.18);
-        const liftSign = (a.py < 665 && b.py < 665) ? -1 : 1;
-        const pMid = project3D(mx, my + liftSign * arcLift * 0.55, mz - arcLift * 0.9);
-        if (!pMid) return;
-
-        ctx.save();
-        if (lk.k === "mel") ctx.setLineDash([6, 5]);
-        else if (lk.k === "lyr") ctx.setLineDash([2.5, 4.5]);
-
-        const avgDepth = (pa.depth + pb.depth) / 2;
-        const depthFade = Math.max(0.25, Math.min(1, 2600 / avgDepth));
-
-        if (isFocus) {
-          const g = ctx.createLinearGradient(pa.sx, pa.sy, pb.sx, pb.sy);
-          const colA = getNodeSpec(a).color;
-          const colB = getNodeSpec(b).color;
-          if (lk.k === "dup") {
-            g.addColorStop(0, colA);
-            g.addColorStop(0.5, "#fff2c6");
-            g.addColorStop(1, colB);
-            ctx.strokeStyle = g;
-            ctx.lineWidth = 2.4;
-          } else if (lk.k === "mel") {
-            ctx.strokeStyle = "#fb923c";
-            ctx.lineWidth = 2.0;
-          } else {
-            ctx.strokeStyle = "#38bdf8";
-            ctx.lineWidth = 2.0;
-          }
-          ctx.shadowColor = lk.k === "dup" ? "rgba(235, 194, 107, 0.75)" : "rgba(56, 189, 248, 0.65)";
-          ctx.shadowBlur = 10;
-        } else {
-          const isLong = lk.span >= 20;
-          const baseAlpha = (filterActive
-            ? (isLong ? 0.54 : 0.30)
-            : (isLong ? 0.22 : 0.095)) * depthFade;
-          if (lk.k === "dup") {
-            ctx.strokeStyle = isLong
-              ? `rgba(245, 206, 118, ${baseAlpha.toFixed(3)})`
-              : `rgba(220, 205, 175, ${baseAlpha.toFixed(3)})`;
-            ctx.lineWidth = isLong ? 1.35 : 0.85;
-          } else if (lk.k === "mel") {
-            ctx.strokeStyle = `rgba(251, 146, 60, ${Math.max(baseAlpha, 0.28).toFixed(3)})`;
-            ctx.lineWidth = 1.2;
-          } else {
-            ctx.strokeStyle = `rgba(56, 189, 248, ${Math.max(baseAlpha, 0.28).toFixed(3)})`;
-            ctx.lineWidth = 1.2;
-          }
-        }
-
-        ctx.beginPath();
-        ctx.moveTo(pa.sx, pa.sy);
-        ctx.quadraticCurveTo(pMid.sx, pMid.sy, pb.sx, pb.sy);
-        ctx.stroke();
-        ctx.restore();
-      });
-
-      // 6. Depth-sorted 3D stars (back to front)
-      projNodes.sort((a, b) => b.pr.depth - a.pr.depth);
-
-      for (const { n, pr } of projNodes) {
-        if (pr.sx < -40 || pr.sx > viewW + 40 || pr.sy < -40 || pr.sy > viewH + 40) continue;
-        const spec = getNodeSpec(n);
-        const isFocus = focusNodes.has(n.i);
-        const isMatched = nodeMatchesFilter(n);
-        const isSel = state.selectedNode === n.i || state.hoverNode === n.i;
-
-        const depthFade = Math.max(0.32, Math.min(1, 2900 / pr.depth));
-        let alpha = 0.94 * depthFade;
-        if (hasFocus) {
-          alpha = isFocus ? 1.0 : 0.13 * depthFade;
-        } else if (filterActive) {
-          alpha = isMatched ? 1.0 : 0.11 * depthFade;
-        }
-
-        const cnt = n.cnt || 1;
-        const span = n.span || 0;
-        const isBright = cnt >= 4 || span >= 20;
-        let baseR = 2.4 + Math.min(3.4, (cnt - 1) * 0.85) + (span >= 25 ? 1.2 : 0);
-        if (isSel) baseR += 2.2;
-        const r = Math.max(1.2, Math.min(16, baseR * pr.p * 1.75));
-
-        ctx.save();
-        ctx.globalAlpha = alpha;
-
-        if (isSel || isFocus || (isBright && alpha > 0.45)) {
-          const glowR = r * (isSel ? 4.4 : 2.8);
-          const gg = ctx.createRadialGradient(pr.sx, pr.sy, 0, pr.sx, pr.sy, glowR);
-          gg.addColorStop(0, spec.color);
-          gg.addColorStop(1, "rgba(0,0,0,0)");
-          ctx.fillStyle = gg;
-          ctx.beginPath();
-          ctx.arc(pr.sx, pr.sy, glowR, 0, Math.PI * 2);
-          ctx.fill();
-        }
-
-        ctx.fillStyle = isSel ? "#ffffff" : spec.color;
-        if (n.cer) {
-          ctx.beginPath();
-          ctx.moveTo(pr.sx, pr.sy - r * 1.25);
-          ctx.lineTo(pr.sx + r * 1.1, pr.sy);
-          ctx.lineTo(pr.sx, pr.sy + r * 1.25);
-          ctx.lineTo(pr.sx - r * 1.1, pr.sy);
-          ctx.closePath();
-          ctx.fill();
-        } else {
-          ctx.beginPath();
-          ctx.arc(pr.sx, pr.sy, r, 0, Math.PI * 2);
-          ctx.fill();
-        }
-
-        if ((isBright || isSel) && alpha > 0.45) {
-          const sp = r * (isSel ? 3.2 : 2.2);
-          ctx.strokeStyle = isSel ? "#fff8e1" : spec.color;
-          ctx.lineWidth = 0.9;
-          ctx.beginPath();
-          ctx.moveTo(pr.sx - sp, pr.sy);
-          ctx.lineTo(pr.sx + sp, pr.sy);
-          ctx.moveTo(pr.sx, pr.sy - sp);
-          ctx.lineTo(pr.sx, pr.sy + sp);
-          ctx.stroke();
-        }
-
-        // Labels for focused stars or close fly-in stars
-        if (isFocus || (pr.p > 1.25 && isMatched)) {
-          ctx.fillStyle = isSel ? "#fff6d6" : "rgba(246, 241, 229, 0.92)";
-          const fz = Math.max(10, Math.min(15, 11.5 * Math.pow(pr.p, 0.35)));
-          ctx.font = `${isSel ? 600 : 400} ${fz}px "Hiragino Mincho ProN", serif`;
-          ctx.textAlign = "left";
-          ctx.fillText(n.t, pr.sx + r + 5, pr.sy + fz * 0.35);
-        }
 
         ctx.restore();
       }
 
-      ctx.restore();
-    }
-
-    function draw() {
-      if (!DATA) return;
-      if (mode === "3d" || morph > 0.001) {
-        draw3D();
-        return;
-      }
-      ctx.save();
-      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-      ctx.clearRect(0, 0, viewW, viewH);
-
-      ctx.translate(cam.tx, cam.ty);
-      ctx.scale(cam.scale, cam.scale);
-
-      // 1. Ambient background starfield
-      for (const s of bgStars) {
-        ctx.fillStyle = `rgba(218, 228, 250, ${s.a})`;
-        ctx.beginPath();
-        ctx.arc(s.x, s.y, s.r / Math.sqrt(cam.scale), 0, Math.PI * 2);
-        ctx.fill();
-      }
-
-      // 2. Era meridians & North/South celestial equator
-      const cw = DATA.canvas.width;
-      const ch = DATA.canvas.height;
-      ctx.save();
-      ctx.strokeStyle = "rgba(235, 214, 167, 0.09)";
-      ctx.lineWidth = 1.2 / cam.scale;
-      ctx.setLineDash([8 / cam.scale, 10 / cam.scale]);
-      for (const era of DATA.eras) {
-        ctx.beginPath();
-        ctx.moveTo(era.x1, 70);
-        ctx.lineTo(era.x1, ch - 40);
-        ctx.stroke();
-      }
-      // Celestial equators separating Japan (North Sky), Korea (Mid Sky), and Taiwan (South Sky)
-      ctx.strokeStyle = "rgba(124, 196, 255, 0.16)";
-      ctx.beginPath();
-      ctx.moveTo(60, 655);
-      ctx.lineTo(cw - 40, 655);
-      ctx.stroke();
-      ctx.strokeStyle = "rgba(110, 231, 183, 0.18)";
-      ctx.beginPath();
-      ctx.moveTo(60, 985);
-      ctx.lineTo(cw - 40, 985);
-      ctx.stroke();
-      ctx.setLineDash([]);
-
-      // Era labels at top of chart
-      ctx.textAlign = "center";
-      for (const era of DATA.eras) {
-        const ex = (era.x1 + era.x2) / 2;
-        ctx.fillStyle = "rgba(235, 194, 107, 0.72)";
-        ctx.font = `600 ${Math.max(18, 24 / Math.pow(cam.scale, 0.35))}px "Hiragino Mincho ProN", serif`;
-        ctx.fillText(era.label, ex, 108);
-        ctx.fillStyle = "rgba(180, 192, 218, 0.55)";
-        ctx.font = `400 ${Math.max(13, 15 / Math.pow(cam.scale, 0.35))}px -apple-system, sans-serif`;
-        ctx.fillText(era.years, ex, 134);
-      }
-
-      // Sky hemisphere labels
-      ctx.textAlign = "left";
-      ctx.fillStyle = "rgba(124, 196, 255, 0.48)";
-      ctx.font = `600 18px "Hiragino Mincho ProN", serif`;
-      ctx.fillText("▲ 北天 · 日本內地書目與童謠集", 95, 636);
-      ctx.fillStyle = "rgba(110, 231, 183, 0.56)";
-      ctx.fillText("◆ 中天 · 朝鮮半島書目", 95, 686);
-      ctx.fillStyle = "rgba(235, 194, 107, 0.54)";
-      ctx.fillText("▼ 南天 · 臺灣在地書目與手抄本", 95, 1016);
-      ctx.restore();
-
-      const { hasFocus, focusNodes, focusLinks } = getFocusSets();
-      const filterActive = state.filter !== "all" || !!state.originFilter || !!state.searchQuery;
-
-      // 3. Galaxy nebulae & labels
-      for (const g of DATA.galaxies) {
-        const isSelGal = state.selectedGalaxy === g.id || state.hoverGalaxy === g.id;
-        const rx = g.r * 1.18 + 18;
-        const ry = g.r * 0.94 + 18;
-
-        // Soft radial nebula glow
-        const grad = ctx.createRadialGradient(g.cx, g.cy, 6, g.cx, g.cy, rx * 1.2);
-        const haloAlpha = isSelGal ? 0.16 : 0.07;
-        if (g.region === "japan") {
-          grad.addColorStop(0, `rgba(96, 165, 250, ${haloAlpha})`);
-          grad.addColorStop(1, "rgba(96, 165, 250, 0)");
-        } else if (g.region === "korea") {
-          grad.addColorStop(0, `rgba(52, 211, 153, ${haloAlpha * 1.15})`);
-          grad.addColorStop(1, "rgba(52, 211, 153, 0)");
-        } else {
-          grad.addColorStop(0, `rgba(235, 194, 107, ${haloAlpha})`);
-          grad.addColorStop(1, "rgba(235, 194, 107, 0)");
-        }
-        ctx.fillStyle = grad;
-        ctx.beginPath();
-        ctx.ellipse(g.cx, g.cy, rx * 1.2, ry * 1.2, 0, 0, Math.PI * 2);
-        ctx.fill();
-
-        // Delicate orbital ellipse ring
-        ctx.strokeStyle = isSelGal
-          ? "rgba(235, 194, 107, 0.58)"
-          : "rgba(235, 214, 167, 0.12)";
-        ctx.lineWidth = (isSelGal ? 1.8 : 1.0) / cam.scale;
-        ctx.beginPath();
-        ctx.ellipse(g.cx, g.cy, rx, ry, 0, 0, Math.PI * 2);
-        ctx.stroke();
-
-        // Galaxy label below ellipse
-        const labelAlpha = hasFocus && !isSelGal ? 0.42 : 0.92;
-        ctx.textAlign = "center";
-        ctx.fillStyle = isSelGal
-          ? "#f5d487"
-          : `rgba(244, 238, 224, ${labelAlpha})`;
-        const titlePx = Math.max(13, Math.min(20, 15 / Math.pow(cam.scale, 0.25)));
-        ctx.font = `600 ${titlePx}px "Hiragino Mincho ProN", serif`;
-        ctx.fillText(g.title, g.cx, g.cy + ry + 20);
-        ctx.fillStyle = `rgba(176, 188, 212, ${labelAlpha * 0.78})`;
-        ctx.font = `400 ${titlePx * 0.76}px -apple-system, sans-serif`;
-        ctx.fillText(`${g.yearLabel} · ${galaxySongCount(g)}`, g.cx, g.cy + ry + 37);
-      }
-
-      // 3b. Ghost source galaxies & dashed links (未收錄源頭 / 暗星) in 2D
-      if (state.showGhost && DATA.ghosts) {
-        const activeGhost = state.selectedGhost || state.hoverGhost;
-        for (const gh of DATA.ghosts) {
-          const isSel = activeGhost === gh.id;
-          // Dashed links to digitized songs
-          if (!hasFocus || isSel) {
-            ctx.save();
-            ctx.setLineDash([6 / cam.scale, 6 / cam.scale]);
-            ctx.strokeStyle = isSel ? "rgba(216, 180, 254, 0.65)" : "rgba(196, 181, 253, 0.16)";
-            ctx.lineWidth = (isSel ? 1.5 : 0.85) / cam.scale;
-            for (const tidx of gh.targets) {
-              const tn = DATA.nodes[tidx];
-              if (!tn || !nodeVisible(tn)) continue;
-              if (filterActive && !nodeMatchesFilter(tn)) continue;
-              ctx.beginPath();
-              drawCurve({ x: gh.cx, py: gh.cy }, tn, gh.region === "japan" ? -1 : 1);
-              ctx.stroke();
+      // Hit testing (supports both 2D and 3D screen-projected hits)
+      function hitTest(sx, sy) {
+        if (!DATA) return { node: null, galaxy: null, ghost: null };
+        if (mode === "3d" || morph > 0.001) {
+          let bestNode = null;
+          let bestScore = Infinity;
+          for (let i = projNodes.length - 1; i >= 0; i--) {
+            const { n, pr } = projNodes[i];
+            const d = Math.hypot(pr.sx - sx, pr.sy - sy);
+            if (d < 13 && d < bestScore) {
+              bestScore = d;
+              bestNode = n.i;
             }
-            ctx.restore();
           }
+          if (bestNode !== null) return { node: bestNode, galaxy: null, ghost: null };
 
-          // Hollow dashed ghost circle + subtle violet halo
-          const rx = gh.r * 1.12;
-          const ry = gh.r * 0.92;
-          const grad = ctx.createRadialGradient(gh.cx, gh.cy, 4, gh.cx, gh.cy, rx * 1.35);
-          grad.addColorStop(0, isSel ? "rgba(196, 181, 253, 0.24)" : "rgba(196, 181, 253, 0.09)");
-          grad.addColorStop(1, "rgba(196, 181, 253, 0)");
-          ctx.fillStyle = grad;
-          ctx.beginPath();
-          ctx.ellipse(gh.cx, gh.cy, rx * 1.35, ry * 1.35, 0, 0, Math.PI * 2);
-          ctx.fill();
-
-          ctx.save();
-          ctx.setLineDash([6 / cam.scale, 5 / cam.scale]);
-          ctx.strokeStyle = isSel ? "rgba(233, 213, 255, 0.92)" : "rgba(196, 181, 253, 0.48)";
-          ctx.lineWidth = (isSel ? 2.0 : 1.2) / cam.scale;
-          ctx.beginPath();
-          ctx.ellipse(gh.cx, gh.cy, rx, ry, 0, 0, Math.PI * 2);
-          ctx.stroke();
-          ctx.restore();
-
-          // Small hollow core star
-          ctx.strokeStyle = isSel ? "#f3e8ff" : "rgba(216, 180, 254, 0.72)";
-          ctx.lineWidth = 1.4 / cam.scale;
-          ctx.beginPath();
-          ctx.arc(gh.cx, gh.cy, 5 / cam.scale, 0, Math.PI * 2);
-          ctx.stroke();
-
-          // Label
-          const labelAlpha = hasFocus && !isSel ? 0.35 : 0.90;
-          ctx.textAlign = "center";
-          ctx.fillStyle = isSel ? "#e9d5ff" : `rgba(216, 206, 245, ${labelAlpha})`;
-          const titlePx = Math.max(12, Math.min(18, 13.5 / Math.pow(cam.scale, 0.25)));
-          ctx.font = `600 ${titlePx}px "Hiragino Mincho ProN", serif`;
-          ctx.fillText(`◌ ${gh.title}`, gh.cx, gh.cy + ry + 18);
-          ctx.fillStyle = `rgba(176, 168, 208, ${labelAlpha * 0.78})`;
-          ctx.font = `400 ${titlePx * 0.76}px -apple-system, sans-serif`;
-          ctx.fillText(`${gh.yearLabel} · 未收錄源頭（${gh.targets.length}首）`, gh.cx, gh.cy + ry + 34);
-        }
-      }
-
-      // 4. Cross-textbook trajectory links
-      DATA.links.forEach((lk, idx) => {
-        if (!linkVisible(lk)) return;
-        const a = DATA.nodes[lk.s];
-        const b = DATA.nodes[lk.t];
-        const isFocus = focusLinks.has(idx);
-        const aMatch = nodeMatchesFilter(a);
-        const bMatch = nodeMatchesFilter(b);
-
-        if (hasFocus && !isFocus) return; // Keep focused view razor sharp
-        if (!hasFocus && filterActive && !(aMatch && bMatch)) {
-          if (state.filter !== "all") return;
-          if (state.originFilter && !(aMatch || bMatch)) return;
-        }
-
-        ctx.save();
-        if (lk.k === "mel") {
-          ctx.setLineDash([7 / cam.scale, 6 / cam.scale]);
-        } else if (lk.k === "lyr") {
-          ctx.setLineDash([2.5 / cam.scale, 5 / cam.scale]);
-        }
-
-        if (isFocus) {
-          const g = ctx.createLinearGradient(a.x, a.py, b.x, b.py);
-          const colA = getNodeSpec(a).color;
-          const colB = getNodeSpec(b).color;
-          if (lk.k === "dup") {
-            g.addColorStop(0, colA);
-            g.addColorStop(0.5, "#fff2c6");
-            g.addColorStop(1, colB);
-            ctx.strokeStyle = g;
-            ctx.lineWidth = 2.6 / cam.scale;
-          } else if (lk.k === "mel") {
-            ctx.strokeStyle = "#fb923c";
-            ctx.lineWidth = 2.2 / cam.scale;
-          } else {
-            ctx.strokeStyle = "#38bdf8";
-            ctx.lineWidth = 2.2 / cam.scale;
+          if (state.showGhost) {
+            for (const ghl of projGhostLabels) {
+              if (Math.abs(sx - ghl.sx) <= ghl.hw && Math.abs(sy - ghl.sy) <= ghl.hh) {
+                return { node: null, galaxy: null, ghost: ghl.id };
+              }
+            }
           }
-          ctx.shadowColor = lk.k === "dup" ? "rgba(235, 194, 107, 0.7)" : "rgba(56, 189, 248, 0.6)";
-          ctx.shadowBlur = 10;
-        } else {
-          const isLong = lk.span >= 20;
-          const baseAlpha = filterActive
-            ? (isLong ? 0.52 : 0.28)
-            : (isLong ? 0.20 : 0.085);
-          if (lk.k === "dup") {
-            ctx.strokeStyle = isLong
-              ? `rgba(245, 206, 118, ${baseAlpha})`
-              : `rgba(220, 205, 175, ${baseAlpha})`;
-            ctx.lineWidth = (isLong ? 1.35 : 0.9) / cam.scale;
-          } else if (lk.k === "mel") {
-            ctx.strokeStyle = `rgba(251, 146, 60, ${Math.max(baseAlpha, 0.26)})`;
-            ctx.lineWidth = 1.2 / cam.scale;
-          } else {
-            ctx.strokeStyle = `rgba(56, 189, 248, ${Math.max(baseAlpha, 0.26)})`;
-            ctx.lineWidth = 1.2 / cam.scale;
+          for (const gl of projGalLabels) {
+            if (Math.abs(sx - gl.sx) <= gl.hw && Math.abs(sy - gl.sy) <= gl.hh) {
+              return { node: null, galaxy: gl.id, ghost: null };
+            }
           }
+          return { node: null, galaxy: null, ghost: null };
         }
 
-        const lift = (a.py < 665 && b.py < 665) ? -1 : 1;
-        drawCurve(a, b, lift);
-        ctx.restore();
-      });
-
-      // 5. Stars (Songs)
-      for (const n of DATA.nodes) {
-        if (!nodeVisible(n)) continue;
-        const spec = getNodeSpec(n);
-        const isFocus = focusNodes.has(n.i);
-        const isMatched = nodeMatchesFilter(n);
-        const isSel = state.selectedNode === n.i || state.hoverNode === n.i;
-
-        let alpha = 0.92;
-        if (hasFocus) {
-          alpha = isFocus ? 1.0 : 0.14;
-        } else if (filterActive) {
-          alpha = isMatched ? 1.0 : 0.12;
-        }
-
-        const cnt = n.cnt || 1;
-        const span = n.span || 0;
-        const isBright = cnt >= 4 || span >= 20;
-        let baseR = 2.6 + Math.min(3.4, (cnt - 1) * 0.85) + (span >= 25 ? 1.2 : 0);
-        if (isSel) baseR += 2.2;
-        const r = baseR / Math.pow(cam.scale, 0.22);
-
-        ctx.save();
-        ctx.globalAlpha = alpha;
-
-        // Glow for bright / focused stars
-        if (isSel || isFocus || (isBright && alpha > 0.5)) {
-          const glowR = r * (isSel ? 4.4 : 2.8);
-          const gg = ctx.createRadialGradient(n.x, n.py, 0, n.x, n.py, glowR);
-          gg.addColorStop(0, spec.color);
-          gg.addColorStop(1, "rgba(0,0,0,0)");
-          ctx.fillStyle = gg;
-          ctx.beginPath();
-          ctx.arc(n.x, n.py, glowR, 0, Math.PI * 2);
-          ctx.fill();
-        }
-
-        // Star core (diamond for ceremonial, circle for regular)
-        ctx.fillStyle = isSel ? "#ffffff" : spec.color;
-        if (n.cer) {
-          ctx.beginPath();
-          ctx.moveTo(n.x, n.py - r * 1.25);
-          ctx.lineTo(n.x + r * 1.1, n.py);
-          ctx.lineTo(n.x, n.py + r * 1.25);
-          ctx.lineTo(n.x - r * 1.1, n.py);
-          ctx.closePath();
-          ctx.fill();
-        } else {
-          ctx.beginPath();
-          ctx.arc(n.x, n.py, r, 0, Math.PI * 2);
-          ctx.fill();
-        }
-
-        // 4-point diffraction spikes for long-lived stars
-        if ((isBright || isSel) && alpha > 0.5) {
-          const sp = r * (isSel ? 3.2 : 2.2);
-          ctx.strokeStyle = isSel ? "#fff8e1" : spec.color;
-          ctx.lineWidth = 0.9 / Math.pow(cam.scale, 0.3);
-          ctx.beginPath();
-          ctx.moveTo(n.x - sp, n.py);
-          ctx.lineTo(n.x + sp, n.py);
-          ctx.moveTo(n.x, n.py - sp);
-          ctx.lineTo(n.x, n.py + sp);
-          ctx.stroke();
-        }
-
-        // Show song titles when zoomed in or when node is in focus
-        if (isFocus || (cam.scale >= 1.55 && isMatched)) {
-          ctx.fillStyle = isSel ? "#fff6d6" : "rgba(246, 241, 229, 0.92)";
-          const fz = Math.max(9.5, 11.5 / Math.pow(cam.scale, 0.45));
-          ctx.font = `${isSel ? 600 : 400} ${fz}px "Hiragino Mincho ProN", serif`;
-          ctx.textAlign = "left";
-          ctx.fillText(n.t, n.x + r + 5 / cam.scale, n.py + fz * 0.35);
-        }
-
-        ctx.restore();
-      }
-
-      ctx.restore();
-    }
-
-    // Hit testing (supports both 2D and 3D screen-projected hits)
-    function hitTest(sx, sy) {
-      if (!DATA) return { node: null, galaxy: null, ghost: null };
-      if (mode === "3d" || morph > 0.001) {
+        const [wx, wy] = screenToWorld(sx, sy);
+        const hitDist = 11 / cam.scale;
         let bestNode = null;
-        let bestScore = Infinity;
-        for (let i = projNodes.length - 1; i >= 0; i--) {
-          const { n, pr } = projNodes[i];
-          const d = Math.hypot(pr.sx - sx, pr.sy - sy);
-          if (d < 13 && d < bestScore) {
-            bestScore = d;
+        let bestD = hitDist;
+        for (const n of DATA.nodes) {
+          if (!nodeVisible(n)) continue;
+          const d = Math.hypot(n.x - wx, n.py - wy);
+          if (d < bestD) {
+            bestD = d;
             bestNode = n.i;
           }
         }
         if (bestNode !== null) return { node: bestNode, galaxy: null, ghost: null };
 
-        if (state.showGhost) {
-          for (const ghl of projGhostLabels) {
-            if (Math.abs(sx - ghl.sx) <= ghl.hw && Math.abs(sy - ghl.sy) <= ghl.hh) {
-              return { node: null, galaxy: null, ghost: ghl.id };
-            }
+        // Check ghost source ellipse / label click
+        if (state.showGhost && DATA.ghosts) {
+          for (const gh of DATA.ghosts) {
+            const rx = gh.r * 1.12;
+            const ry = gh.r * 0.92;
+            const inCircle = Math.hypot((wx - gh.cx) / rx, (wy - gh.cy) / ry) <= 1.1;
+            const inLabel = Math.abs(wx - gh.cx) < Math.max(95, rx) && wy >= gh.cy + ry && wy <= gh.cy + ry + 44;
+            if (inCircle || inLabel) return { node: null, galaxy: null, ghost: gh.id };
           }
         }
-        for (const gl of projGalLabels) {
-          if (Math.abs(sx - gl.sx) <= gl.hw && Math.abs(sy - gl.sy) <= gl.hh) {
-            return { node: null, galaxy: gl.id, ghost: null };
-          }
+
+        // Check galaxy label / ellipse click
+        for (const g of DATA.galaxies) {
+          const rx = g.r * 1.18 + 18;
+          const ry = g.r * 0.94 + 18;
+          const inLabel = Math.abs(wx - g.cx) < Math.max(95, rx) && wy >= g.cy + ry && wy <= g.cy + ry + 48;
+          if (inLabel) return { node: null, galaxy: g.id, ghost: null };
         }
         return { node: null, galaxy: null, ghost: null };
       }
 
-      const [wx, wy] = screenToWorld(sx, sy);
-      const hitDist = 11 / cam.scale;
-      let bestNode = null;
-      let bestD = hitDist;
-      for (const n of DATA.nodes) {
-        if (!nodeVisible(n)) continue;
-        const d = Math.hypot(n.x - wx, n.py - wy);
-        if (d < bestD) {
-          bestD = d;
-          bestNode = n.i;
-        }
-      }
-      if (bestNode !== null) return { node: bestNode, galaxy: null, ghost: null };
-
-      // Check ghost source ellipse / label click
-      if (state.showGhost && DATA.ghosts) {
-        for (const gh of DATA.ghosts) {
-          const rx = gh.r * 1.12;
-          const ry = gh.r * 0.92;
-          const inCircle = Math.hypot((wx - gh.cx) / rx, (wy - gh.cy) / ry) <= 1.1;
-          const inLabel = Math.abs(wx - gh.cx) < Math.max(95, rx) && wy >= gh.cy + ry && wy <= gh.cy + ry + 44;
-          if (inCircle || inLabel) return { node: null, galaxy: null, ghost: gh.id };
-        }
-      }
-
-      // Check galaxy label / ellipse click
-      for (const g of DATA.galaxies) {
-        const rx = g.r * 1.18 + 18;
-        const ry = g.r * 0.94 + 18;
-        const inLabel = Math.abs(wx - g.cx) < Math.max(95, rx) && wy >= g.cy + ry && wy <= g.cy + ry + 48;
-        if (inLabel) return { node: null, galaxy: g.id, ghost: null };
-      }
-      return { node: null, galaxy: null, ghost: null };
-    }
-
-    // Tooltip
-    const tooltipEl = document.getElementById("tooltip");
-    function updateTooltip(sx, sy) {
-      if (state.hoverNode !== null) {
-        const n = DATA.nodes[state.hoverNode];
-        const g = galaxyMap[n.c];
-        const spec = getNodeSpec(n);
-        let spanHtml = "";
-        if ((n.cnt || 1) >= 2) {
-          spanHtml = `<div class="tt-span">★ 跨 ${n.cnt} 種書目 · 存活 ${n.span || 0} 年</div>`;
-        }
-        tooltipEl.innerHTML = `
+      // Tooltip
+      const tooltipEl = document.getElementById("tooltip");
+      function updateTooltip(sx, sy) {
+        if (state.hoverNode !== null) {
+          const n = DATA.nodes[state.hoverNode];
+          const g = galaxyMap[n.c];
+          const spec = getNodeSpec(n);
+          let spanHtml = "";
+          if ((n.cnt || 1) >= 2) {
+            spanHtml = `<div class="tt-span">★ 跨 ${n.cnt} 種書目 · 存活 ${n.span || 0} 年</div>`;
+          }
+          tooltipEl.innerHTML = `
           <div class="tt-title">${escHtml(n.t)}</div>
           <div class="tt-meta">${escHtml(g.title)}（${n.y}）· <span style="color:${spec.color}">${escHtml(spec.label)}</span></div>
           ${n.cr ? `<div class="tt-meta" style="color:var(--muted)">${escHtml(n.cr)}</div>` : ""}
           ${spanHtml}
         `;
-        tooltipEl.style.left = Math.min(viewW - 290, sx + 16) + "px";
-        tooltipEl.style.top = Math.min(viewH - 110, sy + 16) + "px";
-        tooltipEl.classList.add("visible");
-      } else if (state.hoverGhost && ghostMap[state.hoverGhost]) {
-        const gh = ghostMap[state.hoverGhost];
-        tooltipEl.innerHTML = `
+          tooltipEl.style.left = Math.min(viewW - 290, sx + 16) + "px";
+          tooltipEl.style.top = Math.min(viewH - 110, sy + 16) + "px";
+          tooltipEl.classList.add("visible");
+        } else if (state.hoverGhost && ghostMap[state.hoverGhost]) {
+          const gh = ghostMap[state.hoverGhost];
+          tooltipEl.innerHTML = `
           <div class="tt-title">◌ ${escHtml(gh.fullTitle)}</div>
           <div class="tt-meta">${gh.yearLabel} · 未收錄原刊 · 館藏考證對應 ${gh.targets.length} 首（點擊查看）</div>
         `;
-        tooltipEl.style.left = Math.min(viewW - 310, sx + 16) + "px";
-        tooltipEl.style.top = Math.min(viewH - 90, sy + 16) + "px";
-        tooltipEl.classList.add("visible");
-      } else if (state.hoverGalaxy) {
-        const g = galaxyMap[state.hoverGalaxy];
-        tooltipEl.innerHTML = `
+          tooltipEl.style.left = Math.min(viewW - 310, sx + 16) + "px";
+          tooltipEl.style.top = Math.min(viewH - 90, sy + 16) + "px";
+          tooltipEl.classList.add("visible");
+        } else if (state.hoverGalaxy) {
+          const g = galaxyMap[state.hoverGalaxy];
+          tooltipEl.innerHTML = `
           <div class="tt-title">${escHtml(g.fullTitle)}</div>
           <div class="tt-meta">${g.yearLabel} · 點擊檢視此書目星系與跨書目流向</div>
         `;
-        tooltipEl.style.left = Math.min(viewW - 290, sx + 16) + "px";
-        tooltipEl.style.top = Math.min(viewH - 90, sy + 16) + "px";
-        tooltipEl.classList.add("visible");
-      } else {
-        tooltipEl.classList.remove("visible");
-      }
-    }
-
-    function escHtml(s) {
-      return String(s || "").replace(/[&<>"']/g, (c) => ({
-        "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
-      }[c]));
-    }
-
-    // Inspector rendering
-    const inspEl = document.getElementById("inspector");
-    const inspTitle = document.getElementById("insp-title");
-    const inspBody = document.getElementById("insp-body");
-
-    function openNodeInspector(idx) {
-      const n = DATA.nodes[idx];
-      const g = galaxyMap[n.c];
-      const spec = getNodeSpec(n);
-
-      inspTitle.textContent = n.t;
-
-      const badges = [
-        `<span class="badge" style="border-color:${spec.color};color:${spec.color}">${escHtml(spec.label)}</span>`,
-        `<span class="badge">${n.y} 年</span>`,
-      ];
-      if ((n.cnt || 1) >= 2) {
-        badges.push(`<span class="badge gold">存活 ${n.span || 0} 年 · 跨 ${n.cnt} 種書目</span>`);
-      }
-      if (n.cer) {
-        badges.push(`<span class="badge">儀式歌</span>`);
+          tooltipEl.style.left = Math.min(viewW - 290, sx + 16) + "px";
+          tooltipEl.style.top = Math.min(viewH - 90, sy + 16) + "px";
+          tooltipEl.classList.add("visible");
+        } else {
+          tooltipEl.classList.remove("visible");
+        }
       }
 
-      let html = `
+      function escHtml(s) {
+        return String(s || "").replace(/[&<>"']/g, (c) => ({
+          "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+        }[c]));
+      }
+
+      // Inspector rendering
+      const inspEl = document.getElementById("inspector");
+      const inspTitle = document.getElementById("insp-title");
+      const inspBody = document.getElementById("insp-body");
+
+      function openNodeInspector(idx) {
+        const n = DATA.nodes[idx];
+        const g = galaxyMap[n.c];
+        const spec = getNodeSpec(n);
+
+        inspTitle.textContent = n.t;
+
+        const badges = [
+          `<span class="badge" style="border-color:${spec.color};color:${spec.color}">${escHtml(spec.label)}</span>`,
+          `<span class="badge">${n.y} 年</span>`,
+        ];
+        if ((n.cnt || 1) >= 2) {
+          badges.push(`<span class="badge gold">存活 ${n.span || 0} 年 · 跨 ${n.cnt} 種書目</span>`);
+        }
+        if (n.cer) {
+          badges.push(`<span class="badge">儀式歌</span>`);
+        }
+
+        let html = `
         <div class="badges">${badges.join("")}</div>
         <div class="insp-meta">
           <div><strong>收錄書目：</strong>${escHtml(g.fullTitle)}（${escHtml(n.v)}）</div>
@@ -2148,146 +2347,146 @@
         </div>
       `;
 
-      // Chronological survival timeline
-      if (n.dg && DATA.groups[n.dg]) {
-        const grp = DATA.groups[n.dg];
-        const members = grp.m.filter((m) => nodeVisible(DATA.nodes[m]));
-        html += `<div class="section-h">跨時代存活軌跡（${grp.minY}–${grp.maxY}）</div>`;
-        html += `<ul class="timeline">`;
-        for (const mIdx of members) {
-          const mn = DATA.nodes[mIdx];
-          const mg = galaxyMap[mn.c];
-          const isCur = mIdx === n.i;
-          html += `
+        // Chronological survival timeline
+        if (n.dg && DATA.groups[n.dg]) {
+          const grp = DATA.groups[n.dg];
+          const members = grp.m.filter((m) => nodeVisible(DATA.nodes[m]));
+          html += `<div class="section-h">跨時代存活軌跡（${grp.minY}–${grp.maxY}）</div>`;
+          html += `<ul class="timeline">`;
+          for (const mIdx of members) {
+            const mn = DATA.nodes[mIdx];
+            const mg = galaxyMap[mn.c];
+            const isCur = mIdx === n.i;
+            html += `
             <li class="tl-item ${isCur ? "current" : ""}" data-node="${mIdx}">
               <div class="tl-year">${mn.y} 年 · ${mg.region === "japan" ? "日本內地" : (mg.region === "korea" ? "朝鮮半島" : "臺灣")}</div>
               <div class="tl-book">${escHtml(mg.title)} <a class="tl-link" href="../${encodeURI(mn.id)}/" target="_blank" rel="noopener" onclick="event.stopPropagation()">樂譜 ↗</a></div>
               <div class="tl-sub">${escHtml(mn.t)}（${escHtml(mn.v)}）</div>
             </li>
           `;
-        }
-        html += `</ul>`;
-      } else {
-        html += `<div class="section-h">書目收錄狀況</div>
+          }
+          html += `</ul>`;
+        } else {
+          html += `<div class="section-h">書目收錄狀況</div>
           <div class="insp-meta" style="color:var(--muted)">此曲目前在本資料庫中僅收錄於《${escHtml(g.title)}》（${n.y}）。</div>`;
-      }
+        }
 
-      inspBody.innerHTML = html;
-      inspEl.classList.add("open");
+        inspBody.innerHTML = html;
+        inspEl.classList.add("open");
 
-      // Wire play button (fetches the song page HTML to get local or R2 audio src)
-      document.getElementById("btn-play-song").addEventListener("click", () => loadAndPlayAudio(n));
+        // Wire play button (fetches the song page HTML to get local or R2 audio src)
+        document.getElementById("btn-play-song").addEventListener("click", () => loadAndPlayAudio(n));
 
-      // Wire timeline item clicks
-      inspBody.querySelectorAll(".tl-item[data-node]").forEach((el) => {
-        el.addEventListener("click", () => {
-          const targetIdx = Number(el.dataset.node);
-          selectNode(targetIdx, true);
+        // Wire timeline item clicks
+        inspBody.querySelectorAll(".tl-item[data-node]").forEach((el) => {
+          el.addEventListener("click", () => {
+            const targetIdx = Number(el.dataset.node);
+            selectNode(targetIdx, true);
+          });
         });
-      });
-    }
+      }
 
-    async function loadAndPlayAudio(n) {
-      const box = document.getElementById("audio-box");
-      const lbl = document.getElementById("audio-label");
-      const player = document.getElementById("audio-player");
-      box.classList.add("visible");
-      lbl.textContent = "正在載入音訊…";
-      try {
-        const pageUrl = `../${encodeURI(n.id)}/`;
-        const resp = await fetch(pageUrl);
-        if (!resp.ok) throw new Error("無法讀取曲目頁面");
-        const htmlText = await resp.text();
-        const doc = new DOMParser().parseFromString(htmlText, "text/html");
-        const audios = Array.from(doc.querySelectorAll("audio[src]"));
-        if (!audios.length) {
-          lbl.textContent = "此曲目前無可試聽音訊檔案。";
-          return;
+      async function loadAndPlayAudio(n) {
+        const box = document.getElementById("audio-box");
+        const lbl = document.getElementById("audio-label");
+        const player = document.getElementById("audio-player");
+        box.classList.add("visible");
+        lbl.textContent = "正在載入音訊…";
+        try {
+          const pageUrl = `../${encodeURI(n.id)}/`;
+          const resp = await fetch(pageUrl);
+          if (!resp.ok) throw new Error("無法讀取曲目頁面");
+          const htmlText = await resp.text();
+          const doc = new DOMParser().parseFromString(htmlText, "text/html");
+          const audios = Array.from(doc.querySelectorAll("audio[src]"));
+          if (!audios.length) {
+            lbl.textContent = "此曲目前無可試聽音訊檔案。";
+            return;
+          }
+          // Prefer NEUTRINO vocal if available, else first piano MP3
+          const chosen = audios.find((a) => a.getAttribute("src").includes("neutrino")) || audios[0];
+          const rawSrc = chosen.getAttribute("src");
+          const resolvedUrl = new URL(rawSrc, new URL(pageUrl, window.location.href)).href;
+          lbl.textContent = rawSrc.includes("neutrino")
+            ? "NEUTRINO 歌聲合成版"
+            : "鋼琴伴奏版";
+          player.src = resolvedUrl;
+          player.play().catch(() => { });
+        } catch (err) {
+          lbl.textContent = "音訊載入失敗（請開啟完整樂譜頁試聽）。";
         }
-        // Prefer NEUTRINO vocal if available, else first piano MP3
-        const chosen = audios.find((a) => a.getAttribute("src").includes("neutrino")) || audios[0];
-        const rawSrc = chosen.getAttribute("src");
-        const resolvedUrl = new URL(rawSrc, new URL(pageUrl, window.location.href)).href;
-        lbl.textContent = rawSrc.includes("neutrino")
-          ? "NEUTRINO 歌聲合成版"
-          : "鋼琴伴奏版";
-        player.src = resolvedUrl;
-        player.play().catch(() => {});
-      } catch (err) {
-        lbl.textContent = "音訊載入失敗（請開啟完整樂譜頁試聽）。";
       }
-    }
 
-    function openGalaxyInspector(galId) {
-      const g = galaxyMap[galId];
-      inspTitle.textContent = g.fullTitle;
+      function openGalaxyInspector(galId) {
+        const g = galaxyMap[galId];
+        inspTitle.textContent = g.fullTitle;
 
-      const galNodes = DATA.nodes.filter((n) => n.c === galId && nodeVisible(n));
-      const bySpec = {};
-      for (const n of galNodes) {
-        const sv = getNodeSpecVal(n);
-        bySpec[sv] = (bySpec[sv] || 0) + 1;
-      }
-      const activeClasses = activeSpectralCfg ? activeSpectralCfg.classes : DATA.spectral;
-      const specLabel = activeSpectralCfg ? activeSpectralCfg.label : "曲源光譜";
+        const galNodes = DATA.nodes.filter((n) => n.c === galId && nodeVisible(n));
+        const bySpec = {};
+        for (const n of galNodes) {
+          const sv = getNodeSpecVal(n);
+          bySpec[sv] = (bySpec[sv] || 0) + 1;
+        }
+        const activeClasses = activeSpectralCfg ? activeSpectralCfg.classes : DATA.spectral;
+        const specLabel = activeSpectralCfg ? activeSpectralCfg.label : "曲源光譜";
 
-      const compSegs = activeClasses
-        .filter((s) => bySpec[s.id])
-        .map((s) => {
-          const pct = (bySpec[s.id] / Math.max(galNodes.length, 1)) * 100;
-          return `<div style="width:${pct.toFixed(1)}%;background:${s.color}" title="${s.label}: ${bySpec[s.id]}首"></div>`;
-        })
-        .join("");
+        const compSegs = activeClasses
+          .filter((s) => bySpec[s.id])
+          .map((s) => {
+            const pct = (bySpec[s.id] / Math.max(galNodes.length, 1)) * 100;
+            return `<div style="width:${pct.toFixed(1)}%;background:${s.color}" title="${s.label}: ${bySpec[s.id]}首"></div>`;
+          })
+          .join("");
 
-      const compRows = activeClasses
-        .filter((s) => bySpec[s.id])
-        .sort((a, b) => (bySpec[b.id] || 0) - (bySpec[a.id] || 0))
-        .map((s) => `<div><span style="color:${s.color}">●</span> ${escHtml(s.label)}</div><div>${bySpec[s.id]} 首</div>`)
-        .join("");
+        const compRows = activeClasses
+          .filter((s) => bySpec[s.id])
+          .sort((a, b) => (bySpec[b.id] || 0) - (bySpec[a.id] || 0))
+          .map((s) => `<div><span style="color:${s.color}">●</span> ${escHtml(s.label)}</div><div>${bySpec[s.id]} 首</div>`)
+          .join("");
 
-      // Find cross-textbook songs in this galaxy & compute flow stats
-      const linked = galNodes
-        .filter((n) => (n.cnt || 1) >= 2)
-        .sort((a, b) => (b.span || 0) - (a.span || 0) || (b.cnt || 0) - (a.cnt || 0));
+        // Find cross-textbook songs in this galaxy & compute flow stats
+        const linked = galNodes
+          .filter((n) => (n.cnt || 1) >= 2)
+          .sort((a, b) => (b.span || 0) - (a.span || 0) || (b.cnt || 0) - (a.cnt || 0));
 
-      const ghostTargetSet = new Set();
-      if (state.showGhost && DATA.ghosts) {
-        for (const gh of DATA.ghosts) {
-          for (const tidx of gh.targets) {
-            const tn = DATA.nodes[tidx];
-            if (tn && gh.year <= tn.y) ghostTargetSet.add(tidx);
+        const ghostTargetSet = new Set();
+        if (state.showGhost && DATA.ghosts) {
+          for (const gh of DATA.ghosts) {
+            for (const tidx of gh.targets) {
+              const tn = DATA.nodes[tidx];
+              if (tn && gh.year <= tn.y) ghostTargetSet.add(tidx);
+            }
           }
         }
-      }
 
-      let fromPastCount = 0;
-      let toFutureCount = 0;
-      const crossGroupIds = new Set();
-      for (const n of galNodes) {
-        let hasPast = ghostTargetSet.has(n.i);
-        let hasFuture = false;
-        if (n.dg && DATA.groups[n.dg]) {
-          const members = DATA.groups[n.dg].m;
-          const myPos = members.indexOf(n.i);
-          let hasOtherGal = false;
-          for (let mi = 0; mi < members.length; mi++) {
-            const m = DATA.nodes[members[mi]];
-            if (!m || m.c === galId || !nodeVisible(m)) continue;
-            hasOtherGal = true;
-            if (m.y < n.y || (m.y === n.y && mi < myPos)) hasPast = true;
-            if (m.y > n.y || (m.y === n.y && mi > myPos)) hasFuture = true;
+        let fromPastCount = 0;
+        let toFutureCount = 0;
+        const crossGroupIds = new Set();
+        for (const n of galNodes) {
+          let hasPast = ghostTargetSet.has(n.i);
+          let hasFuture = false;
+          if (n.dg && DATA.groups[n.dg]) {
+            const members = DATA.groups[n.dg].m;
+            const myPos = members.indexOf(n.i);
+            let hasOtherGal = false;
+            for (let mi = 0; mi < members.length; mi++) {
+              const m = DATA.nodes[members[mi]];
+              if (!m || m.c === galId || !nodeVisible(m)) continue;
+              hasOtherGal = true;
+              if (m.y < n.y || (m.y === n.y && mi < myPos)) hasPast = true;
+              if (m.y > n.y || (m.y === n.y && mi > myPos)) hasFuture = true;
+            }
+            if (hasOtherGal) crossGroupIds.add(n.dg);
           }
-          if (hasOtherGal) crossGroupIds.add(n.dg);
+          if (hasPast) fromPastCount++;
+          if (hasFuture) toFutureCount++;
         }
-        if (hasPast) fromPastCount++;
-        if (hasFuture) toFutureCount++;
-      }
 
-      const statBoxStyle = "background:rgba(255,255,255,0.035);border:1px solid rgba(255,255,255,0.08);border-radius:8px;padding:8px 6px;text-align:center;";
-      const statNumStyle = "font-size:17px;font-weight:700;line-height:1.2;";
-      const statLblStyle = "font-size:10.5px;color:var(--muted);margin-top:3px;";
+        const statBoxStyle = "background:rgba(255,255,255,0.035);border:1px solid rgba(255,255,255,0.08);border-radius:8px;padding:8px 6px;text-align:center;";
+        const statNumStyle = "font-size:17px;font-weight:700;line-height:1.2;";
+        const statLblStyle = "font-size:10.5px;color:var(--muted);margin-top:3px;";
 
-      let html = `
+        let html = `
         <div class="badges">
           <span class="badge">${g.yearLabel}</span>
           <span class="badge">${g.region === "japan" ? "日本內地書目" : (g.region === "korea" ? "朝鮮半島書目" : "臺灣在地書目")}</span>
@@ -2315,54 +2514,54 @@
         <div class="comp-list">${compRows}</div>
       `;
 
-      if (linked.length) {
-        html += `<div class="section-h">本書目中跨時代存活之曲目（前 25 首）</div>`;
-        html += `<ul class="timeline">`;
-        for (const n of linked.slice(0, 25)) {
-          html += `
+        if (linked.length) {
+          html += `<div class="section-h">本書目中跨時代存活之曲目（前 25 首）</div>`;
+          html += `<ul class="timeline">`;
+          for (const n of linked.slice(0, 25)) {
+            html += `
             <li class="tl-item" data-node="${n.i}">
               <div class="tl-year">存活 ${n.span || 0} 年 · 跨 ${n.cnt} 種書目</div>
               <div class="tl-book">${escHtml(n.t)}</div>
               <div class="tl-sub">${escHtml(n.v)}</div>
             </li>
           `;
+          }
+          html += `</ul>`;
         }
-        html += `</ul>`;
+
+        inspBody.innerHTML = html;
+        inspEl.classList.add("open");
+
+        inspBody.querySelectorAll(".tl-item[data-node]").forEach((el) => {
+          el.addEventListener("click", () => selectNode(Number(el.dataset.node), true));
+        });
       }
 
-      inspBody.innerHTML = html;
-      inspEl.classList.add("open");
+      function openGhostInspector(ghostId) {
+        const gh = ghostMap[ghostId];
+        if (!gh) return;
+        inspTitle.textContent = `◌ ${gh.fullTitle}`;
+        const visibleTargets = gh.targets
+          .map((i) => DATA.nodes[i])
+          .filter((n) => n && nodeVisible(n))
+          .sort((a, b) => a.y - b.y || a.t.localeCompare(b.t, "ja"));
 
-      inspBody.querySelectorAll(".tl-item[data-node]").forEach((el) => {
-        el.addEventListener("click", () => selectNode(Number(el.dataset.node), true));
-      });
-    }
-
-    function openGhostInspector(ghostId) {
-      const gh = ghostMap[ghostId];
-      if (!gh) return;
-      inspTitle.textContent = `◌ ${gh.fullTitle}`;
-      const visibleTargets = gh.targets
-        .map((i) => DATA.nodes[i])
-        .filter((n) => n && nodeVisible(n))
-        .sort((a, b) => a.y - b.y || a.t.localeCompare(b.t, "ja"));
-
-      const rows = visibleTargets.map((n) => {
-        const g = galaxyMap[n.c];
-        return `
+        const rows = visibleTargets.map((n) => {
+          const g = galaxyMap[n.c];
+          return `
           <li class="tl-item" data-node="${n.i}">
             <div class="tl-year">${n.y} · ${escHtml(g ? g.title : n.c)}</div>
             <div class="tl-book">${escHtml(n.t)}</div>
             <div class="tl-sub">${escHtml(n.v)}</div>
           </li>
         `;
-      }).join("");
+        }).join("");
 
-      const linkBtn = gh.url
-        ? `<div class="insp-actions"><a class="btn-secondary" href="${gh.url}" target="_blank" rel="noopener">閱讀相關考證專文 ↗</a></div>`
-        : "";
+        const linkBtn = gh.url
+          ? `<div class="insp-actions"><a class="btn-secondary" href="${gh.url}" target="_blank" rel="noopener">閱讀相關考證專文 ↗</a></div>`
+          : "";
 
-      inspBody.innerHTML = `
+        inspBody.innerHTML = `
         <div class="badges">
           <span class="badge" style="border-color:rgba(196,181,253,0.45);color:#e9d5ff;">◌ 未收錄原刊（暗星）</span>
           <span class="badge">${gh.yearLabel}</span>
@@ -2373,395 +2572,395 @@
         <div class="section-h">館藏已收錄對應曲目（${visibleTargets.length} 首）</div>
         <ul class="timeline">${rows || '<li class="tl-item"><div class="tl-sub">目前篩選條件下無對應曲目</div></li>'}</ul>
       `;
-      inspEl.classList.add("open");
-      inspBody.querySelectorAll(".tl-item[data-node]").forEach((el) => {
-        el.addEventListener("click", () => selectNode(Number(el.dataset.node), true));
-      });
-    }
-
-    function selectNode(idx, panTo = false) {
-      state.selectedNode = idx;
-      state.selectedGalaxy = null;
-      state.selectedGhost = null;
-      const selectedItem = DATA && DATA.nodes ? DATA.nodes[idx] : null;
-      if (selectedItem && typeof window.reshokaTrackEvent === "function") {
-        window.reshokaTrackEvent("starmap_select", {
-          target_type: "song",
-          song_title: selectedItem.t || "",
-          collection: selectedItem.c || "",
-          year: selectedItem.y || "",
+        inspEl.classList.add("open");
+        inspBody.querySelectorAll(".tl-item[data-node]").forEach((el) => {
+          el.addEventListener("click", () => selectNode(Number(el.dataset.node), true));
         });
       }
-      openNodeInspector(idx);
-      if (panTo) {
-        const n = DATA.nodes[idx];
-        if (mode === "3d") {
-          flyTarget = {
-            px: n.x,
-            py: n.py,
-            pz: n.pz || 0,
-            dist: Math.min(cam3.dist, 1050),
-          };
-          ensureAnimLoop();
-        } else {
-          cam.scale = Math.max(cam.scale, 0.85);
-          cam.tx = (viewW - 320) / 2 - n.x * cam.scale;
-          cam.ty = viewH / 2 - n.py * cam.scale;
+
+      function selectNode(idx, panTo = false) {
+        state.selectedNode = idx;
+        state.selectedGalaxy = null;
+        state.selectedGhost = null;
+        const selectedItem = DATA && DATA.nodes ? DATA.nodes[idx] : null;
+        if (selectedItem && typeof window.reshokaTrackEvent === "function") {
+          window.reshokaTrackEvent("starmap_select", {
+            target_type: "song",
+            song_title: selectedItem.t || "",
+            collection: selectedItem.c || "",
+            year: selectedItem.y || "",
+          });
         }
-      }
-      requestDraw();
-    }
-
-    function selectGalaxy(galId) {
-      state.selectedGalaxy = galId;
-      state.selectedNode = null;
-      state.selectedGhost = null;
-      if (typeof window.reshokaTrackEvent === "function") {
-        window.reshokaTrackEvent("starmap_select", {
-          target_type: "galaxy",
-          collection: galId || "",
-        });
-      }
-      openGalaxyInspector(galId);
-      requestDraw();
-    }
-
-    function selectGhost(ghostId) {
-      state.selectedGhost = ghostId;
-      state.selectedNode = null;
-      state.selectedGalaxy = null;
-      openGhostInspector(ghostId);
-      requestDraw();
-    }
-
-    function clearSelection() {
-      state.selectedNode = null;
-      state.selectedGalaxy = null;
-      state.selectedGhost = null;
-      inspEl.classList.remove("open");
-      const player = document.getElementById("audio-player");
-      if (player) player.pause();
-      requestDraw();
-    }
-
-    // Pointer / Drag / Zoom interactions
-    let isDragging = false;
-    let dragMoved = false;
-    let dragPan3D = false;
-    let spaceHeld = false;
-    let lastX = 0;
-    let lastY = 0;
-
-    function panCamera3D(dx, dy) {
-      const panScale = cam3.dist / cam3.fov;
-      const cosY = Math.cos(cam3.yaw);
-      const sinY = Math.sin(cam3.yaw);
-      const cosP = Math.cos(cam3.pitch);
-      const sinP = Math.sin(cam3.pitch);
-      cam3.px -= (dx * cosY - dy * sinP * sinY) * panScale;
-      cam3.py -= (dy * cosP) * panScale;
-      cam3.pz -= (-dx * sinY - dy * sinP * cosY) * panScale;
-    }
-
-    canvas.addEventListener("contextmenu", (e) => {
-      if (mode === "3d") e.preventDefault();
-    });
-
-    canvas.addEventListener("mousedown", (e) => {
-      isDragging = true;
-      dragMoved = false;
-      dragPan3D = mode === "3d" && (cam3.panMode || spaceHeld || e.shiftKey || e.altKey || e.button === 1 || e.button === 2);
-      lastX = e.clientX;
-      lastY = e.clientY;
-      flyTarget = null;
-      canvas.classList.add("dragging");
-    });
-
-    window.addEventListener("mousemove", (e) => {
-      if (isDragging) {
-        const dx = e.clientX - lastX;
-        const dy = e.clientY - lastY;
-        if (Math.hypot(dx, dy) > 3) dragMoved = true;
-        if (mode === "3d") {
-          if (dragPan3D || cam3.panMode || spaceHeld || e.shiftKey || e.altKey) {
-            panCamera3D(dx, dy);
+        openNodeInspector(idx);
+        if (panTo) {
+          const n = DATA.nodes[idx];
+          if (mode === "3d") {
+            flyTarget = {
+              px: n.x,
+              py: n.py,
+              pz: n.pz || 0,
+              dist: Math.min(cam3.dist, 1050),
+            };
+            ensureAnimLoop();
           } else {
-            cam3.yaw += dx * 0.0055;
-            cam3.pitch = Math.max(-1.25, Math.min(1.25, cam3.pitch + dy * 0.0055));
+            cam.scale = Math.max(cam.scale, 0.85);
+            cam.tx = (viewW - 320) / 2 - n.x * cam.scale;
+            cam.ty = viewH / 2 - n.py * cam.scale;
           }
-        } else {
-          cam.tx += dx;
-          cam.ty += dy;
         }
+        requestDraw();
+      }
+
+      function selectGalaxy(galId) {
+        state.selectedGalaxy = galId;
+        state.selectedNode = null;
+        state.selectedGhost = null;
+        if (typeof window.reshokaTrackEvent === "function") {
+          window.reshokaTrackEvent("starmap_select", {
+            target_type: "galaxy",
+            collection: galId || "",
+          });
+        }
+        openGalaxyInspector(galId);
+        requestDraw();
+      }
+
+      function selectGhost(ghostId) {
+        state.selectedGhost = ghostId;
+        state.selectedNode = null;
+        state.selectedGalaxy = null;
+        openGhostInspector(ghostId);
+        requestDraw();
+      }
+
+      function clearSelection() {
+        state.selectedNode = null;
+        state.selectedGalaxy = null;
+        state.selectedGhost = null;
+        inspEl.classList.remove("open");
+        const player = document.getElementById("audio-player");
+        if (player) player.pause();
+        requestDraw();
+      }
+
+      // Pointer / Drag / Zoom interactions
+      let isDragging = false;
+      let dragMoved = false;
+      let dragPan3D = false;
+      let spaceHeld = false;
+      let lastX = 0;
+      let lastY = 0;
+
+      function panCamera3D(dx, dy) {
+        const panScale = cam3.dist / cam3.fov;
+        const cosY = Math.cos(cam3.yaw);
+        const sinY = Math.sin(cam3.yaw);
+        const cosP = Math.cos(cam3.pitch);
+        const sinP = Math.sin(cam3.pitch);
+        cam3.px -= (dx * cosY - dy * sinP * sinY) * panScale;
+        cam3.py -= (dy * cosP) * panScale;
+        cam3.pz -= (-dx * sinY - dy * sinP * cosY) * panScale;
+      }
+
+      canvas.addEventListener("contextmenu", (e) => {
+        if (mode === "3d") e.preventDefault();
+      });
+
+      canvas.addEventListener("mousedown", (e) => {
+        isDragging = true;
+        dragMoved = false;
+        dragPan3D = mode === "3d" && (cam3.panMode || spaceHeld || e.shiftKey || e.altKey || e.button === 1 || e.button === 2);
         lastX = e.clientX;
         lastY = e.clientY;
-        tooltipEl.classList.remove("visible");
-        requestDraw();
-        return;
-      }
-      if (e.target !== canvas) return;
-      const hit = hitTest(e.clientX, e.clientY);
-      const changed = hit.node !== state.hoverNode || hit.galaxy !== state.hoverGalaxy || hit.ghost !== state.hoverGhost;
-      state.hoverNode = hit.node;
-      state.hoverGalaxy = hit.galaxy;
-      state.hoverGhost = hit.ghost;
-      canvas.classList.toggle("pointer", hit.node !== null || hit.galaxy !== null || hit.ghost !== null);
-      updateTooltip(e.clientX, e.clientY);
-      if (changed) requestDraw();
-    });
-
-    window.addEventListener("mouseup", (e) => {
-      if (!isDragging) return;
-      isDragging = false;
-      dragPan3D = false;
-      canvas.classList.remove("dragging");
-      if (!dragMoved && e.target === canvas) {
-        const hit = hitTest(e.clientX, e.clientY);
-        if (hit.node !== null) {
-          selectNode(hit.node, false);
-        } else if (hit.ghost) {
-          selectGhost(hit.ghost);
-        } else if (hit.galaxy) {
-          selectGalaxy(hit.galaxy);
-        } else {
-          clearSelection();
-        }
-      }
-    });
-
-    canvas.addEventListener("wheel", (e) => {
-      e.preventDefault();
-      const factor = e.deltaY < 0 ? 1.13 : 1 / 1.13;
-      zoomAt(e.clientX, e.clientY, factor);
-    }, { passive: false });
-
-    function zoomAt(sx, sy, factor) {
-      if (mode === "3d") {
         flyTarget = null;
-        cam3.dist = Math.max(cam3.minDist, Math.min(cam3.maxDist, cam3.dist / factor));
-        requestDraw();
-        return;
-      }
-      const nextScale = Math.max(cam.minScale, Math.min(cam.maxScale, cam.scale * factor));
-      const ratio = nextScale / cam.scale;
-      cam.tx = sx - (sx - cam.tx) * ratio;
-      cam.ty = sy - (sy - cam.ty) * ratio;
-      cam.scale = nextScale;
-      requestDraw();
-    }
+        canvas.classList.add("dragging");
+      });
 
-    // Touch pan / orbit / 2-finger pinch-to-zoom & double-tap support
-    let touchLast = null;
-    let pinchLast = null;
-    let lastTapTime = 0;
+      window.addEventListener("mousemove", (e) => {
+        if (isDragging) {
+          const dx = e.clientX - lastX;
+          const dy = e.clientY - lastY;
+          if (Math.hypot(dx, dy) > 3) dragMoved = true;
+          if (mode === "3d") {
+            if (dragPan3D || cam3.panMode || spaceHeld || e.shiftKey || e.altKey) {
+              panCamera3D(dx, dy);
+            } else {
+              cam3.yaw += dx * 0.0055;
+              cam3.pitch = Math.max(-1.25, Math.min(1.25, cam3.pitch + dy * 0.0055));
+            }
+          } else {
+            cam.tx += dx;
+            cam.ty += dy;
+          }
+          lastX = e.clientX;
+          lastY = e.clientY;
+          tooltipEl.classList.remove("visible");
+          requestDraw();
+          return;
+        }
+        if (e.target !== canvas) return;
+        const hit = hitTest(e.clientX, e.clientY);
+        const changed = hit.node !== state.hoverNode || hit.galaxy !== state.hoverGalaxy || hit.ghost !== state.hoverGhost;
+        state.hoverNode = hit.node;
+        state.hoverGalaxy = hit.galaxy;
+        state.hoverGhost = hit.ghost;
+        canvas.classList.toggle("pointer", hit.node !== null || hit.galaxy !== null || hit.ghost !== null);
+        updateTooltip(e.clientX, e.clientY);
+        if (changed) requestDraw();
+      });
 
-    function getTouchPair(touches) {
-      const a = touches[0], b = touches[1];
-      return {
-        dist: Math.hypot(b.clientX - a.clientX, b.clientY - a.clientY) || 1,
-        mx: (a.clientX + b.clientX) / 2,
-        my: (a.clientY + b.clientY) / 2,
-      };
-    }
+      window.addEventListener("mouseup", (e) => {
+        if (!isDragging) return;
+        isDragging = false;
+        dragPan3D = false;
+        canvas.classList.remove("dragging");
+        if (!dragMoved && e.target === canvas) {
+          const hit = hitTest(e.clientX, e.clientY);
+          if (hit.node !== null) {
+            selectNode(hit.node, false);
+          } else if (hit.ghost) {
+            selectGhost(hit.ghost);
+          } else if (hit.galaxy) {
+            selectGalaxy(hit.galaxy);
+          } else {
+            clearSelection();
+          }
+        }
+      });
 
-    canvas.addEventListener("touchstart", (e) => {
-      flyTarget = null;
-      if (e.touches.length === 1) {
-        pinchLast = null;
-        touchLast = { x: e.touches[0].clientX, y: e.touches[0].clientY, moved: false };
-      } else if (e.touches.length === 2) {
-        touchLast = null;
-        pinchLast = getTouchPair(e.touches);
-      }
-    }, { passive: false });
+      canvas.addEventListener("wheel", (e) => {
+        e.preventDefault();
+        const factor = e.deltaY < 0 ? 1.13 : 1 / 1.13;
+        zoomAt(e.clientX, e.clientY, factor);
+      }, { passive: false });
 
-    canvas.addEventListener("touchmove", (e) => {
-      e.preventDefault();
-      if (e.touches.length === 2 && pinchLast) {
-        const cur = getTouchPair(e.touches);
-        const factor = cur.dist / pinchLast.dist;
-        const mdx = cur.mx - pinchLast.mx;
-        const mdy = cur.my - pinchLast.my;
+      function zoomAt(sx, sy, factor) {
         if (mode === "3d") {
+          flyTarget = null;
           cam3.dist = Math.max(cam3.minDist, Math.min(cam3.maxDist, cam3.dist / factor));
-          panCamera3D(mdx, mdy);
-        } else {
-          zoomAt(cur.mx, cur.my, factor);
-          cam.tx += mdx;
-          cam.ty += mdy;
+          requestDraw();
+          return;
         }
-        pinchLast = cur;
-        tooltipEl.classList.remove("visible");
-        requestDraw();
-        return;
-      }
-      if (e.touches.length === 1 && touchLast) {
-        const dx = e.touches[0].clientX - touchLast.x;
-        const dy = e.touches[0].clientY - touchLast.y;
-        if (Math.hypot(dx, dy) > 4) touchLast.moved = true;
-        if (mode === "3d") {
-          if (cam3.panMode) {
-            panCamera3D(dx, dy);
-          } else {
-            cam3.yaw += dx * 0.006;
-            cam3.pitch = Math.max(-1.25, Math.min(1.25, cam3.pitch + dy * 0.006));
-          }
-        } else {
-          cam.tx += dx;
-          cam.ty += dy;
-        }
-        touchLast.x = e.touches[0].clientX;
-        touchLast.y = e.touches[0].clientY;
+        const nextScale = Math.max(cam.minScale, Math.min(cam.maxScale, cam.scale * factor));
+        const ratio = nextScale / cam.scale;
+        cam.tx = sx - (sx - cam.tx) * ratio;
+        cam.ty = sy - (sy - cam.ty) * ratio;
+        cam.scale = nextScale;
         requestDraw();
       }
-    }, { passive: false });
 
-    canvas.addEventListener("touchend", (e) => {
-      if (e.touches.length === 1) {
-        pinchLast = null;
-        touchLast = { x: e.touches[0].clientX, y: e.touches[0].clientY, moved: true };
-        return;
+      // Touch pan / orbit / 2-finger pinch-to-zoom & double-tap support
+      let touchLast = null;
+      let pinchLast = null;
+      let lastTapTime = 0;
+
+      function getTouchPair(touches) {
+        const a = touches[0], b = touches[1];
+        return {
+          dist: Math.hypot(b.clientX - a.clientX, b.clientY - a.clientY) || 1,
+          mx: (a.clientX + b.clientX) / 2,
+          my: (a.clientY + b.clientY) / 2,
+        };
       }
-      if (e.touches.length === 0) {
-        if (touchLast && !touchLast.moved) {
-          const now = Date.now();
-          if (now - lastTapTime < 280) {
-            // Double-tap to zoom in
-            zoomAt(touchLast.x, touchLast.y, 1.55);
-            lastTapTime = 0;
-          } else {
-            lastTapTime = now;
-            const hit = hitTest(touchLast.x, touchLast.y);
-            if (hit.node !== null) selectNode(hit.node, false);
-            else if (hit.ghost) selectGhost(hit.ghost);
-            else if (hit.galaxy) selectGalaxy(hit.galaxy);
-          }
+
+      canvas.addEventListener("touchstart", (e) => {
+        flyTarget = null;
+        if (e.touches.length === 1) {
+          pinchLast = null;
+          touchLast = { x: e.touches[0].clientX, y: e.touches[0].clientY, moved: false };
+        } else if (e.touches.length === 2) {
+          touchLast = null;
+          pinchLast = getTouchPair(e.touches);
         }
-        touchLast = null;
-        pinchLast = null;
-      }
-    });
+      }, { passive: false });
 
-    // Mode 2D / 3D, pan mode & auto-orbit controls
-    document.getElementById("btn-mode-2d").addEventListener("click", () => setMode("2d"));
-    document.getElementById("btn-mode-3d").addEventListener("click", () => setMode("3d"));
-    document.getElementById("btn-pan-3d").addEventListener("click", (e) => {
-      cam3.panMode = !cam3.panMode;
-      e.currentTarget.classList.toggle("active", cam3.panMode);
-    });
-    document.getElementById("btn-auto-orbit").addEventListener("click", (e) => {
-      cam3.autoOrbit = !cam3.autoOrbit;
-      e.currentTarget.classList.toggle("active", cam3.autoOrbit);
-      if (cam3.autoOrbit) ensureAnimLoop();
-    });
-    document.getElementById("btn-reset-3d").addEventListener("click", () => {
-      cam3.autoOrbit = false;
-      document.getElementById("btn-auto-orbit").classList.remove("active");
-      fitCamera();
-    });
+      canvas.addEventListener("touchmove", (e) => {
+        e.preventDefault();
+        if (e.touches.length === 2 && pinchLast) {
+          const cur = getTouchPair(e.touches);
+          const factor = cur.dist / pinchLast.dist;
+          const mdx = cur.mx - pinchLast.mx;
+          const mdy = cur.my - pinchLast.my;
+          if (mode === "3d") {
+            cam3.dist = Math.max(cam3.minDist, Math.min(cam3.maxDist, cam3.dist / factor));
+            panCamera3D(mdx, mdy);
+          } else {
+            zoomAt(cur.mx, cur.my, factor);
+            cam.tx += mdx;
+            cam.ty += mdy;
+          }
+          pinchLast = cur;
+          tooltipEl.classList.remove("visible");
+          requestDraw();
+          return;
+        }
+        if (e.touches.length === 1 && touchLast) {
+          const dx = e.touches[0].clientX - touchLast.x;
+          const dy = e.touches[0].clientY - touchLast.y;
+          if (Math.hypot(dx, dy) > 4) touchLast.moved = true;
+          if (mode === "3d") {
+            if (cam3.panMode) {
+              panCamera3D(dx, dy);
+            } else {
+              cam3.yaw += dx * 0.006;
+              cam3.pitch = Math.max(-1.25, Math.min(1.25, cam3.pitch + dy * 0.006));
+            }
+          } else {
+            cam.tx += dx;
+            cam.ty += dy;
+          }
+          touchLast.x = e.touches[0].clientX;
+          touchLast.y = e.touches[0].clientY;
+          requestDraw();
+        }
+      }, { passive: false });
 
-    // Keyboard shortcuts for 3D camera movement (Space+drag, WASD / Arrows)
-    window.addEventListener("keydown", (e) => {
-      if (e.target && (e.target.tagName === "INPUT" || e.target.tagName === "TEXTAREA")) return;
-      if (e.code === "Space") {
-        spaceHeld = true;
-        if (mode === "3d") e.preventDefault();
-        return;
-      }
-      if (mode !== "3d") return;
-      const step = 42;
-      if (e.key === "ArrowLeft" || e.key === "a" || e.key === "A") {
-        flyTarget = null; panCamera3D(step, 0); requestDraw();
-      } else if (e.key === "ArrowRight" || e.key === "d" || e.key === "D") {
-        flyTarget = null; panCamera3D(-step, 0); requestDraw();
-      } else if (e.key === "ArrowUp" || e.key === "w" || e.key === "W") {
-        flyTarget = null; panCamera3D(0, step); requestDraw();
-      } else if (e.key === "ArrowDown" || e.key === "s" || e.key === "S") {
-        flyTarget = null; panCamera3D(0, -step); requestDraw();
-      } else if (e.key === "r" || e.key === "R") {
+      canvas.addEventListener("touchend", (e) => {
+        if (e.touches.length === 1) {
+          pinchLast = null;
+          touchLast = { x: e.touches[0].clientX, y: e.touches[0].clientY, moved: true };
+          return;
+        }
+        if (e.touches.length === 0) {
+          if (touchLast && !touchLast.moved) {
+            const now = Date.now();
+            if (now - lastTapTime < 280) {
+              // Double-tap to zoom in
+              zoomAt(touchLast.x, touchLast.y, 1.55);
+              lastTapTime = 0;
+            } else {
+              lastTapTime = now;
+              const hit = hitTest(touchLast.x, touchLast.y);
+              if (hit.node !== null) selectNode(hit.node, false);
+              else if (hit.ghost) selectGhost(hit.ghost);
+              else if (hit.galaxy) selectGalaxy(hit.galaxy);
+            }
+          }
+          touchLast = null;
+          pinchLast = null;
+        }
+      });
+
+      // Mode 2D / 3D, pan mode & auto-orbit controls
+      document.getElementById("btn-mode-2d").addEventListener("click", () => setMode("2d"));
+      document.getElementById("btn-mode-3d").addEventListener("click", () => setMode("3d"));
+      document.getElementById("btn-pan-3d").addEventListener("click", (e) => {
+        cam3.panMode = !cam3.panMode;
+        e.currentTarget.classList.toggle("active", cam3.panMode);
+      });
+      document.getElementById("btn-auto-orbit").addEventListener("click", (e) => {
+        cam3.autoOrbit = !cam3.autoOrbit;
+        e.currentTarget.classList.toggle("active", cam3.autoOrbit);
+        if (cam3.autoOrbit) ensureAnimLoop();
+      });
+      document.getElementById("btn-reset-3d").addEventListener("click", () => {
         cam3.autoOrbit = false;
         document.getElementById("btn-auto-orbit").classList.remove("active");
         fitCamera();
-      }
-    });
-    window.addEventListener("keyup", (e) => {
-      if (e.code === "Space") spaceHeld = false;
-    });
+      });
 
-    // HUD controls
-    document.querySelectorAll(".pill[data-filter]").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        document.querySelectorAll(".pill[data-filter]").forEach((b) => b.classList.remove("active"));
-        btn.classList.add("active");
-        state.filter = btn.dataset.filter;
-        if (DATA) updateStatsHeader();
+      // Keyboard shortcuts for 3D camera movement (Space+drag, WASD / Arrows)
+      window.addEventListener("keydown", (e) => {
+        if (e.target && (e.target.tagName === "INPUT" || e.target.tagName === "TEXTAREA")) return;
+        if (e.code === "Space") {
+          spaceHeld = true;
+          if (mode === "3d") e.preventDefault();
+          return;
+        }
+        if (mode !== "3d") return;
+        const step = 42;
+        if (e.key === "ArrowLeft" || e.key === "a" || e.key === "A") {
+          flyTarget = null; panCamera3D(step, 0); requestDraw();
+        } else if (e.key === "ArrowRight" || e.key === "d" || e.key === "D") {
+          flyTarget = null; panCamera3D(-step, 0); requestDraw();
+        } else if (e.key === "ArrowUp" || e.key === "w" || e.key === "W") {
+          flyTarget = null; panCamera3D(0, step); requestDraw();
+        } else if (e.key === "ArrowDown" || e.key === "s" || e.key === "S") {
+          flyTarget = null; panCamera3D(0, -step); requestDraw();
+        } else if (e.key === "r" || e.key === "R") {
+          cam3.autoOrbit = false;
+          document.getElementById("btn-auto-orbit").classList.remove("active");
+          fitCamera();
+        }
+      });
+      window.addEventListener("keyup", (e) => {
+        if (e.code === "Space") spaceHeld = false;
+      });
+
+      // HUD controls
+      document.querySelectorAll(".pill[data-filter]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          document.querySelectorAll(".pill[data-filter]").forEach((b) => b.classList.remove("active"));
+          btn.classList.add("active");
+          state.filter = btn.dataset.filter;
+          if (DATA) updateStatsHeader();
+          requestDraw();
+        });
+      });
+
+      document.getElementById("toggle-cer").addEventListener("change", (e) => {
+        state.showCer = e.target.checked;
+        updateStatsHeader();
+        if (state.selectedGalaxy) openGalaxyInspector(state.selectedGalaxy);
+        if (state.selectedGhost) openGhostInspector(state.selectedGhost);
         requestDraw();
       });
-    });
-
-    document.getElementById("toggle-cer").addEventListener("change", (e) => {
-      state.showCer = e.target.checked;
-      updateStatsHeader();
-      if (state.selectedGalaxy) openGalaxyInspector(state.selectedGalaxy);
-      if (state.selectedGhost) openGhostInspector(state.selectedGhost);
-      requestDraw();
-    });
-    document.getElementById("toggle-mel").addEventListener("change", (e) => {
-      state.showMel = e.target.checked;
-      requestDraw();
-    });
-    document.getElementById("toggle-lyr").addEventListener("change", (e) => {
-      state.showLyr = e.target.checked;
-      requestDraw();
-    });
-    document.getElementById("toggle-ghost").addEventListener("change", (e) => {
-      state.showGhost = e.target.checked;
-      if (!state.showGhost && state.selectedGhost) clearSelection();
-      if (state.selectedGalaxy) openGalaxyInspector(state.selectedGalaxy);
-      requestDraw();
-    });
-    document.getElementById("toggle-spec-sort").addEventListener("change", (e) => {
-      state.sortBySpectrum = e.target.checked;
-      layoutGalaxies(true);
-    });
-
-    document.getElementById("btn-zoom-in").addEventListener("click", () => zoomAt(viewW / 2, viewH / 2, 1.3));
-    document.getElementById("btn-zoom-out").addEventListener("click", () => zoomAt(viewW / 2, viewH / 2, 1 / 1.3));
-    document.getElementById("btn-reset").addEventListener("click", () => {
-      clearSelection();
-      fitCamera();
-    });
-    document.getElementById("insp-close").addEventListener("click", clearSelection);
-
-    // Search
-    const searchInput = document.getElementById("search-input");
-    const searchClear = document.getElementById("search-clear");
-    const searchResults = document.getElementById("search-results");
-
-    function runSearch(q) {
-      state.searchQuery = q.trim().toLowerCase();
-      state.searchMatches.clear();
-      searchClear.classList.toggle("visible", !!state.searchQuery);
-      if (!state.searchQuery || !DATA) {
-        searchResults.classList.remove("open");
+      document.getElementById("toggle-mel").addEventListener("change", (e) => {
+        state.showMel = e.target.checked;
         requestDraw();
-        return;
-      }
-      const hits = [];
-      for (const n of DATA.nodes) {
-        if (!nodeVisible(n)) continue;
-        const hay = `${n.t} ${n.cr || ""} ${galaxyMap[n.c].title}`.toLowerCase();
-        if (hay.includes(state.searchQuery)) {
-          state.searchMatches.add(n.i);
-          hits.push(n);
+      });
+      document.getElementById("toggle-lyr").addEventListener("change", (e) => {
+        state.showLyr = e.target.checked;
+        requestDraw();
+      });
+      document.getElementById("toggle-ghost").addEventListener("change", (e) => {
+        state.showGhost = e.target.checked;
+        if (!state.showGhost && state.selectedGhost) clearSelection();
+        if (state.selectedGalaxy) openGalaxyInspector(state.selectedGalaxy);
+        requestDraw();
+      });
+      document.getElementById("toggle-spec-sort").addEventListener("change", (e) => {
+        state.sortBySpectrum = e.target.checked;
+        layoutGalaxies(true);
+      });
+
+      document.getElementById("btn-zoom-in").addEventListener("click", () => zoomAt(viewW / 2, viewH / 2, 1.3));
+      document.getElementById("btn-zoom-out").addEventListener("click", () => zoomAt(viewW / 2, viewH / 2, 1 / 1.3));
+      document.getElementById("btn-reset").addEventListener("click", () => {
+        clearSelection();
+        fitCamera();
+      });
+      document.getElementById("insp-close").addEventListener("click", clearSelection);
+
+      // Search
+      const searchInput = document.getElementById("search-input");
+      const searchClear = document.getElementById("search-clear");
+      const searchResults = document.getElementById("search-results");
+
+      function runSearch(q) {
+        state.searchQuery = q.trim().toLowerCase();
+        state.searchMatches.clear();
+        searchClear.classList.toggle("visible", !!state.searchQuery);
+        if (!state.searchQuery || !DATA) {
+          searchResults.classList.remove("open");
+          requestDraw();
+          return;
         }
-      }
-      hits.sort((a, b) => (b.span || 0) - (a.span || 0) || a.y - b.y);
-      if (hits.length) {
-        searchResults.innerHTML = hits.slice(0, 30).map((n) => {
-          const spec = getNodeSpec(n);
-          const g = galaxyMap[n.c];
-          return `
+        const hits = [];
+        for (const n of DATA.nodes) {
+          if (!nodeVisible(n)) continue;
+          const hay = `${n.t} ${n.cr || ""} ${galaxyMap[n.c].title}`.toLowerCase();
+          if (hay.includes(state.searchQuery)) {
+            state.searchMatches.add(n.i);
+            hits.push(n);
+          }
+        }
+        hits.sort((a, b) => (b.span || 0) - (a.span || 0) || a.y - b.y);
+        if (hits.length) {
+          searchResults.innerHTML = hits.slice(0, 30).map((n) => {
+            const spec = getNodeSpec(n);
+            const g = galaxyMap[n.c];
+            return `
             <div class="search-item" data-node="${n.i}">
               <span class="search-dot" style="background:${spec.color}"></span>
               <div>
@@ -2770,135 +2969,136 @@
               </div>
             </div>
           `;
-        }).join("");
-        searchResults.classList.add("open");
-        searchResults.querySelectorAll(".search-item").forEach((el) => {
-          el.addEventListener("click", () => {
-            selectNode(Number(el.dataset.node), true);
-            searchResults.classList.remove("open");
+          }).join("");
+          searchResults.classList.add("open");
+          searchResults.querySelectorAll(".search-item").forEach((el) => {
+            el.addEventListener("click", () => {
+              selectNode(Number(el.dataset.node), true);
+              searchResults.classList.remove("open");
+            });
           });
-        });
-      } else {
-        searchResults.innerHTML = `<div class="search-item"><div class="search-item-meta">找不到符合「${escHtml(q)}」的曲目</div></div>`;
-        searchResults.classList.add("open");
+        } else {
+          searchResults.innerHTML = `<div class="search-item"><div class="search-item-meta">找不到符合「${escHtml(q)}」的曲目</div></div>`;
+          searchResults.classList.add("open");
+        }
+        requestDraw();
       }
-      requestDraw();
-    }
 
-    searchInput.addEventListener("input", (e) => runSearch(e.target.value));
-    searchClear.addEventListener("click", () => {
-      searchInput.value = "";
-      runSearch("");
-    });
-    document.addEventListener("click", (e) => {
-      if (!e.target.closest(".search-wrap")) searchResults.classList.remove("open");
-    });
-
-    function setSpectralMode(modeKey) {
-      if (!DATA || !DATA.spectralModes || !DATA.spectralModes[modeKey]) return;
-      state.spectralMode = modeKey;
-      state.originFilter = null;
-      activeSpectralCfg = DATA.spectralModes[modeKey];
-      spectralMap = {};
-      for (const s of activeSpectralCfg.classes) spectralMap[s.id] = s;
-      document.querySelectorAll(".spec-tab").forEach((b) => {
-        b.classList.toggle("active", b.dataset.mode === modeKey);
+      searchInput.addEventListener("input", (e) => runSearch(e.target.value));
+      searchClear.addEventListener("click", () => {
+        searchInput.value = "";
+        runSearch("");
       });
-      document.getElementById("legend-title").textContent = `${activeSpectralCfg.label}（點擊篩選）`;
-      buildLegend();
-      layoutGalaxies(true);
-      if (state.selectedGalaxy) openGalaxyInspector(state.selectedGalaxy);
-      if (state.selectedNode !== null) openNodeInspector(state.selectedNode);
-      requestDraw();
-    }
+      document.addEventListener("click", (e) => {
+        if (!e.target.closest(".search-wrap")) searchResults.classList.remove("open");
+      });
 
-    function buildLegend() {
-      const grid = document.getElementById("legend-grid");
-      const resetBtn = document.getElementById("legend-reset");
-      const classes = activeSpectralCfg ? activeSpectralCfg.classes : DATA.spectral;
-      grid.innerHTML = classes.map((s) => `
+      function setSpectralMode(modeKey) {
+        if (!DATA || !DATA.spectralModes || !DATA.spectralModes[modeKey]) return;
+        state.spectralMode = modeKey;
+        state.originFilter = null;
+        activeSpectralCfg = DATA.spectralModes[modeKey];
+        spectralMap = {};
+        for (const s of activeSpectralCfg.classes) spectralMap[s.id] = s;
+        document.querySelectorAll(".spec-tab").forEach((b) => {
+          b.classList.toggle("active", b.dataset.mode === modeKey);
+        });
+        document.getElementById("legend-title").textContent = `${activeSpectralCfg.label}（點擊篩選）`;
+        buildLegend();
+        layoutGalaxies(true);
+        if (state.selectedGalaxy) openGalaxyInspector(state.selectedGalaxy);
+        if (state.selectedNode !== null) openNodeInspector(state.selectedNode);
+        requestDraw();
+      }
+
+      function buildLegend() {
+        const grid = document.getElementById("legend-grid");
+        const resetBtn = document.getElementById("legend-reset");
+        const classes = activeSpectralCfg ? activeSpectralCfg.classes : DATA.spectral;
+        grid.innerHTML = classes.map((s) => `
         <div class="legend-item" data-origin="${s.id}">
           <span class="legend-dot" style="background:${s.color};color:${s.color}"></span>
           <span>${escHtml(s.label)}</span>
         </div>
       `).join("");
 
-      const refreshLegend = () => {
-        resetBtn.classList.toggle("visible", !!state.originFilter);
-        grid.querySelectorAll(".legend-item").forEach((el) => {
-          const oid = el.dataset.origin;
-          el.classList.toggle("selected", state.originFilter === oid);
-          el.classList.toggle("dimmed", !!state.originFilter && state.originFilter !== oid);
-        });
-      };
+        const refreshLegend = () => {
+          resetBtn.classList.toggle("visible", !!state.originFilter);
+          grid.querySelectorAll(".legend-item").forEach((el) => {
+            const oid = el.dataset.origin;
+            el.classList.toggle("selected", state.originFilter === oid);
+            el.classList.toggle("dimmed", !!state.originFilter && state.originFilter !== oid);
+          });
+        };
 
-      grid.querySelectorAll(".legend-item").forEach((el) => {
-        el.addEventListener("click", () => {
-          const oid = el.dataset.origin;
-          state.originFilter = state.originFilter === oid ? null : oid;
+        grid.querySelectorAll(".legend-item").forEach((el) => {
+          el.addEventListener("click", () => {
+            const oid = el.dataset.origin;
+            state.originFilter = state.originFilter === oid ? null : oid;
+            refreshLegend();
+            requestDraw();
+          });
+        });
+
+        resetBtn.onclick = () => {
+          state.originFilter = null;
           refreshLegend();
           requestDraw();
+        };
+        refreshLegend();
+      }
+
+      document.querySelectorAll(".spec-tab").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          if (typeof window.reshokaTrackEvent === "function") {
+            window.reshokaTrackEvent("starmap_mode", { spectral_mode: btn.dataset.mode });
+          }
+          setSpectralMode(btn.dataset.mode);
         });
       });
 
-      resetBtn.onclick = () => {
-        state.originFilter = null;
-        refreshLegend();
-        requestDraw();
-      };
-      refreshLegend();
-    }
-
-    document.querySelectorAll(".spec-tab").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        if (typeof window.reshokaTrackEvent === "function") {
-          window.reshokaTrackEvent("starmap_mode", { spectral_mode: btn.dataset.mode });
+      function updateStatsHeader() {
+        const st = DATA.stats;
+        const shown = state.showCer ? st.totalSongs : st.nonCerSongs;
+        const cerNote = state.showCer ? "含儀式歌" : `已隱藏 ${st.cerSongs} 首儀式歌`;
+        const header = document.getElementById("stats-sub");
+        if (["shichigo", "shichigoVariant", "shichigoOther"].includes(state.filter)) {
+          const visible = DATA.nodes.filter(nodeMatchesFilter).length;
+          const all = st.shichigoSongs ?? 0;
+          const variant = st.shichigoVariantSongs ?? 0;
+          const [label, count] = state.filter === "shichigoVariant" ? ["七五變格", variant]
+            : state.filter === "shichigoOther" ? ["純七五調", all - variant]
+              : ["七五調（含變格）", all];
+          header.textContent = `${label} ${count} 筆／${st.totalSongs} 筆 · 目前符合 ${visible} 筆（${cerNote}）`;
+          return;
         }
-        setSpectralMode(btn.dataset.mode);
-      });
-    });
-
-    function updateStatsHeader() {
-      const st = DATA.stats;
-      const shown = state.showCer ? st.totalSongs : st.nonCerSongs;
-      const cerNote = state.showCer ? "含儀式歌" : `已隱藏 ${st.cerSongs} 首儀式歌`;
-      const header = document.getElementById("stats-sub");
-      if (["shichigo", "shichigoVariant", "shichigoOther"].includes(state.filter)) {
-        const visible = DATA.nodes.filter(nodeMatchesFilter).length;
-        const all = st.shichigoSongs ?? 0;
-        const variant = st.shichigoVariantSongs ?? 0;
-        const [label, count] = state.filter === "shichigoVariant" ? ["七五變格", variant]
-          : state.filter === "shichigoOther" ? ["七五（未標變格）", all - variant]
-          : ["七五調（含變格）", all];
-        header.textContent = `${label} ${count} 筆／${st.totalSongs} 筆 · 目前符合 ${visible} 筆（${cerNote}）`;
-        return;
+        header.textContent =
+          `${st.galaxyCount} 種書目星系 · ${shown} 首曲目（${cerNote}）· ${st.crossTextbookGroups} 組跨書目存活`;
       }
-      header.textContent =
-        `${st.galaxyCount} 種書目星系 · ${shown} 首曲目（${cerNote}）· ${st.crossTextbookGroups} 組跨書目存活`;
-    }
 
-    // Boot
-    window.addEventListener("resize", resize);
-    resize();
-    initBgStars();
+      // Boot
+      window.addEventListener("resize", resize);
+      resize();
+      initBgStars();
 
-    fetch("../starmap_data.json", { cache: "no-cache" })
-      .then((r) => r.json())
-      .then((json) => {
-        DATA = json;
-        for (const g of DATA.galaxies) galaxyMap[g.id] = g;
-        for (const gh of (DATA.ghosts || [])) ghostMap[gh.id] = gh;
-        for (const n of DATA.nodes) { n.ox = n.x; n.opy = n.py; }
-        assign3DDepths();
-        setSpectralMode("origin");
-        layoutGalaxies(false);
-        updateStatsHeader();
-        fitCamera();
-      })
-      .catch((err) => {
-        document.getElementById("stats-sub").textContent = "星圖資料載入失敗：" + err.message;
-      });
-  })();
+      fetch("../starmap_data.json", { cache: "no-cache" })
+        .then((r) => r.json())
+        .then((json) => {
+          DATA = json;
+          for (const g of DATA.galaxies) galaxyMap[g.id] = g;
+          for (const gh of (DATA.ghosts || [])) ghostMap[gh.id] = gh;
+          for (const n of DATA.nodes) { n.ox = n.x; n.opy = n.py; }
+          assign3DDepths();
+          setSpectralMode("origin");
+          layoutGalaxies(false);
+          updateStatsHeader();
+          fitCamera();
+        })
+        .catch((err) => {
+          document.getElementById("stats-sub").textContent = "星圖資料載入失敗：" + err.message;
+        });
+    })();
   </script>
 </body>
+
 </html>
