@@ -1,6 +1,6 @@
 # Re:shōka — 日治時期唱歌教材純文字樂譜資料集
 
-本儲存庫為 **Re:shōka** 的原始資料集與工具鏈，收錄 1881–1945 年間臺灣、日本與朝鮮唱歌教材、教師手抄本、校歌與原住民族歌謠採譜，共計 **35 套叢書、83 冊、2,246 首（次）曲目**（去重後 1,614 首）。
+本儲存庫為 **Re:shōka** 的原始資料集與工具鏈，收錄 1881–1945 年間臺灣、日本與朝鮮唱歌教材、教師手抄本、校歌與原住民族歌謠採譜，共計 **56 種書目、109 冊、2,501 筆曲目紀錄**（去重後 1,786 首）。
 
 全庫以純文字 [TMD（Timebase Mark Down）](https://tmdlang.github.io/) 樂譜檔（`.tmd`）作為**單一事實來源（SSOT）**，可程式化轉換為音訊、MIDI、五線譜與多種音樂學統計資料。
 
@@ -112,11 +112,11 @@ python3 scripts/render_neutrino_mix.py docs/kogakko_shoka/grade_3
 
 | 檔案 | 內容說明 |
 | :--- | :--- |
-| [`docs/data/songs.json`](docs/data/songs.json) | 全站非儀式歌清單（1,847 首，含曲名、叢書、冊別與 URL） |
-| [`docs/duplicate_songs.json`](docs/duplicate_songs.json) | 跨冊同曲去重分組（1,388 首不重複曲、313 組重複群組） |
-| [`docs/same_title_songs.json`](docs/same_title_songs.json) | 同一歌名多版本對照（175 組） |
-| [`docs/same_melody_songs.json`](docs/same_melody_songs.json) | 同曲異詞對照（17 組） |
-| [`docs/same_lyrics_songs.json`](docs/same_lyrics_songs.json) | 同詞異曲對照（29 組） |
+| [`docs/data/songs.json`](docs/data/songs.json) | 全站非儀式歌清單（2,369 首，含曲名、叢書、冊別與 URL） |
+| [`docs/duplicate_songs.json`](docs/duplicate_songs.json) | 跨冊同曲去重分組（1,786 首不重複曲、354 組重複群組） |
+| [`docs/same_title_songs.json`](docs/same_title_songs.json) | 同一歌名多版本對照（244 組） |
+| [`docs/same_melody_songs.json`](docs/same_melody_songs.json) | 同曲異詞對照（35 組） |
+| [`docs/same_lyrics_songs.json`](docs/same_lyrics_songs.json) | 同詞異曲對照（86 組） |
 
 ### 音樂學統計與專題分析腳本
 
@@ -152,7 +152,7 @@ tmd check path/to/song.tmd
 # 檢視單曲音域（tessitura）、調性變化與配器密度報告
 tmd inspect path/to/song.tmd
 
-# 檢查全庫 1,951 首主旋律 .tmd 的 Metadata 標籤、作者格式與軌道規範
+# 檢查全庫 主旋律 .tmd 的 Metadata 標籤、作者格式與軌道規範
 python3 scripts/lint_metadata.py
 python3 scripts/lint_metadata.py --json   # 輸出機器可讀 JSON 報告
 

@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import datetime as dt
 import json
+import re
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
@@ -102,8 +103,34 @@ def build_js(stats: dict[str, int | str]) -> str:
 """
 
 
+def update_metadata(stats: dict[str, int | str]) -> None:
+    """Keep static search and social previews in sync with the homepage counters."""
+    total = int(stats["totalSongs"])
+    unique = int(stats["uniqueSongs"])
+    description = (
+        "Re:shōka 是 TMD 電腦音樂語言的非官方子計畫，運用 AI 協助重建 "
+        "1881–1945 年臺灣、日本與朝鮮的唱歌教材。"
+        f"收錄 {stats['collections']} 種書目、{stats['volumes']} 冊，共 {total:,} 筆曲目紀錄，"
+        f"跨冊去重後共 {unique:,} 首。提供 MP3 試聽、五線譜、歌詞檢索與純文字 TMD 樂譜。"
+    )
+    title = f"Re:shōka — 日治時期唱歌教材數位重建計畫（{total:,} 筆曲目紀錄、五線譜與伴奏試聽）"
+    for path, fields in (
+        (DOCS_ROOT / "index.md", {"title": title, "description": description}),
+        (REPO_ROOT / "mkdocs.yml", {"site_description": description}),
+    ):
+        content = path.read_text(encoding="utf-8")
+        for key, value in fields.items():
+            content, count = re.subn(
+                rf"^{key}: .*", f"{key}: {value}", content, count=1, flags=re.MULTILINE
+            )
+            if not count:
+                raise ValueError(f"Missing {key} in {path}")
+        path.write_text(content, encoding="utf-8")
+
+
 def main() -> None:
     stats = collect_stats()
+    update_metadata(stats)
     OUTPUT_JS.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT_JS.write_text(build_js(stats), encoding="utf-8")
     print(

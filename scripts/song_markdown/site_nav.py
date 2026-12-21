@@ -25,7 +25,7 @@ from .volume_page import generate_volume_index
 
 MKDOCS_CONFIG_HEADER: list[str] = [
     "site_name: Re:shoka — 日治時期唱歌教材數位重建計畫",
-    "site_description: Re:shoka 是 TMD 電腦音樂語言的非官方子計畫，運用 AI 協助重建 1881–1945 年臺灣、日本與朝鮮唱歌教材的音樂史，收錄 35 套書目、83 冊、2,246 首歷史曲目，提供 MP3、五線譜、歌詞檢索與純文字 TMD 樂譜。",
+    "site_description: Re:shōka 收錄臺灣、日本與朝鮮的歷史唱歌教材與樂譜。",
     "site_author: TMD Contributors",
     "site_url: https://tmdlang.github.io/reshoka/",
     "copyright: Released under the MIT License. In memory of Chen, Chih-Han / aguai (阿怪, 1974–2019)",
@@ -474,12 +474,20 @@ def update_site_indexes_and_mkdocs(docs_dir: Path, mkdocs_path: Path) -> None:
         "    <strong>隨機聽見一段歷史</strong>",
         '    <button type="button" data-lucky-song-button>讓命運選一首</button>',
         "  </div>",
-        "  <p data-lucky-song-result>從 1,847 首歷史曲目中隨機探索。</p>",
+        "  <p data-lucky-song-result>隨機探索歷史曲目。</p>",
         "</div>",
         "",
     ]
 
     nav_lines = list(MKDOCS_CONFIG_HEADER)
+    homepage = docs_dir / "index.md"
+    if homepage.exists():
+        front = homepage.read_text(encoding="utf-8").split("---", 2)
+        if len(front) == 3 and not front[0].strip():
+            for line in front[1].splitlines():
+                if line.startswith("description: "):
+                    nav_lines[1] = "site_" + line
+                    break
 
     info_items: list[NavItem] = [
         ("資料來源與各冊導覽", "sources.md"),
