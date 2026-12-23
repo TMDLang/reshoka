@@ -578,6 +578,14 @@ GALAXY_CONFIG: dict[str, dict] = {
         "cx": 2790,
         "cy": 980,
     },
+    "buho_037_1938": {
+        "short": "部報 37 號",
+        "year": 1938,
+        "year_label": "1938",
+        "region": "taiwan",
+        "cx": 2880,
+        "cy": 1060,
+    },
     "kodomo_no_hi_koshinka_1931": {
         "short": "子供の日行進歌",
         "year": 1931,

@@ -4,7 +4,7 @@ song_title: "晴れた空"
 song_id: "kunpu_030_1934_kunpu_030_1934_01_hareta_sora"
 collection: "kunpu_030_1934"
 volume: "kunpu_030_1934"
-description: "〈晴れた空〉收錄於日治時期臺灣《薰風》第 30 號〈晴れた空〉（《薰風》第30號・昭和九年十一月（國臺圖 0705_142）），調號拍號：F 2/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。"
+description: "〈晴れた空〉收錄於日治時期臺灣《薰風》第 30 號〈晴れた空〉（《薰風》第30號・昭和九年十一月（國臺圖 0705_142）），調號拍號：F 2/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。"
 keywords: "晴れた空, 薰風》第 30 號〈晴れた空〉, kunpu_030_1934, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD"
 schema_type: "MusicComposition"
 is_part_of: "《薰風》第 30 號〈晴れた空〉 《薰風》第30號・昭和九年十一月（國臺圖 0705_142）"
@@ -20,6 +20,9 @@ audio:
   - id: "hareta_sora"
     label: "鋼琴伴奏版"
     file: "hareta_sora.mp3"
+  - id: "hareta_sora_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "hareta_sora_neutrino.mp3"
 tmd_source:
   - "hareta_sora.tmd"
   - "hareta_sora_piano.tmd"
@@ -30,6 +33,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="hareta_sora.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="hareta_sora_neutrino.mp3"></audio>
 
 - 臺灣教育會社會教育部《薰風》第 30 號（昭和 9 年／1934 年 11 月 15 日），附錄青年劇《大地は育む》頁 30
 - 館藏：國立臺灣圖書館 0705 142（jpli2008-pd-sxt_0705_142_n030-020_ap04_j-u）
