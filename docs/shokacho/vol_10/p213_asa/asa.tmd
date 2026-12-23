@@ -6,6 +6,8 @@
 ~ "tag: provenance:manuscript_copy"
 ~ "tag: evidence:editorial"
 ~ "tag: version:source_transcription"
+~ "tag: lyric_meter:shichigo"
+~ "tag: lyric_meter:shichigo_variant"
 ~ "tag: theme:weather"
 ~ "tag: origin:taisho_showa_mainland"
 ~ "tag: orthography:historical_kana"
