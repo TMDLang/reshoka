@@ -4,7 +4,7 @@ song_title: "臺南州歌"
 song_id: "buho_037_1938_buho_037_1938_01_tainan_shuka"
 collection: "buho_037_1938"
 volume: "buho_037_1938"
-description: "〈臺南州歌〉收錄於日治時期臺灣《部報》第 37 號〈臺南州歌〉（《部報》第37號・昭和十三年九月（國臺圖 0705-195）），調號拍號：G 2/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：紫雲の彼方氣は澄みて 皇國（みくに）の誇り新高は…"
+description: "〈臺南州歌〉收錄於日治時期臺灣《部報》第 37 號〈臺南州歌〉（《部報》第37號・昭和十三年九月（國臺圖 0705-195）），調號拍號：G 2/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：紫雲の彼方氣は澄みて 皇國（みくに）の誇り新高は…"
 keywords: "臺南州歌, 部報》第 37 號〈臺南州歌〉, buho_037_1938, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD"
 schema_type: "MusicComposition"
 is_part_of: "《部報》第 37 號〈臺南州歌〉 《部報》第37號・昭和十三年九月（國臺圖 0705-195）"
@@ -21,6 +21,9 @@ audio:
   - id: "tainan_shuka"
     label: "鋼琴伴奏版"
     file: "tainan_shuka.mp3"
+  - id: "tainan_shuka_neutrino"
+    label: "NEUTRINO 歌聲合成版"
+    file: "tainan_shuka_neutrino.mp3"
 tmd_source:
   - "tainan_shuka.tmd"
   - "tainan_shuka_piano.tmd"
@@ -31,6 +34,7 @@ tmd_source:
 > Re:Shōka 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/reshoka/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="tainan_shuka.mp3"></audio>
+- **NEUTRINO 歌聲合成版**：<br><audio controls src="tainan_shuka_neutrino.mp3"></audio>
 
 - 臺南州撰定
 - 《部報》第 37 號（昭和 13 年／1938 年 9 月 11 日），頁 20
