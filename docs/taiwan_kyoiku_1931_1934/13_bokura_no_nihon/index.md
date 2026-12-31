@@ -57,7 +57,9 @@ tmd_source:
 原刊資訊（對應 P102.png，《臺灣教育》第 382 號，頁 102）：
 ・曲名：僕等の日本
 ・詞曲：根岸千里歌／同人曲
-・調性與表情：ニ長調（?= D，2 升記號），2/4 拍，「步速度（快活に）」（取 != 112）
+・調性與表情：ニ長調（?= D，2 升記號 F♯、C♯），2/4 拍，「步速度（快活に）」（取 != 112）
+・註：依 P102.png 五線譜逐行高解析切片重新轉錄（共 16 小節）。
+原譜五線下印第（1）、（2）段歌詞，第（3）–（5）段見頁尾歌詞欄。
 ・原件：https://tsdl.ntl.edu.tw/index.php?act=Display/image/511994tl=ev5h/pdf#k3q9
 
 （一）
@@ -99,8 +101,8 @@ tmd_source:
 
 ## TMD 檔案連結
 
-- [主旋律 TMD 檔案](bokura_no_nihon.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqScwsT8yLz67Mz8wujTe0NDYEESZKcLVl-TmluamE1RXnlxYlp1oVpBZl5qdkJifmoEvFFySmp1oFGBoYIWQKivLLUvMS80AaizLzSlJT4ktSK0oQClLLMlNSQdLFyUDby4CGp2WmpiC5LrWoGOQNqBUlRYl5xclFmQUgvyFU5ReVZOSnFyUWZFRaZWQWl-QXgRwYn52Yl4isKDM9ExwgxRn58UBcnhifm5iZl5OYh2RhSUYqMDQyc0H-RPYjRLw4OSM_Pyc-JzMtFSyVUwm0CWihlcKzBTufbtrxtLf5ZXsPWCo5P7cgvzi1CF1KS0vhafPU52s7HzeuezZ96bM5axS0tLgUbRUMDY247G0VXLhsjPRN7EBGvNi08OmcGc82T32ya9eL9l3PGxc_mzrzRdOmZ3OaHzd0IYs8buh-vmaNgrGFkcKLmfPf7-l4NmPt00k9CpYKT3dueb-nHxSVIKaCqcKzOR0KhgpAm9_v6Xy_p-flgkYFWJS9XLLixfT-93tmPZ3T_Xx1N8SCp3OmPZu9AyilYGBuYBpvBjQ8qyAn08jAwEK3IEW3uKIkHiIRnwe0XtfAyCQ-L9_QJD4LaL4SF5e-loIttQCXgoLC0775Tzu6Xmxuf7GiC-iUpxt6n7V3KoBSnV5BXjrQQwRCBuZhsO9ngUx83Lz72exNTyf0gjyOGjNQ6Rcr5wFVAKWRY_LZ2h5gwD6d0AOMHKAsTOmq_c8alr_oaH-xcMWz5lagnsfN3S-nbgeKA10Lil6gE4wUnvYC3T8D7CBQJAAjXOFZN9ABQNcDDV76smH-013LQN7bv_rZlt2PG1cD1T1uACroeNo_TQGSWIBCUEuBYfJk9zagXRklJQXFVvr6JcUpOXp5JTl6qSmleiXl-pl5KakVegUZBfaJySW2LpnFBTmJlfqZucAMq29qaGhpaVKSY5taZpqhX5CSppxtXGjJBTIaaN2THQ1Qe9CC5nHj-seNkx839Txu7H7cBBRfgKIIFPKNSx43NWFR9Lhx_-OmyY8bVz3d0fNszmygKFh63uOmlseNvVBFT_bseNy4-XFT99PO3pcNU4BB8GzD4seNQJOA9i593NQAd-EuYDyAXfhkdxdQ9unaHc8WLAQ64enaCU_2AU1fDnQFSPrZGpAo1PVNkx43Tn_c1A5yZOMyYGIHMpA9ALSkC5gLgBoeNwL9sAKsrg_mS7DEs_kbga4CegPoyGdzgCoWIAINGKmogfZ86bSnrR1g9wOdBPQn0M_TgTaDHbYRyFoOCoPG-Y-bGoEkLIihwQWUBtoODCKg__aBwhQUlG3gIF72uAloahvU-8BEAwoBmKUvF7Q9n7oKyWFPZ8-GOuzl3HlPd-x4NrPpyd6pQFc9a5wAtgAY-mCzkIJh8-PGflAAgKJyNjiKgM4BGtoCUvdiGZAFjlqoq4DunP90yXJg2fNyLTjUYfEPtAUYoUBFQPYGoIonOzqeLlmNiMQpaCG2_tnW7ZBIfLkIGLYgBixlgF0MTl1AdSBHo7senBAgCa4NnNKABgDl5kOd0DgJa3KAhCxQG1AD2CLKCywoUNDS5-LyBVY1VgGZiXn5DjUGNdUgCxRsDM207MAsbMWkArDgAua_Fwt7FDRy9QwfNUw21YGXdJpY1AOtAZlVo1Cdm1arYBqvoAuEQArMMgTiGjCpq2CkYAySAYuAWCARkIwZSGENTKeuggGUrgGb62NYAyxt5oBFHjetB7JXgljNfWBNwHIOItM8G4g3g1n9EJkmEA_EXwNkrwazQDpBehqgNsBshNpkBNK1BKprHtSkx01roLpaoG7YDMTLkN0At6kTiBeBWe1QPSAeFpuM8fqpaTfUPJBN-5DdAJMBuhLii8dN26E2tWG3yQQkNwmqa8fj5uUwxzftgGrsglrWDbUG4h2QzHqottVA9lowC6QT4XQMy0yxewtkDsjxIN0g_nyoV-E2gaMHxN-DLoMlqvCn3F090JRrCky5FuSlXFDiBGGsydQILADBkNQNYpGcbpv2QgOjAZqyIGkFlppAqRYS9ESmW3jqXAcLQnDOAMnMhtoETE3Nm8BqYGlmOVgcYjso_Txu2g-VgZiGNd02QdI0KC1C0jnElSAZkG6QWQuhbKAbHjc3Q42cC3UExNNgZ8AloQkAa-oFhh3E1JXQpPS4eTJUF0ymA5bvwPkDZBkoF0P8CUngkHwN0rMKu03gpIuRFcDhAJIBxQBqVkDOJLB4Qskk0JKE-KS7oxOadC2BSdfQiNi0C0y6mOWrGVjEFCwCSp-QMhjEQleDPd3Oh4YEKM1Awg_kN-QUvQwejbDYh4QYJOTBIQGWr4Gajj3VYuYPWOkNiSeIDCglI3IOpITtgMcPKM3jzR_g0hZqHrhch5gA9RGsWALmSKiPwHkBpGcF1Kew-IYkX5BMJ3abwKUttAYBpxWIn6A5u3klJMFDMho0qIAOgkhCPARxAEgMnk2xJCREkgWpRLEMXkbDKiVg5oBEByxzN0G8Bckw4AIBlszBAUlCkgW27GDtBGNQmjUjqbwF22CMVJCCS1gQB5ZOgY0CKAskAi6gYY0J7MkWlEQgBcTjZnCWBNYoGKEBSU6wBA1NtuCqvrkVTC4Ay-BJtvCCB1hQQAtbWLIFxRmssIIkW1D2AbkAUkSAEjxEP4HsAU60MHvmwPXAqgKoT0FV-lKo9x43T0DyLCI3gA3FZQ24hEVuKW0FGwtKIkhlPUgGbDrM0ZBECW1RwDNJ8zR8VoHTKyyGukFZAblSQMrzSHkUWrYQ6aNaLi5dOwVQm1dB106ZCwA)]
-- [鋼琴伴奏 TMD 檔案](bokura_no_nihon_piano.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqScwsT8yLz67Mz8wujTe0NDYEESZKcLVl-TmluamE1RXnlxYlp1oVpBZl5qdkJifmoEvFFySmp1oFGBoYIWQKivLLUvMS80AaizLzSlJT4ktSK0oQClLLMlNSQdLFyUDby4CGp2WmpiC5LrWoGOSNgszEvPz4xKKixLz01NzUPCQj8otKMvLTixILMiqtMjKLS_KLQK6Lz07MS0RWlJmeCQ6N4oz8eCAuT4zPTczMy0nMQ7KtJANotlVmLsiTyB6EiBcnZ-Tn58TnZKalgqVyKoE2AS20Uni2YOfTTTue9ja_bO8BSyXn5xbkF6cWoUtpaSk8bZ76fG3n48Z1z6YvfTZnzfs9HS-79zyfsOXJni1Pl_Y_7-x4v6dTQUuLS9FWwdDQiMveVsGFy8ZI38QOZO6LTQufzpnxbPPUJ7t2vWjf9bxx8bOpM180bXo2p_lxQxeyyOOG7udr1igYWxgpvJg5H2jLsxlrn07qUbBUeLpzy_s9_aDIBTEVTBWezelQMFQAOgdo8_s9PS8XNCrAIvHlkhUvpve_3zPr6Zzu56u7IRY8nTPt2ewdQCkFA3MD03gzoOFZBTmZRgYGFroFKbrFFSXxEIn4PKD1ugZGJvF5-YYm8VlA85W4uPS1FGypBbgUFBSe9s1_2tH1YnP7ixVdQKc83dD7rL1TAZQO9Qry0oEeIhAyMA-DfT8LZOLj5t3PZm96OqEX5HHU6IJKv1g5D6gCKI0cvc_W9gAD9umEHmDkAGVhSlftf9aw_EVH-4uFK541twL1PG7ufjl1O1Ac6FpQ9AKdYKTwtBfo_hlgB4EiARjhCs-6gQ4Auh5o8NKXDfOf7loG8t7-1c-27H7cuBqo7nEDUEHH0_5pCpDEAhSCWgoMkye7twHtyigpKSi20tcvKU7J0csrydFLTSnVKynXz8xLSa3QK8gosE9MLrF1ySwuyEms1M_MBWZhfVNDQ0tLk5Ic29Qy0wz9gpQ05WzjQksukNFA657saIDagxY0jxvXP26c_Lip53Fj9-MmoPgCFEWgkG9c8ripCYuix437HzdNfty46umOnmdzZgNFwdLzHje1PG7shSp6smfH48bNj5u6n3b2vmyYAgyCZxsWP24EmgS0d-njpga4C3cB4wHswie7u4CyT9fueLZgIdAJT9dOeLIPaPpyoCtA0s_WgEShrm-a9Lhx-uOmdpAjG5cBEzuQgewBoCVdwFwA1PC4EeiHFWB1fTBfgiWezd8IdBXQG0BHPpsDVLEAEWjASEUNtOdLpz1t7QC7H-gkoD-Bfp4OtBnssI1A1nJQGDTOf9zUCCRhQQwNLqA00HZgEAH9tw8UpqCgbAMH8bLHTUBT26DeByYaUAjALH25oO351FVIDns6ezbUYS_nznu6Y8ezmU1P9k4FuupZ4wSwBcDQB5uFFAybHzf2gwIAFJWzwVEEdA7Q0BaQuhfLgCxw1EJdBXTn_KdLlgPLnpdrwaEOi3-gLcAIBSoCsjcAVTzZ0fF0yWpEJE5BC7H1z7Zuh0Tiy0XAsAUxYCkD7GJw6gKqAzka3fXghABJcG3glAY0ACg3H-qExklYkwMkZIHagBrAFlFeYEGBgpY-F5dnXklRvlUAqGYL8nCoMaipBtmhYGNopmUHZtUAC2ddIDRWMAKShkBco2AWDxYyBAsZg4VAikAskIgpSLoGrBYEDaB0DVctin0-yPaZwK0zjFeINowF2wJkmeWCmKYgpimIBZQ1gJjkC6w58TkcWxGvACx0gWXHi4U9Chq5eoaPGiab6sBLaU0s6oFBBHFVdW5aLcRjYP-BWZDAgHjTCOx7UCjUgFkgEZAMOKhAHsAIDJC5PoY1wJJyDljkcdN6IHsliNXcB9YELKMhMs2zgXgzmNUPkWkC8UD8NUD2ajALpBOkpwFqA8xGqE1GIF1LoLrmQU163LQGqqsF6obNQLwM2Q1wmzqBeBGY1Q7VA-JhsckYr5-adkPNA9m0D9kNMBmgKyG-eNy0HWpTG3abTEByk6C6djxuXg5zfNMOqMYuqGXdUGsg3gHJrIdqWw1krwWzQDoRTsewzBS7t0DmgBwP0g3iz4d6FW4TOHpA_D3oMliiCn_K3dUDTbmmwJRrQV7KBSVOSJbFkkxBuReGIakbxCI53TbthQZGAzRlQdIKLDWBUi0k6IlMt_DUuQ4WhOCcAZKZDbUJlJpWgdXA0sxysDjEdlD6edy0HyoDMQ1rum2CpGlQWoSkc4grQTIg3SCzFkLZQDc8bm6GGjkX6giIp8HOgEtCEwDW1AsMO4ipK6FJ6XHzZKgumEwHLN-B8wfIMlAuhvgTksAh-RqkBxQCuJIuRlYAhwNIBhQDqFkBOZPA4gklk0BLEuKT7o5OaNK1BCZdQyNi0y4w6WKWr2ZgEVN4fQMpg2F1EbIa7Ol2PjQkgGkGGn4gvyGn6GXwaITFPiTEICEPDgmwfA3UdOypFjN_wEpvSDxBZEApGZFzICVsBzx-QGkeb_4Al7ZQ88DlOsQEqI9gxRIwR0J9BM4LID0roD6FxTck-YJkOrHbBC5toTUIOK1A_ATN2c0rIQkektGgQQV0EEQS4iGIA0Bi8GyKJSEhkixIJYpl8DIaVikBMwckOmCZuwniLUiG2QQPRpAMKCBJSLLAVimsnWAMSrNmJJW3YBuo0WZCJFtQEoEUEI-bwVkSWKNghAYkOcESNDTZQqr6XWD2ArAMnmQLL3iABQW0sIUlW1CcwQorSLIFZR-QCyBFBCjBQ_QTyB7gRAuzZw5cD6wqgPoUVKUvhXrvcfMEJM8icgPYUFzWgEtY5JbSVrCxoCSCVNaDZMCmwxwNSZTQFgU8kzRPw2cVOL3CYqgblBWQKwWkPI-UR6FlC5E-QmnyEmo7Y2tEw8TwtLONgCwjVBa6aoQSTCESW_C6dgrg7oACkAHyWrQPUBecbYTENkZimyCxgQbq2ilzAQA)]
+- [主旋律 TMD 檔案](bokura_no_nihon.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqScwsT8yLz67Mz8wujTe0NDYEESZKcLVl-TmluamE1RXnlxYlp1oVpBZl5qdkJifmoEvFFySmp1oFGBoYIWQKivLLUvMS80AaizLzSlJT4ktSK0oQClLLMlNSQdLFyUDby4CGp2WmpiC5LrWoGOQNqBUlRYl5xclFmQUgvyFU5ReVZOSnFyUWZFRaZWQWl-QXgRwYn52Yl4isKDM9ExwgxRn58UBcnhifm5iZl5OYh2RhSUYqMDQyc0H-RPYjRLw4OSM_Pyc-JzMtFSyVUwm0CWihlcKzBTufbtrxtLf5ZXsPWCo5P7cgvzi1CF1KS0vhafPU52s7HzeuezZ96bM5axS0tLgUbRUMDY247G0VXLiyUytBlI2RvokdyKQXmxY-nTPj2eapT3btetG-63nj4mdTZ75o2vRsTvPjhi5kkccN3c_XrFEwtjBSeDFz_vs9Hc9mrH06qUfBUuHpzi3v9_SDYhTEVDBVeDanQ8FQAeiA93s63-_pebmgUQEWcy-XrHgxvf_9nllP53Q_X90NseDpnGnPZu8ASikYmBuYxpsBDc8qyMk0MjCw0C1I0S2uKImHSMTnAa3XNTAyic_LNzSJzwKar8TFpa-lYEstwKWgoPC0b_7Tjq4Xm9tfrOgCOuXpht5n7Z0KoMSnV5CXDvQQgZCBeRjs-1kgEx837342e9PTCb0gj6NGEFT6xcp5QBVAaeQIfba2BxiwTyf0ACMHKAtTumr_s4blLzraXyxc8ay5FajncXP3y6nbgeJA14JiGegEI4WnvUD3zwA6SMHt0cz1jxsanYEUJEKAka_wrBvoGKBPgJYsfdkw_-muZSCv7l_9bMvux42rgeoeNwAVdDztn6YAST9AIZgDVuwGWvpk31x4mCg82TXl-fZZL9bOedkw4cXCnperZ7xYvvjZvAlPO9qfd7a_bO99Nm3Di72dL3taQGa2blQwNFN4uqH_-foGsE1NIJMhABj4QGMg5j3Z0f20dwMwbIGaDMEKG4EskEuerdsKDBxgoAH9AJE3Boo-apgMZJlC5F8s6wbGw9MN-yAKn61pgdoD9AHQkie7twE9kVFSUlBspa9fUpySo5dXkqOXmlKqV1Kun5mXklqhV5BRYJ-YXGLrkllckJNYqZ-ZCyyF9E0NDS0tTUpybFPLTDP0C1LSlLONCy25QEYDbX-yA-QlcDJCjejHjesfN05-3NTzuLH7cRNQfAGKIlA6alzyuKkJi6LHjfsfN01-3Ljq6Y6eZ3NmA0XB0vMeN7U8buyFKnqyZ8fjxs2Pm7qfdva-bJgCjMRnGxY_bgSaBLR36eOmBrgLdwFTFdiFT3Z3AWWfrt3xbMFCoBOerp3wZB_Q9OVAV4Ckn60BiUJd3zTpceP0x03tIEc2LgNmXSAD2QNAS7qAeRqo4XEj0A8rwOr6YL4ESzybvxHoKqA3gI58NgeoYgEi0IDJEjXQni-d9rS1A-x-oJOA_gT6eTrQZrDDNgJZy0Fh0Dj_cVMjkIQFMTS4gNJA24FBBPTfPlCYgoKyDRzEyx43AU1tg3ofmOxBIQCz9OWCtudTVyE57Ons2VCHvZw77-mOHc9mNj3ZOxXoqmeNE8AWAEMfbBZSMGx-3NgPCgBQVM4GRxHQOUBDW0DqXiwDssBRC3UV0J3zny5ZDixJX66FJE9o_ANtAUYoUBGQvQGo4smOjqdLViMicQpaiK1_tnU7JBJfLgKGLYgBSxlgF4NTF1AdyNHorgcnBEiCawOnNKABQLn5UCc0TsKaHCAhC9QG1AC2iPLiFwoUtPS5uHyB9adVQGZiXr5DjUFNNbiIsDE007IDs7AV-grAogCY_4AFkIJGrp4hsDgw0YGXUZpY1AOtAZlVo1Cdm1YLrLJ0gdAYWIHpKhjGAYkaMBMkBJIyAouYxYOFTOORxIzBQroKBlC6Bmyqj2ENsKyZAxZ53LQeyF4JYjX3gfUAy2yITPNsIN4MZvVDZJpAPBB_DZC9GswC6QTpacBukxFI1xKornlQkx43rYHqaoG6YTMQL0N2A9ymTiBeBGa1Q_WAeKg24Q_2XT3QYDcFBrsF6cFuBA5rM0gYI0UERMQcLAKMFBADWYjEQG_aC_VwAzRYIB4lO9DhQbsOagckWkEys6HmAQO9eRNYzfbHzctRY6S5DSi8H8wCidTArSA21Hd0QkPdEhjqhkbEBjsw1CEp2xSS0I0QqR2UlkExAsI14PQNihvi0vp8JC93gb28FupfUITA0h4oOCFBDAp2UBoFiS6BqobIYwsJRKBjRi8s56yCisMiAhHxkPT8uLkDFvHAKMMVvXjDHFglwAoYY1Cgm5Ge1g3BYQkKSVgJYwJO1JCEDY4RXWD6BseKMSRqoILYwx3kR5DfJgMxOOk27YH6DZaoQb4GhwcsRuDh3g_ErWDWAkLhDg5XSMjCEjss3LdDZVbCwx0U_yAXgNwD4s-Bxwuu-K3l4tK1UwCV-tE-hrEKunbKXAA)]
+- [鋼琴伴奏 TMD 檔案](bokura_no_nihon_piano.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqScwsT8yLz67Mz8wujTe0NDYEESZKcLVl-TmluamE1RXnlxYlp1oVpBZl5qdkJifmoEvFFySmp1oFGBoYIWQKivLLUvMS80AaizLzSlJT4ktSK0oQClLLMlNSQdLFyUDby4CGp2WmpiC5LrWoGOSNgszEvPz4xKKixLz01NzUPCQj8otKMvLTixILMiqtMjKLS_KLQK6Lz07MS0RWlJmeCQ6N4oz8eCAuT4zPTczMy0nMQ7KtJANotlVmLsiTyB6EiBcnZ-Tn58TnZKalgqVyKoE2AS20Uni2YOfTTTue9ja_bO8BSyXn5xbkF6cWoUtpaSk8bZ76fG3n48Z1z6YvfTZnzfs9HS-79zyfsOXJni1Pl_Y_7-x4v6dTQUuLS9FWwdDQiMveVsGFKzu1EkTZGOmb2IGMf7Fp4dM5M55tnvpk164X7bueNy5-NnXmi6ZNz-Y0P27oQhZ53ND9fM0aBWMLI4UXM-cDLXs2Y-3TST0KlgpPd255v6cfFMcgpoKpwrM5HQqGCkBXAR3wfk_PywWNCrC4fLlkxYvp_e_3zHo6p_v56m6IBU_nTHs2ewdQSsHA3MA03gxoeFZBTqaRgYGFbkGKbnFFSTxEIj4PaL2ugZFJfF6-oUl8FtB8JS4ufS0FW2oBLgUFhad98592dL3Y3P5iRRfQKU839D5r71QAJUe9grx0oIcIhAzMw2DfzwKZ-Lh597PZm55O6AV5HDXWoNIvVs4DqgBKI8fys7U9wIB9OqEHGDlAWZjSVfufNSx_0dH-YuGKZ82tQD2Pm7tfTt0OFAe6FhTLQCcYKTztBbp_BtBBCm6PZq5_3NDoDKQgEQKMfIVn3UDHAH0CtGTpy4b5T3ctA3l1_-pnW3Y_blwNVPe4Aaig42n_NAVI-gEKwRywYjfQ0if75r5s7302bcOLvZ0ve1qe7Ox-smP3s-ndT_d1KyTlZ5cWJQIjKT4vMyM_T68kN0Xh-fYVL1t7n29Y-GzGZOR0CnQF0J9A_wPNed6063n_vie7Fz-fuefl_M3PO9ufNrYDg-3JvtkKfq6hIUGefv4KT_bufz5lxeOGJpBzKI9xKFDQ0ufi8swrKcq3CgCVEEEeDjUGNdUgOxRsDM207MCsGmC61gVCQwUjIGkMxDXA9A4SMVEwA5IgDFQTBxYyVzACMYxBBFxQV8EAStdw1aLY6INsownCwniFaMNYIMMEyDABMUzjgSxTEAsoZwAxxxdYAuFzOLY8ogBMtU92NLxY2KOgkatn-KhhsokOPJlrYlEPDCKIm6pz02qhIWEM9j_Yc7CgMAZLgQKoRsEsHixkGo8kBgo21IAAmepjWANMXHPAIo-b1gPZK0Gs5j6wHmASh8g0zwbizWDWeohME4gH4q8BsleDWSCdID0N2G0yAulaAtU1D2rS46Y1UF0tUDdsBuJlyG6A29QJxIvArHaoHhAP1Sb8wb6rBxrspsBgtyA92I3AYQ1JbiASFhEQEXOwCDBSQAxkIRIDvWkv1MMN0GCBeJTsQIcH7TqoHZBoBcnMhpoHCvRVYDXbHzcvR42R5jag8H4wCyRSA7eC2FDf0QkNdUtgqBsaERvswFCHpGxTSEIHZ2tIagelZVCMgHANOH2D4oa4tD4f4eXmLrCX10L9C4oQWNoDBSckiEHBDkqjINElUNUQeWwhgQh0zOiF5RxIQINTPzgiEBEPSc-PmztgEQ-MMlzRizfMn86eDStgjEGBbkZ6WqdOYYsId5AfQX6bDMTgpNu0B-o3WKIG-RocHrAYgYd7P5C9C8xaQCjcweEKCVlYYu-HmrYdKrMSHu6g-Ae5AOQeEH8OPF5wxS9KoU-o7kCuREDVB7zqgKsDSiBoRA0DYqGoQzMPJA_kYJpHRJ2la6cArv4UgAyQV6J9gHrgbCMQW5kLAA)]
 
 ## 分析
 
@@ -111,27 +113,27 @@ tmd_source:
 ⏱  Duration:       0:17 (17.1s), 16 measures total
 🎼 Key & Tempo:    首調基準 D, != 112.0 BPM, <2/4>
    - 分析範圍：      由實際發聲的音符與和弦推測調性；播放脈絡另行呈現
-🎤 人聲音域:    A3 (MIDI 57) – B4 (MIDI 71) [跨度: 14 個半音 / 1.2 個八度, 難度: moderate]
-   - 最低音:  A3 in [Main #1 @ m.1, 0:00]
-   - 最高音: B4 in [Main #1 @ m.10, 0:09]
-   - 適合: soprano, mezzo-soprano, contralto, tenor, baritone, bass
-🏛  結構:      Main (17.1s)
+🎤 人聲音域:    A3 (MIDI 57) – F#5 (MIDI 78) [跨度: 21 個半音 / 1.8 個八度, 難度: difficult]
+   - 最低音:  A3 in [Main[L1] #1 @ m.3, 0:02]
+   - 最高音: F#5 in [Main[L1] #1 @ m.15, 0:15]
+   - 適合: soprano, mezzo-soprano, tenor, baritone
+🏛  結構:      Main[L1] (17.1s)
 ⚡ 編曲密度:        Peak 1 軌道同時演奏
-🗝  調性診斷：       A 調性不明確（純淨自然大調，未偵測到可信轉調）
+🗝  調性診斷：       D 大調（純淨自然大調，未偵測到可信轉調）
    - 風格氣質:    純淨自然大調（陽光明朗、易唱易記，無明顯調外色彩）
    - 轉調歷程:    全曲維持單一推測調性（未偵測到可信轉調）
-   - 核心骨幹音:  A, E, D, F#, B
-   - 調性數值:    A 調性不明確 [相關度: 0.80, 穩定度: Ambiguous, 自然音純度: 100.0%]
-   - 候選調性 (K-S): A 大調 (0.80), D 大調 (0.79), F# 小調 (0.64)
-   - 五度圈歷程:   +3
+   - 核心骨幹音:  D, A, E, F#, B
+   - 調性數值:    D 大調 [相關度: 0.88, 穩定度: High, 自然音純度: 100.0%]
+   - 候選調性 (K-S): D 大調 (0.88), A 大調 (0.73), B 小調 (0.71)
+   - 五度圈歷程:   +2
    - 各段落調性細節:
-     • [Main #1]: A 調性不明確 (r: 0.80, 自然音純度: 100.0%)
+     • [Main[L1] #1]: D 大調 (r: 0.88, 自然音純度: 100.0%)
 
   [ 五度圈游移軌跡 ]
                C  
          F            G  
-      Bb               D  
-      Eb              [A ]*
+      Bb              [D ]*
+      Eb               A  
          Ab           E  
             Db       B  
                F# 
@@ -139,20 +141,20 @@ tmd_source:
 
   [ 十二半音累積音高分佈 ]
      C  :                            0.0%
-     C# :                            0.0%
-     D  : ████████████████████      20.5%
+     C# : ████████                   8.9%
+     D  : ████████████████████████  28.6%
      D# :                            0.0%
-     E  : █████████████████████     21.4%
+     E  : █████████████             15.2%
      F  :                            0.0%
-     F# : ████████████████████      20.5%
-     G  :                            0.0%
+     F# : █████████████             15.2%
+     G  : █                          0.9%
      G# :                            0.0%
-     A  : ████████████████████████  25.0%
+     A  : ██████████████            17.0%
      A# :                            0.0%
-     B  : ████████████              12.5%
+     B  : ████████████              14.3%
 --------------------------------------------------------------------------------
 Assignment 軌道音域：
-  - Piano         : A3 – B4 (14 個半音 / 1.2 個八度, 52 個音符)
+  - Piano         : A3 – F#5 (21 個半音 / 1.8 個八度, 52 個音符)
 ================================================================================
 ```
 
