@@ -3,14 +3,14 @@ T:端午
 M:2/4
 L:1/16
 Q:1/4=104
-K:G
+K:D
 V:V1 name="Piano" snm="Pia"
 [V:V1]
-!mf! G3 A B2 c2 | d2 d2 !breath!B4 | c3 B A2 B2 | d6 z2 |
-w: オ キ ナ ク | チ ニ _ | カ ゼ ヲ ン | テ
-!f! d3 c B2 A2 | G2 A2 B4 | c3 B A2 G2 | A6 z2 |
-w: ソ ラ ヲ バ | オ ヨ グ | コ ヒ ノ ボ | リ
-!p! B3 c d2 d2 | e2 d2 B4 | c3 B A2 B2 | d6 z2 |
-w: ツ ク ゴ ロ | モ サ カ | セ ハ キ タ | キ
-!f! d3 c B2 A2 | G2 A2 B4 | c3 A d2 d2 | G6 z2 |]
-w: タ ー カ ラ | イ モ ノ | テ ン マ ト | リ
+!mf! F2 F2 E2 D2 | A2 A2 A2 !breath!A2 | B2 B2 A2 B2 | A6 z2 |
+w: オ ー キ ナ | ク チ ニ ー | カ ゼ ヲ ノ | ミ
+!f! F2 F2 A2 A2 | A2 A2 F2 F2 | E2 D2 E2 F2 | D6 z2 |
+w: ソ ラ ヲ バ | オ ヨ グ ー | コ ヒ ノ ボ | リ
+!p! E2 E2 E2 F2 | A2 A2 F2 A2 | B2 c2 B3 A | B6 z2 |
+w: ツ ラ レ タ | サ ー ヲ ラ | ハ ナ レ タ | ラ
+!f! A2 A2 c2 B2 | A2 A2 A2 F2 | E2 F2 F2 E2 | D6 z2 |]
+w: タ ー カ イ | テ ン マ デ | ノ ボ ル デ | セウ

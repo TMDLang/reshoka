@@ -3,10 +3,16 @@ T:いとしの吾子よ
 M:4/4
 L:1/16
 Q:1/4=112
-K:C
+K:Bb
 V:V1 name="Piano" snm="Pia"
 [V:V1]
-!mf! C2 D2 E2 G2 A4 G4 | E2 D2 C2 D2 E8 | C2 D2 E2 G2 A4 G4 | E2 D2 C2 D2 C4 z4 |
-w: は る び の な け | に わ か め は | び _ _ る は は | の な さ け に
-!f! G4 G4 A4 G4 | E4 D4 C8 | D4 E4 G4 E4 | D4 D4 C4 z4 |]
-w: ど も は の | び る よ | つ よ く た | だ し く
+!mf! z12 D2 D2 | D6 D2 E4 F4 | F8 !breath!D4 C2 C2 | D6 C2 D2 G2 F4 |
+w: は る | び の な さ | け に わ か | め は の _ び
+!mf! D8 z4 F4 | F6 F2 D4 F2 D2 | C8 !breath!C4 D2 D2 | F6 F2 G2 B2 F4 |
+w: る は | は の な さ _ | け に こ ど | も は の _ び
+!mf! F8 z4 F2 G2 | c8 c4 B2 d2 | d8 !breath!c4 B2 c2 | e6 c2 c2 d2 c2 B2 |
+w: る の _ | び よ わ か | め よ い と | し の あ _ こ _
+c8 z4 c2 d2 | c4 B2 G6 B2 c2 | !mf! c6 B2 !breath!G4 F4 | B6 B2 c4 B2 c2 ||
+w: よ つ _ | よ _ く た だ | し _ く あ | い ら し _ _
+B12 z4 |]
+w: く

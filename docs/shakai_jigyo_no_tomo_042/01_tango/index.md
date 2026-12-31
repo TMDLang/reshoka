@@ -4,7 +4,7 @@ song_title: "端午"
 song_id: "shakai_jigyo_no_tomo_042_shakai_jigyo_no_tomo_042_01_tango"
 collection: "shakai_jigyo_no_tomo_042"
 volume: "shakai_jigyo_no_tomo_042"
-description: "〈端午〉收錄於日治時期臺灣《社會事業の友》第 42 號樂譜（《社會事業の友》第42號・昭和七年五月（國臺圖 0705_77））（composer: 圓山民平），調號拍號：G 2/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：原刊資訊（對應 P006.png，《社會事業の友》第 42 號，封面後第 6 頁）： ・曲名：端午（教育幼稚唱歌集）…"
+description: "〈端午〉收錄於日治時期臺灣《社會事業の友》第 42 號樂譜（《社會事業の友》第42號・昭和七年五月（國臺圖 0705_77））（composer: 圓山民平），調號拍號：D 2/4。提供鋼琴伴奏版、NEUTRINO 歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：原刊資訊（對應 P006.png，《社會事業の友》第 42 號，封面後第 6 頁）： ・曲名：端午（教育幼稚唱歌集）…"
 keywords: "端午, 社會事業の友》第 42 號樂譜, shakai_jigyo_no_tomo_042, 日治時期, 臺灣音樂史, 公學校唱歌, 五線譜, TMD, composer: 圓山民平"
 schema_type: "MusicComposition"
 is_part_of: "《社會事業の友》第 42 號樂譜 《社會事業の友》第42號・昭和七年五月（國臺圖 0705_77）"
@@ -13,7 +13,7 @@ credits:
 sources:
   - "臺灣社會事業協會《社會事業の友》第 42 號特輯號（昭和 7 年／1932 年 5 月 1 日），封面後第 6 頁"
   - "館藏：國立臺灣圖書館 0705 77（jpli2007-pd-sxt_0705_77_n042-005_ot01_j-i）"
-musical_key: "G"
+musical_key: "D"
 meter: "2/4"
 tempo: "104"
 image:
@@ -46,7 +46,7 @@ tmd_source:
 
 - 出處：臺灣社會事業協會《社會事業の友》第 42 號特輯號（昭和 7 年／1932 年 5 月 1 日），封面後第 6 頁
 - 出處：館藏：國立臺灣圖書館 0705 77（jpli2007-pd-sxt_0705_77_n042-005_ot01_j-i）
-- 調性與拍號：調號 ?= G，拍號 <2/4>，速度 != 104
+- 調性與拍號：調號 ?= D，拍號 <2/4>，速度 != 104
 
 
 ## 歌詞
@@ -55,8 +55,10 @@ tmd_source:
 原刊資訊（對應 P006.png，《社會事業の友》第 42 號，封面後第 6 頁）：
 ・曲名：端午（教育幼稚唱歌集）
 ・詞曲：圓山民平作曲（詞未見署名）
-・調性與速度：ト長調（?= G，1 升記號），2/4 拍，♩=104
+・調性與速度：ニ長調（?= D，2 升記號 F♯、C♯），2/4 拍，♩=104
 ・原件：https://tsdl.ntl.edu.tw/index.php?act=Display/image/511977aX=KVQ_
+・註：依 P006.png 逐行高解析切片與五線座標重新轉錄。
+第 11 小節第三、四音原譜為附點八分音符接十六分音符，故採 <16*> 網格。
 ```
 
 ## ABC
@@ -67,8 +69,8 @@ tmd_source:
 
 ## TMD 檔案連結
 
-- [主旋律 TMD 檔案](tango.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqzkjMTsyMz8pMr8yPz8uPL8nPzY83MDFSgisuy88pzU0lQmFxfmlRcqpVQWpRZn5KZnJiDrpUfEFieqpVgIGBGUKmoCi_LDUvMQ-ksSgzryQ1Jb4ktaIEoSC1LDMlFSRdnJyYF18GNDwtMzUFyXmpRcVgj0CsKClKzCtOLsosAPkOoSq_qCQjP70osSCj0iojs7gkvwjkwPjsxLxEZEWZ6Zl5ViWJmcUZ-fFAXJ4Yn5uYmZeTmIdkYUlGKig4UhOL8_OK0YXTEnMzcyrBosn5uQX5xalFVgpP50x-unHjsw0Tn-7crMSlpaXwfPX6p70dClpaXIq2CoYGJlz2tgruXDZG-iZ2IJ0v2nc9b1z8fMm-Z3Oan-zqfrZ07dPeKUD244YuZMHHjeue9nc_buh-vmaNgomRwouZ85937nyxZz2Q8X5Px7MZa59O6lEwV3i6c8v7Pf2GlsZGIKaCqcKzOR0KhgrPpi99v6fz_Z6epxsaX85d9HRfD8gcM4WXCxrB7n-5ZMWL6f3v98x6Oqf7-epuiKOezpn2bPYOoJSCgbmBqYK5OdCirIKcTCMDA3PdghTd4oqSeJBMvLl5fB4wdegaANn5JQaG8Vm6mUDrlLi49LUUbKkFuBQUFJ72zX_a0fVic_uLFV1A1zzd0PusvVMBlMr0CvLSgf4jHGxYAwEcOLNANjxu3v1s9qanE3qBfEjUgYJ36swXTZue7tzzfMWsp1M2Plvb83J2G1APVMOLlfOAesChh4j8J3vngAU7QLJzVr1Y1v18L8RcuLZV-581LH_R0f6yYf7TXcuA-h83d7ycuh0oDtQGSiZAtxoqPO0F-nYG2OWgGAQmHIVn3UBjeh7NXGkLSlAQ04BB82T3NqAhGSUlBcVW-volxSk5enklOXqpKaV6JeX6mXkpqRV6BRkF9onJJbYumcUFOYmV-pm5wHyqb2poaGlunhhh6x0WGA8ykPLoggIFLX0uLl9gxrIKyEzMy3eoMaipBlmgYGNopmUHZmFLJArAqHmyo-HFwh4FjVw9w0cNk0104PGsiUU90BqQWTUK1blptcAUrwuERgrGQNIEiGuAOUEXjEEiIFhdVgsUBcmBxIygMhB1MGgAEgEb62NYo_C4aRVY9HHTWmB4d4FZ68F6Hjc3gnjN3Uh6QepXQ9XvAcptAqvYDFXfhqQyHmGLEUjXMoiuxoVAvBqIQXaAdTWCzH_cOA1sJsh-ZHGQzDYgXoFk_yTsthiDXAC1pXk-EC8Bs0AuhLn6cdM2sBjExxA390N9sx-MQbIgX2D3Df543dUDjVdTYLxaEBuvwGiFRI4JOKpAUVYDjmhY5EEcihylINkaMAtXlO6FBsNKeBRNgAYDyOuPm0HB-bhpA1KggqIQJDMJiPvArDnQYIAFFpZIhUbL46ZOoDpgcoBGDUgGnJAawVHQiBTcMB2N-6BJ4HHjVKgMjsQDjlZQQoT5Zx7YxrUo_ukAk0iJBxYCQH89boIkBJDN2P1DILt2QqPVEhithkbExmtBLTT2TOCZtAZYKqNmVxKzanML1FfrgXgL2FfQcGheBBbfCiYhGRQSDruhIdcPDTNIIgfJgHi44hUUYtB4BcdUD9w8EAuUgWGxC4tXWGadDY3vx02ToS5bg90eULyC3QJy3SJoqoOaBs6UEN9C0i_Mdqh6sP9BWR0S8yCZ7Ri24I3Vp7NnwwphY1C0mtEkuxohRT2k7MYarfBgAGUhcNACEzrEW5CkC45clACCZBZQyQvNELCAwJtd90B0NYISQyeYNQWiC5wtYdG6D2EPPCF0QXU_bpwItYeYaAVlPkgyBbkdpAviVkjEIhULsNoBKA-NWHDCBcnAXIOwp5aLS9dOAVT5RvsYxiro2ilzAQA)]
-- [鋼琴伴奏 TMD 檔案](tango_piano.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqzkjMTsyMz8pMr8yPz8uPL8nPzY83MDFSgisuy88pzU0lQmFxfmlRcqpVQWpRZn5KZnJiDrpUfEFieqpVgIGBGUKmoCi_LDUvMQ-ksSgzryQ1Jb4ktaIEoSC1LDMlFSRdnJyYF18GNDwtMzUFyXmpRcUgjxRkJgJdlVhUlJiXnpqbmodkRH5RSUZ-elFiQUalVUZmcUl-Ech18dmJeYnIijLTM_OsShIzizPy44G4PDE-NzEzLycxD8m2kgyg2VbFqYnF-XnF6MJpibmZOZVg0eT83IL84tQiK4WncyY_3bjx2YaJT3duVuLS0lJ4vnr9096O93s6XnbveT5hy5M9W54u7X_eCRTpVNDS4lK0VTA0MOGyt1Vw57Ix0jexAxn3on3X88bFz5fsezan-cmu7mdL1z7tnQJkP27oQhZ83LjuaX_344bu52vWKJgYKbyYOf95584Xe9YDGUALn81Y-3RSj4K5wtOdW97v6Te0NDYCMRVMFZ7N6VAwVHg2fSnQEe_39Dzd0Phy7qKn-3pA5pgpvFzQCPbUyyUrXkzvf79n1tM53c9Xd0Mc9XTOtGezdwClFAzMDUwVzM2BFmUV5GQaGRiY6xak6BZXlMSDZOLNzePzgOlF1wDIzi8xMIzP0s0EWqfExaWvpWBLLcCloKDwtG_-046uF5vbX6zoArrm6YbeZ-2dCqB0p1eQlw70H-FgwxoI4MCZBbLhcfPuZ7M3PZ3QC-TD4_PZ1JkvmjY93bnn-YpZT6dsfLa25-XsNqAeqIYXK-cB9YBDD5EinuydAxbsAMnOWfViWffzvRBz4dpW7X_WsPxFR_vLhvlPdy0D6n_c3PFy6nagOFAbKJkA3Wqo8LQX6NsZYJeDYhCYcBSedQON6Xk0c6UtKEFBTAMGzZPd24CGZJSUFBRb6euXFKfk6OWV5OilppTqlZTrZ-alpFboFWQU2Ccml9i6ZBYX5CRW6mfmAnOuvqmhoaW5eWKErXdYYDzIQMqjCwoUtPS5uDzzSoryrQJA-TjIw6HGoKYaZIeCjaGZlh2YVQNMqbpAaKJgDCSNgLgGmGohLJAICNYAZUG0EVgtCEPUwKABSISrFsU2H2TbTOCWGcYrRBvGIjNM44EsU6iQAcQcX2AZgc_R2BK3AjBJPdnR8GJhj4JGrp7ho4bJJjrw9KmJRT0weCBuqs5Nq4X6xwjsZ5BvIeECwrBQqC6rhYeEMTx8YOGHHBIgY30MaxQeN60Ciz5uWgtMJ11g1nqwnsfNjSBeczeSXpD61VD1e6B6HzdvhqpvQ1IZj7DFCKRrGUQX0EyQiY-b-1HMe9y0DSwLcQuKPc3TgLgDSRymBs0WY5ALYLbMB-IlYHNBqvHYAnXH46b9YAySBfkCu2_wx-uuHmi8mgLj1YLYeAVGK_GJGxKlINkaMAtXlO6FBsNKeBRNQAq8x80rwF7egBSooCgEyUwC4j4waw40GHAENyhSodECsgcW1Mi2tIBJUJKCBTZM_TxowD9u2grVAYk47JEKSoZQ3wB1QpIqsj0gU1Hsgfkf6KvHTeBkAPYxdt8QyKyd0Ei1BEaqoRGxsVpQC407E6TiyAzKwh6rBDMqODwh2fNx0xawr6Dh0LwIHpawbAMJh93QkOuHhhkkiYNkQDxcsQq1Bxrej5vWwMxrBrEgBQJMFWqRsBtWhMCLBIherPEKdgtI7SJomoPZAk4ZkNQDz-xI6sH-B6UXSMyDZLZj2II3Vp_Ong0rgo1B0WpGk8yKvyZCZFaIt2BRB8lMIHFIwgVHLUrwQMolUBBDswMsGPBmVVB2hgYeNLuCkhAsU8IiFWQezB5YMlgF1f24aSNUhphIBWU9SCIFuR2kC-JWSKGAHK2wMhuU1MDRCk62IJl9GPag1LtEV99GQIZRLrIQEUrhLHS1ZqDGgBmqGsIGY2tC6NopgFsjCkAGyFvRPkClcLYREtsYxFbmAgA)]
+- [主旋律 TMD 檔案](tango.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqzkjMTsyMz8pMr8yPz8uPL8nPzY83MDFSgisuy88pzU0lQmFxfmlRcqpVQWpRZn5KZnJiDrpUfEFieqpVgIGBGUKmoCi_LDUvMQ-ksSgzryQ1Jb4ktaIEoSC1LDMlFSRdnJyYF18GNDwtMzUFyXmpRcVgj0CsKClKzCtOLsosAPkOoSq_qCQjP70osSCj0iojs7gkvwjkwPjsxLxEZEWZ6Zl5ViWJmcUZ-fFAXJ4Yn5uYmZeTmIdkYUlGKig4UhOL8_OK0YXTEnMzcyrBosn5uQX5xalFVgpP50x-unHjsw0Tn-7crMSlpaXwfPX6p70dClpaXIq2CoYGJlz2tgouXNmplSDKxkjfxA5kwIv2Xc8bFz9fsu_ZnOYnu7qfLV37tHcKkP24oQtZ8HHjuqf93Y8bup-vWaNgYqTwYub85507X-xZD2S839PxbMbap5N6FMwVnu7c8n5Pv6GlsRGIqWCq8GxOh4KhwrPpS9_v6Xy_p-fphsaXcxc93dcDMsdM4eWCRrA3Xi5Z8WJ6__s9s57O6X6-uhviqKdzpj2bvQMopWBgbmCqYG4OtCirICfTyMDAXLcgRbe4oiQeJBNvbh6fB0wkugZAdn6JgWF8lm4m0DolLi59LQVbagEuBQWFp33zn3Z0vdjc_mJFF9A1Tzf0PmvvVAAlNr2CvHSg_wgHG9ZAAAfOLJANj5t3P5u96emEXiAfEoOg4J0680XTpqc79zxfMevplI3P1va8nN0G1APV8GLlPKAecOgh0sCTvXPAgh0g2TmrXizrfr4XYi5c26r9zxqWv-hof9kw_-muZUD9j5u7X07dDhQHagOlFqBbgfHYC_TtDKDLFdwezVz_uKHRGUhBYhOYiBSedQON7Hk0c6UtKI1BTAYG05Pd24AGZpSUFBRb6euXFKfk6OWV5OilppTqlZTrZ-alpFboFWQU2Ccml9i6ZBYX5CRW6mfmArOuvqmhoaW5eWKErXdYYDzMqSt2A017sm8uPKwVXjZMeLGw5-XqGS-WL342b8LTjvbnne1AzzzZNeX59llPdy1_tmLmy_beZ9M2vNjb-bKn5XFDE8gwCAAFvKGhwtMN_c_XNwA5T3Z0Aj32dPbsl_M3Ax3_Yu2c5027Xs5sebl73tPW1U872oDiz9cse9a39Glv49PWtXARoNefTW191rdQwcbQTMtO4fm2Tc8W7IHaRXmagwIFLX0uLl9gIWEVkJmYl-9QY1BTDfYM2FIwC1tKB3nzyY4GYDApaOTqGT5qmGyiAw9ATSzqgdaAzKpRqM5Nq1UwVtAFYyMgNgTiGmB21kXB1WW1QFEzIAuEQSIgGqIOBg1AImBjfQxrFB43rQLyHzfvAZFNa8HsLrCex03rwbxGMNkNVwWSWQ1WDdbTvAlM9kFkmudjt8kIKNfYBlLZuBBMgk1oBNkAkgGb3jgNbCqqTQ1gmemPm1oQ2pomQ7X1PW7qgBiLxUpjkHOWgQ0DOepx8xK4cxFe2AYWQwQBSE8_WGY_gmwG2QCSwbQJf1Tv6oFGtSkwqi2IjWqkmIbFKyKmYTI18FQAoiEiIB6uWN4L9shKpBibAA0IiOdXgL27ASXsN4N5k8AkKH4fN8-BBgRID65YhpjUCSbBehtBpoJkQOnqcSM4GhohUQK1qbEXrLoDLLMPTE6FugEU7bgiF5IyIalwHtgEUPpF-BZsX_MMMAmNwiZIIgBHMTSiQUkEZBrI3aRE7o5OaORaAiPX0IjY2C2oBccYDENiDjl2IfENyrfmQAyiQWIQERyx2wzOHNDYXQP2FSjhgvy7FSmMIPEOUgVP5tAwAumB6ALJgFTgil2wLmgcQbJQE8Q8aB7GHbugTAtJHSC6FywDMgFH7DZtAesC-wbqP2gZ07QbIQYto2ApFpLdISGwHeqnJWA_gfxJQuwCax5YKW0Mil4zEjIvLDJh0YdaTCMyL3Jxjj_zQkohSBENCXRQMMNKpMfNkIwKzgLN7VAZRIZ93AzWA5Np2g0JJ1wxDLYGEs_QXAyLYXA8QmMYnMvhMQxJDxPBJLg8aQTFDkgG5ChcMQzxFtjxkNiG1yIQr0BiHaVwxohhRFBgxnAtF5eunQKomo72MYxV0LVT5gIA)]
+- [鋼琴伴奏 TMD 檔案](tango_piano.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqzkjMTsyMz8pMr8yPz8uPL8nPzY83MDFSgisuy88pzU0lQmFxfmlRcqpVQWpRZn5KZnJiDrpUfEFieqpVgIGBGUKmoCi_LDUvMQ-ksSgzryQ1Jb4ktaIEoSC1LDMlFSRdnJyYF18GNDwtMzUFyXmpRcUgjxRkJgJdlVhUlJiXnpqbmodkRH5RSUZ-elFiQUalVUZmcUl-Ech18dmJeYnIijLTM_OsShIzizPy44G4PDE-NzEzLycxD8m2kgyg2VbFqYnF-XnF6MJpibmZOZVg0eT83IL84tQiK4WncyY_3bjx2YaJT3duVuLS0lJ4vnr9096O93s6XnbveT5hy5M9W54u7X_eCRTpVNDS4lK0VTA0MOGyt1Vw4cpOrQRRNkb6JnYgU1-073reuPj5kn3P5jQ_2dX9bOnap71TgOzHDV3Igo8b1z3t737c0P18zRoFEyOFFzPnP-_c-WLPeiADaO-zGWufTupRMFd4unPL-z39hpbGRiCmgqnCszkdCoYKz6YvBbrl_Z6epxsaX85d9HRfD8gcM4WXCxrBfnu5ZMWL6f3v98x6Oqf7-epuiKOezpn2bPYOoJSCgbmBqYK5OdCirIKcTCMDA3PdghTd4oqSeJBMvLl5fB4w2egaANn5JQaG8Vm6mUDrlLi49LUUbKkFuBQUFJ72zX_a0fVic_uLFV1A1zzd0PusvVMBlPz0CvLSgf4jHGxYAwEcOLNANjxu3v1s9qanE3qBfHi0Pps680XTpqc79zxfMevplI3P1va8nN0G1APV8GLlPKAecOghEsaTvXPAgh0g2TmrXizrfr4XYi5c26r9zxqWv-hof9kw_-muZUD9j5u7X07dDhQHagOlFqBbgfHYC_TtDKDLFdwezVz_uKHRGUhBYhOYiBSedQON7Hk0c6UtKI1BTAYG05Pd24AGZpSUFBRb6euXFKfk6OWV5OilppTqlZTrZ-alpFboFWQU2Ccml9i6ZBYX5CRW6mfmAjOzvqmhoaW5eWKErXdYYDzMqSt2A017sm_uy_beZ9M2vNjb-bKn5cnO7ic7dj-b3v10X7dCCTCP5uuV5KYoPN--4mVr7_MNC5_NmIycH4CuBAYcMDSAup837Xrev-_J7sXPZ-55OX_z8872p43twMB5sm-2gp9raEiQp5-_wpO9-59PWfG4oQnkCMrTDxQoaOlzcXnmlRTlWwWAypcgD4cag5pqkB0KNoZmWnZgVg0w6-iCsTkQmwExQgSEjcEiRlAWCIPYNcCspguHBiARrloU23yQbTOBW2YYr2ASD6GjDWNBdsUDWaYgFlDIAGKML7DowudmbJlNAZjEn-xoeLGwR0EjV8_wUcNkEx14ftHEoh4YOhAnVeem1aJ4DuQ11EAA4eqyWqAoKIBAGCSCCCzUgAAZ62NYo_C4aRWQ_7h5D4hsWgtmd4H1PG5aD-Y1gsluuCqQzGqwaogeiP4-iEzzfOw2GYF0LcMwD2QDwrxtYDEwG2ZT8wKwzPbHzYuRtG2Galv3uHk5RCkWK41B2iFWghz1uHkJ3LnoViKCAKSnHyyzH0E2t0FlQDSqTfijelcPNKpNgVFtQWxUI8U0LF4RMQ2TgSR3UCqAJXtsyR0Ry3vBHlmJFGMToAEB4a0Ay2xADogmUDA_bgIHGzh-HzfPgQYESA-OWG7uIGBTC1LAwmyCpDuwG5rngeW3Qm0C2Y4rciEpCZwKobpA5iB8C0rHj5sgpkKjEOobcMqGuAecKkGmgdSRErk7OqGRawmMXEMjYmO3oBYcYzAMiTnk2IXENyjfwgo7kBhEBEfsQsIUEubNa-DhC_IvKBxhuRsS_iBV8GQOCSOwHogukAxIBa48DCkTwKENzYyLoDZB8i3u2AWnJnDqgMQUyCaQCThit2kLWB3YN1D_QcuYpt1INkHcA7MJkt0hIbAdatMSsE0gf5IQu09nz4aV0sag6DUjIfNSq65CZF5EcMLKLVAyhpVIsKCFREo7VAaRYWFFKlQGVJjiLjXBWRisCxq0kEQFi2RIVEKiA5LRYaUmJANuBItBMh7UjU37sNsEjmSIzyAFDTjC4RUJxDcQm1DKZ4xIRoQGZiSjVNS4q3tINQ9nAGv_aBNkEZwqQS0DIAdDJUqLAW4oWCXMcFIaG7p2CuBmiwKQAfJPtA9QKZxthMQ2BrGVuQA)]
 
 ## 分析
 
@@ -77,50 +79,50 @@ tmd_source:
 📊 TMD Song Profile: [ 端午 ]
 ================================================================================
 ⏱  Duration:       0:18 (18.5s), 16 measures total
-🎼 Key & Tempo:    首調基準 G, != 104.0 BPM, <2/4>
+🎼 Key & Tempo:    首調基準 D, != 104.0 BPM, <2/4>
    - 分析範圍：      由實際發聲的音符與和弦推測調性；播放脈絡另行呈現
-🎤 人聲音域:    G4 (MIDI 67) – E5 (MIDI 76) [跨度: 9 個半音 / 0.8 個八度, 難度: easy]
-   - 最低音:  G4 in [Main[L1] #1 @ m.1, 0:00]
-   - 最高音: E5 in [Main[L1] #1 @ m.10, 0:10]
+🎤 人聲音域:    D4 (MIDI 62) – C#5 (MIDI 73) [跨度: 11 個半音 / 0.9 個八度, 難度: easy]
+   - 最低音:  D4 in [Main[L1] #1 @ m.1, 0:00]
+   - 最高音: C#5 in [Main[L1] #1 @ m.11, 0:11]
    - 適合: soprano, mezzo-soprano, contralto, tenor, baritone, bass
 🏛  結構:      Main[L1] (18.5s)
 ⚡ 編曲密度:        Peak 1 軌道同時演奏
-🗝  調性診斷：       G 大調（純淨自然大調，未偵測到可信轉調）
+🗝  調性診斷：       A 大調（純淨自然大調，未偵測到可信轉調）
    - 風格氣質:    純淨自然大調（陽光明朗、易唱易記，無明顯調外色彩）
    - 轉調歷程:    全曲維持單一推測調性（未偵測到可信轉調）
-   - 核心骨幹音:  D, B, A, C, G
-   - 調性數值:    G 大調 [相關度: 0.73, 穩定度: Moderate, 自然音純度: 100.0%]
-   - 候選調性 (K-S): G 大調 (0.73), B 小調 (0.67), D 大調 (0.66)
-   - 五度圈歷程:   +1
+   - 核心骨幹音:  A, F#, B, D, E
+   - 調性數值:    A 大調 [相關度: 0.84, 穩定度: Moderate, 自然音純度: 100.0%]
+   - 候選調性 (K-S): A 大調 (0.84), F# 小調 (0.74), D 大調 (0.72)
+   - 五度圈歷程:   +3
    - 各段落調性細節:
-     • [Main[L1] #1]: G 大調 (r: 0.73, 自然音純度: 100.0%)
+     • [Main[L1] #1]: A 大調 (r: 0.84, 自然音純度: 100.0%)
 
   [ 五度圈游移軌跡 ]
                C  
-         F           [G ]*
+         F            G  
       Bb               D  
-      Eb               A  
+      Eb              [A ]*
          Ab           E  
             Db       B  
                F# 
      (* = active key center)
 
   [ 十二半音累積音高分佈 ]
-     C  : █████████████             14.2%
-     C# :                            0.0%
-     D  : ████████████████████████  26.7%
+     C  :                            0.0%
+     C# : ██                         3.3%
+     D  : █████████                 13.3%
      D# :                            0.0%
-     E  : ██                         1.7%
+     E  : █████████                 13.3%
      F  :                            0.0%
-     F# :                            0.0%
-     G  : ███████████               12.5%
+     F# : ██████████████            20.0%
+     G  :                            0.0%
      G# :                            0.0%
-     A  : █████████████████         18.3%
+     A  : ████████████████████████  34.2%
      A# :                            0.0%
-     B  : ████████████████████████  26.7%
+     B  : ███████████               15.8%
 --------------------------------------------------------------------------------
 Assignment 軌道音域：
-  - Piano         : G4 – E5 (9 個半音 / 0.8 個八度, 48 個音符)
+  - Piano         : D4 – C#5 (11 個半音 / 0.9 個八度, 52 個音符)
 ================================================================================
 ```
 

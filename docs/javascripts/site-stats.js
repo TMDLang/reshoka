@@ -7,7 +7,7 @@
   "luckySongs": 2370,
   "collections": 57,
   "volumes": 110,
-  "updatedAt": "2026-12-25"
+  "updatedAt": "2026-12-31"
 };
 
   window.RESHOKA_STATS = STATS;

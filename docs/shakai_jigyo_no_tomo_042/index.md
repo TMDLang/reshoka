@@ -11,5 +11,5 @@ description: "日治時期臺灣《社會事業の友》第 42 號樂譜 《社�
 
 | 曲次 | 曲名 | 詞曲 / 出處 | 調號・拍號・速度 | 掃描頁 |
 | :--- | :--- | :--- | :--- | :--- |
-| 01_tango | [**端午**](01_tango/index.md) | composer: 圓山民平 | `?=G` `<2/4>` `!=104` | P006.png |
-| 02_itoshi_no_ako_yo | [**いとしの吾子よ**](02_itoshi_no_ako_yo/index.md) | lyricist: 堀川重道 / composer: 弘田龍太郎 | `?=C` `<4/4>` `!=112` | P007.png |
+| 01_tango | [**端午**](01_tango/index.md) | composer: 圓山民平 | `?=D` `<2/4>` `!=104` | P006.png |
+| 02_itoshi_no_ako_yo | [**いとしの吾子よ**](02_itoshi_no_ako_yo/index.md) | lyricist: 堀川重道 / composer: 弘田龍太郎 | `?=B,` `<4/4>` `!=112` | P007.png |
