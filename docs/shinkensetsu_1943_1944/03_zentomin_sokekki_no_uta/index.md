@@ -82,8 +82,8 @@ tmd_source:
 
 ## TMD 檔案連結
 
-- [主旋律 TMD 檔案](zentomin_sokekki_no_uta.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqzsjMy07NK04tKS6NN7Q0MQYRJkpwpWX5OaW5qQSVFeeXFiWnWhWkFmXmp2QmJ-agS8UXJKanWgUYGBgiZAqK8stS8xLzQBqLMvNKUlPiS1IrShAKUssyU1JB0sXJiXnxZUDD0zJTU5Acl1pUDPYExIqSosS84uSizAKQzxCqciqLMpPjc1NLUotA_kjOyEzPR8jmF5Vk5KcXJRZkVFplZBaX5AMVJ-bEZyfmJSIrykzPzLMqScwsBzokPy0tMzkT2Y8lGanAQCpPLEIXAnoR6PHEvBSIYU_2znmxct77PbNeTt3-dEvfs60rYcLPZm8CCj-d0Pls4_xne5c8ndOtxKWlpfC0dcXTzduebZj4fMfeFzu3vdi6_XHjumdrexS0tLgUbRUMDY247G0VXHW4slMrwbSNkb6JHcjMp-27XsycCjTz-ax2oP6nSzuftq55Nqf5yY61T5esezZnzcvmFY8bup5N2_B0964XK9Y-buh-vmbNkx2dT3u3gxnNL2bOf7-n49mMtU8n9RhaPt255f2eflCsA1nmz-Z0GD6bvvT9nh6gS1-073o6Z9rzzbufb934fPsKoD6FrIKcTCMDQxPdpGzd5OSceANTYIqJNzAyNIgvMzAwzjMwMAfqRXPas0kbnq6b9X5PpxIXl76Wgi21AJeCgsLTvvlPO7pebG5_saLrRUc7MAiBEQEM3WfT2oGeJCIgeiABoWBoqYAIChBTwVwBGBoKhgqQ8HjW1_ysv__ZqikKoMQO9C3Qs-Z6WQXpQH8BYwPklsfNuyHOebZi5osVM0DJYWHP44YeXJH9uKH3cUPj0871EGVYQw2qpn8zRA0koSnAkxnQvZBEpoCcxMCamqBOerFq_7OG5aCw6e4F-3iW66OZaxWeLlkOlAGGETBEXs7sBboXLAn0Sw8wqSkAFYMics0aBQOFpxv6n69vAIbE09bVTzvaXs7f_HzNsqd7NgI9AkoowMAG2m8EUweyGWx1wwRIaAAteLZuKyRmHjdMBMk92QFU1ghiPWvpf7Zh8ePGBY8bGp52rXraNRvCftYy_9n-BiAbpAgYMiBfNa572jsdFBrrOh43db_Ytfpx43qoaU927YKQjxt7XixrfLpwHlTrk71THzcuBwf5_MeNsx43rn7cNOFxU-fjpp7HTR2PG9vATm1c-bhp8uPGFU_nbHjcNOnFjv7HjfuftgOdsgKscxnYQ092AWMA7OiXvWvArmx83Nz_uHnz4-Z5j5v3AEVebtvydMYWqM0vu5qB-oEOhXlxOciL3VtBRk8A2rwVYvPkx01zHzc1PW9c_aJrIyhddGx4ugBmBjVdv6MT6vrnbUB7IOENC-y1Cx83boba-XTiXqApjxuB4T0RqBmkDpx4gSEL1r2-83FjPzSMGxpeTtj6dHEjdZ0LVER54QAFClr6XFy-icBCPiAzMS_focagphpkgYKNoZmWHZiFrUhSAJcQDS8W9ihoQFK6grZCrp7ho4bJJppYlANtARlVA8wtunBsGg8kaoD5RhcOoULGYI4xmAZJ1yiYQqTBNAjDRCAmgWAN2AYfwxoFkBkw_LhpCVj146a1SNY8bm6AiDZ3QvmrHjcvBypajyzZtBoquRnI3gQ2DGQISBtIBQiCrECy3AjN8sZ-qEkgGm554wKoKRBRsPnN85BlGkGOBtnXDWSD3dQ4HSoDUoHFZmM0m5t7oXa0YPV2I9T81UD2ShSZFVCVa4Gym8GsyTj9jD957OoBJ49cPVNgqrDAmyrMwAaagWkQroHydRVM4CKkpIDHzfOhHlwPZHeDvdEHNxci-7i5C84G6QBFAIi_CIhBEY-QgUUeZmTDIwpIA_Mn2EaQbVB7GkGB_7gRFBXAfA8xDRydIP4kIN4PZjVBZbZitwcYtZBUDPEFJPIeN4MSJNQecEJ93LQRLN4GMa0JZDZIdBncv6DoBMmswbCHQD7vhEakJTAiDY3wxiQox0JyL4SG5WUjcD6GiBhBRUA0CANjEuYUbFE5Cez4DqgMMKtCvAEWh8hAxCAeQ0rDIK83gQIVXgjgybfAmgakEkxCdMOiBRTQIJkNQAy2p3EdVGY2VOVkIHvR46ZmsCQ0_PFkVEgx8ri5FW4VKE3gdzjIVJCeFiCeBZYBmUFGtnw6ezY0Ng2NQdFphj9jwkyFxxCsvDaCRzUsQpGzJqxMxxafXZCUCPFPO9xYRIrdD8S7wLKQvPS4eQNU9UogBkUyJKRAepZhD2VwhK4CxQzUInD2g1rUCC0cgDSwFgazQBkIZNwEqBM6gbgHzAKlO5AeSARgjU5a-4hAMTsFFp_mwPg0MsAbn4ZxUFNBELlcNUOKPFjti8if-KKzE-F5iJegIQarY4AF1ePmqWAWrEAF5SJIgQRRDQkoRDLHHp2gZhGyReDyFiSxEBrKoBIVnGvA5SooLEElPCyDgktncNSD9OBIN-DopLGParm4dO0UQG2uaB_DWAU42wiJbQxiK3MBAA)]
-- [鋼琴伴奏 TMD 檔案](zentomin_sokekki_no_uta_piano.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqzsjMy07NK04tKS6NN7Q0MQYRJkpwpWX5OaW5qQSVFeeXFiWnWhWkFmXmp2QmJ-agS8UXJKanWgUYGBgiZAqK8stS8xLzQBqLMvNKUlPiS1IrShAKUssyU1JB0onJyfm5BYl5mbmpeUjyZalFxWBPQKwoKUrMK04uyiwA-QyhKr-oJCM_vSixIKPSKiOzuCS_COTA-OzEvERkRZnpmXlWJYmZ5Yl58flpaZnJmci-KMlIBQZDeWIRuhDQE0CvJealQAx7snfOi5Xz3u-Z9XLq9qdb-p5tXQkTfjZ7E1D46YTOZxvnP9u75OmcbiUuLS2Fp60rnm7e9mzDxOc79r7Yue3F1u2PG9c9W9vzfk_Hy-49zydsebJny9Ol_c87O97v6VTQ0uJStFUwNDTisrdVcNXhyk6tBNM2RvomdiCLnrbvejFzKtCi57PagYY-Xdr5tHXNsznNT3asfbpk3bM5a142r3jc0PVs2oanu3e9WLH2cUP38zVrnuzofNq7HcxofjFzPtDuZzPWPp3UY2j5dOeW93v6QZENZJk_m9Nh-Gz60vd7eoDOf9G-6-mcac83736-dePz7SuA-hSyCnIyjQwMTXSTsnWTk3PiDUyBCSXewMjQIL7MwMA4z8DAHOgLJS4u30RgYAdkJublB3k41BjUVHMpAIGNoZmWHZilr6Vgiw4UwO5reLGwR0Hj6Z6NwJBS0FbI1TN81DDZRBOLci19sFE1CgYKunBsGg8kahQMgSQMQoWMwRxjMA2SrlEwhUiDaRCGiUBMAsEasA0-hjUKIDNg-HHTErDqx01rkax53NwAEW3uhPJXPW5eDlS0HlmyaTVUcjOQvQlsGMgQkDaQChAEWYFkuRGa5Y39UJNANNzyxgVQUyCiYPOb5yHLNIIcDbKvG8gGu6lxOlQGpAKLzcZoNjf3Qu1owertRqj5q4HslSgyK6Aq1wJlN4NZk3H6GX_y2NUDTh65eqbAVGGBN1WYgQ00A9MgXAPl6yqYwEVISQGPm-dDPbgeyO4Ge6MPbi5E9nFzF5wN0gGKABB_ERCDIh4hA4oA7JENjygg_bgRFHSgKIPb0wgK_MeNoKh43LgcYho4OkH8SUC8H8xqgsq0YbcHGLWQVAzxBSTyHjetQtgDTqiPmzaCVYBMAbm6Ayq3DO5fUHSCzFqDYQ-BfN4JjUhLYEQaGuGNSVCOheReCA3Ly0bgfAwRMYKKgGgQBsYkzCnYonIS2PEQ74CzKtSDIHGIDEQM4jGkNAzyetNWMAtaCODJt48bQekcQkJ0w6IFlPNBMhuAGGxP4zqozGyoyslA9ozHTe1gSWj448mokGLkcdMuuFWgNIHf4ZC08bi5GYhngWVAZpCRLZ_Ong2NTUNjUHSa4c-YMFPhMQQrr43gUQ2LUOSsCSvTscVnFyQlQvwDCjOIsY-bQLkB5LP90LCB5Fzk1L8SiEGRDAkpkMwy7KEMjtBVoJiBWgTOflCLGqGFA5B-3AgOzEZQBgLJQErLx02dQNwDZoHSHYHMSWsfEShmp8Di0xwYn0YGeOPTMA5qKggil6tmSJEHq30R-RNfdHYiPA_xEjTE4HXMKiB7KlgGVqCCchGkQIKohgQUIpljj86ViOiERB80xBoXQvldQAzONeByFRSWoBIelkHBpTM46kF6cKQbcHTS2Ee1yE0uH-QmlwmixYXeqEJuQRmAYiReIdowFplhGg9kmcbDmEBFMLOgNTDCCBOgShOwSgQLxRwUzZBSHykNkWQ1tJRBsRykCLt2oBiqbkiaRrEcaACqI-DGgbQCQ1fXTgEUwNE-QAVwthES2xjEVuYCAA)]
+- [主旋律 TMD 檔案](zentomin_sokekki_no_uta.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqzsjMy07NK04tKS6NN7Q0MQYRJkpwpWX5OaW5qQSVFeeXFiWnWhWkFmXmp2QmJ-agS8UXJKanWgUYGBgiZAqK8stS8xLzQBqLMvNKUlPiS1IrShAKUssyU1JB0sXJiXnxZUDD0zJTU5Acl1pUDPYExIqSosS84uSizAKQzxCqciqLMpPjc1NLUotA_kjOyEzPR8jmF5Vk5KcXJRZkVFplZBaX5AMVJ-bEZyfmJSIrykzPzLMqScwsBzokPy0tMzkT2Y8lGanAQCpPLEIXAnoR6PHEvBSIYU_2znmxct77PbNeTt3-dEvfs60rYcLPZm8CCj-d0Pls4_xne5c8ndOtxKWlpfC0dcXTzduebZj4fMfeFzu3vdi6_XHjumdrexS0tLgUbRUMDY247G0VXHW4slMrwbSNkb6JHcjMp-27XsycCjTz-ax2oP6nSzuftq55Nqf5yY61T5esezZnzcvmFY8bup5N2_B0964XK9Y-buh-vmbNkx2dT3u3gxnNL2bOf7-n49mMtU8n9RhaPt255f2eflCsA1nmz-Z0GD6bvvT9nh6gS1-073o6Z9rzzbufb934fPsKoD6FrIKcTCMDQxPdpGzd5OSceANTYIqJNzAyNIgvMzAwzjMwMAfqRXPas0kbnq6b9X5PpxIXl76Wgi21AJeCgsLTvvlPO7pebG5_saLrRUc7MAiBEQEM3WfT2oGeJCIgeiABoWBoqYAIChBTwVwBGBoKhgqQ8HjW1_ysv__ZqikKoMQO9C3Qs-Z6WQXpQH8BYwPklsfNuyHOebZi5osVM0DJYWHP44YeXJH9uKH3cUPj0871EGVYQw2qpn8zRA0koSnAkxnQvZBEpoCcxMCamqBOerFq_7OG5aCw6e4F-3iW66OZaxWeLlkOlAGGETBEXs7sBboXLAn0Sw8wqSkAFYMics0aBQOFpxv6n69vAIbE09bVTzvaXs7f_HzNsqd7NgI9AkoowMAG2m8EUweyGWx1wwRIaAAteLZuKyRmHjdMBMk92QFU1ghiPWvpf7Zh8ePGBY8bGp52rXraNRvCftYy_9n-BiAbpAgYMiBfNa572jsdFBrrOh43db_Ytfpx43qoaU927YKQjxt7XixrfLpwHlTrk71THzcuBwf5_MeNsx43rn7cNOFxU-fjpp7HTR2PG9vATm1c-bhp8uPGFU_nbHjcNOnFjv7HjfuftgOdsgKscxnYQ092AWMA7OiXvWvArmx83Nz_uHnz4-Z5j5v3AEVebtvydMYWqM0vu5qB-oEOhXlxOciL3VtBRk8A2rwVYvPkx01zHzc1PW9c_aJrIyhddGx4ugBmBjVdv6MT6vrnbUB7IOENC-y1Cx83boba-XTiXqApjxuB4T0RqBmkDpx4gSEL1r2-83FjPzSMGxpeTtj6dHEjdZ0LVER54QAFClr6XFy-icBCPiAzMS_foUbXsKYaZIOCjaGZlh2Yha1MUgAXEQ0vFvYoaECSuoK2Qq6e4aOGySaaWJQDrQEZVQPMLrpwbBoPJGqAGUcXDqFCxmCOMZgGSdcomEKkwTQIw0QgJoFgDdgGH8MaBZAZMPy4aQlY9eOmtUjWPG5ugIg2d0L5qx43LwcqWo8s2bQaKrkZyN4ENgxkCEgbSAUIgqxAstwIzfLGfqhJIBpueeMCqCkQUbD5zfOQZRpBjgbZ1w1kg93UOB0qA1KBxWZjNJube6F2tGD1diPU_NVA9koUmRVQlWuBspvBrMk4_Yw_eezqASePXD1TYKqwwJsqzMAGmoFpEK6B8nUVTOAipKSAx83zoR5cD2R3g73RBzcXIvu4uQvOBukARQCIvwiIQRGPkIFFHmZkwyMKSAMzKNhGkG1QexpBgf-4ERQVwIwPMQ0cnSD-JCDeD2Y1QWW2YrcHGLWQVAzxBSTyHjeDEiTUHnBCfdy0ESzeBjGtCWQ2SHQZ3L-g6ATJrMGwh0A-74RGpCUwIg2N8MYkKMdCci-EhuVlI3A-hogYQUVANAgDYxLmFGxROQns-A6oDDCrQrwBFofIQMQgHkNKwyCvN4ECFV4I4Mm3wKoGpBJMQnTDogUU0CCZDUAMtqdxHVRmNlTlZCB70eOmZrAkNPzxZFRIMfK4uRVuFShN4Hc4yFSQnhYgngWWAZlBRrZ8Ons2NDYNjUHRaYY_Y8JMhccQrLw2gkc1LEKRsyasTMcWn12QlAjxTzvcWESK3Q_Eu8CykLz0uHkDVPVKIAZFMiSkQHqWYQ9lcISuAsUM1CJw9oNa1AgtHIA0sBoGs0AZCGTcBKgTOoG4B8wCpTuQHkgEYI1OWvuIQDE7BRaf5sD4NDLAG5-GcVBTQRC5XDVDijxY7YvIn_iisxPheYiXoCEGq2OABdXj5qlgFqxABeUiSIEEUQ0JKEQyxx6doHYRskXg8hYksRAayqASFZxrwOUqKCxBJTwsg4JLZ3DUg_TgSDfg6KSxj2q5uHTtFECNLgVdO2UuAA)]
+- [鋼琴伴奏 TMD 檔案](zentomin_sokekki_no_uta_piano.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7MqzsjMy07NK04tKS6NN7Q0MQYRJkpwpWX5OaW5qQSVFeeXFiWnWhWkFmXmp2QmJ-agS8UXJKanWgUYGBgiZAqK8stS8xLzQBqLMvNKUlPiS1IrShAKUssyU1JB0onJyfm5BYl5mbmpeUjyZalFxWBPQKwoKUrMK04uyiwA-QyhKr-oJCM_vSixIKPSKiOzuCS_COTA-OzEvERkRZnpmXlWJYmZ5Yl58flpaZnJmci-KMlIBQZDeWIRuhDQE0CvJealQAx7snfOi5Xz3u-Z9XLq9qdb-p5tXQkTfjZ7E1D46YTOZxvnP9u75OmcbiUuLS2Fp60rnm7e9mzDxOc79r7Yue3F1u2PG9c9W9vzfk_Hy-49zydsebJny9Ol_c87O97v6VTQ0uJStFUwNDTisrdVcNXhyk6tBNM2RvomdiCLnrbvejFzKtCi57PagYY-Xdr5tHXNsznNT3asfbpk3bM5a142r3jc0PVs2oanu3e9WLH2cUP38zVrnuzofNq7HcxofjFzPtDuZzPWPp3UY2j5dOeW93v6QZENZJk_m9Nh-Gz60vd7eoDOf9G-6-mcac83736-dePz7SuA-hSyCnIyjQwMTXSTsnWTk3PiDUyBCSXewMjQIL7MwMA4z8DAHOgLJS4u30RgYAdkJublB3k41Oga1lRzKQCBjaGZlh2Ypa-lYIsOFMAObHixsEdB4-mejcCgUtBWyNUzfNQw2UQTi3ItfbBRNQoGCrpwbBoPJGoUDIEkDEKFjMEcYzANkq5RMIVIg2kQholATALBGrANPoY1CiAzYPhx0xKw6sdNa5GsedzcABFt7oTyVz1uXg5UtB5Zsmk1VHIzkL0JbBjIEJA2kAoQBFmBZLkRmuWN_VCTQDTc8sYFUFMgomDzm-chyzSCHA2yrxvIBrupcTpUBqQCi83GaDY390LtaMHq7Uao-auB7JUoMiugKtcCZTeDWZNx-hl_8tjVA04euXqmwFRhgTdVmIENNAPTIFwD5esqmMBFSEkBj5vnQz24HsjuBnujD24uRPZxcxecDdIBigAQfxEQgyIeIQOKAOyRDY8oIP24ERR0oCiD29MICvzHjaCoeNy4HGIaODpB_ElAvB_MaoLKtGG3Bxi1kFQM8QUk8h43rULYA06oj5s2glWATAG5ugMqtwzuX1B0gsxag2EPgXzeCY1IS2BEGhrhjUlQjoXkXggNy8tG4HwMETGCioBoEAbGJMwp2KJyEtjxEO-AsyrUgyBxiAxEDOIxpDQM8nrTVjALWgjgybePG0HpHEJCdMOiBZTzQTIbgBhsT-M6qMxsqMrJQPaMx03tYElo-OPJqJBi5HHTLrhVoDSB3-GQtPG4uRmIZ4FlQGaQkS2fzp4NjU1DY1B0muHPmDBT4TEEK6-N4FENi1DkrAkr07HFZxckJUL8AwoziLGPm0C5AeSz_dCwgeRc5NS_EohBkQwJKZDMMuyhDI7QVaCYgVoEzn5QixqhhQOQftwIDsxGUAYCyUBKy8dNnUDcA2aB0h2BzElrHxEoZqfA4tMcGJ9GBnjj0zAOaioIIperZkiRB6t9EfkTX3R2IjwP8RI0xOB1zCogeypYBlaggnIRpECCqIYEFCKZY4_OlYjohEQfNMQaF0L5XUAMzjXgchUUlqASHpZBwaUzOOpBenCkG3B00thHtchtLh-UNpcJosmF3qpCbkIZgKIkXiHaMBaZYRoPZJnGw5hARTCzoFUwwggToEoTsEoEC8UcFM2QYh8pEZFkNbSYQbEcpAi7dqAYqm5IokaxHGgAqiPgxoG0AoNX104BFMLRPkAFcLYREtsYxFbmAgA)]
 
 ## 分析
 
@@ -91,14 +91,14 @@ tmd_source:
 ================================================================================
 📊 TMD Song Profile: [ 全島民總蹶起の歌 ]
 ================================================================================
-⏱  Duration:       1:07 (67.5s), 63 measures total
+⏱  Duration:       0:21 (21.4s), 20 measures total
 🎼 Key & Tempo:    首調基準 E,, != 112.0 BPM, <2/4>
    - 分析範圍：      由實際發聲的音符與和弦推測調性；播放脈絡另行呈現
 🎤 人聲音域:    A#3 (MIDI 58) – D#5 (MIDI 75) [跨度: 17 個半音 / 1.4 個八度, 難度: challenging]
-   - 最低音:  A#3 in [Main[L1] #1 @ m.1, 0:00]
-   - 最高音: D#5 in [Main[L1] #1 @ m.18, 0:18]
+   - 最低音:  A#3 in [Main #1 @ m.1, 0:00]
+   - 最高音: D#5 in [Main #1 @ m.18, 0:18]
    - 適合: soprano, mezzo-soprano, contralto, tenor, baritone, bass
-🏛  結構:      Main[L1] (22.5s) -> Main[L2] (22.5s) -> Main[L3] (22.5s)
+🏛  結構:      Main (21.4s)
 ⚡ 編曲密度:        Peak 1 軌道同時演奏
 🗝  調性診斷：       D# 調性不明確（純淨自然大調，未偵測到可信轉調）
    - 風格氣質:    純淨自然大調（陽光明朗、易唱易記，無明顯調外色彩）
@@ -106,17 +106,15 @@ tmd_source:
    - 核心骨幹音:  A#, D#, G, C, F
    - 調性數值:    D# 調性不明確 [相關度: 0.81, 穩定度: Ambiguous, 自然音純度: 100.0%]
    - 候選調性 (K-S): D# 大調 (0.81), A# 大調 (0.80), G 小調 (0.69)
-   - 五度圈歷程:   -3 -> -3 -> -3
+   - 五度圈歷程:   -2
    - 各段落調性細節:
-     • [Main[L1] #1]: D# 調性不明確 (r: 0.81, 自然音純度: 100.0%)
-     • [Main[L2] #1]: D# 調性不明確 (r: 0.81, 自然音純度: 100.0%)
-     • [Main[L3] #1]: D# 調性不明確 (r: 0.81, 自然音純度: 100.0%)
+     • [Main #1]: A# 調性不明確 (r: 0.80, 自然音純度: 98.6%, 調外音: G#)
 
   [ 五度圈游移軌跡 ]
                C  
          F            G  
-      Bb               D  
-     [Eb]*              A  
+     [Bb]*              D  
+      Eb               A  
          Ab           E  
             Db       B  
                F# 
@@ -137,7 +135,7 @@ tmd_source:
      B  :                            0.0%
 --------------------------------------------------------------------------------
 Assignment 軌道音域：
-  - Piano         : A#3 – D#5 (17 個半音 / 1.4 個八度, 174 個音符)
+  - Piano         : A#3 – D#5 (17 個半音 / 1.4 個八度, 58 個音符)
 ================================================================================
 ```
 

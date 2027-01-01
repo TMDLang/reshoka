@@ -270,6 +270,12 @@
     "url": "banjin_no_ongaku/vol_03_paiwan_bunun_tayal/16_kosaku_shuen_no_uta/"
   },
   {
+    "title": "臺農健兒の歌",
+    "collection": "《部報》第 32 號〈臺農健兒の歌〉",
+    "volume": "《部報》第32號・昭和十三年七月（國臺圖 0705_195）",
+    "url": "buho_032_1938/01_taino_kenji_no_uta/"
+  },
+  {
     "title": "臺南州歌",
     "collection": "《部報》第 37 號〈臺南州歌〉",
     "volume": "《部報》第37號・昭和十三年九月（國臺圖 0705-195）",
@@ -14004,6 +14010,18 @@
     "url": "taiwan_shuyu_shoka/2_taiwan_shuyu_shoka_full/"
   },
   {
+    "title": "臺灣體育協會歌",
+    "collection": "《創立十周年記念臺灣體育史》〈臺灣體育協會歌〉",
+    "volume": "《創立十周年記念臺灣體育史》・昭和八年十一月（國臺圖 0788_2）",
+    "url": "taiwan_taiiku_kyokai_1933/01_taiwan_taiiku_kyokai_ka/"
+  },
+  {
+    "title": "同好會蹴球部應援歌",
+    "collection": "《臺灣鐵道》第 210 號〈同好會蹴球部應援歌〉",
+    "volume": "《臺灣鐵道》總第210號・昭和四年十二月（國臺圖 0705_12）",
+    "url": "taiwan_tetsudo_210_1929/01_doko_kai_shukyubu_oenka/"
+  },
+  {
     "title": "樂しき農夫",
     "collection": "《理蕃の友》〈樂しき農夫〉",
     "volume": "《理蕃の友》第3年第3號・昭和九年三月版（國臺圖 0705_83）",
@@ -14218,5 +14236,11 @@
     "collection": "《地理歷史 山形唱歌》",
     "volume": "第一～三編・明治四十一年初版（山形市遠藤書店，日本國立國會圖書館 NDL pid/855761）",
     "url": "yamagata_shoka/3_shonai/"
+  },
+  {
+    "title": "煙草工場の唄",
+    "collection": "《陽光》第 39 號〈煙草工場の唄〉",
+    "volume": "《陽光》第5卷第1號（總第39號）・昭和八年一月（國臺圖 0705_314）",
+    "url": "yoko_039_1933/01_tabako_kojo_no_uta/"
   }
 ]

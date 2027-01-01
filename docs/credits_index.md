@@ -4,7 +4,7 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 ---
 # 詞曲作者索引
 
-> 本頁由 `scripts/generate_credits_index.py` 產生；目前掃描 2503 首歌曲、整理 3016 筆作者標註，並自動合併同作者異體字／敬稱（如 `氏`、`君`、括號註記）與跨冊重複收錄曲目。
+> 本頁由 `scripts/generate_credits_index.py` 產生；目前掃描 2507 首歌曲、整理 3022 筆作者標註，並自動合併同作者異體字／敬稱（如 `氏`、`君`、括號註記）與跨冊重複收錄曲目。
 
 ## 作詞者
 
@@ -615,9 +615,17 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 - **牛車**（2 冊收錄）：[《公學校唱歌》第三學年（昭和10年／1935）](kogakko_shoka/grade_3/4_gyusha/index.md) ／ [《初等科音樂》（臺灣總督府編） 第一冊（國民學校初等科第三學年用，國臺圖 523.37 4322-5 v.1）](shotoka_ongaku/v1/10_gyusha/index.md)
 - **白さぎ**（3 冊收錄）：[《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/4_23_shirasagi/index.md) ／ [《初等科音樂》（臺灣總督府編） 第一冊（國民學校初等科第三學年用，國臺圖 523.37 4322-5 v.1）](shotoka_ongaku/v1/18_shirasagi/index.md) ／ [《公學校唱歌》第三學年（昭和10年／1935）](kogakko_shoka/grade_3/15_shirasagi/index.md)
 
+### 岡部正治（1 首）
+
+- [同好會蹴球部應援歌](taiwan_tetsudo_210_1929/01_doko_kai_shukyubu_oenka/index.md)
+
 ### 岩崎彰一郎（1 首）
 
 - [柔道部々歌](taihoku_koko_kashu_1940/18_judo_buka/index.md)
+
+### 峰谷彬（1 首）
+
+- [臺灣體育協會歌](taiwan_taiiku_kyokai_1933/01_taiwan_taiiku_kyokai_ka/index.md)
 
 ### 島崎藤村（1 首）
 
@@ -678,6 +686,10 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 ### 御船武（1 首，跨冊 4 筆）
 
 - **水牛／スヰギウ**（4 冊收錄）：[《公學校唱歌》第二學年用（昭和11年／1936）](kogakko_shoka/grade_2/6_suigyu/index.md) ／ [《教育所用唱歌教材集》（昭和10年／1935，國臺圖 0725 148）](kyoyusho_shoka_1935/2_11_suigyu/index.md) ／ [《新定兒童唱歌》尋常科第二學年用（2020.006.0847.0002）](shintei_jido_shoka/grade_2_2020.006.0847.0002/2_08_suigyu/index.md) ／ [《臺灣の歌》（昭和4年／1929，國臺圖 0786 8）](taiwan_no_uta/3_suigyu/index.md)
+
+### 成田藏已（1 首）
+
+- [臺農健兒の歌](buho_032_1938/01_taino_kenji_no_uta/index.md)
 
 ### 文部省（328 首，跨冊 531 筆）
 
@@ -2138,7 +2150,7 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 
 - [夏の夜半](hyojun_shoka_gakushucho/grade_5/03_natsu_no_yowa/index.md)
 
-### 一條愼三郎（舊姓宮島）（41 首，跨冊 66 筆）
+### 一條愼三郎（舊姓宮島）（42 首，跨冊 67 筆）
 
 - **かめ／龜**（2 冊收錄）：[《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）](kogakko_shokashu_1915/1_02_kame/index.md) ／ [《新編小公學校唱歌教材集》第一、二學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_1_2/06_kame/index.md)
 - [こだま](kogakko_shokashu_1915/3_03_kodama/index.md)
@@ -2173,6 +2185,7 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 - [臺灣警察歌](taiwan_keisatsuka/01_taiwan_keisatsuka/index.md)
 - [臺灣防衛の歌](seinen_shokashu_1939/42_taiwan_boei_no_uta/index.md)
 - [臺灣青年歌](taiwan_seinen_ka_1930/01_taiwan_seinen_ka/index.md)
+- [臺灣體育協會歌](taiwan_taiiku_kyokai_1933/01_taiwan_taiiku_kyokai_ka/index.md)
 - [菊の花](kogakko_shokashu_1915/4_05_kiku_no_hana/index.md)
 - [蕃界勤務の歌](taiwan_keisatsuka/02_bankai_kinmu_no_uta/index.md)
 - **蘭の花**（2 冊收錄）：[《公學校唱歌集》（大正4年／1915，國臺圖 0725 26）](kogakko_shokashu_1915/1_06_ran_no_hana/index.md) ／ [《新編小公學校唱歌教材集》第一、二學年（大正12年／1923，國臺圖 0725-41）](shoka_kyozai_shu_1923/grade_1_2/13_ran_no_hana/index.md)
@@ -2761,6 +2774,10 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 
 - [雲雀](shoka_kyozai_shu_1923/grade_3_4/36_hibari/index.md)
 
+### 志水光彥（1 首）
+
+- [同好會蹴球部應援歌](taiwan_tetsudo_210_1929/01_doko_kai_shukyubu_oenka/index.md)
+
 ### 恒川鐐之助（1 首）
 
 - [送別の歌（卒業式の歌）](shoka_kyozai_shu_1923/grade_3_4/35_sobetsu_no_uta/index.md)
@@ -2782,6 +2799,10 @@ description: "依作詞者、作曲者與編曲者整理 Re:shōka 歌曲索引�
 - [フタリノヘイタイサン（兩個小兵）](shintei_jido_shoka/grade_1_2020.006.0847.0001/4_10_futari_no_heitaisan/index.md)
 - [世界の平和](shintei_jido_shoka/koto_girls_2020.006.0849/2_3_06_sekai_no_heiwa/index.md)
 - [野川のしらべ](shintei_jido_shoka/koto_girls_2020.006.0849/2_1_02_nogawa_no_shirabe/index.md)
+
+### 成田藏已（1 首）
+
+- [臺農健兒の歌](buho_032_1938/01_taino_kenji_no_uta/index.md)
 
 ### 教育幼稚唱歌集（1 首）
 
