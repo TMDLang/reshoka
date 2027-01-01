@@ -474,6 +474,22 @@ GALAXY_CONFIG: dict[str, dict] = {
         "cx": 2360,
         "cy": 1090,
     },
+    "taiwan_kyoiku_273_1925": {
+        "short": "臺灣教育 273 號",
+        "year": 1925,
+        "year_label": "1925",
+        "region": "taiwan",
+        "cx": 1680,
+        "cy": 1030,
+    },
+    "daiichi_kyoiku_v09n07_1930": {
+        "short": "第一教育 9 卷 7 號",
+        "year": 1930,
+        "year_label": "1930",
+        "region": "taiwan",
+        "cx": 2440,
+        "cy": 1010,
+    },
     "taiwan_seinen_ka_1930": {
         "short": "新作臺灣青年歌",
         "year": 1930,
